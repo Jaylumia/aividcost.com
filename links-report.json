@@ -1,0 +1,21 @@
+{
+  "checkedAt": "2026-12-18T02:52:44.455Z",
+  "total": 70,
+  "probed": 1,
+  "skippedNoDomain": 19,
+  "reachable": 1,
+  "blocked": 0,
+  "broken": 0,
+  "unreachable": 0,
+  "regressions": [],
+  "results": [
+    {
+      "name": "LTX Studio",
+      "host": "ltx.studio",
+      "status": 200,
+      "kind": "reachable",
+      "prev": "ok",
+      "reason": null
+    }
+  ]
+}
