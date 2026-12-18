@@ -13,7 +13,7 @@ require(path.join(dir, "data.js"));
 const SITES = window.SITES;
 const CATS = window.CATS;
 
-let html = fs.readFileSync(path.join(dir, "index.html"), "utf8");
+let html = fs.readFileSync(path.join(dir, "public", "index.html"), "utf8");
 
 // 从 index.html 里取出 PRICE 字典
 const m = html.match(/const PRICE = (\{[\s\S]*?\n\});/);
@@ -110,5 +110,5 @@ html = html.replace(/<meta property="og:title" content="[^"]*">/, `<meta propert
 html = html.replace(/<meta property="og:description" content="[^"]*">/, `<meta property="og:description" content="国内 ${cnN} 家 + 海外 ${intlN} 家，按模型层、一站式平台、工业流水线、轻量成片、单点工具五类收录，标注真实报价与免费额度。">`);
 html = html.replace(/<meta name="twitter:description" content="[^"]*">/, `<meta name="twitter:description" content="${SITES.length} 个 AI 视频创作平台，国内 + 海外，带报价与核验状态。">`);
 
-fs.writeFileSync(path.join(dir, "index.html"), html, "utf8");
+fs.writeFileSync(path.join(dir, "public", "index.html"), html, "utf8");
 console.log("prerendered:", SITES.length, "sites;", html.length, "bytes");

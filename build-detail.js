@@ -13,7 +13,7 @@ require(path.join(dir, "content-en.js"));
 const SITES = window.SITES, CATS = window.CATS, DETAIL = window.DETAIL, EN = window.EN;
 const DOM = "https://aividcost.com";
 
-const indexHtml = fs.readFileSync(path.join(dir, "index.html"), "utf8");
+const indexHtml = fs.readFileSync(path.join(dir, "public", "index.html"), "utf8");
 const PRICE = eval("(" + indexHtml.match(/const PRICE = (\{[\s\S]*?\n\});/)[1] + ")");
 
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -284,10 +284,10 @@ let n = 0;
 for (const nm of NAMES) {
   const s = byName[nm];
   const d = DETAIL[nm];
-  fs.mkdirSync(path.join(dir, "tools", d.slug), { recursive: true });
-  fs.writeFileSync(path.join(dir, "tools", d.slug, "index.html"), buildPage(s, d, "zh"), "utf8");
-  fs.mkdirSync(path.join(dir, "en", "tools", d.slug), { recursive: true });
-  fs.writeFileSync(path.join(dir, "en", "tools", d.slug, "index.html"), buildPage(s, d, "en"), "utf8");
+  fs.mkdirSync(path.join(dir, "public", "tools", d.slug), { recursive: true });
+  fs.writeFileSync(path.join(dir, "public", "tools", d.slug, "index.html"), buildPage(s, d, "zh"), "utf8");
+  fs.mkdirSync(path.join(dir, "public", "en", "tools", d.slug), { recursive: true });
+  fs.writeFileSync(path.join(dir, "public", "en", "tools", d.slug, "index.html"), buildPage(s, d, "en"), "utf8");
   n += 2;
 }
 console.log("detail pages:", n);

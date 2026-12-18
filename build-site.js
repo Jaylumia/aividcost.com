@@ -16,7 +16,7 @@ require(path.join(dir, "content-pages.js"));
 const SITES = window.SITES, CATS = window.CATS, DETAIL = window.DETAIL;
 const EN = window.EN, PAGES = window.PAGES;
 const DOM = "https://aividcost.com";
-const indexHtml = fs.readFileSync(path.join(dir, "index.html"), "utf8");
+const indexHtml = fs.readFileSync(path.join(dir, "public", "index.html"), "utf8");
 const PRICE = eval("(" + indexHtml.match(/const PRICE = (\{[\s\S]*?\n\});/)[1] + ")");
 
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -212,7 +212,7 @@ ${body}
 </html>`;
 }
 
-function write(p, html) { fs.mkdirSync(path.dirname(path.join(dir, p)), { recursive: true }); fs.writeFileSync(path.join(dir, p), html, "utf8"); out.push(p); }
+function write(p, html) { fs.mkdirSync(path.dirname(path.join(dir, "public", p)), { recursive: true }); fs.writeFileSync(path.join(dir, "public", p), html, "utf8"); out.push(p); }
 const out = [];
 function build(p) { write(p.path, shell(p, p.body(p.pre || "../".repeat(p.path.split("/").length - 1)), p.pre || "../".repeat(p.path.split("/").length - 1))); }
 
@@ -657,7 +657,7 @@ PAGES.workflows.zh.forEach(w => addSm("workflows/" + w.id + ".html", "en/workflo
 addSm(null, "en/vs/seedance-vs-kling.html", "2026-12-18");
 addSm(null, "en/alternatives/runway-alternatives.html", "2026-12-18");
 
-fs.writeFileSync(path.join(dir, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>
+fs.writeFileSync(path.join(dir, "public", "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 ${sm.join("\n")}
 </urlset>
