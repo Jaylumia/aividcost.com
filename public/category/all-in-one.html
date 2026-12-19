@@ -231,6 +231,45 @@ td b{color:var(--tx);font-weight:500}
 .ft .fl{display:flex;gap:12px;flex-wrap:wrap;margin:6px 0}
 .steps tr td:first-child{width:150px;color:var(--tx-3);font-size:12.5px}
 @media(max-width:720px){.wrap{padding:0 16px}.hero h1{font-size:25px}.hd-in{height:52px;gap:8px}.nav{display:none}}
+/* —— 场景算账 / 7 日雷达 / 4 层决策卡（与首页同一套视觉语言） —— */
+.c-top{display:flex;gap:9px;align-items:center}
+.pr-lg{margin-left:auto;font-family:var(--mono);font-size:12px;font-weight:600;color:var(--ac);white-space:nowrap;letter-spacing:-.2px}
+.of{display:flex;align-items:center;gap:6px;padding:4px 8px;border-radius:7px;background:var(--ok-soft);font-size:11.5px;line-height:1.45;color:var(--tx-2)}
+.of i{font-style:normal;flex-shrink:0;font-size:10px;font-weight:600;color:var(--ok)}
+.of span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bt{display:flex;gap:6px;align-items:flex-start;font-size:12px;line-height:1.5;color:var(--tx-2)}
+.bt i{font-style:normal;flex-shrink:0;font-size:10px;padding:1px 5px;border-radius:4px;background:var(--warn-soft);color:var(--warn);font-weight:600;margin-top:2px}
+.upd{display:flex;align-items:center;gap:6px;font-size:11.5px;color:var(--tx-3);line-height:1.4}
+.upd .dot{width:6px;height:6px;border-radius:50%;background:var(--ok);flex-shrink:0;animation:bp 2.4s ease-in-out infinite}
+.upd time{font-family:var(--mono);flex-shrink:0}
+.upd span:last-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@keyframes bp{0%,100%{opacity:.45}50%{opacity:1}}
+.decide{margin:18px 0 0;border:1px solid var(--bd);border-radius:14px;background:var(--card);padding:13px 14px}
+.dec-tabs{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.dec-tab{height:30px;padding:0 12px;border-radius:999px;border:1px solid var(--bd);background:var(--card);color:var(--tx-2);font-size:12.5px;cursor:pointer;font-family:var(--f);transition:.15s}
+.dec-tab:hover{border-color:var(--bd-2);color:var(--tx)}
+.dec-tab.on{background:var(--tx);color:var(--bg);border-color:var(--tx)}
+.dec-sub{margin-left:auto;font-size:11.5px;color:var(--tx-3)}
+.dec-body{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px}
+.dec-item{display:flex;flex-direction:column;gap:3px;border:1px solid var(--bd);border-radius:10px;padding:10px 12px;background:var(--card-2);text-decoration:none;color:var(--tx);transition:.15s}
+.dec-item:hover{border-color:var(--bd-2);text-decoration:none}
+.dec-item .dn{font-size:13px;font-weight:600}
+.dec-item .dp{font-family:var(--mono);font-size:12.5px;font-weight:600;color:var(--ac)}
+.dec-item .db{font-size:12px;color:var(--tx-2)}
+.dec-item .dnote{font-size:11.5px;color:var(--tx-3);line-height:1.45}
+.dec-foot{display:flex;justify-content:flex-end;margin-top:10px;font-size:12px}
+.dec-foot a{color:var(--ac)}
+.radar{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;margin:12px 0 0;padding:9px 14px;border:1px solid var(--bd);border-radius:11px;background:var(--card);font-size:12.5px;color:var(--tx-2)}
+.radar[hidden]{display:none}
+.radar .rl{font-size:11px;letter-spacing:.08em;color:var(--tx-3);font-weight:600;flex-shrink:0}
+.rd-item{display:inline-flex;gap:7px;align-items:center;white-space:nowrap}
+.rd-item time{font-family:var(--mono);font-size:11.5px;color:var(--tx-3)}
+.fbar{display:flex;gap:8px;flex-wrap:wrap;margin:4px 0 16px}
+.fbar .chip{height:30px;padding:0 12px;border-radius:999px;border:1px solid var(--bd);background:var(--card);color:var(--tx-2);font-size:12.5px;cursor:pointer;font-family:var(--f);transition:.15s}
+.fbar .chip:hover{border-color:var(--bd-2);color:var(--tx)}
+.fbar .chip.on{background:var(--tx);color:var(--bg);border-color:var(--tx)}
+@media(max-width:720px){.dec-body{grid-template-columns:1fr}.dec-sub{margin-left:0;width:100%}}
+
 </style>
 </head>
 <body>
@@ -244,7 +283,95 @@ td b{color:var(--tx);font-weight:500}
 
 <nav class="crumb"><a href="../index.html">首页</a> / <span>一站式 AI 剧 / 漫剧平台</span></nav>
 <header class="hero"><h1>一站式 AI 剧 / 漫剧平台</h1><p class="lead">从剧本到成片的完整工作台。共 <b>22</b> 个平台，按收录顺序排列。</p></header>
-<section><div class="grid"><div class="card"><div class="tt">小云雀 AI <span class="badge warn">待核验</span></div><div class="org">字节跳动 / 剪映</div><div class="sk"><i>擅长</i><span>长剧本直出剧集、角色三视图与智能预演</span></div><div class="ds">支持 10 万字剧本直出剧集，具备全局角色管理与人物三视图。可在画布内单独重拍某一段，合格素材予以保留。</div></div><div class="card"><div class="tt">火山剧创 <span class="badge warn">待核验</span></div><div class="org">字节 / 火山引擎</div><div class="sk"><i>擅长</i><span>企业级多智能体协作与全链路短剧</span></div><div class="ds">企业级全链路短剧平台，自研 AI 协作系统将编剧、美术、摄影、剪辑拆分为多个智能体。</div></div><div class="card"><div class="tt">纳逗 Pro <span class="badge warn">待核验</span></div><div class="org">爱奇艺</div><div class="sk"><i>擅长</i><span>影视级分镜与视效分工，成片质感</span></div><div class="ds">专业影视制作智能体，按编剧、美术、分镜、视效分工。镜头质量较好，偏向专业影视而非批量生产。</div></div><a class="card" href="https://seko.sensetime.com" target="_blank" rel="noopener"><div class="tt">Seko <span class="badge ok">已核验</span></div><div class="org">商汤科技</div><div class="sk"><i>擅长</i><span>跨集角色一致（SekoIDX）与多人独立口型</span></div><div class="ds">面向个人的一站式剧集工具。SekoIDX 解决跨集人物一致性问题，SekoTalk 支持同画面多人物独立对口型，支持 100 集以内。</div></a><a class="card" href="https://skyproduction.cn" target="_blank" rel="noopener"><div class="tt">天工短剧工作台 <span class="badge ok">已核验</span></div><div class="org">昆仑万维</div><div class="sk"><i>擅长</i><span>多 Agent 拆解流程、资产提取，偏出海</span></div><div class="ds">多 Agent 拆解流程：剧本上传、资产提取、导演分镜、文字分镜转视频、批量合成。偏向出海与机构客户。</div></a><div class="card"><div class="tt">万镜一刻 <span class="badge warn">待核验</span></div><div class="org">阿里云</div><div class="sk"><i>擅长</i><span>阿里云生态 API 与企业套件</span></div><div class="ds">阿里云的全链路视频创作平台，覆盖短漫剧与营销视频两条线，提供 API 与企业套件。</div></div><div class="card"><div class="tt">LibTV <span class="badge warn">待核验</span></div><div class="org">LiblibAI</div><div class="sk"><i>擅长</i><span>节点画布与 720° 全景，细粒度可控</span></div><div class="ds">节点式无限画布，支持角色三视图、多机位九宫格与 720° 全景。控制粒度细，需要理解节点逻辑。</div></div><a class="card" href="https://tiaoyue.com" target="_blank" rel="noopener"><div class="tt">跳跃视界 <span class="badge ok">已核验</span></div><div class="org">创业团队</div><div class="sk"><i>擅长</i><span>按集制作、转绘出海与接单广场</span></div><div class="ds">影视模式按集制作，短视频支持一句话成片，转绘面向出海场景。附带接单广场与课程。</div></a><div class="card"><div class="tt">有戏 AI <span class="badge warn">待核验</span></div><div class="org">风平智能</div><div class="sk"><i>擅长</i><span>短剧内容测试与运营闭环，算力不清零</span></div><div class="ds">将短剧作为可测试、可迭代的内容产品：题材定位、内容测试与运营反馈闭环。附带接单广场。</div></div><div class="card"><div class="tt">巨日禄 AI <span class="badge warn">待核验</span></div><div class="org">智绘星辰</div><div class="sk"><i>擅长</i><span>产能型漫剧流水线，老牌动漫视频工具</span></div><div class="ds">2024 年 2 月上线，国内最早的一站式 AI 动漫视频平台之一。模型更新较慢。</div></div><div class="card"><div class="tt">Aniv AI <span class="badge warn">待核验</span></div><div class="org">创业团队</div><div class="sk"><i>擅长</i><span>剧本到合成一体化，对新手友好</span></div><div class="ds">从剧本端切入：剧本生成、分镜设计、角色设定到合成一体化。适合尚未完成剧本的创作者。</div></div><div class="card"><div class="tt">泡漫 <span class="badge warn">待核验</span></div><div class="org">掌阅科技</div><div class="sk"><i>擅长</i><span>掌阅网文 IP 改编全流程</span></div><div class="ds">掌阅 IP 体系内的漫剧改编工作台，剧本拆解、角色设定、分镜与合成均已标准化。</div></div><div class="card"><div class="tt">博乐一键 AI 短剧 <span class="badge warn">待核验</span></div><div class="org">博纳影业</div><div class="sk"><i>擅长</i><span>超写实真人与多主角一致性</span></div><div class="ds">主打超写实真人与多版本动漫风格，宣称解决多主角一致性问题。偏向真人向，而非纯漫剧。</div></div><div class="card"><div class="tt">漫剧工场 <span class="badge warn">待核验</span></div><div class="org">创业团队</div><div class="sk"><i>擅长</i><span>剧本方与制作方撮合，创作发行一体</span></div><div class="ds">创作与发行一体，定位产业链基础设施，主要解决剧本方与制作方的对接。目前处于公测。</div></div><a class="card" href="https://beeftv.app" target="_blank" rel="noopener"><div class="tt">BeefTV <span class="badge ok">已核验</span></div><div class="org">BeefTV（开源）</div><div class="sk"><i>擅长</i><span>开源本地优先，Agent + MCP 可编程画布</span></div><div class="ds">本地优先的开源创意工作台：Agent 在画布上推进分镜、角色、场景与镜头，产物可返回画布继续修改。支持通过 MCP/CLI 接入 Claude Code、Cursor 等外部 Agent，模型渠道由用户自备，无需注册。</div></a><a class="card" href="https://qixu.tv" target="_blank" rel="noopener"><div class="tt">奇叙TV <span class="badge ok">已核验</span></div><div class="org">成都衍境合一</div><div class="sk"><i>擅长</i><span>世界模型录运镜与互动分支剧</span></div><div class="ds">2026 年 12 月发布的 AI 漫剧平台：剧本拆解、无限画布、3D 预演，支持用世界模型录制运镜与制作互动分支剧。按积分扣费，无需订阅。</div></a><a class="card" href="https://baogengtu.cn" target="_blank" rel="noopener"><div class="tt">StoryForge <span class="badge ok">已核验</span></div><div class="org">独立工具</div><div class="sk"><i>擅长</i><span>桌面端本地运行，小说与漫剧一条龙</span></div><div class="ds">本地优先的桌面创作工具：覆盖小说与漫剧制作流程，内置 59 套画风，可按抖音、快手、视频号规格导出。稿件仅存本机。</div></a><a class="card" href="https://ltx.studio" target="_blank" rel="noopener"><div class="tt">LTX Studio <span class="badge ok">已核验</span></div><div class="org">Lightricks</div><div class="sk"><i>擅长</i><span>分镜到时间线剪辑的完整叙事流水线</span></div><div class="ds">海外较完整的剧本到导出叙事流水线：分镜、Elements 资产、时间线剪辑与音效设计在同一工作台，当前模型为 LTX-2.5，Standard 档起含 Kling 3.0 Pro、Seedance 2.0、Nano Banana 2。学习曲线较陡。</div></a><a class="card" href="https://morphic.today" target="_blank" rel="noopener"><div class="tt">Morphic <span class="badge warn">未检测</span></div><div class="org">Morphic</div><div class="sk"><i>擅长</i><span>Agent 自动编排多模型并行生成，实时画布</span></div><div class="ds">智能体式 Copilot：提交需求后由其规划步骤、为每一步选择模型并发生成，在同一实时画布上完成剪辑。适合团队批量生产。</div></a><a class="card" href="https://soup.video" target="_blank" rel="noopener"><div class="tt">Soup.video <span class="badge ok">已核验</span></div><div class="org">Soup</div><div class="sk"><i>擅长</i><span>AI 导演式规划分镜与节奏，按次付费</span></div><div class="ds">定位导演而非生成：给出想法与限制，由系统决定故事、覆盖、节奏及各镜头使用的模型。按次付费，1 积分 = 0.01 美元。</div></a><a class="card" href="https://skystudioai.com" target="_blank" rel="noopener"><div class="tt">Sky Studio <span class="badge ok">已核验</span></div><div class="org">Sky Studio</div><div class="sk"><i>擅长</i><span>角色四视图与对话式分镜，积分不过期</span></div><div class="ds">影视画布：通过对话写故事、拆分镜，每个镜头自动附带角色参考图。不订阅、积分不过期，且不使用用户数据训练模型。</div></a><a class="card" href="https://hypestudio.ai" target="_blank" rel="noopener"><div class="tt">HypeStudio <span class="badge ok">已核验</span></div><div class="org">Supercent（韩）</div><div class="sk"><i>擅长</i><span>一句话生成整部短剧（封闭测试）</span></div><div class="ds">韩国 Supercent 于 12-14 开启封闭测试的 AI 短剧制作工具，主打一句话生成完整短剧或漫剧。配套的 HypeReels 属发行端，此处仅收录制作工具。</div></a></div></section>
+<section><div class="grid"><div class="card has-of" data-of="1"><div class="c-top"><div><div class="tt">小云雀 AI <span class="badge warn">待核验</span></div><div class="org">字节跳动 / 剪映</div></div><div class="pr-lg">¥39 首月</div></div>
+<div class="of" data-exp=""><i>官网新人</i><span>每日签到赠积分</span></div>
+<div class="sk"><i>擅长</i><span>长剧本直出剧集、角色三视图与智能预演</span></div><div class="ds">支持 10 万字剧本直出剧集，具备全局角色管理与人物三视图。可在画布内单独重拍某一段，合格素材予以保留。</div>
+<div class="bt"><i>避坑</i><span>首月 39 元后恢复 79 元/月，自定义能力偏弱</span></div>
+</div><div class="card"><div class="c-top"><div><div class="tt">火山剧创 <span class="badge warn">待核验</span></div><div class="org">字节 / 火山引擎</div></div><div class="pr-lg">企业订阅</div></div>
+
+<div class="sk"><i>擅长</i><span>企业级多智能体协作与全链路短剧</span></div><div class="ds">企业级全链路短剧平台，自研 AI 协作系统将编剧、美术、摄影、剪辑拆分为多个智能体。</div>
+
+</div><div class="card"><div class="c-top"><div><div class="tt">纳逗 Pro <span class="badge warn">待核验</span></div><div class="org">爱奇艺</div></div><div class="pr-lg">按项目</div></div>
+
+<div class="sk"><i>擅长</i><span>影视级分镜与视效分工，成片质感</span></div><div class="ds">专业影视制作智能体，按编剧、美术、分镜、视效分工。镜头质量较好，偏向专业影视而非批量生产。</div>
+
+</div><a class="card has-of" data-of="1" href="https://seko.sensetime.com" target="_blank" rel="noopener"><div class="c-top"><div><div class="tt">Seko <span class="badge ok">已核验</span></div><div class="org">商汤科技</div></div><div class="pr-lg">¥576/年</div></div>
+<div class="of" data-exp=""><i>官网新人</i><span>免费会员每日赠积分（30 分镜）</span></div>
+<div class="sk"><i>擅长</i><span>跨集角色一致（SekoIDX）与多人独立口型</span></div><div class="ds">面向个人的一站式剧集工具。SekoIDX 解决跨集人物一致性问题，SekoTalk 支持同画面多人物独立对口型，支持 100 集以内。</div>
+<div class="bt"><i>避坑</i><span>长文本解析偏弱，高阶档价格较高</span></div>
+</a><a class="card" href="https://skyproduction.cn" target="_blank" rel="noopener"><div class="c-top"><div><div class="tt">天工短剧工作台 <span class="badge ok">已核验</span></div><div class="org">昆仑万维</div></div><div class="pr-lg">按积分</div></div>
+
+<div class="sk"><i>擅长</i><span>多 Agent 拆解流程、资产提取，偏出海</span></div><div class="ds">多 Agent 拆解流程：剧本上传、资产提取、导演分镜、文字分镜转视频、批量合成。偏向出海与机构客户。</div>
+
+</a><div class="card"><div class="c-top"><div><div class="tt">万镜一刻 <span class="badge warn">待核验</span></div><div class="org">阿里云</div></div><div class="pr-lg">按量</div></div>
+
+<div class="sk"><i>擅长</i><span>阿里云生态 API 与企业套件</span></div><div class="ds">阿里云的全链路视频创作平台，覆盖短漫剧与营销视频两条线，提供 API 与企业套件。</div>
+
+</div><div class="card"><div class="c-top"><div><div class="tt">LibTV <span class="badge warn">待核验</span></div><div class="org">LiblibAI</div></div><div class="pr-lg">按积分</div></div>
+
+<div class="sk"><i>擅长</i><span>节点画布与 720° 全景，细粒度可控</span></div><div class="ds">节点式无限画布，支持角色三视图、多机位九宫格与 720° 全景。控制粒度细，需要理解节点逻辑。</div>
+
+</div><a class="card" href="https://tiaoyue.com" target="_blank" rel="noopener"><div class="c-top"><div><div class="tt">跳跃视界 <span class="badge ok">已核验</span></div><div class="org">创业团队</div></div><div class="pr-lg">按积分</div></div>
+
+<div class="sk"><i>擅长</i><span>按集制作、转绘出海与接单广场</span></div><div class="ds">影视模式按集制作，短视频支持一句话成片，转绘面向出海场景。附带接单广场与课程。</div>
+
+</a><div class="card"><div class="c-top"><div><div class="tt">有戏 AI <span class="badge warn">待核验</span></div><div class="org">风平智能</div></div><div class="pr-lg">商务定制</div></div>
+
+<div class="sk"><i>擅长</i><span>短剧内容测试与运营闭环，算力不清零</span></div><div class="ds">将短剧作为可测试、可迭代的内容产品：题材定位、内容测试与运营反馈闭环。附带接单广场。</div>
+
+</div><div class="card"><div class="c-top"><div><div class="tt">巨日禄 AI <span class="badge warn">待核验</span></div><div class="org">智绘星辰</div></div><div class="pr-lg">按积分</div></div>
+
+<div class="sk"><i>擅长</i><span>产能型漫剧流水线，老牌动漫视频工具</span></div><div class="ds">2024 年 2 月上线，国内最早的一站式 AI 动漫视频平台之一。模型更新较慢。</div>
+
+</div><div class="card"><div class="c-top"><div><div class="tt">Aniv AI <span class="badge warn">待核验</span></div><div class="org">创业团队</div></div><div class="pr-lg">免费起</div></div>
+
+<div class="sk"><i>擅长</i><span>剧本到合成一体化，对新手友好</span></div><div class="ds">从剧本端切入：剧本生成、分镜设计、角色设定到合成一体化。适合尚未完成剧本的创作者。</div>
+
+</div><div class="card"><div class="c-top"><div><div class="tt">泡漫 <span class="badge warn">待核验</span></div><div class="org">掌阅科技</div></div><div class="pr-lg">按积分</div></div>
+
+<div class="sk"><i>擅长</i><span>掌阅网文 IP 改编全流程</span></div><div class="ds">掌阅 IP 体系内的漫剧改编工作台，剧本拆解、角色设定、分镜与合成均已标准化。</div>
+
+</div><div class="card"><div class="c-top"><div><div class="tt">博乐一键 AI 短剧 <span class="badge warn">待核验</span></div><div class="org">博纳影业</div></div><div class="pr-lg">商务定制</div></div>
+
+<div class="sk"><i>擅长</i><span>超写实真人与多主角一致性</span></div><div class="ds">主打超写实真人与多版本动漫风格，宣称解决多主角一致性问题。偏向真人向，而非纯漫剧。</div>
+
+</div><div class="card"><div class="c-top"><div><div class="tt">漫剧工场 <span class="badge warn">待核验</span></div><div class="org">创业团队</div></div><div class="pr-lg">公测中</div></div>
+
+<div class="sk"><i>擅长</i><span>剧本方与制作方撮合，创作发行一体</span></div><div class="ds">创作与发行一体，定位产业链基础设施，主要解决剧本方与制作方的对接。目前处于公测。</div>
+
+</div><a class="card" href="https://beeftv.app" target="_blank" rel="noopener"><div class="c-top"><div><div class="tt">BeefTV <span class="badge ok">已核验</span></div><div class="org">BeefTV（开源）</div></div><div class="pr-lg">开源免费</div></div>
+
+<div class="sk"><i>擅长</i><span>开源本地优先，Agent + MCP 可编程画布</span></div><div class="ds">本地优先的开源创意工作台：Agent 在画布上推进分镜、角色、场景与镜头，产物可返回画布继续修改。支持通过 MCP/CLI 接入 Claude Code、Cursor 等外部 Agent，模型渠道由用户自备，无需注册。</div>
+
+</a><a class="card" href="https://qixu.tv" target="_blank" rel="noopener"><div class="c-top"><div><div class="tt">奇叙TV <span class="badge ok">已核验</span></div><div class="org">成都衍境合一</div></div><div class="pr-lg">按积分</div></div>
+
+<div class="sk"><i>擅长</i><span>世界模型录运镜与互动分支剧</span></div><div class="ds">2026 年 12 月发布的 AI 漫剧平台：剧本拆解、无限画布、3D 预演，支持用世界模型录制运镜与制作互动分支剧。按积分扣费，无需订阅。</div>
+
+</a><a class="card" href="https://baogengtu.cn" target="_blank" rel="noopener"><div class="c-top"><div><div class="tt">StoryForge <span class="badge ok">已核验</span></div><div class="org">独立工具</div></div><div class="pr-lg">免费</div></div>
+
+<div class="sk"><i>擅长</i><span>桌面端本地运行，小说与漫剧一条龙</span></div><div class="ds">本地优先的桌面创作工具：覆盖小说与漫剧制作流程，内置 59 套画风，可按抖音、快手、视频号规格导出。稿件仅存本机。</div>
+
+</a><a class="card has-of" data-of="1" href="https://ltx.studio" target="_blank" rel="noopener"><div class="c-top"><div><div class="tt">LTX Studio <span class="badge ok">已核验</span></div><div class="org">Lightricks</div></div><div class="pr-lg">$35/月</div></div>
+<div class="of" data-exp=""><i>官网新人</i><span>一次性 800 积分（个人使用）</span></div>
+<div class="sk"><i>擅长</i><span>分镜到时间线剪辑的完整叙事流水线</span></div><div class="ds">海外较完整的剧本到导出叙事流水线：分镜、Elements 资产、时间线剪辑与音效设计在同一工作台，当前模型为 LTX-2.5，Standard 档起含 Kling 3.0 Pro、Seedance 2.0、Nano Banana 2。学习曲线较陡。</div>
+<div class="bt"><i>避坑</i><span>学习曲线较陡，Lite 档不含商用授权</span></div>
+</a><a class="card" href="https://morphic.today" target="_blank" rel="noopener"><div class="c-top"><div><div class="tt">Morphic <span class="badge warn">未检测</span></div><div class="org">Morphic</div></div><div class="pr-lg">订阅制</div></div>
+
+<div class="sk"><i>擅长</i><span>Agent 自动编排多模型并行生成，实时画布</span></div><div class="ds">智能体式 Copilot：提交需求后由其规划步骤、为每一步选择模型并发生成，在同一实时画布上完成剪辑。适合团队批量生产。</div>
+
+</a><a class="card" href="https://soup.video" target="_blank" rel="noopener"><div class="c-top"><div><div class="tt">Soup.video <span class="badge ok">已核验</span></div><div class="org">Soup</div></div><div class="pr-lg">按次计费</div></div>
+
+<div class="sk"><i>擅长</i><span>AI 导演式规划分镜与节奏，按次付费</span></div><div class="ds">定位导演而非生成：给出想法与限制，由系统决定故事、覆盖、节奏及各镜头使用的模型。按次付费，1 积分 = 0.01 美元。</div>
+
+</a><a class="card" href="https://skystudioai.com" target="_blank" rel="noopener"><div class="c-top"><div><div class="tt">Sky Studio <span class="badge ok">已核验</span></div><div class="org">Sky Studio</div></div><div class="pr-lg">按次计费</div></div>
+
+<div class="sk"><i>擅长</i><span>角色四视图与对话式分镜，积分不过期</span></div><div class="ds">影视画布：通过对话写故事、拆分镜，每个镜头自动附带角色参考图。不订阅、积分不过期，且不使用用户数据训练模型。</div>
+
+</a><a class="card" href="https://hypestudio.ai" target="_blank" rel="noopener"><div class="c-top"><div><div class="tt">HypeStudio <span class="badge ok">已核验</span></div><div class="org">Supercent（韩）</div></div><div class="pr-lg">封闭测试</div></div>
+
+<div class="sk"><i>擅长</i><span>一句话生成整部短剧（封闭测试）</span></div><div class="ds">韩国 Supercent 于 12-14 开启封闭测试的 AI 短剧制作工具，主打一句话生成完整短剧或漫剧。配套的 HypeReels 属发行端，此处仅收录制作工具。</div>
+
+</a></div></section>
 <section><h2>相关阅读</h2><div class="rel"><a href="../index.html">全部 70 个平台 →</a><a href="../pricing.html">价格对照 →</a><a href="../seedance/index.html">Seedance 专题 →</a><a href="../workflows/free-stack.html">三套工作流 →</a></div></section>
 <footer class="ft">
   <p>仅收录创作端工具，不含发行平台。链接状态：已核验 / 未检测 / 待核验。</p>
@@ -253,6 +380,7 @@ td b{color:var(--tx);font-weight:500}
 </footer>
 </main>
 <div id="geobanner" hidden></div>
+<script src="../assets/ui.js" defer></script>
 <script>
 (function(){
   try{

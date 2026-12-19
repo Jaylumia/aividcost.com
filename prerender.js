@@ -40,21 +40,26 @@ const stats =
   `<div class="st"><b>${intlN}</b><span>海外</span></div>` +
   `<div class="st"><b>${okN}</b><span>链接已核验</span></div>`;
 
+const offerOk = s => !!s.of && (!s.of.expiresAt || new Date(s.of.expiresAt + "T23:59:59") >= new Date());
 const chips =
   `<button class="chip on" data-c="all">全部类型<span>${SITES.length}</span></button>` +
   CATS.map(c => `<button class="chip" data-c="${c.id}">${c.name}<span>${count(c.id)}</span></button>`).join("") +
-  `<button class="chip" id="vonly" data-v="1">只看已核验链接</button>`;
+  `<button class="chip" id="vonly" data-v="1">只看已核验链接</button>` +
+  `<button class="chip" id="oonly" data-of="1">含官网新人福利<span>${SITES.filter(offerOk).length}</span></button>`;
 
 function card(s) {
   const initial = s.n.replace(/[A-Za-z\s].*$/, "").slice(0, 1) || s.n.slice(0, 1);
   const pr = PRICE[s.n];
-  const ptag = pr ? `<i class="pt">${pr.s}</i>` : `<i class="pt off">价格未公开</i>`;
   const PRICEY = /\d\s*(元|美元)\s*[\/／]\s*(月|年|秒)|^[¥$]/;
-  const tags = ptag + s.t.filter(t => t !== (pr && pr.s) && !PRICEY.test(t)).map(t => `<i>${t}</i>`).join("");
+  const tags = s.t.filter(t => !(pr && t === pr.s) && !PRICEY.test(t)).map(t => `<i>${t}</i>`).join("");
   const badge = s.v === "unchecked"
     ? '<span class="cu">未检测</span>'
     : (s.u ? '<span class="cb">已核验</span>' : "");
-  const attr = ` data-n="${s.n}" data-o="${s.o}" data-k="${s.k||""}"`;
+  const hasOf = offerOk(s);
+  const ofHtml = hasOf ? `<div class="of" data-exp="${s.of.expiresAt || ""}"><i>官网新人</i><span>${s.of.zh}</span></div>` : "";
+  const btHtml = s.bt ? `<div class="bt"><i>避坑</i><span>${s.bt.zh}</span></div>` : "";
+  const luHtml = s.lu ? `<div class="upd" data-update-date="${s.lu.date}"><span class="dot"></span><time>${s.lu.date.slice(5)}</time><span>${s.lu.zh}</span></div>` : "";
+  const attr = ` data-n="${s.n}" data-o="${s.o}" data-k="${s.k||""}"` + (s.bt ? ` data-bt="${s.bt.zh}"` : "") + (hasOf ? ' data-of="1"' : "");
   const inner = `
     <div class="c-top">
       <div class="ico">${initial}</div>
@@ -62,14 +67,18 @@ function card(s) {
         <div class="nm">${s.n}${badge}</div>
         <div class="og">${s.o}</div>
       </div>
+      <div class="pr-lg">${pr ? pr.s : "未公开"}</div>
     </div>
+    ${ofHtml}
     <div class="sk"><i>擅长</i><span>${s.k||""}</span></div>
     <p class="ds">${s.d}</p>
-    <div class="tg">${tags}</div>`;
+    ${btHtml}
+    <div class="tg">${tags}</div>
+    ${luHtml}`;
   if (s.u) {
     const out = s.a || ("https://" + s.u);
-  const rel = s.a ? "sponsored noopener" : "noopener";
-  return `<a class="card mt-${s.c}"${attr} href="${out}" target="_blank" rel="${rel}">${inner}
+    const rel = s.a ? "sponsored noopener" : "noopener";
+    return `<a class="card${hasOf ? " has-of" : ""} mt-${s.c}"${attr} href="${out}" target="_blank" rel="${rel}">${inner}
       <div class="c-bt">${s.u}<span class="go">↗</span></div></a>`;
   }
   return `<div class="card off mt-${s.c}"${attr}>${inner}
@@ -111,4 +120,6 @@ html = html.replace(/<meta property="og:description" content="[^"]*">/, `<meta p
 html = html.replace(/<meta name="twitter:description" content="[^"]*">/, `<meta name="twitter:description" content="${SITES.length} 个 AI 视频创作平台，国内 + 海外，带报价与核验状态。">`);
 
 fs.writeFileSync(path.join(dir, "public", "index.html"), html, "utf8");
+// 同步一份 data.js 到站点根，供首页脚本读取（源文件在仓库根，public/ 才是部署目录）
+fs.copyFileSync(path.join(dir, "data.js"), path.join(dir, "public", "data.js"));
 console.log("prerendered:", SITES.length, "sites;", html.length, "bytes");

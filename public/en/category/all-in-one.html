@@ -228,6 +228,45 @@ td b{color:var(--tx);font-weight:500}
 .ft .fl{display:flex;gap:12px;flex-wrap:wrap;margin:6px 0}
 .steps tr td:first-child{width:150px;color:var(--tx-3);font-size:12.5px}
 @media(max-width:720px){.wrap{padding:0 16px}.hero h1{font-size:25px}.hd-in{height:52px;gap:8px}.nav{display:none}}
+/* —— 场景算账 / 7 日雷达 / 4 层决策卡（与首页同一套视觉语言） —— */
+.c-top{display:flex;gap:9px;align-items:center}
+.pr-lg{margin-left:auto;font-family:var(--mono);font-size:12px;font-weight:600;color:var(--ac);white-space:nowrap;letter-spacing:-.2px}
+.of{display:flex;align-items:center;gap:6px;padding:4px 8px;border-radius:7px;background:var(--ok-soft);font-size:11.5px;line-height:1.45;color:var(--tx-2)}
+.of i{font-style:normal;flex-shrink:0;font-size:10px;font-weight:600;color:var(--ok)}
+.of span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bt{display:flex;gap:6px;align-items:flex-start;font-size:12px;line-height:1.5;color:var(--tx-2)}
+.bt i{font-style:normal;flex-shrink:0;font-size:10px;padding:1px 5px;border-radius:4px;background:var(--warn-soft);color:var(--warn);font-weight:600;margin-top:2px}
+.upd{display:flex;align-items:center;gap:6px;font-size:11.5px;color:var(--tx-3);line-height:1.4}
+.upd .dot{width:6px;height:6px;border-radius:50%;background:var(--ok);flex-shrink:0;animation:bp 2.4s ease-in-out infinite}
+.upd time{font-family:var(--mono);flex-shrink:0}
+.upd span:last-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@keyframes bp{0%,100%{opacity:.45}50%{opacity:1}}
+.decide{margin:18px 0 0;border:1px solid var(--bd);border-radius:14px;background:var(--card);padding:13px 14px}
+.dec-tabs{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.dec-tab{height:30px;padding:0 12px;border-radius:999px;border:1px solid var(--bd);background:var(--card);color:var(--tx-2);font-size:12.5px;cursor:pointer;font-family:var(--f);transition:.15s}
+.dec-tab:hover{border-color:var(--bd-2);color:var(--tx)}
+.dec-tab.on{background:var(--tx);color:var(--bg);border-color:var(--tx)}
+.dec-sub{margin-left:auto;font-size:11.5px;color:var(--tx-3)}
+.dec-body{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px}
+.dec-item{display:flex;flex-direction:column;gap:3px;border:1px solid var(--bd);border-radius:10px;padding:10px 12px;background:var(--card-2);text-decoration:none;color:var(--tx);transition:.15s}
+.dec-item:hover{border-color:var(--bd-2);text-decoration:none}
+.dec-item .dn{font-size:13px;font-weight:600}
+.dec-item .dp{font-family:var(--mono);font-size:12.5px;font-weight:600;color:var(--ac)}
+.dec-item .db{font-size:12px;color:var(--tx-2)}
+.dec-item .dnote{font-size:11.5px;color:var(--tx-3);line-height:1.45}
+.dec-foot{display:flex;justify-content:flex-end;margin-top:10px;font-size:12px}
+.dec-foot a{color:var(--ac)}
+.radar{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;margin:12px 0 0;padding:9px 14px;border:1px solid var(--bd);border-radius:11px;background:var(--card);font-size:12.5px;color:var(--tx-2)}
+.radar[hidden]{display:none}
+.radar .rl{font-size:11px;letter-spacing:.08em;color:var(--tx-3);font-weight:600;flex-shrink:0}
+.rd-item{display:inline-flex;gap:7px;align-items:center;white-space:nowrap}
+.rd-item time{font-family:var(--mono);font-size:11.5px;color:var(--tx-3)}
+.fbar{display:flex;gap:8px;flex-wrap:wrap;margin:4px 0 16px}
+.fbar .chip{height:30px;padding:0 12px;border-radius:999px;border:1px solid var(--bd);background:var(--card);color:var(--tx-2);font-size:12.5px;cursor:pointer;font-family:var(--f);transition:.15s}
+.fbar .chip:hover{border-color:var(--bd-2);color:var(--tx)}
+.fbar .chip.on{background:var(--tx);color:var(--bg);border-color:var(--tx)}
+@media(max-width:720px){.dec-body{grid-template-columns:1fr}.dec-sub{margin-left:0;width:100%}}
+
 </style>
 </head>
 <body>
@@ -241,7 +280,95 @@ td b{color:var(--tx);font-weight:500}
 
 <nav class="crumb"><a href="../../en/index.html">Home</a> / <span>All-in-one AI Drama Platforms</span></nav>
 <header class="hero"><h1>All-in-one AI Drama Platforms</h1><p class="lead">End-to-end workspaces from script to finished episode. <b>22</b> tools in this layer.</p></header>
-<section><div class="grid"><div class="card"><div class="tt">Xiaoyunque AI <span class="badge warn">Pending</span></div><div class="org">ByteDance / CapCut team</div><div class="sk"><i>Strength</i><span>long scripts to episodes, character sheets and smart previz</span></div><div class="ds">ByteDance's script-to-episode agent; up to 100 episodes, 100k-character script upload.</div></div><div class="card"><div class="tt">Volcengine Drama <span class="badge warn">Pending</span></div><div class="org">ByteDance / Volcengine</div><div class="sk"><i>Strength</i><span>enterprise multi-agent short-drama workflow</span></div><div class="ds">Volcengine's enterprise drama pipeline staffed by multiple AI agents.</div></div><div class="card"><div class="tt">Nadou Pro <span class="badge warn">Pending</span></div><div class="org">iQiyi</div><div class="sk"><i>Strength</i><span>film-grade storyboarding and VFX division of labour</span></div><div class="ds">iQiyi's film-grade directing agent for professional productions.</div></div><a class="card" href="https://seko.sensetime.com" target="_blank" rel="noopener"><div class="tt">Seko <span class="badge ok">Verified</span></div><div class="org">SenseTime</div><div class="sk"><i>Strength</i><span>cross-episode consistency (SekoIDX) and multi-speaker lip-sync</span></div><div class="ds">SenseTime's one-person crew; 100-episode consistency, multi-speaker lip sync.</div></a><a class="card" href="https://skyproduction.cn" target="_blank" rel="noopener"><div class="tt">Tiangong Drama Workbench <span class="badge ok">Verified</span></div><div class="org">Kunlun Tech</div><div class="sk"><i>Strength</i><span>multi-agent pipeline and asset extraction, built for overseas teams</span></div><div class="ds">Kunlun's multi-agent drama bench for overseas teams.</div></a><div class="card"><div class="tt">Wanjing Yike <span class="badge warn">Pending</span></div><div class="org">Alibaba Cloud</div><div class="sk"><i>Strength</i><span>Alibaba Cloud API and enterprise kit</span></div><div class="ds">Alibaba Cloud's full-chain video platform with API and enterprise kit.</div></div><div class="card"><div class="tt">LibTV <span class="badge warn">Pending</span></div><div class="org">LiblibAI</div><div class="sk"><i>Strength</i><span>node canvas with 720° scene control</span></div><div class="ds">LiblibAI's node-canvas video studio with 720° scene control.</div></div><a class="card" href="https://tiaoyue.com" target="_blank" rel="noopener"><div class="tt">Tiaoyue <span class="badge ok">Verified</span></div><div class="org">Indie team</div><div class="sk"><i>Strength</i><span>per-episode production, style transfer for export, job board</span></div><div class="ds">Per-episode production, style transfer for overseas release, 3D director desk.</div></a><div class="card"><div class="tt">Youxi AI <span class="badge warn">Pending</span></div><div class="org">Fengping AI</div><div class="sk"><i>Strength</i><span>content testing and feedback loop for short dramas</span></div><div class="ds">Treats a drama as a testable product: topic, testing, feedback loop.</div></div><div class="card"><div class="tt">Jurilu AI <span class="badge warn">Pending</span></div><div class="org">Zhihui Xingchen</div><div class="sk"><i>Strength</i><span>production-line comic drama from a long-running platform</span></div><div class="ds">One of China's earliest one-stop AI comic-video platforms (2024).</div></div><div class="card"><div class="tt">Aniv AI <span class="badge warn">Pending</span></div><div class="org">Indie team</div><div class="sk"><i>Strength</i><span>script-to-assembly workflow, beginner-friendly</span></div><div class="ds">Script-first animation studio for beginners.</div></div><div class="card"><div class="tt">Paoman <span class="badge warn">Pending</span></div><div class="org">Zhangyue</div><div class="sk"><i>Strength</i><span>Zhangyue web-novel IP adaptation</span></div><div class="ds">Zhangyue's IP-based comic drama workflow.</div></div><div class="card"><div class="tt">Bole One-click Drama <span class="badge warn">Pending</span></div><div class="org">Bona Film</div><div class="sk"><i>Strength</i><span>photoreal humans with multi-protagonist consistency</span></div><div class="ds">Bona Film's photoreal AI short drama with multi-protagonist consistency.</div></div><div class="card"><div class="tt">Manju Factory <span class="badge warn">Pending</span></div><div class="org">Indie team</div><div class="sk"><i>Strength</i><span>marketplace linking script owners and studios</span></div><div class="ds">Comic-drama factory combining creation and distribution.</div></div><a class="card" href="https://beeftv.app" target="_blank" rel="noopener"><div class="tt">BeefTV <span class="badge ok">Verified</span></div><div class="org">BeefTV (open source)</div><div class="sk"><i>Strength</i><span>open-source local-first Agent canvas with MCP/CLI</span></div><div class="ds">Local-first open-source agent workbench; MCP/CLI; bring your own models.</div></a><a class="card" href="https://qixu.tv" target="_blank" rel="noopener"><div class="tt">Qixu TV <span class="badge ok">Verified</span></div><div class="org">Chengdu Yanjing Heyi</div><div class="sk"><i>Strength</i><span>world-model camera capture and branching drama</span></div><div class="ds">World-model camera capture and branching interactive drama on a canvas.</div></a><a class="card" href="https://baogengtu.cn" target="_blank" rel="noopener"><div class="tt">StoryForge <span class="badge ok">Verified</span></div><div class="org">Independent</div><div class="sk"><i>Strength</i><span>offline desktop suite for novels and comic drama</span></div><div class="ds">Local-only desktop suite for novels and comic drama; free.</div></a><a class="card" href="https://ltx.studio" target="_blank" rel="noopener"><div class="tt">LTX Studio <span class="badge ok">Verified</span></div><div class="org">Lightricks</div><div class="sk"><i>Strength</i><span>storyboard-to-timeline narrative pipeline</span></div><div class="ds">Storyboard-to-export studio on LTX-2.5, with Kling 3.0, Seedance 2.0 and Veo 3.1 (Pro).</div></a><a class="card" href="https://morphic.today" target="_blank" rel="noopener"><div class="tt">Morphic <span class="badge warn">Unchecked</span></div><div class="org">Morphic</div><div class="sk"><i>Strength</i><span>agent-orchestrated parallel generation on a live canvas</span></div><div class="ds">Agentic copilot that plans, picks models and edits on a live canvas.</div></a><a class="card" href="https://soup.video" target="_blank" rel="noopener"><div class="tt">Soup.video <span class="badge ok">Verified</span></div><div class="org">Soup</div><div class="sk"><i>Strength</i><span>AI director planning shots and pacing, pay per use</span></div><div class="ds">An AI director: you give intent, it decides story and pacing; pay per use.</div></a><a class="card" href="https://skystudioai.com" target="_blank" rel="noopener"><div class="tt">Sky Studio <span class="badge ok">Verified</span></div><div class="org">Sky Studio</div><div class="sk"><i>Strength</i><span>character four-views and chat storyboarding, credits never expire</span></div><div class="ds">Story canvas with character four-views; credits never expire.</div></a><a class="card" href="https://hypestudio.ai" target="_blank" rel="noopener"><div class="tt">HypeStudio <span class="badge ok">Verified</span></div><div class="org">Supercent (KR)</div><div class="sk"><i>Strength</i><span>one-sentence full drama generation (closed beta)</span></div><div class="ds">Korean Supercent's text-to-whole-drama tool, in closed beta.</div></a></div></section>
+<section><div class="grid"><div class="card has-of" data-of="1"><div class="c-top"><div><div class="tt">Xiaoyunque AI <span class="badge warn">Pending</span></div><div class="org">ByteDance / CapCut team</div></div></div>
+<div class="of" data-exp=""><i>Site perk</i><span>Daily check-in credits</span></div>
+<div class="sk"><i>Strength</i><span>long scripts to episodes, character sheets and smart previz</span></div><div class="ds">ByteDance's script-to-episode agent; up to 100 episodes, 100k-character script upload.</div>
+<div class="bt"><i>Watch out</i><span>¥39 first month, then ¥79/mo; limited customisation</span></div>
+</div><div class="card"><div class="c-top"><div><div class="tt">Volcengine Drama <span class="badge warn">Pending</span></div><div class="org">ByteDance / Volcengine</div></div></div>
+
+<div class="sk"><i>Strength</i><span>enterprise multi-agent short-drama workflow</span></div><div class="ds">Volcengine's enterprise drama pipeline staffed by multiple AI agents.</div>
+
+</div><div class="card"><div class="c-top"><div><div class="tt">Nadou Pro <span class="badge warn">Pending</span></div><div class="org">iQiyi</div></div></div>
+
+<div class="sk"><i>Strength</i><span>film-grade storyboarding and VFX division of labour</span></div><div class="ds">iQiyi's film-grade directing agent for professional productions.</div>
+
+</div><a class="card has-of" data-of="1" href="https://seko.sensetime.com" target="_blank" rel="noopener"><div class="c-top"><div><div class="tt">Seko <span class="badge ok">Verified</span></div><div class="org">SenseTime</div></div></div>
+<div class="of" data-exp=""><i>Site perk</i><span>Free tier: daily credits (30 shots)</span></div>
+<div class="sk"><i>Strength</i><span>cross-episode consistency (SekoIDX) and multi-speaker lip-sync</span></div><div class="ds">SenseTime's one-person crew; 100-episode consistency, multi-speaker lip sync.</div>
+<div class="bt"><i>Watch out</i><span>Weak on long scripts; higher tiers cost more</span></div>
+</a><a class="card" href="https://skyproduction.cn" target="_blank" rel="noopener"><div class="c-top"><div><div class="tt">Tiangong Drama Workbench <span class="badge ok">Verified</span></div><div class="org">Kunlun Tech</div></div></div>
+
+<div class="sk"><i>Strength</i><span>multi-agent pipeline and asset extraction, built for overseas teams</span></div><div class="ds">Kunlun's multi-agent drama bench for overseas teams.</div>
+
+</a><div class="card"><div class="c-top"><div><div class="tt">Wanjing Yike <span class="badge warn">Pending</span></div><div class="org">Alibaba Cloud</div></div></div>
+
+<div class="sk"><i>Strength</i><span>Alibaba Cloud API and enterprise kit</span></div><div class="ds">Alibaba Cloud's full-chain video platform with API and enterprise kit.</div>
+
+</div><div class="card"><div class="c-top"><div><div class="tt">LibTV <span class="badge warn">Pending</span></div><div class="org">LiblibAI</div></div></div>
+
+<div class="sk"><i>Strength</i><span>node canvas with 720° scene control</span></div><div class="ds">LiblibAI's node-canvas video studio with 720° scene control.</div>
+
+</div><a class="card" href="https://tiaoyue.com" target="_blank" rel="noopener"><div class="c-top"><div><div class="tt">Tiaoyue <span class="badge ok">Verified</span></div><div class="org">Indie team</div></div></div>
+
+<div class="sk"><i>Strength</i><span>per-episode production, style transfer for export, job board</span></div><div class="ds">Per-episode production, style transfer for overseas release, 3D director desk.</div>
+
+</a><div class="card"><div class="c-top"><div><div class="tt">Youxi AI <span class="badge warn">Pending</span></div><div class="org">Fengping AI</div></div></div>
+
+<div class="sk"><i>Strength</i><span>content testing and feedback loop for short dramas</span></div><div class="ds">Treats a drama as a testable product: topic, testing, feedback loop.</div>
+
+</div><div class="card"><div class="c-top"><div><div class="tt">Jurilu AI <span class="badge warn">Pending</span></div><div class="org">Zhihui Xingchen</div></div></div>
+
+<div class="sk"><i>Strength</i><span>production-line comic drama from a long-running platform</span></div><div class="ds">One of China's earliest one-stop AI comic-video platforms (2024).</div>
+
+</div><div class="card"><div class="c-top"><div><div class="tt">Aniv AI <span class="badge warn">Pending</span></div><div class="org">Indie team</div></div></div>
+
+<div class="sk"><i>Strength</i><span>script-to-assembly workflow, beginner-friendly</span></div><div class="ds">Script-first animation studio for beginners.</div>
+
+</div><div class="card"><div class="c-top"><div><div class="tt">Paoman <span class="badge warn">Pending</span></div><div class="org">Zhangyue</div></div></div>
+
+<div class="sk"><i>Strength</i><span>Zhangyue web-novel IP adaptation</span></div><div class="ds">Zhangyue's IP-based comic drama workflow.</div>
+
+</div><div class="card"><div class="c-top"><div><div class="tt">Bole One-click Drama <span class="badge warn">Pending</span></div><div class="org">Bona Film</div></div></div>
+
+<div class="sk"><i>Strength</i><span>photoreal humans with multi-protagonist consistency</span></div><div class="ds">Bona Film's photoreal AI short drama with multi-protagonist consistency.</div>
+
+</div><div class="card"><div class="c-top"><div><div class="tt">Manju Factory <span class="badge warn">Pending</span></div><div class="org">Indie team</div></div></div>
+
+<div class="sk"><i>Strength</i><span>marketplace linking script owners and studios</span></div><div class="ds">Comic-drama factory combining creation and distribution.</div>
+
+</div><a class="card" href="https://beeftv.app" target="_blank" rel="noopener"><div class="c-top"><div><div class="tt">BeefTV <span class="badge ok">Verified</span></div><div class="org">BeefTV (open source)</div></div></div>
+
+<div class="sk"><i>Strength</i><span>open-source local-first Agent canvas with MCP/CLI</span></div><div class="ds">Local-first open-source agent workbench; MCP/CLI; bring your own models.</div>
+
+</a><a class="card" href="https://qixu.tv" target="_blank" rel="noopener"><div class="c-top"><div><div class="tt">Qixu TV <span class="badge ok">Verified</span></div><div class="org">Chengdu Yanjing Heyi</div></div></div>
+
+<div class="sk"><i>Strength</i><span>world-model camera capture and branching drama</span></div><div class="ds">World-model camera capture and branching interactive drama on a canvas.</div>
+
+</a><a class="card" href="https://baogengtu.cn" target="_blank" rel="noopener"><div class="c-top"><div><div class="tt">StoryForge <span class="badge ok">Verified</span></div><div class="org">Independent</div></div></div>
+
+<div class="sk"><i>Strength</i><span>offline desktop suite for novels and comic drama</span></div><div class="ds">Local-only desktop suite for novels and comic drama; free.</div>
+
+</a><a class="card has-of" data-of="1" href="https://ltx.studio" target="_blank" rel="noopener"><div class="c-top"><div><div class="tt">LTX Studio <span class="badge ok">Verified</span></div><div class="org">Lightricks</div></div></div>
+<div class="of" data-exp=""><i>Site perk</i><span>800 credits once (personal use)</span></div>
+<div class="sk"><i>Strength</i><span>storyboard-to-timeline narrative pipeline</span></div><div class="ds">Storyboard-to-export studio on LTX-2.5, with Kling 3.0, Seedance 2.0 and Veo 3.1 (Pro).</div>
+<div class="bt"><i>Watch out</i><span>Steep learning curve; no commercial licence on Lite</span></div>
+</a><a class="card" href="https://morphic.today" target="_blank" rel="noopener"><div class="c-top"><div><div class="tt">Morphic <span class="badge warn">Unchecked</span></div><div class="org">Morphic</div></div></div>
+
+<div class="sk"><i>Strength</i><span>agent-orchestrated parallel generation on a live canvas</span></div><div class="ds">Agentic copilot that plans, picks models and edits on a live canvas.</div>
+
+</a><a class="card" href="https://soup.video" target="_blank" rel="noopener"><div class="c-top"><div><div class="tt">Soup.video <span class="badge ok">Verified</span></div><div class="org">Soup</div></div></div>
+
+<div class="sk"><i>Strength</i><span>AI director planning shots and pacing, pay per use</span></div><div class="ds">An AI director: you give intent, it decides story and pacing; pay per use.</div>
+
+</a><a class="card" href="https://skystudioai.com" target="_blank" rel="noopener"><div class="c-top"><div><div class="tt">Sky Studio <span class="badge ok">Verified</span></div><div class="org">Sky Studio</div></div></div>
+
+<div class="sk"><i>Strength</i><span>character four-views and chat storyboarding, credits never expire</span></div><div class="ds">Story canvas with character four-views; credits never expire.</div>
+
+</a><a class="card" href="https://hypestudio.ai" target="_blank" rel="noopener"><div class="c-top"><div><div class="tt">HypeStudio <span class="badge ok">Verified</span></div><div class="org">Supercent (KR)</div></div></div>
+
+<div class="sk"><i>Strength</i><span>one-sentence full drama generation (closed beta)</span></div><div class="ds">Korean Supercent's text-to-whole-drama tool, in closed beta.</div>
+
+</a></div></section>
 <section><h2>Keep reading</h2><div class="rel"><a href="../../en/index.html">All 70 tools →</a><a href="../../en/pricing.html">Pricing comparison →</a><a href="../../en/seedance/index.html">Seedance hub →</a><a href="../../en/workflows/free-stack.html">Workflow stacks →</a></div></section>
 <footer class="ft">
   <p>Creation tools only. No distribution platforms. Link status: Verified / Unchecked / Pending.</p>
@@ -250,6 +377,7 @@ td b{color:var(--tx);font-weight:500}
 </footer>
 </main>
 <div id="geobanner" hidden></div>
+<script src="../../assets/ui.js" defer></script>
 <script>
 (function(){
   try{

@@ -107,6 +107,45 @@ td b{color:var(--tx);font-weight:500}
 .ft .fl{display:flex;gap:12px;flex-wrap:wrap;margin:6px 0}
 .steps tr td:first-child{width:150px;color:var(--tx-3);font-size:12.5px}
 @media(max-width:720px){.wrap{padding:0 16px}.hero h1{font-size:25px}.hd-in{height:52px;gap:8px}.nav{display:none}}
+/* —— 场景算账 / 7 日雷达 / 4 层决策卡（与首页同一套视觉语言） —— */
+.c-top{display:flex;gap:9px;align-items:center}
+.pr-lg{margin-left:auto;font-family:var(--mono);font-size:12px;font-weight:600;color:var(--ac);white-space:nowrap;letter-spacing:-.2px}
+.of{display:flex;align-items:center;gap:6px;padding:4px 8px;border-radius:7px;background:var(--ok-soft);font-size:11.5px;line-height:1.45;color:var(--tx-2)}
+.of i{font-style:normal;flex-shrink:0;font-size:10px;font-weight:600;color:var(--ok)}
+.of span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bt{display:flex;gap:6px;align-items:flex-start;font-size:12px;line-height:1.5;color:var(--tx-2)}
+.bt i{font-style:normal;flex-shrink:0;font-size:10px;padding:1px 5px;border-radius:4px;background:var(--warn-soft);color:var(--warn);font-weight:600;margin-top:2px}
+.upd{display:flex;align-items:center;gap:6px;font-size:11.5px;color:var(--tx-3);line-height:1.4}
+.upd .dot{width:6px;height:6px;border-radius:50%;background:var(--ok);flex-shrink:0;animation:bp 2.4s ease-in-out infinite}
+.upd time{font-family:var(--mono);flex-shrink:0}
+.upd span:last-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@keyframes bp{0%,100%{opacity:.45}50%{opacity:1}}
+.decide{margin:18px 0 0;border:1px solid var(--bd);border-radius:14px;background:var(--card);padding:13px 14px}
+.dec-tabs{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.dec-tab{height:30px;padding:0 12px;border-radius:999px;border:1px solid var(--bd);background:var(--card);color:var(--tx-2);font-size:12.5px;cursor:pointer;font-family:var(--f);transition:.15s}
+.dec-tab:hover{border-color:var(--bd-2);color:var(--tx)}
+.dec-tab.on{background:var(--tx);color:var(--bg);border-color:var(--tx)}
+.dec-sub{margin-left:auto;font-size:11.5px;color:var(--tx-3)}
+.dec-body{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px}
+.dec-item{display:flex;flex-direction:column;gap:3px;border:1px solid var(--bd);border-radius:10px;padding:10px 12px;background:var(--card-2);text-decoration:none;color:var(--tx);transition:.15s}
+.dec-item:hover{border-color:var(--bd-2);text-decoration:none}
+.dec-item .dn{font-size:13px;font-weight:600}
+.dec-item .dp{font-family:var(--mono);font-size:12.5px;font-weight:600;color:var(--ac)}
+.dec-item .db{font-size:12px;color:var(--tx-2)}
+.dec-item .dnote{font-size:11.5px;color:var(--tx-3);line-height:1.45}
+.dec-foot{display:flex;justify-content:flex-end;margin-top:10px;font-size:12px}
+.dec-foot a{color:var(--ac)}
+.radar{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;margin:12px 0 0;padding:9px 14px;border:1px solid var(--bd);border-radius:11px;background:var(--card);font-size:12.5px;color:var(--tx-2)}
+.radar[hidden]{display:none}
+.radar .rl{font-size:11px;letter-spacing:.08em;color:var(--tx-3);font-weight:600;flex-shrink:0}
+.rd-item{display:inline-flex;gap:7px;align-items:center;white-space:nowrap}
+.rd-item time{font-family:var(--mono);font-size:11.5px;color:var(--tx-3)}
+.fbar{display:flex;gap:8px;flex-wrap:wrap;margin:4px 0 16px}
+.fbar .chip{height:30px;padding:0 12px;border-radius:999px;border:1px solid var(--bd);background:var(--card);color:var(--tx-2);font-size:12.5px;cursor:pointer;font-family:var(--f);transition:.15s}
+.fbar .chip:hover{border-color:var(--bd-2);color:var(--tx)}
+.fbar .chip.on{background:var(--tx);color:var(--bg);border-color:var(--tx)}
+@media(max-width:720px){.dec-body{grid-template-columns:1fr}.dec-sub{margin-left:0;width:100%}}
+
 `;
 
 /* ---------------- page shell ---------------- */
@@ -186,6 +225,7 @@ ${body}
 </footer>
 </main>
 <div id="geobanner" hidden></div>
+<script src="${pre}assets/ui.js" defer></script>
 <script>
 (function(){
   try{
@@ -227,15 +267,28 @@ function statusBadge(s, lang) {
 }
 function cardHTML(s, lang, pre) {
   const en = EN.tools[s.n] || {};
-  const nm = lang === "zh" ? s.n : (en.n || s.n);
-  const ds = lang === "zh" ? s.d : (en.t || s.d);
+  const isZh = lang === "zh";
+  const nm = isZh ? s.n : (en.n || s.n);
+  const ds = isZh ? s.d : (en.t || s.d);
   let href, ext = false;
-  if (hasDetail(s.n)) href = pre + (lang === "zh" ? "tools/" + DETAIL[s.n].slug + "/" : "en/tools/" + DETAIL[s.n].slug + "/");
+  if (hasDetail(s.n)) href = pre + (isZh ? "tools/" + DETAIL[s.n].slug + "/" : "en/tools/" + DETAIL[s.n].slug + "/");
   else if (s.u) { href = s.a || ("https://" + s.u); ext = true; }
   const tag = ext ? ` target="_blank" rel="${s.a ? "sponsored noopener" : "noopener"}"` : "";
-  const sk = lang === "zh" ? (s.k || "") : ((EN.skill || {})[s.n] || "");
-  const body = `<div class="tt">${esc(nm)} ${statusBadge(s, lang)}</div><div class="org">${esc(lang === "zh" ? s.o : ((EN.orgs || {})[s.o] || s.o))}</div><div class="sk"><i>${lang === "zh" ? "擅长" : "Strength"}</i><span>${esc(sk)}</span></div><div class="ds">${esc(ds)}</div>`;
-  return href ? `<a class="card" href="${href}"${tag}>${body}</a>` : `<div class="card">${body}</div>`;
+  const sk = isZh ? (s.k || "") : ((EN.skill || {})[s.n] || "");
+  const pr = PRICE[s.n];
+  const prTxt = isZh ? (pr ? pr.s : "") : ((EN.price && EN.price[s.n] && EN.price[s.n].s) || "");
+  const ofTxt = s.of ? (isZh ? s.of.zh : s.of.en) : "";
+  const btTxt = s.bt ? (isZh ? s.bt.zh : s.bt.en) : "";
+  const luTxt = s.lu ? (isZh ? s.lu.zh : s.lu.en) : "";
+  const luDate = s.lu ? s.lu.date : "";
+  const body = `<div class="c-top"><div><div class="tt">${esc(nm)} ${statusBadge(s, lang)}</div><div class="org">${esc(isZh ? s.o : ((EN.orgs || {})[s.o] || s.o))}</div></div>${prTxt ? `<div class="pr-lg">${esc(prTxt)}</div>` : ""}</div>
+${ofTxt ? `<div class="of" data-exp="${s.of.expiresAt || ""}"><i>${isZh ? "官网新人" : "Site perk"}</i><span>${esc(ofTxt)}</span></div>` : ""}
+<div class="sk"><i>${isZh ? "擅长" : "Strength"}</i><span>${esc(sk)}</span></div><div class="ds">${esc(ds)}</div>
+${btTxt ? `<div class="bt"><i>${isZh ? "避坑" : "Watch out"}</i><span>${esc(btTxt)}</span></div>` : ""}
+${luTxt ? `<div class="upd" data-update-date="${luDate}"><span class="dot"></span><time>${luDate.slice(5)}</time><span>${esc(luTxt)}</span></div>` : ""}`;
+  const cls = "card" + (ofTxt ? " has-of" : "");
+  const attr = ofTxt ? ' data-of="1"' : "";
+  return href ? `<a class="${cls}"${attr} href="${href}"${tag}>${body}</a>` : `<div class="${cls}"${attr}>${body}</div>`;
 }
 
 /* ---------------- category pages ---------------- */
@@ -574,7 +627,7 @@ function enHome() {
   const R = "../";
   const groups = CATS.map(c => {
     const list = SITES.filter(s => s.c === c.id);
-    return `<section><h2>${esc(EN.cats[c.id].name)} <span style="font-size:12px;color:var(--tx-3);font-weight:400">(${list.length})</span></h2>
+    return `<section class="cgroup"><h2>${esc(EN.cats[c.id].name)} <span style="font-size:12px;color:var(--tx-3);font-weight:400">(${list.length})</span></h2>
     <p>${esc(EN.cats[c.id].note)}</p>
     <div class="grid">${list.map(s => cardHTML(s, "en", "../")).join("")}</div>
     <div class="rel"><a href="${R}en/category/${CAT_SLUG[c.id]}.html">Explore ${esc(EN.cats[c.id].name)} →</a></div></section>`;
@@ -595,6 +648,23 @@ function enHome() {
 <div class="meta"><span class="tag ac">70 tools</span><span class="tag ok">${SITES.filter(s => s.u && s.v !== "unchecked").length} links verified</span><span class="tag">FX baseline 1 USD = 6.7 CNY</span><span class="tag">Checked 2026-12-18</span></div>
 <div class="cta"><a class="btn" href="${R}en/pricing.html">Compare pricing →</a><a class="btn ghost" href="${R}en/seedance/index.html">Seedance hub</a><a class="btn ghost" href="${R}en/workflows/free-stack.html">3 workflow stacks</a></div>
 </header>
+${(() => {
+  const SC = window.SCENES || [];
+  const recent = SITES.filter(s => s.lu).sort((a, b) => b.lu.date.localeCompare(a.lu.date)).slice(0, 3);
+  const up = recent.map(s => `<span class="rd-item" data-update-date="${s.lu.date}"><time>${s.lu.date.slice(5)}</time><span>${esc((EN.tools[s.n] || {}).n || s.n)}: ${esc(s.lu.en)}</span></span>`).join("");
+  const decide = SC.length ? `<section class="decide" id="decide" aria-label="Pick by production scenario">
+  <div class="dec-tabs">${SC.map((sc, i) => `<button type="button" class="dec-tab${i === 0 ? " on" : ""}" data-scene="${sc.id}">${esc(sc.en)}</button>`).join("")}</div>
+  ${SC.map((sc, i) => `<div class="dec-panel" data-scene="${sc.id}"${i ? " hidden" : ""}><div class="dec-body">${sc.items.map(it => {
+    const nm = typeof it.n === "string" ? it.n : it.n.en;
+    return `<a class="dec-item" href="${R}en/${it.href}"><span class="dn">${esc(nm)}</span><span class="dp">${esc(it.price.en)}</span><span class="db">${esc(it.bill.en)}</span><span class="dnote">${esc(it.note.en)}</span></a>`;
+  }).join("")}</div></div>`).join("")}
+  <div class="dec-foot"><a href="${R}en/pricing.html">Open the 3-minute cost calculator →</a></div>
+</section>` : "";
+  return `${decide}
+<div class="radar" id="radar" aria-label="7-day update radar"><span class="rl">7-DAY UPDATES</span>${up || '<span class="rd-item">See the pricing page for the latest rates</span>'}</div>
+<div class="radar" id="radarFallback" hidden><span class="rl">VERIFIED PER-SECOND LOW</span><span class="rd-item">MAGI-2 ¥0.5/s (1080p)</span><span class="rd-item">Seedance 2.6 Flash ¥0.6/s (720p)</span><span class="rd-item">Kling API ¥0.6–1.2/s</span></div>
+<div class="fbar"><button type="button" class="chip" id="offerBtn" aria-pressed="false">Free signup credits only</button></div>`;
+})()}
 <section><h2>Featured deep dives</h2><div class="rel">${DETAILS.map(n => `<a href="${R}en/tools/${DETAIL[n].slug}/">${esc((EN.tools[n] || {}).n || n)}</a>`).join("")}</div></section>
 ${groups}
 <section><h2>FAQ</h2><div class="faq">${faq.map(f => `<details><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join("")}</div></section>

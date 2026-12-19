@@ -104,6 +104,45 @@ td b{color:var(--tx);font-weight:500}
 .ft .fl{display:flex;gap:12px;flex-wrap:wrap;margin:6px 0}
 .steps tr td:first-child{width:150px;color:var(--tx-3);font-size:12.5px}
 @media(max-width:720px){.wrap{padding:0 16px}.hero h1{font-size:25px}.hd-in{height:52px;gap:8px}.nav{display:none}}
+/* —— 场景算账 / 7 日雷达 / 4 层决策卡（与首页同一套视觉语言） —— */
+.c-top{display:flex;gap:9px;align-items:center}
+.pr-lg{margin-left:auto;font-family:var(--mono);font-size:12px;font-weight:600;color:var(--ac);white-space:nowrap;letter-spacing:-.2px}
+.of{display:flex;align-items:center;gap:6px;padding:4px 8px;border-radius:7px;background:var(--ok-soft);font-size:11.5px;line-height:1.45;color:var(--tx-2)}
+.of i{font-style:normal;flex-shrink:0;font-size:10px;font-weight:600;color:var(--ok)}
+.of span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bt{display:flex;gap:6px;align-items:flex-start;font-size:12px;line-height:1.5;color:var(--tx-2)}
+.bt i{font-style:normal;flex-shrink:0;font-size:10px;padding:1px 5px;border-radius:4px;background:var(--warn-soft);color:var(--warn);font-weight:600;margin-top:2px}
+.upd{display:flex;align-items:center;gap:6px;font-size:11.5px;color:var(--tx-3);line-height:1.4}
+.upd .dot{width:6px;height:6px;border-radius:50%;background:var(--ok);flex-shrink:0;animation:bp 2.4s ease-in-out infinite}
+.upd time{font-family:var(--mono);flex-shrink:0}
+.upd span:last-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@keyframes bp{0%,100%{opacity:.45}50%{opacity:1}}
+.decide{margin:18px 0 0;border:1px solid var(--bd);border-radius:14px;background:var(--card);padding:13px 14px}
+.dec-tabs{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.dec-tab{height:30px;padding:0 12px;border-radius:999px;border:1px solid var(--bd);background:var(--card);color:var(--tx-2);font-size:12.5px;cursor:pointer;font-family:var(--f);transition:.15s}
+.dec-tab:hover{border-color:var(--bd-2);color:var(--tx)}
+.dec-tab.on{background:var(--tx);color:var(--bg);border-color:var(--tx)}
+.dec-sub{margin-left:auto;font-size:11.5px;color:var(--tx-3)}
+.dec-body{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px}
+.dec-item{display:flex;flex-direction:column;gap:3px;border:1px solid var(--bd);border-radius:10px;padding:10px 12px;background:var(--card-2);text-decoration:none;color:var(--tx);transition:.15s}
+.dec-item:hover{border-color:var(--bd-2);text-decoration:none}
+.dec-item .dn{font-size:13px;font-weight:600}
+.dec-item .dp{font-family:var(--mono);font-size:12.5px;font-weight:600;color:var(--ac)}
+.dec-item .db{font-size:12px;color:var(--tx-2)}
+.dec-item .dnote{font-size:11.5px;color:var(--tx-3);line-height:1.45}
+.dec-foot{display:flex;justify-content:flex-end;margin-top:10px;font-size:12px}
+.dec-foot a{color:var(--ac)}
+.radar{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;margin:12px 0 0;padding:9px 14px;border:1px solid var(--bd);border-radius:11px;background:var(--card);font-size:12.5px;color:var(--tx-2)}
+.radar[hidden]{display:none}
+.radar .rl{font-size:11px;letter-spacing:.08em;color:var(--tx-3);font-weight:600;flex-shrink:0}
+.rd-item{display:inline-flex;gap:7px;align-items:center;white-space:nowrap}
+.rd-item time{font-family:var(--mono);font-size:11.5px;color:var(--tx-3)}
+.fbar{display:flex;gap:8px;flex-wrap:wrap;margin:4px 0 16px}
+.fbar .chip{height:30px;padding:0 12px;border-radius:999px;border:1px solid var(--bd);background:var(--card);color:var(--tx-2);font-size:12.5px;cursor:pointer;font-family:var(--f);transition:.15s}
+.fbar .chip:hover{border-color:var(--bd-2);color:var(--tx)}
+.fbar .chip.on{background:var(--tx);color:var(--bg);border-color:var(--tx)}
+@media(max-width:720px){.dec-body{grid-template-columns:1fr}.dec-sub{margin-left:0;width:100%}}
+
 </style>
 </head>
 <body>
@@ -123,7 +162,23 @@ td b{color:var(--tx);font-weight:500}
 <tr><td>剧本 / 分镜</td><td>小云雀 39 元/月（含 1,200 积分）或白日梦 29 元/月起</td><td class="num">¥29–39 / 月</td></tr><tr><td>视频</td><td>可灵 AI 黄金会员 ¥58/月（660 灵感值）</td><td class="num">¥58 / 月</td></tr><tr><td>配音</td><td>平台自带或海螺按积分</td><td class="num">按量</td></tr><tr><td>剪辑</td><td>剪映</td><td class="num">免费</td></tr>
 </tbody></table>
 <div class="note"><b>注意：</b>先用 720P 试错再输出 1080P；积分月底清零，不建议一次购买过多。</div></section>
-<section><h2>用到的工具</h2><div class="grid"><div class="card"><div class="tt">小云雀 AI <span class="badge warn">待核验</span></div><div class="org">字节跳动 / 剪映</div><div class="sk"><i>擅长</i><span>长剧本直出剧集、角色三视图与智能预演</span></div><div class="ds">支持 10 万字剧本直出剧集，具备全局角色管理与人物三视图。可在画布内单独重拍某一段，合格素材予以保留。</div></div><a class="card" href="https://aibrm.com" target="_blank" rel="noopener"><div class="tt">白日梦 <span class="badge ok">已核验</span></div><div class="org">创业团队</div><div class="sk"><i>擅长</i><span>小说推文，单条最长 6 分钟，性价比入门</span></div><div class="ds">单条最长 6 分钟，高于多数平台，可减少拼接。29 元/月起，常用于小说推文。</div></a><a class="card" href="../tools/kling-ai/"><div class="tt">可灵 AI <span class="badge ok">已核验</span></div><div class="org">快手</div><div class="sk"><i>擅长</i><span>大动态动作、长镜头人物稳定与 4K 写实</span></div><div class="ds">2026-12-14 发布 4.5 Preview：单次直出 45 秒，支持 16000 token 的复杂提示词与数十种方言、口音，提供样片模式（先以 480p 验证创意，再输出 1080p）。全球用户超过 4500 万。</div></a><a class="card" href="../tools/hailuo-ai/"><div class="tt">海螺 AI <span class="badge ok">已核验</span></div><div class="org">MiniMax</div><div class="sk"><i>擅长</i><span>高动态动作与原生双声道音画</span></div><div class="ds">音画同出，支持原生双声道。可通过自然语言修改角色、背景、台词与音色。H3 已开源；会员按贝壳计费，基础档 105 元/月（限时 55 元）。</div></a></div></section>
+<section><h2>用到的工具</h2><div class="grid"><div class="card has-of" data-of="1"><div class="c-top"><div><div class="tt">小云雀 AI <span class="badge warn">待核验</span></div><div class="org">字节跳动 / 剪映</div></div><div class="pr-lg">¥39 首月</div></div>
+<div class="of" data-exp=""><i>官网新人</i><span>每日签到赠积分</span></div>
+<div class="sk"><i>擅长</i><span>长剧本直出剧集、角色三视图与智能预演</span></div><div class="ds">支持 10 万字剧本直出剧集，具备全局角色管理与人物三视图。可在画布内单独重拍某一段，合格素材予以保留。</div>
+<div class="bt"><i>避坑</i><span>首月 39 元后恢复 79 元/月，自定义能力偏弱</span></div>
+</div><a class="card has-of" data-of="1" href="https://aibrm.com" target="_blank" rel="noopener"><div class="c-top"><div><div class="tt">白日梦 <span class="badge ok">已核验</span></div><div class="org">创业团队</div></div><div class="pr-lg">¥29/月</div></div>
+<div class="of" data-exp=""><i>官网新人</i><span>注册一次性送 500 梦币</span></div>
+<div class="sk"><i>擅长</i><span>小说推文，单条最长 6 分钟，性价比入门</span></div><div class="ds">单条最长 6 分钟，高于多数平台，可减少拼接。29 元/月起，常用于小说推文。</div>
+<div class="bt"><i>避坑</i><span>偏入门性价比，专业控制能力有限</span></div>
+</a><a class="card has-of" data-of="1" href="../tools/kling-ai/"><div class="c-top"><div><div class="tt">可灵 AI <span class="badge ok">已核验</span></div><div class="org">快手</div></div><div class="pr-lg">¥58/月起</div></div>
+<div class="of" data-exp=""><i>官网新人</i><span>非会员每日赠送灵感值</span></div>
+<div class="sk"><i>擅长</i><span>大动态动作、长镜头人物稳定与 4K 写实</span></div><div class="ds">2026-12-14 发布 4.5 Preview：单次直出 45 秒，支持 16000 token 的复杂提示词与数十种方言、口音，提供样片模式（先以 480p 验证创意，再输出 1080p）。全球用户超过 4500 万。</div>
+<div class="bt"><i>避坑</i><span>标准通道高峰期排队拉长，高清档积分消耗快</span></div>
+<div class="upd" data-update-date="2026-12-14"><span class="dot"></span><time>12-14</time><span>Kling 4.5 Preview 发布</span></div></a><a class="card has-of" data-of="1" href="../tools/hailuo-ai/"><div class="c-top"><div><div class="tt">海螺 AI <span class="badge ok">已核验</span></div><div class="org">MiniMax</div></div><div class="pr-lg">¥105/月起</div></div>
+<div class="of" data-exp=""><i>官网新人</i><span>每日免费额度 + 新人积分礼包</span></div>
+<div class="sk"><i>擅长</i><span>高动态动作与原生双声道音画</span></div><div class="ds">音画同出，支持原生双声道。可通过自然语言修改角色、背景、台词与音色。H3 已开源；会员按贝壳计费，基础档 105 元/月（限时 55 元）。</div>
+<div class="bt"><i>避坑</i><span>音频仍是相对短板，建议另行配音</span></div>
+</a></div></section>
 <section><div class="rel"><a href="../workflows/free-stack.html">零成本流</a><a href="../workflows/indie-budget.html">独立性价比流</a><a href="../workflows/studio-pipeline.html">工作室批量流</a><a href="../pricing.html">价格对照 →</a></div></section>
 <footer class="ft">
   <p>仅收录创作端工具，不含发行平台。链接状态：已核验 / 未检测 / 待核验。</p>
@@ -132,6 +187,7 @@ td b{color:var(--tx);font-weight:500}
 </footer>
 </main>
 <div id="geobanner" hidden></div>
+<script src="../assets/ui.js" defer></script>
 <script>
 (function(){
   try{

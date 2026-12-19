@@ -176,6 +176,45 @@ td b{color:var(--tx);font-weight:500}
 .ft .fl{display:flex;gap:12px;flex-wrap:wrap;margin:6px 0}
 .steps tr td:first-child{width:150px;color:var(--tx-3);font-size:12.5px}
 @media(max-width:720px){.wrap{padding:0 16px}.hero h1{font-size:25px}.hd-in{height:52px;gap:8px}.nav{display:none}}
+/* —— 场景算账 / 7 日雷达 / 4 层决策卡（与首页同一套视觉语言） —— */
+.c-top{display:flex;gap:9px;align-items:center}
+.pr-lg{margin-left:auto;font-family:var(--mono);font-size:12px;font-weight:600;color:var(--ac);white-space:nowrap;letter-spacing:-.2px}
+.of{display:flex;align-items:center;gap:6px;padding:4px 8px;border-radius:7px;background:var(--ok-soft);font-size:11.5px;line-height:1.45;color:var(--tx-2)}
+.of i{font-style:normal;flex-shrink:0;font-size:10px;font-weight:600;color:var(--ok)}
+.of span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bt{display:flex;gap:6px;align-items:flex-start;font-size:12px;line-height:1.5;color:var(--tx-2)}
+.bt i{font-style:normal;flex-shrink:0;font-size:10px;padding:1px 5px;border-radius:4px;background:var(--warn-soft);color:var(--warn);font-weight:600;margin-top:2px}
+.upd{display:flex;align-items:center;gap:6px;font-size:11.5px;color:var(--tx-3);line-height:1.4}
+.upd .dot{width:6px;height:6px;border-radius:50%;background:var(--ok);flex-shrink:0;animation:bp 2.4s ease-in-out infinite}
+.upd time{font-family:var(--mono);flex-shrink:0}
+.upd span:last-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@keyframes bp{0%,100%{opacity:.45}50%{opacity:1}}
+.decide{margin:18px 0 0;border:1px solid var(--bd);border-radius:14px;background:var(--card);padding:13px 14px}
+.dec-tabs{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.dec-tab{height:30px;padding:0 12px;border-radius:999px;border:1px solid var(--bd);background:var(--card);color:var(--tx-2);font-size:12.5px;cursor:pointer;font-family:var(--f);transition:.15s}
+.dec-tab:hover{border-color:var(--bd-2);color:var(--tx)}
+.dec-tab.on{background:var(--tx);color:var(--bg);border-color:var(--tx)}
+.dec-sub{margin-left:auto;font-size:11.5px;color:var(--tx-3)}
+.dec-body{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px}
+.dec-item{display:flex;flex-direction:column;gap:3px;border:1px solid var(--bd);border-radius:10px;padding:10px 12px;background:var(--card-2);text-decoration:none;color:var(--tx);transition:.15s}
+.dec-item:hover{border-color:var(--bd-2);text-decoration:none}
+.dec-item .dn{font-size:13px;font-weight:600}
+.dec-item .dp{font-family:var(--mono);font-size:12.5px;font-weight:600;color:var(--ac)}
+.dec-item .db{font-size:12px;color:var(--tx-2)}
+.dec-item .dnote{font-size:11.5px;color:var(--tx-3);line-height:1.45}
+.dec-foot{display:flex;justify-content:flex-end;margin-top:10px;font-size:12px}
+.dec-foot a{color:var(--ac)}
+.radar{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;margin:12px 0 0;padding:9px 14px;border:1px solid var(--bd);border-radius:11px;background:var(--card);font-size:12.5px;color:var(--tx-2)}
+.radar[hidden]{display:none}
+.radar .rl{font-size:11px;letter-spacing:.08em;color:var(--tx-3);font-weight:600;flex-shrink:0}
+.rd-item{display:inline-flex;gap:7px;align-items:center;white-space:nowrap}
+.rd-item time{font-family:var(--mono);font-size:11.5px;color:var(--tx-3)}
+.fbar{display:flex;gap:8px;flex-wrap:wrap;margin:4px 0 16px}
+.fbar .chip{height:30px;padding:0 12px;border-radius:999px;border:1px solid var(--bd);background:var(--card);color:var(--tx-2);font-size:12.5px;cursor:pointer;font-family:var(--f);transition:.15s}
+.fbar .chip:hover{border-color:var(--bd-2);color:var(--tx)}
+.fbar .chip.on{background:var(--tx);color:var(--bg);border-color:var(--tx)}
+@media(max-width:720px){.dec-body{grid-template-columns:1fr}.dec-sub{margin-left:0;width:100%}}
+
 </style>
 </head>
 <body>
@@ -189,7 +228,51 @@ td b{color:var(--tx);font-weight:500}
 
 <nav class="crumb"><a href="../index.html">首页</a> / <span>单点补位工具</span></nav>
 <header class="hero"><h1>单点补位工具</h1><p class="lead">解决单一环节的补位工具。共 <b>11</b> 个平台，按收录顺序排列。</p></header>
-<section><div class="grid"><a class="card" href="https://runninghub.cn" target="_blank" rel="noopener"><div class="tt">RunningHub <span class="badge ok">已核验</span></div><div class="org">海马云</div><div class="sk"><i>擅长</i><span>ComfyUI 节点工作流，模型与节点最全</span></div><div class="ds">7000+ 节点、8200+ 模型的在线 AIGC 工作流平台。自由度最高，学习成本也最高。</div></a><a class="card" href="https://liblib.art" target="_blank" rel="noopener"><div class="tt">LiblibAI <span class="badge ok">已核验</span></div><div class="org">哩布哩布</div><div class="sk"><i>擅长</i><span>模型与素材社区，LoRA 与角色立绘</span></div><div class="ds">模型与素材社区，提供漫剧风格模型、人物立绘、场景素材与封面模板。属于素材库，非成片工具。</div></a><div class="card"><div class="tt">蝉镜 <span class="badge warn">待核验</span></div><div class="org">蝉妈妈</div><div class="sk"><i>擅长</i><span>数字人口播与直播克隆，模板多</span></div><div class="ds">数字人克隆与直播，200+ 模板。在漫剧链路中主要解决人物口播环节。</div></div><div class="card"><div class="tt">有言 AI <span class="badge warn">待核验</span></div><div class="org">魔珐科技</div><div class="sk"><i>擅长</i><span>3D 数字人口播与企业宣传</span></div><div class="ds">3D 数字人口播，无需真人出镜、拍摄或复杂剪辑。不面向 2D 漫剧与剧情片。</div></div><a class="card" href="https://699pic.com" target="_blank" rel="noopener"><div class="tt">摄图 AI <span class="badge ok">已核验</span></div><div class="org">摄图网</div><div class="sk"><i>擅长</i><span>封面海报与可商用素材</span></div><div class="ds">封面、海报与可商用设计素材，用于漫剧包装环节，提供可商用授权。</div></a><a class="card" href="https://synthesia.io" target="_blank" rel="noopener"><div class="tt">Synthesia <span class="badge ok">已核验</span></div><div class="org">Synthesia</div><div class="sk"><i>擅长</i><span>企业培训数字人，140+ 语言，可导出 SCORM</span></div><div class="ds">输入脚本输出带配音的数字人视频，支持 140+ 语言。Basic 免费（带水印），Starter 29 美元/月起。企业培训与内部沟通的常用工具，不面向剧情创作。</div></a><a class="card" href="../tools/heygen/"><div class="tt">HeyGen <span class="badge warn">未检测</span></div><div class="org">HeyGen</div><div class="sk"><i>擅长</i><span>175+ 语言口型翻译与数字人口播，Pro 档支持 4K</span></div><div class="ds">数字人口播与多语言翻译配音，支持 175+ 语言与方言；Pro 档起可用 Seedance 2.5、Veo 3.1 与 4K 导出。人脸与声音克隆需注意授权合规。</div></a><a class="card" href="https://d-id.com" target="_blank" rel="noopener"><div class="tt">D-ID <span class="badge ok">已核验</span></div><div class="org">D-ID</div><div class="sk"><i>擅长</i><span>说话头 API，轻量嵌入自有系统</span></div><div class="ds">说话头（talking head）API，可将单张照片合成为讲话人物。更适合嵌入自有系统。</div></a><a class="card" href="../tools/elevenlabs/"><div class="tt">ElevenLabs <span class="badge ok">已核验</span></div><div class="org">ElevenLabs</div><div class="sk"><i>擅长</i><span>配音音质与音色克隆的行业参照</span></div><div class="ds">配音领域的参照标准：多语言 TTS、专业音色克隆、可重对口型的配音、音效与音乐。Creator 22 美元/月，另有 Scale 299、Business 990 美元团队档。</div></a><a class="card" href="https://descript.com" target="_blank" rel="noopener"><div class="tt">Descript <span class="badge ok">已核验</span></div><div class="org">Descript</div><div class="sk"><i>擅长</i><span>改文字即改视频，声音克隆与长内容剪辑</span></div><div class="ds">通过编辑文字修改视频，配声音克隆与自动去除口癖。Hobbyist 16 美元/月起。适合录播与长内容，不适用于纯生成需求。</div></a><a class="card" href="https://domoai.app" target="_blank" rel="noopener"><div class="tt">Domo AI <span class="badge ok">已核验</span></div><div class="org">Domo AI</div><div class="sk"><i>擅长</i><span>实拍整段转绘为动画，真人转动漫</span></div><div class="ds">将实拍素材整段转为动画或指定画风，适用于真人转漫剧、转绘出海等场景。</div></a></div></section>
+<section><div class="grid"><a class="card has-of" data-of="1" href="https://runninghub.cn" target="_blank" rel="noopener"><div class="c-top"><div><div class="tt">RunningHub <span class="badge ok">已核验</span></div><div class="org">海马云</div></div><div class="pr-lg">按算力</div></div>
+<div class="of" data-exp=""><i>官网新人</i><span>注册赠送算力</span></div>
+<div class="sk"><i>擅长</i><span>ComfyUI 节点工作流，模型与节点最全</span></div><div class="ds">7000+ 节点、8200+ 模型的在线 AIGC 工作流平台。自由度最高，学习成本也最高。</div>
+<div class="bt"><i>避坑</i><span>节点式工作流学习成本最高</span></div>
+</a><a class="card has-of" data-of="1" href="https://liblib.art" target="_blank" rel="noopener"><div class="c-top"><div><div class="tt">LiblibAI <span class="badge ok">已核验</span></div><div class="org">哩布哩布</div></div><div class="pr-lg">免费+会员</div></div>
+<div class="of" data-exp=""><i>官网新人</i><span>模型免费下载</span></div>
+<div class="sk"><i>擅长</i><span>模型与素材社区，LoRA 与角色立绘</span></div><div class="ds">模型与素材社区，提供漫剧风格模型、人物立绘、场景素材与封面模板。属于素材库，非成片工具。</div>
+<div class="bt"><i>避坑</i><span>偏素材与模型库，不是成片工具</span></div>
+</a><div class="card"><div class="c-top"><div><div class="tt">蝉镜 <span class="badge warn">待核验</span></div><div class="org">蝉妈妈</div></div><div class="pr-lg">按套餐</div></div>
+
+<div class="sk"><i>擅长</i><span>数字人口播与直播克隆，模板多</span></div><div class="ds">数字人克隆与直播，200+ 模板。在漫剧链路中主要解决人物口播环节。</div>
+
+</div><div class="card"><div class="c-top"><div><div class="tt">有言 AI <span class="badge warn">待核验</span></div><div class="org">魔珐科技</div></div><div class="pr-lg">按套餐</div></div>
+
+<div class="sk"><i>擅长</i><span>3D 数字人口播与企业宣传</span></div><div class="ds">3D 数字人口播，无需真人出镜、拍摄或复杂剪辑。不面向 2D 漫剧与剧情片。</div>
+
+</div><a class="card" href="https://699pic.com" target="_blank" rel="noopener"><div class="c-top"><div><div class="tt">摄图 AI <span class="badge ok">已核验</span></div><div class="org">摄图网</div></div><div class="pr-lg">按会员</div></div>
+
+<div class="sk"><i>擅长</i><span>封面海报与可商用素材</span></div><div class="ds">封面、海报与可商用设计素材，用于漫剧包装环节，提供可商用授权。</div>
+
+</a><a class="card has-of" data-of="1" href="https://synthesia.io" target="_blank" rel="noopener"><div class="c-top"><div><div class="tt">Synthesia <span class="badge ok">已核验</span></div><div class="org">Synthesia</div></div><div class="pr-lg">$29/月起</div></div>
+<div class="of" data-exp=""><i>官网新人</i><span>Basic 免费约 10 分钟/月（带水印）</span></div>
+<div class="sk"><i>擅长</i><span>企业培训数字人，140+ 语言，可导出 SCORM</span></div><div class="ds">输入脚本输出带配音的数字人视频，支持 140+ 语言。Basic 免费（带水印），Starter 29 美元/月起。企业培训与内部沟通的常用工具，不面向剧情创作。</div>
+<div class="bt"><i>避坑</i><span>数字人仍有 AI 感，只适合口播类内容</span></div>
+</a><a class="card has-of" data-of="1" href="../tools/heygen/"><div class="c-top"><div><div class="tt">HeyGen <span class="badge warn">未检测</span></div><div class="org">HeyGen</div></div><div class="pr-lg">$29/月</div></div>
+<div class="of" data-exp=""><i>官网新人</i><span>每月 3 条带水印视频</span></div>
+<div class="sk"><i>擅长</i><span>175+ 语言口型翻译与数字人口播，Pro 档支持 4K</span></div><div class="ds">数字人口播与多语言翻译配音，支持 175+ 语言与方言；Pro 档起可用 Seedance 2.5、Veo 3.1 与 4K 导出。人脸与声音克隆需注意授权合规。</div>
+<div class="bt"><i>避坑</i><span>口型翻译每分钟扣 6–10 积分，量大需 Pro 档</span></div>
+</a><a class="card has-of" data-of="1" href="https://d-id.com" target="_blank" rel="noopener"><div class="c-top"><div><div class="tt">D-ID <span class="badge ok">已核验</span></div><div class="org">D-ID</div></div><div class="pr-lg">按量</div></div>
+<div class="of" data-exp=""><i>官网新人</i><span>提供试用额度</span></div>
+<div class="sk"><i>擅长</i><span>说话头 API，轻量嵌入自有系统</span></div><div class="ds">说话头（talking head）API，可将单张照片合成为讲话人物。更适合嵌入自有系统。</div>
+<div class="bt"><i>避坑</i><span>只做说话头，功能较单一</span></div>
+</a><a class="card has-of" data-of="1" href="../tools/elevenlabs/"><div class="c-top"><div><div class="tt">ElevenLabs <span class="badge ok">已核验</span></div><div class="org">ElevenLabs</div></div><div class="pr-lg">$22/月</div></div>
+<div class="of" data-exp=""><i>官网新人</i><span>每月 10,000 积分</span></div>
+<div class="sk"><i>擅长</i><span>配音音质与音色克隆的行业参照</span></div><div class="ds">配音领域的参照标准：多语言 TTS、专业音色克隆、可重对口型的配音、音效与音乐。Creator 22 美元/月，另有 Scale 299、Business 990 美元团队档。</div>
+<div class="bt"><i>避坑</i><span>配音按输出语言分别计费，多语种成倍消耗额度</span></div>
+</a><a class="card" href="https://descript.com" target="_blank" rel="noopener"><div class="c-top"><div><div class="tt">Descript <span class="badge ok">已核验</span></div><div class="org">Descript</div></div><div class="pr-lg">$16/月起</div></div>
+
+<div class="sk"><i>擅长</i><span>改文字即改视频，声音克隆与长内容剪辑</span></div><div class="ds">通过编辑文字修改视频，配声音克隆与自动去除口癖。Hobbyist 16 美元/月起。适合录播与长内容，不适用于纯生成需求。</div>
+
+</a><a class="card" href="https://domoai.app" target="_blank" rel="noopener"><div class="c-top"><div><div class="tt">Domo AI <span class="badge ok">已核验</span></div><div class="org">Domo AI</div></div><div class="pr-lg">按积分</div></div>
+
+<div class="sk"><i>擅长</i><span>实拍整段转绘为动画，真人转动漫</span></div><div class="ds">将实拍素材整段转为动画或指定画风，适用于真人转漫剧、转绘出海等场景。</div>
+
+</a></div></section>
 <section><h2>相关阅读</h2><div class="rel"><a href="../index.html">全部 70 个平台 →</a><a href="../pricing.html">价格对照 →</a><a href="../seedance/index.html">Seedance 专题 →</a><a href="../workflows/free-stack.html">三套工作流 →</a></div></section>
 <footer class="ft">
   <p>仅收录创作端工具，不含发行平台。链接状态：已核验 / 未检测 / 待核验。</p>
@@ -198,6 +281,7 @@ td b{color:var(--tx);font-weight:500}
 </footer>
 </main>
 <div id="geobanner" hidden></div>
+<script src="../assets/ui.js" defer></script>
 <script>
 (function(){
   try{
