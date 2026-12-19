@@ -194,8 +194,8 @@ window.PAGES = {
   },
   legal: {
     about: {
-      zh: ["剧造导航收录 AI 视频创作平台，共五类 71 家：视频生成模型、一站式 AI 剧 / 漫剧平台、工业级流水线、轻量成片、单点工具。发行与分账平台不予收录。", "仅收录可核验的信息：链接状态分三态（已核验 / 未检测 / 待核验），价格标注核对日期，每页写明「不适合谁」。不售卖排名，不接受付费修改评价。"],
-      en: ["Juzhao Directory lists AI video creation platforms — 71 tools across five layers: video models, all-in-one drama platforms, industrial pipelines, lightweight generators, and single-step tools. Distribution and revenue-share platforms are deliberately excluded.", "We only claim what we can check: three-state links (verified / unchecked / pending), prices stamped with a check date, and an explicit not-for line on every page. We never sell ranking."]
+      zh: ["aividcost收录 AI 视频创作平台，共五类 71 家：视频生成模型、一站式 AI 剧 / 漫剧平台、工业级流水线、轻量成片、单点工具。发行与分账平台不予收录。", "仅收录可核验的信息：链接状态分三态（已核验 / 未检测 / 待核验），价格标注核对日期，每页写明「不适合谁」。不售卖排名，不接受付费修改评价。"],
+      en: ["aividcost lists AI video creation platforms — 71 tools across five layers: video models, all-in-one drama platforms, industrial pipelines, lightweight generators, and single-step tools. Distribution and revenue-share platforms are deliberately excluded.", "We only claim what we can check: three-state links (verified / unchecked / pending), prices stamped with a check date, and an explicit not-for line on every page. We never sell ranking."]
     },
     privacy: {
       zh: ["本站不要求注册，不收集姓名、手机号等个人信息。", "本地存储：您选择的深浅色主题、语言偏好、已关闭的地区提示保存在浏览器的 localStorage 中，不上传服务器。", "访问日志与统计：托管服务商可能记录 IP、浏览器标识与访问时间，用于安全与匿名流量统计；如启用统计工具，仅用于匿名访问分析，不用于识别个人。", "第三方链接：点击官网或返佣链接会离开本站，对方的隐私政策适用。", "商务联系邮箱来件仅在处理合作事宜期间保留。如需查询或删除，可邮件联系。"],

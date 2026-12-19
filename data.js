@@ -342,3 +342,46 @@ window.SCENES = [
     ]
   }
 ];
+
+// 首屏「3 秒场景算账」元数据：Tab 短标签、时长（秒）、每项单秒价区间 ps=[min,max]（CNY）。
+// 说明：ad 场景原本的 Pika / HeyGen 为订阅制无法按秒折算，这里换成可按秒计价的同场景工具，保证 Top3 可算。
+(function () {
+  var S = window.SCENES; if (!S || !S.length) return;
+  var TAB = {
+    anime: { zh: "3分钟漫剧", en: "3-min Anime" },
+    ad: { zh: "15秒带货", en: "15s Ad Clip" },
+    cine: { zh: "4K空镜", en: "4K Cinematic" },
+    api: { zh: "最省API", en: "Cheapest API" }
+  };
+  var SEC = { anime: 180, ad: 15, cine: 15, api: 60 };
+  var PS = {
+    "MAGI-2": [0.5, 0.5],
+    "可灵 API": [0.6, 1.2],
+    "Seedance 2.6 Flash": [1.2, 1.2],
+    "Seedance 2.6 旗舰版": [6, 6],
+    "Veo 3.1": [6.43, 6.43],
+    "Veo 3.1 Fast": [1.01, 1.01],
+    "Runway Gen-4.5": [0.64, 1.93]
+  };
+  function nm(it) { return typeof it.n === "string" ? it.n : it.n.zh; }
+  S.forEach(function (sc) {
+    sc.tab = TAB[sc.id] || { zh: sc.zh, en: sc.en };
+    sc.sec = SEC[sc.id] || 60;
+    sc.items = sc.items.filter(function (it) { return !!PS[nm(it)]; });
+    sc.items.forEach(function (it) { it.ps = PS[nm(it)]; });
+  });
+  var ad = S.filter(function (s) { return s.id === "ad"; })[0];
+  if (ad && ad.items.length < 3) {
+    var anime = S.filter(function (s) { return s.id === "anime"; })[0];
+    var kling = anime && anime.items.filter(function (it) { return nm(it) === "可灵 API"; })[0];
+    if (kling) ad.items.push(JSON.parse(JSON.stringify(kling)));
+    ad.items.push({
+      n: { zh: "Veo 3.1 Fast", en: "Veo 3.1 Fast" },
+      price: { zh: "¥1.01/秒", en: "¥1.01/s" },
+      bill: { zh: "15 秒约 ¥15", en: "15s ≈ ¥15" },
+      note: { zh: "带音频，仅 API 渠道", en: "With audio, API-only" },
+      href: "pricing.html",
+      ps: [1.01, 1.01]
+    });
+  }
+})();

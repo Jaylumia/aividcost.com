@@ -1,8 +1,7 @@
 /**
- * 预渲染：把全部卡片（当前 71 张）、统计数字、分类 chip 写进 index.html 静态源码，
- * 让不执行 JS 的爬虫也能读到完整内容（搜索引擎收录的关键）。
- * 用法：node prerender.js
- * 改完 data.js 或价格后重跑一次即可。
+ * 预渲染：把全部站点的 4 层决策卡、统计数字、筛选 Tabs、首屏活算账、7 日雷达写进 index.html 静态源码，
+ * 让不执行 JS 的爬虫也能读到完整内容；JS 只做显示/隐藏与交互增强。
+ * 用法：node prerender.js（改完 data.js / 价格后重跑；随后跑 build-detail.js、build-site.js）
  */
 const fs = require("fs");
 const path = require("path");
@@ -10,16 +9,17 @@ const path = require("path");
 const dir = __dirname;
 global.window = {};
 require(path.join(dir, "data.js"));
+require(path.join(dir, "detail-data.js"));
+require(path.join(dir, "content-en.js"));
 const SITES = window.SITES;
 const CATS = window.CATS;
+const SCENES = window.SCENES || [];
+const PRICE = require(path.join(dir, "price-data.js"));
+const card = require(path.join(dir, "card-lib.js"))({ PRICE, EN: window.EN, DETAIL: window.DETAIL || {} });
 
 let html = fs.readFileSync(path.join(dir, "public", "index.html"), "utf8");
 
-// 从 index.html 里取出 PRICE 字典
-const m = html.match(/const PRICE = (\{[\s\S]*?\n\});/);
-if (!m) throw new Error("PRICE not found");
-const PRICE = eval("(" + m[1] + ")");
-
+const esc = s => String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const isOk = s => !!s.u && s.v !== "unchecked";
 const count = id => SITES.filter(s => s.c === id).length;
 
@@ -28,11 +28,12 @@ const intlN = SITES.filter(s => s.rg === "intl").length;
 const okN = SITES.filter(isOk).length;
 const unkN = SITES.filter(s => s.v === "unchecked").length;
 const noN = SITES.filter(s => !s.u).length;
+const offerN = SITES.filter(s => s.of).length;
 
 const sub =
   `收录国内 <b>${cnN}</b> 个、海外 <b>${intlN}</b> 个创作端平台，不含发行与分账平台。` +
   `链接状态分三类：<b>${okN}</b> 个已实测可访问，${unkN} 个海外站点因本机网络不可达标注为「未检测」，` +
-  `${noN} 个官方域名尚未确认、不提供跳转。将鼠标置于卡片上可查看定价。`;
+  `${noN} 个官方域名尚未确认、不提供跳转。悬停卡片可看定价与避坑。`;
 
 const stats =
   `<div class="st"><b>${SITES.length}</b><span>收录站点</span></div>` +
@@ -40,63 +41,55 @@ const stats =
   `<div class="st"><b>${intlN}</b><span>海外</span></div>` +
   `<div class="st"><b>${okN}</b><span>链接已核验</span></div>`;
 
-const offerOk = s => !!s.of && (!s.of.expiresAt || new Date(s.of.expiresAt + "T23:59:59") >= new Date());
 const chips =
-  `<button class="chip on" data-c="all">全部类型<span>${SITES.length}</span></button>` +
-  CATS.map(c => `<button class="chip" data-c="${c.id}">${c.name}<span>${count(c.id)}</span></button>`).join("") +
-  `<button class="chip" id="vonly" data-v="1">只看已核验链接</button>` +
-  `<button class="chip" id="oonly" data-of="1">含官网新人福利<span>${SITES.filter(offerOk).length}</span></button>`;
+  `<button type="button" class="chip on" data-f="cat" data-v="all">全部类型<span>${SITES.length}</span></button>` +
+  CATS.map(c => `<button type="button" class="chip" data-f="cat" data-v="${c.id}">${esc(c.name)}<span>${count(c.id)}</span></button>`).join("");
 
-function card(s) {
-  const initial = s.n.replace(/[A-Za-z\s].*$/, "").slice(0, 1) || s.n.slice(0, 1);
-  const pr = PRICE[s.n];
-  const PRICEY = /\d\s*(元|美元)\s*[\/／]\s*(月|年|秒)|^[¥$]/;
-  const tags = s.t.filter(t => !(pr && t === pr.s) && !PRICEY.test(t)).map(t => `<i>${t}</i>`).join("");
-  const badge = s.v === "unchecked"
-    ? '<span class="cu">未检测</span>'
-    : (s.u ? '<span class="cb">已核验</span>' : "");
-  const hasOf = offerOk(s);
-  const ofHtml = hasOf ? `<div class="of" data-exp="${s.of.expiresAt || ""}"><i>官网新人</i><span>${s.of.zh}</span></div>` : "";
-  const btHtml = s.bt ? `<div class="bt"><i>避坑</i><span>${s.bt.zh}</span></div>` : "";
-  const luHtml = s.lu ? `<div class="upd" data-update-date="${s.lu.date}"><span class="dot"></span><time>${s.lu.date.slice(5)}</time><span>${s.lu.zh}</span></div>` : "";
-  const attr = ` data-n="${s.n}" data-o="${s.o}" data-k="${s.k||""}"` + (s.bt ? ` data-bt="${s.bt.zh}"` : "") + (hasOf ? ' data-of="1"' : "");
-  const inner = `
-    <div class="c-top">
-      <div class="ico">${initial}</div>
-      <div class="c-ttl">
-        <div class="nm">${s.n}${badge}</div>
-        <div class="og">${s.o}</div>
-      </div>
-      <div class="pr-lg">${pr ? pr.s : "未公开"}</div>
-    </div>
-    ${ofHtml}
-    <div class="sk"><i>擅长</i><span>${s.k||""}</span></div>
-    <p class="ds">${s.d}</p>
-    ${btHtml}
-    <div class="tg">${tags}</div>
-    ${luHtml}`;
-  if (s.u) {
-    const out = s.a || ("https://" + s.u);
-    const rel = s.a ? "sponsored noopener" : "noopener";
-    return `<a class="card${hasOf ? " has-of" : ""} mt-${s.c}"${attr} href="${out}" target="_blank" rel="${rel}">${inner}
-      <div class="c-bt">${s.u}<span class="go">↗</span></div></a>`;
-  }
-  return `<div class="card off mt-${s.c}"${attr}>${inner}
-    <div class="c-bt"><span class="w">待核验</span>官方域名未确认，暂不做跳转</div></div>`;
+/* 首屏「3 秒场景算账」静态默认态（场景 0、倍率 1.0；与 app.js 渲染结构一致，JS 接管后原地更新） */
+function fmt(v) { return "¥" + Math.round(v).toLocaleString("en-US"); }
+function calcHTML() {
+  if (!SCENES.length) return "";
+  const sc = SCENES[0], mult = 1;
+  const tabs = SCENES.map((s, i) =>
+    `<button type="button" class="calc-tab${i === 0 ? " on" : ""}" role="tab" aria-selected="${i === 0}" data-scene-idx="${i}">${esc(s.tab ? s.tab.zh : s.zh)}</button>`).join("");
+  const rows = sc.items.map(it => ({ it, min: it.ps[0] * sc.sec * mult, max: it.ps[1] * sc.sec * mult }))
+    .sort((a, b) => a.min - b.min).slice(0, 3);
+  const base = rows.length ? rows[0].min : 0;
+  const rowsHtml = rows.map((r, i) => {
+    const nm = typeof r.it.n === "string" ? r.it.n : r.it.n.zh;
+    const total = r.max > r.min ? fmt(r.min) + "–" + fmt(r.max).replace("¥", "") : fmt(r.min);
+    const delta = i === 0 ? "最低" : "+" + fmt(r.min - base);
+    return `<a class="cr${i === 0 ? " top" : ""}" href="${esc(r.it.href)}"><span class="cr-n">${esc(nm)}</span><span class="cr-t">${total}</span><span class="cr-p">${esc(r.it.price.zh)}</span><span class="cr-d${i === 0 ? "" : " up"}">${delta}</span></a>`;
+  }).join("");
+  return `<div class="calc-head"><span class="ch-t">3 秒场景算账</span><span class="ch-live">实时测算</span></div>` +
+    `<div class="calc-tabs" role="tablist" aria-label="3 秒场景算账">${tabs}</div>` +
+    `<div class="calc-ctrl"><label for="retryRange">抽卡倍率</label><input id="retryRange" type="range" min="1" max="5" step="0.5" value="1" aria-label="抽卡倍率"><output>1.0×</output></div>` +
+    `<div class="calc-meta">${esc(sc.tab ? sc.tab.zh : sc.zh)} · ${sc.sec} 秒 · 按 1.0× 倍率估算</div>` +
+    `<div class="calc-results">${rowsHtml}</div>` +
+    `<div class="calc-foot"><span>口径：时长 × 单秒价 × 倍率，按区间下限排序</span><a href="pricing.html">打开 3 分钟测算器 →</a></div>`;
 }
+
+/* 7 日雷达（静态出最近 3 条；前端按 UTC 日差隐藏超期条目，全部超期时显示 fallback） */
+const recent = SITES.filter(s => s.lu).sort((a, b) => b.lu.date.localeCompare(a.lu.date)).slice(0, 3);
+const radarHtml =
+  `<div class="radar-wrap" data-radar>
+  <div class="radar-hd" data-radar-hd>7 日更新 · 模型与调价雷达</div>
+  <div class="radar-grid" data-radar-list>${recent.map(s =>
+    `<div class="rd-card" data-upd="${s.lu.date}"><div class="rc-top"><span class="dot"></span><time>${s.lu.date.slice(5)}</time></div><div class="rc-name">${esc(s.n)}</div><div class="rc-tx">${esc(s.lu.zh)}</div></div>`).join("")}</div>
+  <div class="radar" data-radar-fallback hidden><span class="rl">最新核验单秒成本</span><span class="rd-item"><span class="rd-tx">MAGI-2 ¥0.5/秒（1080p）</span></span><span class="rd-item"><span class="rd-tx">Seedance 2.6 Flash ¥0.6/秒（720p）</span></span><span class="rd-item"><span class="rd-tx">可灵 API ¥0.6–1.2/秒</span></span></div>
+</div>`;
 
 const sections = CATS.map((c, i) => {
   const list = SITES.filter(s => s.c === c.id);
-  const cards = list.map(card).join("");
   return `
-  <section class="sec" id="sec-${c.id}">
+  <section class="sec" data-sec="${c.id}" id="sec-${c.id}">
     <div class="sec-hd">
       <span class="idx">${String(i + 1).padStart(2, "0")}</span>
-      <h2>${c.name}</h2>
-      <span class="nt">${c.note}</span>
+      <h2>${esc(c.name)}</h2>
+      <span class="nt">${esc(c.note)}</span>
       <span class="cnt" data-cnt="${c.id}">${list.length} 个站点</span>
     </div>
-    <div class="grid" data-grid="${c.id}">${cards}
+    <div class="grid">${list.map(s => card(s, "zh", "")).join("")}
     </div>
   </section>`;
 }).join("");
@@ -108,12 +101,16 @@ function wrap(tag, content) {
 }
 
 html = wrap("SUB", `<p id="sub">${sub}</p>`);
-html = wrap("STATS", `<div class="stats" id="stats">${stats}</div>`);
-html = wrap("CHIPS", `<div class="chips" id="chips">${chips}</div>`);
+html = wrap("STATS", `<div class="hero-stats stats" id="stats">${stats}</div>`);
+html = wrap("HERO", `<div class="calc-hero" id="heroCalc" data-hero-calc aria-label="3 秒场景算账">${calcHTML()}</div>`);
+html = wrap("RADAR", radarHtml);
+html = wrap("CHIPS", chips);
 html = wrap("SECTIONS", `<div id="sections">${sections}</div>`);
 
-// 标题与描述里的数量跟着数据走，避免下次加站点忘改
-html = html.replace(/<title>[^<]*<\/title>/, `<title>AI 视频创作平台导航｜${SITES.length} 个 AI 短剧 / 漫剧制作工具（国内 + 海外）- 剧造导航</title>`);
+// 文案里的数量与数据同步
+html = html.replace(/(<p class="eyebrow">)[\s\S]*?(<\/p>)/, `$1AI 视频创作工具索引 · ${SITES.length} 站点 · 单秒成本$2`);
+html = html.replace(/(id="giftN">)[^<]*(<\/span>)/, `$1 (${offerN})$2`);
+html = html.replace(/<title>[^<]*<\/title>/, `<title>AI 视频创作平台导航｜${SITES.length} 个 AI 短剧 / 漫剧制作工具（国内 + 海外）- aividcost</title>`);
 html = html.replace(/<meta name="description" content="[^"]*">/, `<meta name="description" content="收录 ${SITES.length} 个 AI 视频创作平台：即梦、可灵、海螺、Seko、纳米漫剧流水线、Runway、LTX Studio 等，国内 ${cnN} 家 + 海外 ${intlN} 家，分模型层、一站式短剧平台、工业流水线、轻量成片、单点工具五类，标注真实报价与免费额度。">`);
 html = html.replace(/<meta property="og:title" content="[^"]*">/, `<meta property="og:title" content="AI 视频创作平台导航｜${SITES.length} 个 AI 短剧 / 漫剧制作工具">`);
 html = html.replace(/<meta property="og:description" content="[^"]*">/, `<meta property="og:description" content="国内 ${cnN} 家 + 海外 ${intlN} 家，按模型层、一站式平台、工业流水线、轻量成片、单点工具五类收录，标注真实报价与免费额度。">`);
@@ -138,6 +135,6 @@ html = html.replace(/(<script type="application\/ld\+json">)([\s\S]*?)(<\/script
 });
 
 fs.writeFileSync(path.join(dir, "public", "index.html"), html, "utf8");
-// 同步一份 data.js 到站点根，供首页脚本读取（源文件在仓库根，public/ 才是部署目录）
+// 同步一份 data.js 到站点根，供首页脚本与 ⌘K 读取（源文件在仓库根，public/ 才是部署目录）
 fs.copyFileSync(path.join(dir, "data.js"), path.join(dir, "public", "data.js"));
 console.log("prerendered:", SITES.length, "sites;", html.length, "bytes");

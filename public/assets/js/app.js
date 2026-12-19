@@ -1,0 +1,535 @@
+/*!
+ * aividcost · app.js（零依赖原生 JS）
+ * 组件：日期过期（UTC 安全）/ 7 日雷达 / 多维筛选 / 首屏场景算账滑块 / 价格页计算器 /
+ *       ⌘K 命令面板 / 桌面端 Hover Card / 语言提示条
+ * 规范：docs/notboring-ui-spec.md
+ */
+(function () {
+  "use strict";
+  var d = document;
+  var root = d.documentElement;
+  var lang = (root.getAttribute("lang") || "zh").toLowerCase().indexOf("zh") === 0 ? "zh" : "en";
+  var $ = function (s, c) { return (c || d).querySelector(s); };
+  var $$ = function (s, c) { return Array.prototype.slice.call((c || d).querySelectorAll(s)); };
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c];
+    });
+  }
+
+  /* ---------- 1. 日期：UTC 安全（禁用 new Date("YYYY-MM-DD")） ---------- */
+  function utcDaysAgo(s) {
+    if (!s) return NaN;
+    var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(s));
+    if (!m) return NaN;
+    var then = Date.UTC(+m[1], +m[2] - 1, +m[3]);
+    var n = new Date();
+    var today = Date.UTC(n.getFullYear(), n.getMonth(), n.getDate());
+    return Math.round((today - then) / 86400000);
+  }
+  function isRecent(s) { var v = utcDaysAgo(s); return v >= 0 && v <= 7; }
+  function isExpired(s) { var v = utcDaysAgo(s); return !isNaN(v) && v > 0; }
+
+  /* ---------- 2. 过期控制：7 日更新条、限时福利 ---------- */
+  function applyExpiry() {
+    $$("[data-update-date]").forEach(function (el) {
+      if (!isRecent(el.getAttribute("data-update-date"))) el.hidden = true;
+    });
+    $$(".of[data-exp]").forEach(function (el) {
+      var exp = el.getAttribute("data-exp");
+      if (!exp || !isExpired(exp)) return;
+      el.hidden = true;
+      var card = el.closest ? el.closest(".card") : null;
+      if (!card) return;
+      card.classList.remove("has-of");
+      card.setAttribute("data-of", "0");
+      var cta = card.querySelector("[data-cta]");
+      if (cta) {
+        var def = cta.getAttribute("data-default-label");
+        if (def) cta.textContent = def;
+      }
+    });
+  }
+
+  /* ---------- 3. 雷达：7 日内无条目时切到 fallback ---------- */
+  function applyRadar() {
+    $$("[data-radar]").forEach(function (box) {
+      var items = $$("[data-upd]", box);
+      var any = false;
+      items.forEach(function (it) {
+        if (isRecent(it.getAttribute("data-upd"))) any = true;
+        else it.hidden = true;
+      });
+      var fb = box.querySelector("[data-radar-fallback]");
+      var list = box.querySelector("[data-radar-list]");
+      var hd = box.querySelector("[data-radar-hd]");
+      if (any) { if (fb) fb.hidden = true; }
+      else {
+        if (list) list.hidden = true;
+        if (hd) hd.hidden = true;
+        if (fb) fb.hidden = false;
+      }
+    });
+  }
+
+  /* ---------- 4. 首页筛选（纯 DOM 显隐，不重绘卡片） ---------- */
+  var state = { cat: "all", rg: "all", gift: false, ok: false, q: "" };
+  var bar = $("#filterbar");
+  function applyFilters() {
+    if (!bar) return;
+    var cards = $$("#sections .card");
+    cards.forEach(function (c) {
+      var show = true;
+      if (state.cat !== "all" && c.getAttribute("data-c") !== state.cat) show = false;
+      if (show && state.rg !== "all" && c.getAttribute("data-rg") !== state.rg) show = false;
+      if (show && state.gift && c.getAttribute("data-of") !== "1") show = false;
+      if (show && state.ok && c.getAttribute("data-ok") !== "1") show = false;
+      if (show && state.q && (c.getAttribute("data-q") || "").indexOf(state.q) === -1) show = false;
+      c.classList.toggle("is-hidden", !show);
+    });
+    var total = 0;
+    $$("#sections [data-sec]").forEach(function (sec) {
+      var vis = $$(".card:not(.is-hidden)", sec).length;
+      total += vis;
+      sec.classList.toggle("is-hidden", vis === 0);
+      var cnt = sec.querySelector("[data-cnt]");
+      if (cnt) cnt.textContent = vis ? (lang === "zh" ? vis + " 个站点" : vis + (vis === 1 ? " tool" : " tools")) : "";
+    });
+    var empty = $("#empty");
+    if (empty) empty.style.display = total ? "none" : "block";
+  }
+  function setSwitch(on) {
+    state.gift = !!on;
+    var sw = bar && bar.querySelector('input[data-f="gift"]');
+    if (sw) sw.checked = !!on;
+  }
+  function bindFilters() {
+    if (!bar) return;
+    bar.addEventListener("click", function (e) {
+      var t = e.target.closest ? e.target.closest("[data-f]") : null;
+      if (!t) return;
+      var kind = t.getAttribute("data-f");
+      if (kind === "cat") {
+        state.cat = t.getAttribute("data-v");
+        $$('[data-f="cat"]', bar).forEach(function (x) { x.classList.toggle("on", x === t); });
+        applyFilters();
+      } else if (kind === "rg") {
+        state.rg = t.getAttribute("data-v");
+        $$('[data-f="rg"]', bar).forEach(function (x) { x.classList.toggle("on", x === t); });
+        applyFilters();
+      } else if (kind === "ok") {
+        state.ok = !state.ok;
+        t.classList.toggle("on", state.ok);
+        applyFilters();
+      }
+    });
+    var sw = bar.querySelector('input[data-f="gift"]');
+    if (sw) sw.addEventListener("change", function () { state.gift = sw.checked; applyFilters(); });
+    // URL 参数：?q= 与 ?gift=1
+    try {
+      var sp = new URLSearchParams(location.search);
+      var q = sp.get("q");
+      if (q) { state.q = q.trim().toLowerCase(); }
+      if (sp.get("gift") === "1") setSwitch(true);
+    } catch (e) { /* noop */ }
+  }
+
+  /* ---------- 5. 首屏「3 秒场景活算账」 ---------- */
+  var heroCalc = { idx: 0, mult: 1 };
+  function fmtMoney(v) { return "¥" + Math.round(v).toLocaleString("en-US"); }
+  function sceneItems(sc) {
+    var rows = (sc.items || []).map(function (it) {
+      var ps = it.ps || [0, 0];
+      return { it: it, min: ps[0] * sc.sec * heroCalc.mult, max: ps[1] * sc.sec * heroCalc.mult };
+    });
+    rows.sort(function (a, b) { return a.min - b.min; });
+    return rows;
+  }
+  function heroText() {
+    return lang === "zh"
+      ? { title: "3 秒场景算账", live: "实时测算", retry: "抽卡倍率", link: "打开 3 分钟测算器 →", foot: "口径：时长 × 单秒价 × 倍率，按区间下限排序", low: "最低", pricing: "pricing.html" }
+      : { title: "Instant scene cost", live: "Live estimate", retry: "Retry multiplier", link: "Open the 3-minute calculator →", foot: "Estimate: duration × per-second rate × multiplier; ranked by low end", low: "Lowest", pricing: "pricing.html" };
+  }
+  function buildHeroSkeleton(box) {
+    var T = heroText();
+    var SC = window.SCENES || [];
+    if (!SC.length) { box.innerHTML = ""; return false; }
+    var sc = SC[heroCalc.idx];
+    box.innerHTML =
+      '<div class="calc-head"><span class="ch-t">' + esc(T.title) + '</span><span class="ch-live">' + esc(T.live) + '</span></div>' +
+      '<div class="calc-tabs" role="tablist" aria-label="' + esc(T.title) + '">' +
+      SC.map(function (s, i) {
+        return '<button type="button" class="calc-tab' + (i === heroCalc.idx ? " on" : "") + '" role="tab" aria-selected="' + (i === heroCalc.idx) + '" data-scene-idx="' + i + '">' + esc(s.tab ? s.tab[lang] : s[lang]) + "</button>";
+      }).join("") +
+      "</div>" +
+      '<div class="calc-ctrl"><label for="retryRange">' + esc(T.retry) + '</label>' +
+      '<input id="retryRange" type="range" min="1" max="5" step="0.5" value="' + heroCalc.mult + '" aria-label="' + esc(T.retry) + '">' +
+      "<output>" + heroCalc.mult.toFixed(1) + "×</output></div>" +
+      '<div class="calc-meta" data-calc-meta></div>' +
+      '<div class="calc-results" data-calc-results></div>' +
+      '<div class="calc-foot"><span>' + esc(T.foot) + '</span><a href="' + T.pricing + '">' + esc(T.link) + "</a></div>";
+    return true;
+  }
+  function updateHeroCalc(box) {
+    var SC = window.SCENES || [];
+    var sc = SC[heroCalc.idx];
+    if (!sc) return;
+    var T = heroText();
+    var rows = sceneItems(sc);
+    var base = rows.length ? rows[0].min : 0;
+    var top = rows.slice(0, 3);
+    var res = box.querySelector("[data-calc-results]");
+    var meta = box.querySelector("[data-calc-meta]");
+    if (meta) {
+      meta.textContent = lang === "zh"
+        ? (sc.tab ? sc.tab.zh : sc.zh) + " · " + sc.sec + " 秒 · 按 " + heroCalc.mult.toFixed(1) + "× 倍率估算"
+        : (sc.tab ? sc.tab.en : sc.en) + " · " + sc.sec + "s · at " + heroCalc.mult.toFixed(1) + "× retries";
+    }
+    if (res) {
+      res.innerHTML = top.map(function (r, i) {
+        var nm = typeof r.it.n === "string" ? r.it.n : (r.it.n[lang] || r.it.n.zh);
+        var total = r.max > r.min ? fmtMoney(r.min) + "–" + fmtMoney(r.max).replace("¥", "") : fmtMoney(r.min);
+        var delta = i === 0 ? T.low : "+" + fmtMoney(r.min - base);
+        return '<a class="cr' + (i === 0 ? " top" : "") + '" href="' + esc(r.it.href) + '">' +
+          '<span class="cr-n">' + esc(nm) + '</span>' +
+          '<span class="cr-t">' + total + "</span>" +
+          '<span class="cr-p">' + esc(r.it.price[lang] || r.it.price.zh) + "</span>" +
+          '<span class="cr-d' + (i === 0 ? "" : " up") + '">' + esc(delta) + "</span>" +
+          "</a>";
+      }).join("");
+    }
+    var out = box.querySelector("output");
+    if (out) out.textContent = heroCalc.mult.toFixed(1) + "×";
+    var range = box.querySelector('input[type="range"]');
+    if (range) {
+      var pct = ((heroCalc.mult - 1) / 4) * 100;
+      range.style.setProperty("--pct", pct + "%");
+      range.value = heroCalc.mult;
+    }
+  }
+  function mountHeroCalc() {
+    var box = $("[data-hero-calc]");
+    if (!box) return;
+    if (!window.SCENES || !window.SCENES.length) { box.hidden = true; return; }
+    if (!buildHeroSkeleton(box)) return;
+    updateHeroCalc(box);
+    box.addEventListener("click", function (e) {
+      var b = e.target.closest ? e.target.closest("[data-scene-idx]") : null;
+      if (!b) return;
+      heroCalc.idx = +b.getAttribute("data-scene-idx");
+      buildHeroSkeleton(box);
+      updateHeroCalc(box);
+      var tab = box.querySelector('.calc-tab[aria-selected="true"]');
+      if (tab && tab.focus) tab.focus();
+    });
+    box.addEventListener("input", function (e) {
+      if (!e.target || e.target.id !== "retryRange") return;
+      heroCalc.mult = Math.min(5, Math.max(1, parseFloat(e.target.value) || 1));
+      updateHeroCalc(box);
+    });
+  }
+
+  /* ---------- 6. 价格页单集成本实时测算（原 calc.js） ---------- */
+  function mountPricingCalc() {
+    var box = $("[data-calc]");
+    if (!box) return;
+    var secSel = d.getElementById("calcSec");
+    var retSel = d.getElementById("calcRet");
+    var sec = box.closest ? box.closest("section") : null;
+    var tbl = sec && sec.querySelector("table");
+    if (!secSel || !retSel || !tbl) return;
+    var epTpl = box.getAttribute("data-ep-tpl") || "{s}";
+    var retTpl = box.getAttribute("data-ret-tpl") || "{r}";
+    var epHead = tbl.querySelector("th.calc-ep");
+    var retHead = tbl.querySelector("th.calc-ret");
+    var note = d.getElementById("epNote");
+    var isZh = lang === "zh";
+    function money(v) { return "¥" + Math.round(v).toLocaleString("en-US"); }
+    function range(min, max, mul) {
+      if (max !== null) return money(min * mul) + " – " + money(max * mul);
+      return money(min * mul);
+    }
+    function run() {
+      var s = parseInt(secSel.value, 10) || 180;
+      var r = parseFloat(retSel.value) || 1;
+      var rTxt = String(r);
+      if (epHead) epHead.textContent = epTpl.replace("{s}", s);
+      if (retHead) retHead.textContent = retTpl.replace("{r}", rTxt);
+      if (note) {
+        note.textContent = isZh
+          ? (s % 60 === 0 ? s / 60 + " 分钟（" + s + " 秒）" : s + " 秒") + "，按 " + rTxt + " 次重试"
+          : s + "s, " + rTxt + "x retries";
+      }
+      var rows = tbl.querySelectorAll("tbody tr");
+      for (var i = 0; i < rows.length; i++) {
+        var ep = rows[i].querySelector("td.calc-ep");
+        var rt = rows[i].querySelector("td.calc-ret");
+        if (!ep) continue;
+        var min = parseFloat(ep.getAttribute("data-smin"));
+        var max = ep.getAttribute("data-smax") ? parseFloat(ep.getAttribute("data-smax")) : null;
+        if (isNaN(min)) continue;
+        ep.textContent = range(min, max, s);
+        if (rt) rt.textContent = range(min, max, s * r);
+      }
+    }
+    secSel.addEventListener("change", run);
+    retSel.addEventListener("change", run);
+    run();
+  }
+
+  /* ---------- 7. ⌘K / Ctrl K 命令面板 ---------- */
+  var cmdk = { open: false, active: 0, items: [], lastFocus: null, el: null };
+  function detectMac() {
+    var p = (navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || "";
+    return /mac|iphone|ipad|ipod/i.test(p);
+  }
+  function isMac() { return detectMac(); }
+  function setKbdLabels() {
+    var label = isMac() ? "⌘K" : "Ctrl K";
+    $$("[data-cmdk-kbd]").forEach(function (k) { k.textContent = label; });
+  }
+  function getSearchData() {
+    if (window.AVC_SEARCH) return window.AVC_SEARCH;
+    var S = window.SITES || [];
+    return {
+      sites: S.map(function (s) { return { n: s.n, en: s.n, o: s.o, c: s.c, u: s.u, a: s.a || "", slug: "", of: s.of ? 1 : 0, t: s.t || [] }; }),
+      pages: []
+    };
+  }
+  function pageLinks() {
+    var zh = [
+      ["价格对照", "pricing.html", "模型单秒成本与订阅档位"], ["Seedance 专题", "seedance/", "Seedance 2.6 / 3.0 版本与价格"],
+      ["Seedance 2.6", "seedance/2-6.html", "参数、价格与入口"], ["Seedance 3.0", "seedance/3-0.html", "已确认与未公布"],
+      ["三套工作流", "workflows/free-stack.html", "零成本 / 独立 / 工作室"], ["商务合作", "media-kit.html", "赞助与联盟"],
+      ["提交工具", "submit.html", "免费收录与加急"], ["关于", "about.html", "收录范围与核验标准"]
+    ];
+    var en = [
+      ["Pricing", "en/pricing.html", "Per-second model costs and plans"], ["Seedance hub", "en/seedance/", "Seedance 2.6 / 3.0 versions and pricing"],
+      ["Seedance 2.6", "en/seedance/2-6.html", "Specs, pricing and access"], ["Seedance 3.0", "en/seedance/3-0.html", "Confirmed and unannounced"],
+      ["Workflow stacks", "en/workflows/free-stack.html", "Zero-budget / indie / studio"], ["Sponsorship", "en/media-kit.html", "Media kit and sponsored slots"],
+      ["Submit a tool", "en/submit.html", "Free listing and fast-track"], ["About", "en/about.html", "What we list and how we verify"]
+    ];
+    return (lang === "zh" ? zh : en).map(function (p) { return { label: p[0], path: "/" + p[1], desc: p[2] }; });
+  }
+  function buildCmdkResults(q) {
+    var data = getSearchData();
+    var query = (q || "").trim().toLowerCase();
+    var tokens = query ? query.split(/\s+/) : [];
+    var out = [];
+    var giftLabel = lang === "zh" ? "筛选：含官网新人免费额度" : "Filter: free signup credits only";
+    if (!query) {
+      out.push({ group: lang === "zh" ? "页面" : "Pages", items: pageLinks().map(function (p) { return { kind: "page", label: p.label, sub: p.desc, href: p.path }; }) });
+      out.push({ group: lang === "zh" ? "操作" : "Actions", items: [{ kind: "action", act: "gift", label: giftLabel, sub: lang === "zh" ? "只看有官网新人福利的站点" : "Only sites with an official signup perk" }] });
+      return out;
+    }
+    var sites = (data.sites || []).map(function (s) {
+      var hay = [s.n, s.en || "", s.o, (s.t || []).join(" ")].join(" ").toLowerCase();
+      var ok = tokens.every(function (t) { return hay.indexOf(t) !== -1; });
+      if (!ok) return null;
+      var nm = lang === "zh" ? s.n : (s.en || s.n);
+      var prio = tokens.every(function (t) { return (String(nm) + " " + s.n).toLowerCase().indexOf(t) === 0 ? 0 : 1; });
+      var detail = s.slug ? (lang === "zh" ? "/tools/" + s.slug + "/" : "/en/tools/" + s.slug + "/") : "";
+      var ext = s.a || (s.u ? "https://" + s.u : "");
+      return { kind: "site", prio: prio, label: nm, sub: s.o + (s.of ? (lang === "zh" ? " · 官网新人福利" : " · Signup perk") : ""), href: detail || ext, external: !detail && !!ext, rel: "noopener nofollow sponsored", letter: String(nm).slice(0, 1) };
+    }).filter(Boolean).sort(function (a, b) { return a.prio - b.prio; }).slice(0, 8);
+    if (sites.length) out.push({ group: lang === "zh" ? "工具" : "Tools", items: sites });
+    var pages = pageLinks().filter(function (p) {
+      var hay = (p.label + " " + p.desc + " " + p.path).toLowerCase();
+      return tokens.some(function (t) { return hay.indexOf(t) !== -1; });
+    }).slice(0, 4).map(function (p) { return { kind: "page", label: p.label, sub: p.desc, href: p.path }; });
+    if (pages.length) out.push({ group: lang === "zh" ? "页面" : "Pages", items: pages });
+    var actItems = [];
+    if (tokens.some(function (t) { return giftLabel.toLowerCase().indexOf(t) !== -1 || ("free credits gift 免费 福利 额度").indexOf(t) !== -1; })) {
+      actItems.push({ kind: "action", act: "gift", label: giftLabel, sub: lang === "zh" ? "只看有官网新人福利的站点" : "Only sites with an official signup perk" });
+    }
+    if (actItems.length) out.push({ group: lang === "zh" ? "操作" : "Actions", items: actItems });
+    return out;
+  }
+  function runGiftAction() {
+    if (bar) { setSwitch(true); applyFilters(); closeCmdk(); var f = $("#sections"); if (f && f.scrollIntoView) f.scrollIntoView({ block: "start" }); }
+    else location.href = lang === "zh" ? "/?gift=1" : "/en/?gift=1";
+  }
+  function renderCmdk(q) {
+    if (!cmdk.el) return;
+    var list = cmdk.el.querySelector(".cmdk-list");
+    var groups = buildCmdkResults(q);
+    var flat = [];
+    var html = "";
+    groups.forEach(function (g) {
+      html += '<div class="cmdk-group">' + esc(g.group) + "</div>";
+      g.items.forEach(function (it) {
+        var idx = flat.length;
+        flat.push(it);
+        html += '<div class="cmdk-item" role="option" data-ci="' + idx + '">' +
+          '<span class="cmdk-ico">' + esc(it.letter || (it.kind === "page" ? "↗" : "+")) + "</span>" +
+          '<span class="cmdk-main">' + esc(it.label) + (it.sub ? "<small>" + esc(it.sub) + "</small>" : "") + "</span>" +
+          '<span class="cmdk-side">' + (it.kind === "site" ? (it.external ? "↗" : "→") : "") + "</span></div>";
+      });
+    });
+    if (!flat.length) html = '<div class="cmdk-empty">' + (lang === "zh" ? "没有匹配的站点或页面，换个关键词试试。" : "No matching tools or pages. Try another keyword.") + "</div>";
+    list.innerHTML = html;
+    cmdk.items = flat;
+    cmdk.active = 0;
+    highlightCmdk();
+  }
+  function highlightCmdk() {
+    if (!cmdk.el) return;
+    var nodes = $$(".cmdk-item", cmdk.el);
+    nodes.forEach(function (n, i) {
+      var on = i === cmdk.active;
+      n.classList.toggle("on", on);
+      n.setAttribute("aria-selected", on ? "true" : "false");
+      if (on && n.scrollIntoView) n.scrollIntoView({ block: "nearest" });
+    });
+  }
+  function runCmdkItem(it) {
+    if (!it) return;
+    if (it.kind === "action") { if (it.act === "gift") runGiftAction(); return; }
+    if (it.kind === "site" && it.external) { closeCmdk(); window.open(it.href, "_blank", "noopener"); return; }
+    closeCmdk(); location.href = it.href;
+  }
+  function ensureCmdk() {
+    if (cmdk.el) return;
+    var el = d.createElement("div");
+    el.className = "cmdk-backdrop";
+    el.hidden = true;
+    el.innerHTML =
+      '<div class="cmdk-box" role="dialog" aria-modal="true" aria-label="' + (lang === "zh" ? "命令面板" : "Command palette") + '">' +
+      '<div class="cmdk-head"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.6"/><path d="M10.4 10.4L14 14"/></svg>' +
+      '<input class="cmdk-input" type="text" autocomplete="off" spellcheck="false" aria-controls="cmdkList" placeholder="' + (lang === "zh" ? "搜索 71 个平台、页面或操作…" : "Search 71 tools, pages or actions…") + '">' +
+      '<span class="cmdk-kbd">' + (isMac() ? "⌘K" : "Ctrl K") + "</span></div>" +
+      '<div class="cmdk-list" id="cmdkList" role="listbox"></div>' +
+      '<div class="cmdk-foot"><span><kbd>↑↓</kbd>' + (lang === "zh" ? "选择" : "Navigate") + '</span><span><kbd>↵</kbd>' + (lang === "zh" ? "打开" : "Open") + '</span><span><kbd>Esc</kbd>' + (lang === "zh" ? "关闭" : "Close") + "</span></div></div>";
+    d.body.appendChild(el);
+    cmdk.el = el;
+    el.addEventListener("mousedown", function (e) { if (e.target === el) closeCmdk(); });
+    el.addEventListener("click", function (e) {
+      var it = e.target.closest ? e.target.closest("[data-ci]") : null;
+      if (it) runCmdkItem(cmdk.items[+it.getAttribute("data-ci")]);
+    });
+    var input = el.querySelector(".cmdk-input");
+    input.addEventListener("input", function () { renderCmdk(input.value); });
+    input.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowDown") { e.preventDefault(); if (cmdk.items.length) { cmdk.active = (cmdk.active + 1) % cmdk.items.length; highlightCmdk(); } }
+      else if (e.key === "ArrowUp") { e.preventDefault(); if (cmdk.items.length) { cmdk.active = (cmdk.active - 1 + cmdk.items.length) % cmdk.items.length; highlightCmdk(); } }
+      else if (e.key === "Enter") { e.preventDefault(); runCmdkItem(cmdk.items[cmdk.active]); }
+      else if (e.key === "Escape") { e.preventDefault(); closeCmdk(); }
+      else if (e.key === "Tab") { e.preventDefault(); }
+    });
+  }
+  function openCmdk() {
+    ensureCmdk();
+    if (cmdk.open) return;
+    cmdk.open = true;
+    cmdk.lastFocus = d.activeElement;
+    cmdk.el.hidden = false;
+    d.body.style.overflow = "hidden";
+    var input = cmdk.el.querySelector(".cmdk-input");
+    input.value = "";
+    renderCmdk("");
+    setTimeout(function () { try { input.focus(); } catch (e) {} }, 0);
+  }
+  function closeCmdk() {
+    if (!cmdk.open || !cmdk.el) return;
+    cmdk.open = false;
+    cmdk.el.hidden = true;
+    d.body.style.overflow = "";
+    if (cmdk.lastFocus && cmdk.lastFocus.focus) { try { cmdk.lastFocus.focus(); } catch (e) {} }
+  }
+  function bindCmdk() {
+    setKbdLabels();
+    $$("[data-cmdk]").forEach(function (b) { b.addEventListener("click", openCmdk); });
+    d.addEventListener("keydown", function (e) {
+      var k = (e.key || "").toLowerCase();
+      if ((e.metaKey || e.ctrlKey) && !e.altKey && k === "k") { e.preventDefault(); if (cmdk.open) closeCmdk(); else openCmdk(); return; }
+      if (e.key === "Escape" && cmdk.open) { e.preventDefault(); closeCmdk(); }
+    });
+  }
+
+  /* ---------- 8. 桌面端 Hover Card（触摸端不绑定） ---------- */
+  function bindHoverCard() {
+    var fine = false;
+    try { fine = window.matchMedia && window.matchMedia("(hover:hover) and (pointer:fine)").matches; } catch (e) {}
+    if (!fine) return;
+    var tip = $("#tip");
+    if (!tip) return;
+    var timer = null;
+    var LAB = lang === "zh" ? { k: "擅长", p: "定价", b: "避坑", f: "免费额度" } : { k: "Strength", p: "Pricing", b: "Watch out", f: "Free tier" };
+    function fill(c) {
+      var ds = c.dataset;
+      var html = '<div class="tn">' + esc(ds.n) + '</div><div class="to">' + esc(ds.o || "") + "</div>";
+      if (ds.k) html += '<span class="tl">' + LAB.k + '</span><div class="tp">' + esc(ds.k) + "</div>";
+      if (ds.bt) html += '<div class="tf warn"><b>' + LAB.b + "：</b>" + esc(ds.bt) + "</div>";
+      html += '<span class="tl">' + LAB.p + '</span><div class="tp">' + (ds.p || (lang === "zh" ? "未公开报价，需商务询价" : "No public price list")) + "</div>";
+      if (ds.f) html += '<div class="tf"><b>' + LAB.f + "：</b>" + esc(ds.f) + "</div>";
+      tip.innerHTML = html;
+    }
+    function place(c) {
+      var r = c.getBoundingClientRect();
+      tip.style.width = Math.max(260, Math.min(360, Math.round(r.width) + 8)) + "px";
+      var th = tip.offsetHeight;
+      var x = Math.round(r.left);
+      if (x + tip.offsetWidth > innerWidth - 8) x = Math.max(8, innerWidth - 8 - tip.offsetWidth);
+      var y = Math.round(r.bottom + 9);
+      tip.classList.remove("above");
+      tip.classList.add("below");
+      if (y + th > innerHeight - 8) { y = Math.round(r.top - th - 9); tip.classList.remove("below"); tip.classList.add("above"); }
+      if (y < 8) y = 8;
+      tip.style.left = Math.max(8, x) + "px";
+      tip.style.top = y + "px";
+    }
+    function hide() { clearTimeout(timer); tip.classList.remove("on"); }
+    d.addEventListener("pointerover", function (e) {
+      if (e.pointerType && e.pointerType !== "mouse") return;
+      var c = e.target.closest ? e.target.closest(".card") : null;
+      if (!c) return;
+      clearTimeout(timer);
+      timer = setTimeout(function () { fill(c); place(c); tip.classList.add("on"); }, 70);
+    });
+    d.addEventListener("pointerout", function (e) {
+      var c = e.target.closest ? e.target.closest(".card") : null;
+      if (!c) return;
+      var to = e.relatedTarget;
+      if (to && c.contains(to)) return;
+      hide();
+    });
+    addEventListener("scroll", hide, { passive: true });
+    addEventListener("resize", hide);
+  }
+
+  /* ---------- 9. 语言提示条（提示而非强跳） ---------- */
+  function bindGeoBanner() {
+    var box = $("#geobanner");
+    if (!box) return;
+    try {
+      if (localStorage.getItem("avc-langhint")) return;
+      var bl = navigator.language || "";
+      var ck = d.cookie.match(/(?:^|;\s*)geo_hint=(ZH|EN)/i);
+      var hint = ck ? ck[1].toLowerCase() : (bl ? (/^zh/i.test(bl) ? "zh" : "en") : "");
+      var pageLang = box.getAttribute("data-lang") || lang;
+      var mismatch = (pageLang === "zh" && hint === "en") || (pageLang === "en" && hint === "zh");
+      if (!mismatch) return;
+      var sw = d.querySelector("[data-lang-switch]");
+      if (!sw) return;
+      box.hidden = false;
+      box.innerHTML = "<span>" + esc(box.getAttribute("data-msg") || "") + '</span><a href="' + esc(sw.getAttribute("href")) + '">' + esc(box.getAttribute("data-btn") || "") + '</a><button type="button" aria-label="Close">' + esc(box.getAttribute("data-no") || "×") + "</button>";
+      box.querySelector("a").addEventListener("click", function () { localStorage.setItem("avc-langhint", "1"); });
+      box.querySelector("button").addEventListener("click", function () { box.hidden = true; localStorage.setItem("avc-langhint", "1"); });
+    } catch (e) { /* noop */ }
+  }
+
+  /* ---------- boot ---------- */
+  function boot() {
+    applyExpiry();
+    applyRadar();
+    bindFilters();
+    mountHeroCalc();
+    mountPricingCalc();
+    bindCmdk();
+    bindHoverCard();
+    bindGeoBanner();
+    if (bar) applyFilters();
+  }
+  if (d.readyState === "loading") d.addEventListener("DOMContentLoaded", boot);
+  else boot();
+})();

@@ -13,8 +13,7 @@ require(path.join(dir, "content-en.js"));
 const SITES = window.SITES, CATS = window.CATS, DETAIL = window.DETAIL, EN = window.EN;
 const DOM = "https://aividcost.com";
 
-const indexHtml = fs.readFileSync(path.join(dir, "public", "index.html"), "utf8");
-const PRICE = eval("(" + indexHtml.match(/const PRICE = (\{[\s\S]*?\n\});/)[1] + ")");
+const PRICE = require(path.join(dir, "price-data.js"));
 
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const catName = Object.fromEntries(CATS.map(c => [c.id, c.name]));
@@ -22,62 +21,8 @@ const CAT_SLUG = { model: "models", onestop: "all-in-one", industrial: "pipeline
 const NAMES = Object.keys(DETAIL);
 const byName = Object.fromEntries(SITES.map(s => [s.n, s]));
 
-const CSS = `
-:root{--bg:#faf9f7;--card:#fff;--card-2:#f4f2ee;--bd:#e6e3dd;--bd-2:#d8d4cc;--tx:#1a1917;--tx-2:#635f58;--tx-3:#918c83;--ac:#b8412c;--ac-soft:#fbeae6;--ok:#2a6b34;--ok-soft:#e9f4ea;--warn:#8a5b16;--warn-soft:#fbf1de;--r:12px;--f:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
-html[data-theme="dark"]{--bg:#131312;--card:#1b1b19;--card-2:#222220;--bd:#2e2e2b;--bd-2:#3d3d39;--tx:#edebe6;--tx-2:#a5a098;--tx-3:#787369;--ac:#e8705a;--ac-soft:#33201c;--ok:#7fbf8a;--ok-soft:#1d2a1f;--warn:#d9a95c;--warn-soft:#2b2317}
-@media(prefers-color-scheme:dark){:root{--bg:#131312;--card:#1b1b19;--card-2:#222220;--bd:#2e2e2b;--bd-2:#3d3d39;--tx:#edebe6;--tx-2:#a5a098;--tx-3:#787369;--ac:#e8705a;--ac-soft:#33201c;--ok:#7fbf8a;--ok-soft:#1d2a1f;--warn:#d9a95c;--warn-soft:#2b2317}}
-*{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--bg);color:var(--tx);font-family:var(--f);font-size:15px;line-height:1.7;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}
-.wrap{max-width:920px;margin:0 auto;padding:0 24px}
-.hd{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--bd)}
-.hd-in{display:flex;align-items:center;gap:12px;height:58px}
-.brand{display:flex;align-items:center;gap:8px;font-size:15.5px;font-weight:600;white-space:nowrap}
-.brand i{display:flex;width:25px;height:25px;border-radius:7px;background:var(--ac);color:#fff;font-style:normal;font-size:12.5px;font-weight:600;align-items:center;justify-content:center}
-.sp{flex:1}
-.nav{display:flex;gap:2px;font-size:13px;color:var(--tx-2)}
-.nav a{padding:5px 9px;border-radius:7px;white-space:nowrap}
-.nav a:hover{background:var(--card-2);color:var(--tx)}
-.lng{font-size:12.5px;padding:5px 9px;border-radius:8px;border:1px solid var(--bd);background:var(--card);color:var(--tx-2)}
-.crumb{font-size:12.5px;color:var(--tx-3);padding:22px 0 0;display:flex;gap:6px;flex-wrap:wrap}
-.crumb a{color:var(--tx-2)}
-h1{font-size:30px;font-weight:600;letter-spacing:-.4px;line-height:1.32;margin:10px 0 6px}
-.lead{color:var(--tx-2);font-size:15.5px;max-width:780px}
-.meta{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 0}
-.tag{display:inline-flex;align-items:center;font-size:12px;padding:3px 9px;border-radius:7px;background:var(--card);border:1px solid var(--bd);color:var(--tx-2)}
-.tag.ok{background:var(--ok-soft);color:var(--ok);border-color:transparent}
-.tag.warn{background:var(--warn-soft);color:var(--warn);border-color:transparent}
-.tag.ac{background:var(--ac-soft);color:var(--ac);border-color:transparent}
-.grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:22px 0 6px}
-.k{background:var(--card);border:1px solid var(--bd);border-radius:var(--r);padding:13px 14px}
-.k b{display:block;font-size:11.5px;color:var(--tx-3);font-weight:400;margin-bottom:3px}
-.k span{font-size:14px;font-weight:500;line-height:1.45}
-section{padding:26px 0 0}
-h2{font-size:19px;font-weight:600;letter-spacing:-.2px;margin:0 0 12px;padding-bottom:10px;border-bottom:1px solid var(--bd)}
-p{color:var(--tx-2);margin:10px 0}
-p b{color:var(--tx);font-weight:500}
-table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--bd);border-radius:var(--r);overflow:hidden;font-size:13.5px}
-td{padding:11px 14px;border-bottom:1px solid var(--bd);vertical-align:top;color:var(--tx-2);line-height:1.6}
-tr:last-child td{border-bottom:0}
-td:first-child{width:140px;color:var(--tx-3);font-size:12.5px;background:var(--card-2)}
-td b{color:var(--tx);font-weight:500}
-.cta{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0 0}
-.btn{display:inline-flex;align-items:center;gap:6px;height:42px;padding:0 18px;border-radius:10px;background:var(--tx);color:var(--bg);font-size:14px;font-weight:500}
-.btn.ghost{background:var(--card);color:var(--tx);border:1px solid var(--bd)}
-.rel{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
-.rel a{font-size:13px;padding:6px 12px;border-radius:8px;border:1px solid var(--bd);background:var(--card);color:var(--tx-2)}
-.faq{border:1px solid var(--bd);border-radius:var(--r);background:var(--card);overflow:hidden}
-.faq details{border-bottom:1px solid var(--bd)}
-.faq details:last-child{border-bottom:0}
-.faq summary{cursor:pointer;padding:13px 15px;font-size:14px;font-weight:500;list-style:none;display:flex;gap:10px;align-items:center}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary::before{content:"+";color:var(--tx-3);font-size:16px;font-weight:400;line-height:1}
-.faq details[open] summary::before{content:"−"}
-.faq p{padding:0 15px 14px 39px;font-size:13px;margin:0;line-height:1.7}
-.ft{margin-top:40px;border-top:1px solid var(--bd);padding:20px 0 46px;font-size:12.5px;color:var(--tx-3);line-height:1.8}
-.ft a{color:var(--tx-2);text-decoration:underline;text-decoration-color:var(--bd-2)}
-@media(max-width:640px){.wrap{padding:0 16px}h1{font-size:24px}td:first-child{width:104px}.nav a:nth-child(n+3){display:none}}
-`;
+const LOGO_SVG = `<svg class="brand-icon" width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="8" fill="#111113" stroke="rgba(255,255,255,0.14)" stroke-width="1"/><path d="M11.2 8.4C11.2 7.3 12.4 6.6 13.3 7.2L23.2 13.4C24.1 14 24.1 15.2 23.2 15.8L13.3 22C12.4 22.6 11.2 21.9 11.2 20.8V8.4Z" fill="#FAFAFA"/><rect x="6.5" y="17" width="19" height="5" rx="1" fill="#111113"/><rect x="7.5" y="18" width="17" height="3.2" rx="0.8" fill="#10B981"/><path d="M10 18V19.5M12.5 18V19M15 18V19.7M17.5 18V19M20 18V19.5M22.5 18V19" stroke="#111113" stroke-width="1.1" stroke-linecap="square"/></svg>`;
+const MAG_SVG = `<svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.6"/><path d="M10.4 10.4L14 14"/></svg>`;
 
 function buildPage(s, d, lang) {
   const isZh = lang === "zh";
@@ -118,14 +63,16 @@ function buildPage(s, d, lang) {
     [`What is ${name} best for?`, `Best for: ${fit}. Not for: ${notFor}.`],
     [`What is the official site for ${name}?`, s.u ? `${s.u}. ${s.v === "unchecked" ? "Overseas site we could not reach from our test network; domain taken from official sources." : "Link tested reachable."}` : `Official domain unconfirmed — we do not link out.`]
   ];
-  const faqHtml = faqs.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("\n    ");
+  const plainBr = t => String(t).replace(/<br\s*\/?>/gi, " ");
+  const htmlBr = t => esc(t).replace(/&lt;br\s*\/?&gt;/gi, "<br>");
+  const faqHtml = faqs.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${htmlBr(a)}</p></details>`).join("\n    ");
 
   const rel = NAMES.filter(n => n !== s.n && byName[n].c === s.c).map(n => ({ slug: DETAIL[n].slug, name: isZh ? n : ((EN.tools[n] || {}).n || n) }));
   const relHtml = `<div class="rel">${rel.map(r => `<a href="../${r.slug}/">${esc(r.name)}</a>`).join("")}<a href="${pre}${isZh ? "category/" + CAT_SLUG[s.c] + ".html" : "en/category/" + CAT_SLUG[s.c] + ".html"}">${isZh ? "全部" + esc(cat) + " →" : "All " + esc(catEn) + " →"}</a></div>`;
 
   const title = isZh
-    ? `${name} 是什么？价格、免费额度与适用场景 - 剧造导航`
-    : `${name}: pricing, free tier and who it is (not) for - Juzhao Directory`;
+    ? `${name} 是什么？价格、免费额度与适用场景 - aividcost`
+    : `${name}: pricing, free tier and who it is (not) for - aividcost`;
   const desc = isZh
     ? `${name}（${ORG}）：${tagline} 查看定价、免费额度、适用场景与同类对比。`
     : `${name} (${ORG}): ${tagline} Compare per-second pricing, free credits, best fit and alternatives.`;
@@ -137,19 +84,19 @@ function buildPage(s, d, lang) {
         "@type": "SoftwareApplication", "name": name, "alternateName": ORG,
         "applicationCategory": "MultimediaApplication", "operatingSystem": "Web",
         "description": tagline,
-        "isPartOf": { "@type": "WebSite", "name": isZh ? "剧造导航" : "Juzhao Directory", "url": DOM + (isZh ? "/" : "/en/") }
+        "isPartOf": { "@type": "WebSite", "name": isZh ? "aividcost" : "aividcost", "url": DOM + (isZh ? "/" : "/en/") }
       }, s.u ? { url: "https://" + s.u } : {}),
       { "@type": "BreadcrumbList", "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": isZh ? "剧造导航" : "Juzhao Directory", "item": DOM + (isZh ? "/" : "/en/") },
+        { "@type": "ListItem", "position": 1, "name": isZh ? "aividcost" : "aividcost", "item": DOM + (isZh ? "/" : "/en/") },
         { "@type": "ListItem", "position": 2, "name": isZh ? cat : catEn, "item": `${DOM}/${isZh ? "category/" + CAT_SLUG[s.c] : "en/category/" + CAT_SLUG[s.c]}.html` },
         { "@type": "ListItem", "position": 3, "name": name }
       ] },
-      { "@type": "FAQPage", "mainEntity": faqs.map(([q, a]) => ({ "@type": "Question", "name": q, "acceptedAnswer": { "@type": "Answer", "text": a } })) }
+      { "@type": "FAQPage", "mainEntity": faqs.map(([q, a]) => ({ "@type": "Question", "name": plainBr(q), "acceptedAnswer": { "@type": "Answer", "text": plainBr(a) } })) }
     ]
   };
 
   const L = isZh ? {
-    brand: "剧造导航", nav: [["index.html", "站点收录"], ["pricing.html", "模型与价格"], ["seedance/index.html", "Seedance"], ["workflows/free-stack.html", "工作流"]],
+    brand: "aividcost", nav: [["index.html", "站点收录"], ["pricing.html", "模型与价格"], ["seedance/index.html", "Seedance"], ["workflows/free-stack.html", "工作流"]],
     crumbHome: "首页", cat,
     h1: `${name} 是什么？`,
     priceLabel: `定价 ${pr.s}`, dateLabel: "最后核对 2026-12-18",
@@ -163,7 +110,7 @@ function buildPage(s, d, lang) {
     foot: `数据整理自官方发布、公开报道与第三方评测，最后核对 2026-12-18。报价与权益随时会变，以官网为准。收录不等于推荐。`,
     priv: "隐私政策", disc: "免责声明"
   } : {
-    brand: "Juzhao Directory", nav: [["en/index.html", "Tools"], ["en/pricing.html", "Pricing"], ["en/seedance/index.html", "Seedance"], ["en/workflows/free-stack.html", "Workflows"]],
+    brand: "aividcost", nav: [["en/index.html", "Tools"], ["en/pricing.html", "Pricing"], ["en/seedance/index.html", "Seedance"], ["en/workflows/free-stack.html", "Workflows"]],
     crumbHome: "Home", cat: catEn,
     h1: `What is ${name}?`,
     priceLabel: `Price ${pr.s}`, dateLabel: "Checked 2026-12-18",
@@ -178,7 +125,8 @@ function buildPage(s, d, lang) {
     priv: "Privacy", disc: "Disclaimer"
   };
 
-  const tableRows = L.rows.map(r => `<tr><td>${r[0]}</td><td>${r[2] ? `<b>${esc(r[1])}</b>` : esc(r[1])}</td></tr>`).join("\n      ");
+  const br = v => esc(v).replace(/&lt;br\s*\/?&gt;/gi, "<br>");
+  const tableRows = L.rows.map(r => `<tr><td>${r[0]}</td><td>${r[2] ? `<b>${br(r[1])}</b>` : br(r[1])}</td></tr>`).join("\n      ");
 
   return `<!DOCTYPE html>
 <html lang="${isZh ? "zh-CN" : "en"}">
@@ -192,10 +140,10 @@ function buildPage(s, d, lang) {
 <link rel="alternate" hreflang="en" href="${DOM}/${enPath}">
 <link rel="alternate" hreflang="x-default" href="${DOM}/${enPath}">
 <meta name="robots" content="index,follow,max-image-preview:large">
-<meta name="theme-color" content="#faf9f7">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23b8412c'/%3E%3Ctext x='16' y='23' font-size='19' font-weight='600' text-anchor='middle' fill='%23fff' font-family='sans-serif'%3E%E5%89%A7%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#09090B">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <meta property="og:type" content="article">
-<meta property="og:site_name" content="${isZh ? "剧造导航" : "Juzhao Directory"}">
+<meta property="og:site_name" content="aividcost">
 <meta property="og:locale" content="${isZh ? "zh_CN" : "en_US"}">
 <meta property="og:title" content="${esc(isZh ? name + " 是什么？价格、免费额度与适用场景" : name + ": pricing, free tier and who it is (not) for")}">
 <meta property="og:description" content="${esc(isZh ? `${name}（${ORG}）：${tagline}` : `${name} (${ORG}): ${tagline}`)}">
@@ -208,17 +156,21 @@ function buildPage(s, d, lang) {
 <script type="application/ld+json">
 ${JSON.stringify(ld, null, 1)}
 </script>
-<style>${CSS}</style>
+<link rel="stylesheet" href="/assets/css/ds.css?v=1">
 </head>
 <body>
 <header class="hd"><div class="wrap hd-in">
-  <a class="brand" href="${pre}${isZh ? "index.html" : "en/index.html"}"><i>${isZh ? "剧" : "J"}</i>${L.brand}</a>
+  <a class="brand-logo" href="${pre}${isZh ? "index.html" : "en/index.html"}" aria-label="aividcost home">${LOGO_SVG}<span class="brand-wordmark">aivid<span class="brand-accent">cost</span></span></a>
+  <nav class="nav" aria-label="${isZh ? "主导航" : "Primary"}">
+    <a href="${pre}${isZh ? "pricing.html" : "en/pricing.html"}">${isZh ? "比价" : "Pricing"}</a>
+    <a href="${pre}${isZh ? "seedance/index.html" : "en/seedance/index.html"}">Seedance</a>
+  </nav>
   <span class="sp"></span>
-  <nav class="nav">${L.nav.map(([h, t]) => `<a href="${pre}${h}">${t}</a>`).join("")}</nav>
-  <a class="lng" href="${otherPre}">${isZh ? "EN" : "中文"}</a>
-</div></header>
+  <button type="button" class="cmdk-btn" data-cmdk aria-label="${isZh ? "打开搜索面板" : "Open command palette"}">${MAG_SVG}<span class="ct">${isZh ? "搜索 " + SITES.length + " 个平台…" : "Search " + SITES.length + " tools…"}</span><kbd data-cmdk-kbd>Ctrl K</kbd></button>
+  <a class="lng" href="${otherPre}" data-lang-switch>${isZh ? "EN" : "中文"}</a>
+</div></header></header>
 
-<main class="wrap">
+<main class="wrap narrow">
   <nav class="crumb" aria-label="Breadcrumb"><a href="${pre}${isZh ? "index.html" : "en/index.html"}">${L.crumbHome}</a><span>/</span><a href="${pre}${isZh ? "category/" + CAT_SLUG[s.c] + ".html" : "en/category/" + CAT_SLUG[s.c] + ".html"}">${esc(L.cat)}</a><span>/</span><span>${esc(name)}</span></nav>
 
   <h1>${esc(L.h1)}</h1>
@@ -251,7 +203,7 @@ ${JSON.stringify(ld, null, 1)}
       ${tableRows}
     </table>
     <div class="cta">
-      ${L.cta ? `<a class="btn" href="${L.cta[1]}" target="_blank" rel="${L.cta[2] || "noopener"}">${L.cta[0]}</a>` : ""}
+      ${L.cta ? `<a class="btn" href="${L.cta[1]}" target="_blank" rel="noopener nofollow sponsored" data-track-out>${L.cta[0]}</a>` : ""}
       <a class="btn ghost" href="${pre}${isZh ? "pricing.html" : "en/pricing.html"}">${L.ghost}</a>
     </div>
   </section>
@@ -269,13 +221,21 @@ ${JSON.stringify(ld, null, 1)}
   </section>
 
   <footer class="ft">
+    <div class="ft-note">
+      <div class="fn"><b>${isZh ? "独立人工核验" : "Independent checks"}</b><span>${isZh ? "价格与免费额度按官网公开页逐项核对，链接分「已核验 / 未检测 / 待核验」三态，不售卖排名。" : "Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale."}</span></div>
+      <div class="fn"><b>${isZh ? "更新节奏" : "Update cadence"}</b><span>${isZh ? "Seedance 2.6 / 3.0 等版本变动 24 小时内更新；价格核对日期标注在每张卡片与价格页。" : "Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table."}</span></div>
+      <div class="fn"><b>${isZh ? "零折扣码" : "No fake codes"}</b><span>${isZh ? "本站不放任何伪造折扣码或倒计时，所有新人福利均指向目标官网官方活动页。" : "No invented discount codes or fake countdowns. Every signup perk points to the destination's own official page."}</span></div>
+    </div>
+    <p class="ft-disc">${isZh ? "<b>联盟披露（FTC）：</b>本站部分外链为联盟推广链接。您通过链接注册或购买，我们可能获得佣金，不影响您的支付价格，也不影响收录顺序、核验结论与「避坑」内容。" : "<b>Affiliate disclosure (FTC):</b>Some outbound links on this site are affiliate links. If you sign up or purchase through them we may earn a commission, at no extra cost to you. It does not affect listing order, verification or the Watch out notes."}</p>
     <p>${esc(L.foot)} <a href="${pre}${isZh ? "privacy.html" : "en/privacy.html"}">${L.priv}</a> · <a href="${pre}${isZh ? "disclaimer.html" : "en/disclaimer.html"}">${L.disc}</a></p>
+    <p class="ft-mail"><span>${isZh ? "联络" : "Contact"}：</span><a href="mailto:hello@aividcost.com">hello@aividcost.com</a><span>·</span><a href="mailto:partners@aividcost.com">partners@aividcost.com</a><span>·</span><a href="${pre}${isZh ? "pricing.html" : "en/pricing.html"}">${isZh ? "模型与价格" : "Pricing"}</a></p>
   </footer>
 </main>
 
-<script>
-(function(){try{var s=localStorage.getItem("jz-theme");if(s){document.documentElement.dataset.theme=s;}}catch(e){}})();
-</script>
+<div id="geobanner" class="geo-banner" hidden data-lang="${isZh ? "zh" : "en"}" data-msg="${isZh ? "检测到您的浏览器语言为英文，是否切换至英文版？" : "It looks like your browser is in Chinese. Switch to 中文?"}" data-btn="${isZh ? "Switch to English" : "切换到中文"}" data-no="×"></div>
+<script src="${pre}data.js" defer></script>
+<script src="${pre}assets/js/search-index.js" defer></script>
+<script src="${pre}assets/js/app.js" defer></script>
 </body>
 </html>`;
 }
