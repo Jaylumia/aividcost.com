@@ -200,8 +200,8 @@ function renderCard(n) {
   lines.push(`### ${name}${org ? " — " + org : ""}${price ? " · " + price : ""}`);
   const of = textOf(find(n, x => hasCls(x, "of")));
   if (of) {
-    const ofTxt = of.replace(/^\*\*(官网新人|Free Credits|Site Perk)\s*[:：]?\s*\*\*\s*/, "").replace(/^(官网新人|Free Credits|Site Perk)\s*[:：]?\s*/, "");
-    lines.push(`- ${zh ? "官网新人" : "Free Credits"}: ${ofTxt}`);
+    const ofTxt = of.replace(/^✦\s*/, "").replace(/^\*\*(官网新人|Free Credits|Site Perk)\s*[:：]?\s*\*\*\s*/, "").replace(/^(官网新人|Free Credits|Site Perk)\s*[:：]?\s*/, "");
+    lines.push(`- ${zh ? "官网新人" : "Site Perk"}: ${ofTxt}`);
   }
   const micros = findAllCls(n, "micro").map(x => textOf(x)).filter(Boolean);
   if (micros.length) lines.push(`- ${zh ? "能力标签" : "Tags"}: ${micros.join(" / ")}`);

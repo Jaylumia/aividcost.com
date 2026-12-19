@@ -25,21 +25,21 @@ One or two people paying subscriptions for reliable output: Kling for hero shots
 ## Tools in this stack
 
 ### 小云雀 AI — ByteDance / CapCut team · ~$5.8 first mo
-- Free Credits: Daily check-in credits
+- Site Perk: Daily check-in credits
 - Strength: Long scripts to episodes, character sheets and smart previz
 - Watch out: ¥39 first month, then ¥79/mo; limited customisation
 - Pricing: ~$5.8 first mo. Full plan list on the vendor site.
 - Links: [Details](https://aividcost.com/en/pricing.html)
 
 ### 白日梦 — Indie team · ~$4.3/mo
-- Free Credits: 500 Dream coins once on sign-up
+- Site Perk: 500 Dream coins once on sign-up
 - Strength: Novel-to-video for 6-minute clips, low-cost entry
 - Watch out: Budget-friendly entry; limited pro controls
 - Pricing: ~$4.3/mo. Full plan list on the vendor site.
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Free Credits ↗](https://aibrm.com)
 
 ### 可灵 AI — Kuaishou · From ~$8.7/mo
-- Free Credits: Daily credits for non-members
+- Site Perk: Daily credits for non-members
 - Tags: Kling 4.5 Preview
 - Strength: Large motion, stable long takes and native 4K realism
 - Watch out: Peak-hour queues; high-quality modes burn credits fast
@@ -49,7 +49,7 @@ One or two people paying subscriptions for reliable output: Kling for hero shots
 - Links: [Details](https://aividcost.com/en/tools/kling-ai/) · [Free Credits ↗](https://klingai.com)
 
 ### 海螺 AI — MiniMax · From ~$15.7/mo
-- Free Credits: Daily free quota + starter credit pack
+- Site Perk: Daily free quota + starter credit pack
 - Tags: H3
 - Strength: High-motion action and native stereo audio
 - Watch out: Audio is a relative weak spot; dub separately

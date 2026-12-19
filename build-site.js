@@ -102,7 +102,7 @@ function headMeta(p) {
 <meta name="description" content="${esc(p.desc)}">
 <link rel="canonical" href="${url}">
 ${hreflang}<meta name="robots" content="index,follow,max-image-preview:large">
-<meta name="theme-color" content="#09090B">
+<meta name="theme-color" content="#F8F9FA">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <meta property="og:type" content="${p.ogtype || "website"}">
 <meta property="og:site_name" content="aividcost">
@@ -133,7 +133,7 @@ function shell(p, body, pre) {
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 ${headMeta(p)}
-<link rel="stylesheet" href="/assets/css/ds.css?v=2">
+<link rel="stylesheet" href="/assets/css/ds.css?v=3">
 </head>
 <body>
 ${topbar(p.lang, pre, p.active || "", otherHref, SITES.length)}

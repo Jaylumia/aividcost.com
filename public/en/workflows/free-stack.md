@@ -26,7 +26,7 @@ First clip at $0 · ¥0 per episode (within free tiers) · First clip: 1–2 hou
 ## Tools in this stack
 
 ### 即梦 — ByteDance · From ~$10.3/mo
-- Free Credits: Sign-up credits (720p, watermarked)
+- Site Perk: Sign-up credits (720p, watermarked)
 - Tags: Seedance
 - Strength: Multi-shot narrative and anime-grade visuals, tied into CapCut
 - Watch out: Seedance queues run long at peak; free tier is watermarked
@@ -36,7 +36,7 @@ First clip at $0 · ¥0 per episode (within free tiers) · First clip: 1–2 hou
 - Links: [Details](https://aividcost.com/en/tools/jimeng/) · [Free Credits ↗](https://jimeng.jianying.com)
 
 ### 智谱清影 — Zhipu AI · Free tier
-- Free Credits: Basic generation open for free
+- Site Perk: Basic generation open for free
 - Strength: Zero-cost basic generation
 - Watch out: Basic-tier capability only; not a main pipeline
 - Pricing: Basic video generation free
@@ -44,7 +44,7 @@ First clip at $0 · ¥0 per episode (within free tiers) · First clip: 1–2 hou
 - Links: [Details](https://aividcost.com/en/tools/zhipu-qingying/) · [Free Credits ↗](https://chatglm.cn)
 
 ### 海螺 AI — MiniMax · From ~$15.7/mo
-- Free Credits: Daily free quota + starter credit pack
+- Site Perk: Daily free quota + starter credit pack
 - Tags: H3
 - Strength: High-motion action and native stereo audio
 - Watch out: Audio is a relative weak spot; dub separately
@@ -53,7 +53,7 @@ First clip at $0 · ¥0 per episode (within free tiers) · First clip: 1–2 hou
 - Links: [Details](https://aividcost.com/en/tools/hailuo-ai/) · [Free Credits ↗](https://hailuoai.com)
 
 ### ElevenLabs — ElevenLabs · $22/mo
-- Free Credits: 10,000 credits per month
+- Site Perk: 10,000 credits per month
 - Strength: Voice quality and cloning benchmark
 - Watch out: Dubbing bills per output language; multilingual multiplies usage
 - Pricing: Starter $6 (30k) · Creator $22 (121k) · Pro $99 (600k) · Scale $299 (1.8M) · Business $990 (6M) credits
@@ -61,7 +61,7 @@ First clip at $0 · ¥0 per episode (within free tiers) · First clip: 1–2 hou
 - Links: [Details](https://aividcost.com/en/tools/elevenlabs/) · [Free Credits ↗](https://elevenlabs.io)
 
 ### CapCut — ByteDance · $19.99/mo
-- Free Credits: Free tier + 200 sign-up credits
+- Site Perk: Free tier + 200 sign-up credits
 - Strength: Editing plus AI generation, TikTok-native workflow
 - Watch out: Templates limit deep customisation; check data compliance
 - Pricing: $19.99/mo. Full plan list on the vendor site.

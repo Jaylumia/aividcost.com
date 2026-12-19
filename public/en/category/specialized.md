@@ -10,14 +10,14 @@ checked: 2026-12-19
 Tools that cover a single step of the chain. **11** tools in this layer.
 
 ### Synthesia — Synthesia · From $29/mo
-- Free Credits: Basic: ~10 free minutes/mo (watermarked)
+- Site Perk: Basic: ~10 free minutes/mo (watermarked)
 - Strength: Corporate training avatars, 140+ languages, SCORM export
 - Watch out: Avatars still feel AI; best for presenter-style video
 - Pricing: From $29/mo. Full plan list on the vendor site.
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Free Credits ↗](https://synthesia.io)
 
 ### HeyGen — HeyGen · $29/mo
-- Free Credits: 3 watermarked videos per month
+- Site Perk: 3 watermarked videos per month
 - Strength: Lip-sync translation in 175+ languages, 4K export from Pro
 - Watch out: Lip-sync dubbing uses 6–10 credits/min; volume needs Pro
 - Pricing: Creator $29 (600 credits) · Pro $49 (1,000) · Business $149 (1,500; extra seats $20)
@@ -25,7 +25,7 @@ Tools that cover a single step of the chain. **11** tools in this layer.
 - Links: [Details](https://aividcost.com/en/tools/heygen/) · [Free Credits ↗](https://heygen.com)
 
 ### D-ID — D-ID · Usage-based
-- Free Credits: Trial credits available
+- Site Perk: Trial credits available
 - Tags: API / Talking head
 - Strength: Lightweight talking-head API
 - Watch out: Talking-head only; narrow feature set
@@ -33,7 +33,7 @@ Tools that cover a single step of the chain. **11** tools in this layer.
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Free Credits ↗](https://d-id.com)
 
 ### ElevenLabs — ElevenLabs · $22/mo
-- Free Credits: 10,000 credits per month
+- Site Perk: 10,000 credits per month
 - Strength: Voice quality and cloning benchmark
 - Watch out: Dubbing bills per output language; multilingual multiplies usage
 - Pricing: Starter $6 (30k) · Creator $22 (121k) · Pro $99 (600k) · Scale $299 (1.8M) · Business $990 (6M) credits
@@ -51,7 +51,7 @@ Tools that cover a single step of the chain. **11** tools in this layer.
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://domoai.app)
 
 ### RunningHub — Haima Cloud · Compute-based
-- Free Credits: Sign-up compute credits
+- Site Perk: Sign-up compute credits
 - Tags: ComfyUI
 - Strength: Largest ComfyUI node and model library
 - Watch out: Node workflows have the steepest learning curve
@@ -59,7 +59,7 @@ Tools that cover a single step of the chain. **11** tools in this layer.
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Free Credits ↗](https://runninghub.cn)
 
 ### LiblibAI — Liblib · Free + Pro
-- Free Credits: Free model downloads
+- Site Perk: Free model downloads
 - Tags: LoRA
 - Strength: Model and asset community, LoRA and character art
 - Watch out: Model and asset library, not a video maker

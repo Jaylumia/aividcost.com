@@ -117,7 +117,7 @@ module.exports = function makeCard(cfg) {
     }).slice(0, 2).map(function (t) { return '<span class="micro">' + esc(isZh ? t : sent(t)) + "</span>"; }).join("");
 
     var ofHtml = hasOf
-      ? '<div class="of" data-exp="' + esc(s.of.expiresAt || "") + '"><svg class="of-ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.2 5.6h11.6v2.2H2.2zM3.4 7.8h9.2v4.4a.9.9 0 0 1-.9.9H4.3a.9.9 0 0 1-.9-.9zM8 5.6v7.5M8 5.6C6.5 5.6 5.1 5 5.1 3.8S6.6 2.1 8 3.9c1.4-1.8 2.9-1.3 2.9-.1S9.5 5.6 8 5.6z"/></svg><b>' + (isZh ? "官网新人：" : "Free Credits:") + "</b><span>" + esc(ofTxt) + "</span></div>"
+      ? '<div class="of" data-exp="' + esc(s.of.expiresAt || "") + '"><span class="of-ic" aria-hidden="true">✦</span><b>' + (isZh ? "官网新人：" : "Site Perk:") + "</b><span>" + esc(ofTxt) + "</span></div>"
       : "";
     var microsHtml = micros ? '<div class="micros">' + micros + "</div>" : "";
 

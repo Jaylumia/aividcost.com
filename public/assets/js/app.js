@@ -488,13 +488,14 @@
     var LAB = lang === "zh"
       ? { k: "擅长", p: "定价", b: "避坑", f: "免费额度", v: "已核验", vfail: "待核验：官方域名未确认", un: "未检测：海外站点，域名取自官方来源" }
       : { k: "Strength", p: "Pricing", b: "Watch out", f: "Free tier", v: "Verified", vfail: "Pending: official domain unconfirmed", un: "Unchecked: not reachable from our network; URL from official sources" };
+    var SEP = lang === "zh" ? "：" : ": ";
     function fill(c) {
       var ds = c.dataset;
       var html = '<div class="tn">' + esc(ds.nl || ds.n) + '</div><div class="to">' + esc(ds.o || "") + "</div>";
       if (ds.k) html += '<span class="tl">' + LAB.k + '</span><div class="tp">' + esc(ds.k) + "</div>";
-      if (ds.bt) html += '<div class="tf warn"><b>' + LAB.b + "：</b>" + esc(ds.bt) + "</div>";
+      if (ds.bt) html += '<div class="tf warn"><b>' + LAB.b + SEP + "</b>" + esc(ds.bt) + "</div>";
       html += '<span class="tl">' + LAB.p + '</span><div class="tp">' + (ds.p || (lang === "zh" ? "未公开报价，需商务询价" : "No public price list")) + "</div>";
-      if (ds.f) html += '<div class="tf"><b>' + LAB.f + "：</b>" + esc(ds.f) + "</div>";
+      if (ds.f) html += '<div class="tf"><b>' + LAB.f + SEP + "</b>" + esc(ds.f) + "</div>";
       var vs = ds.vs || "";
       var vtxt = vs === "verified" ? LAB.v + (ds.vd ? " · " + ds.vd : "") : (vs === "unchecked" ? LAB.un : LAB.vfail);
       html += '<div class="tf vstate ' + (vs === "verified" ? "ok" : "other") + '"><span class="vs-dot"></span>' + esc(vtxt) + "</div>";

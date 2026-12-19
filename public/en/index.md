@@ -32,7 +32,7 @@ Creation-side AI video tools from China and the West. Per-second pricing, offici
 Foundation engines that generate footage; they do not assemble a drama
 
 ### Runway — Runway AI · $15/mo
-- Free Credits: Free tier: 125 credits once
+- Site Perk: Free tier: 125 credits once
 - Tags: Gen-4.5 / Aleph 2.0
 - Strength: Cinematic quality, Aleph frame-level editing, performance capture and many models on one bill
 - Watch out: Credits burn fast; Standard covers only ~25s of Gen-4.5
@@ -41,7 +41,7 @@ Foundation engines that generate footage; they do not assemble a drama
 - Links: [Details](https://aividcost.com/en/tools/runway/) · [Free Credits ↗](https://runwayml.com)
 
 ### 可灵 AI — Kuaishou · From ~$8.7/mo
-- Free Credits: Daily credits for non-members
+- Site Perk: Daily credits for non-members
 - Tags: Kling 4.5 Preview
 - Strength: Large motion, stable long takes and native 4K realism
 - Watch out: Peak-hour queues; high-quality modes burn credits fast
@@ -51,7 +51,7 @@ Foundation engines that generate footage; they do not assemble a drama
 - Links: [Details](https://aividcost.com/en/tools/kling-ai/) · [Free Credits ↗](https://klingai.com)
 
 ### 海螺 AI — MiniMax · From ~$15.7/mo
-- Free Credits: Daily free quota + starter credit pack
+- Site Perk: Daily free quota + starter credit pack
 - Tags: H3
 - Strength: High-motion action and native stereo audio
 - Watch out: Audio is a relative weak spot; dub separately
@@ -60,7 +60,7 @@ Foundation engines that generate footage; they do not assemble a drama
 - Links: [Details](https://aividcost.com/en/tools/hailuo-ai/) · [Free Credits ↗](https://hailuoai.com)
 
 ### 即梦 — ByteDance · From ~$10.3/mo
-- Free Credits: Sign-up credits (720p, watermarked)
+- Site Perk: Sign-up credits (720p, watermarked)
 - Tags: Seedance
 - Strength: Multi-shot narrative and anime-grade visuals, tied into CapCut
 - Watch out: Seedance queues run long at peak; free tier is watermarked
@@ -70,7 +70,7 @@ Foundation engines that generate footage; they do not assemble a drama
 - Links: [Details](https://aividcost.com/en/tools/jimeng/) · [Free Credits ↗](https://jimeng.jianying.com)
 
 ### Vidu — Shengshu Technology · Credits
-- Free Credits: Free trial credits on sign-up
+- Site Perk: Free trial credits on sign-up
 - Tags: Q4 / 2K/4K
 - Strength: Reference-to-video with strong multi-subject and keyframe control, low cost
 - Watch out: Weaker on long-form stability; best for short clips
@@ -85,7 +85,7 @@ Foundation engines that generate footage; they do not assemble a drama
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://lumalabs.ai)
 
 ### Pika — Pika Labs · From $10/mo
-- Free Credits: Free tier, all models, non-commercial
+- Site Perk: Free tier, all models, non-commercial
 - Tags: Pikaffects
 - Strength: Social effect templates, fast turnaround and low cost per clip
 - Watch out: No commercial licence on Free/Starter; 30s clip cap
@@ -99,7 +99,7 @@ Foundation engines that generate footage; they do not assemble a drama
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://labs.google)
 
 ### Muse — Meta · $0.08/s
-- Free Credits: Free tier available (limits unpublished)
+- Site Perk: Free tier available (limits unpublished)
 - Tags: Muse Video 2
 - Strength: Native synced audio, 4–30s single takes, automatic multi-shot stitching and chat-based video edits
 - Watch out: Consumer output is 720p / 24fps only; API bills input video per second too
@@ -116,14 +116,14 @@ Foundation engines that generate footage; they do not assemble a drama
 - Links: [Details](https://aividcost.com/en/tools/higgsfield/) · [Visit site ↗](https://higgsfield.ai)
 
 ### Krea — Krea AI · From $9/mo
-- Free Credits: 100 compute units per day
+- Site Perk: 100 compute units per day
 - Strength: 64+ models side by side, LoRA training to lock a character
 - Watch out: All video models need Pro ($42/mo)
 - Pricing: From $9/mo. Full plan list on the vendor site.
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Free Credits ↗](https://krea.ai)
 
 ### Kavel AI — Kavel · From $8.33/mo
-- Free Credits: 20 sign-in credits + daily check-in (~100/week); free engine without an account
+- Site Perk: 20 sign-in credits + daily check-in (~100/week); free engine without an account
 - Tags: Seedance 2.5
 - Strength: 33 image + video models on one credit balance, cost preview before every run, failed runs refunded
 - Watch out: Free tier is watermarked with no commercial licence; credits pricing hides the real per-second cost
@@ -142,7 +142,7 @@ Foundation engines that generate footage; they do not assemble a drama
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://magnific.ai)
 
 ### Pollo AI — Pollo · From €13/mo
-- Free Credits: Free credits available
+- Site Perk: Free credits available
 - Strength: One-stop multi-model aggregator with flexible plans
 - Watch out: Aggregator pricing runs above direct; promos fluctuate
 - Pricing: From €13/mo. Full plan list on the vendor site.
@@ -163,7 +163,7 @@ Foundation engines that generate footage; they do not assemble a drama
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://hunyuan.tencent.com)
 
 ### 智谱清影 — Zhipu AI · Free tier
-- Free Credits: Basic generation open for free
+- Site Perk: Basic generation open for free
 - Strength: Zero-cost basic generation
 - Watch out: Basic-tier capability only; not a main pipeline
 - Pricing: Basic video generation free
@@ -171,7 +171,7 @@ Foundation engines that generate footage; they do not assemble a drama
 - Links: [Details](https://aividcost.com/en/tools/zhipu-qingying/) · [Free Credits ↗](https://chatglm.cn)
 
 ### PixVerse — AIsphere · Credits
-- Free Credits: Free credits available
+- Site Perk: Free credits available
 - Tags: V6 / CLI
 - Strength: Social effect templates, multi-aspect ratios and CLI scripting
 - Watch out: Effect templates over long-form consistency
@@ -180,7 +180,7 @@ Foundation engines that generate footage; they do not assemble a drama
 - Links: [Details](https://aividcost.com/en/tools/pixverse/) · [Free Credits ↗](https://pixverse.ai)
 
 ### SkyReels — Kunlun Tech · Credits
-- Free Credits: Free trial credits
+- Site Perk: Free trial credits
 - Tags: V4
 - Strength: Multi-model aggregation, synced audio, overseas tie-in
 - Watch out: Aggregates several engines; no single best-in-class
@@ -189,7 +189,7 @@ Foundation engines that generate footage; they do not assemble a drama
 - Links: [Details](https://aividcost.com/en/tools/skyreels/) · [Free Credits ↗](https://skyreels.ai)
 
 ### 火山引擎方舟 — ByteDance · Usage-based
-- Free Credits: New-account trial credits
+- Site Perk: New-account trial credits
 - Tags: API / Seedance 2.6
 - Strength: Enterprise API for Seedance 2.6 / Seedream at scale
 - Watch out: Edit and Extend add input-video billing on top
@@ -224,7 +224,7 @@ Foundation engines that generate footage; they do not assemble a drama
 End-to-end workspaces from script to finished episode
 
 ### LTX Studio — Lightricks · $35/mo
-- Free Credits: 800 credits once (personal use)
+- Site Perk: 800 credits once (personal use)
 - Tags: LTX-2.3
 - Strength: Storyboard-to-timeline narrative pipeline
 - Watch out: Steep learning curve; no commercial licence on Lite
@@ -252,7 +252,7 @@ End-to-end workspaces from script to finished episode
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://hypestudio.ai)
 
 ### 小云雀 AI — ByteDance / CapCut team · ~$5.8 first mo
-- Free Credits: Daily check-in credits
+- Site Perk: Daily check-in credits
 - Strength: Long scripts to episodes, character sheets and smart previz
 - Watch out: ¥39 first month, then ¥79/mo; limited customisation
 - Pricing: ~$5.8 first mo. Full plan list on the vendor site.
@@ -269,7 +269,7 @@ End-to-end workspaces from script to finished episode
 - Links: [Details](https://aividcost.com/en/pricing.html)
 
 ### Seko — SenseTime · ~$86/yr
-- Free Credits: Free tier: daily credits (30 shots)
+- Site Perk: Free tier: daily credits (30 shots)
 - Tags: SekoIDX
 - Strength: Cross-episode consistency (SekoIDX) and multi-speaker lip-sync
 - Watch out: Weak on long scripts; higher tiers cost more
@@ -386,7 +386,7 @@ Batch production pipelines priced by throughput
 Low-barrier tools for a first finished clip
 
 ### CapCut — ByteDance · $19.99/mo
-- Free Credits: Free tier + 200 sign-up credits
+- Site Perk: Free tier + 200 sign-up credits
 - Strength: Editing plus AI generation, TikTok-native workflow
 - Watch out: Templates limit deep customisation; check data compliance
 - Pricing: $19.99/mo. Full plan list on the vendor site.
@@ -399,7 +399,7 @@ Low-barrier tools for a first finished clip
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://captions.ai)
 
 ### 白日梦 — Indie team · ~$4.3/mo
-- Free Credits: 500 Dream coins once on sign-up
+- Site Perk: 500 Dream coins once on sign-up
 - Strength: Novel-to-video for 6-minute clips, low-cost entry
 - Watch out: Budget-friendly entry; limited pro controls
 - Pricing: ~$4.3/mo. Full plan list on the vendor site.
@@ -437,14 +437,14 @@ Low-barrier tools for a first finished clip
 Tools that cover a single step of the chain
 
 ### Synthesia — Synthesia · From $29/mo
-- Free Credits: Basic: ~10 free minutes/mo (watermarked)
+- Site Perk: Basic: ~10 free minutes/mo (watermarked)
 - Strength: Corporate training avatars, 140+ languages, SCORM export
 - Watch out: Avatars still feel AI; best for presenter-style video
 - Pricing: From $29/mo. Full plan list on the vendor site.
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Free Credits ↗](https://synthesia.io)
 
 ### HeyGen — HeyGen · $29/mo
-- Free Credits: 3 watermarked videos per month
+- Site Perk: 3 watermarked videos per month
 - Strength: Lip-sync translation in 175+ languages, 4K export from Pro
 - Watch out: Lip-sync dubbing uses 6–10 credits/min; volume needs Pro
 - Pricing: Creator $29 (600 credits) · Pro $49 (1,000) · Business $149 (1,500; extra seats $20)
@@ -452,7 +452,7 @@ Tools that cover a single step of the chain
 - Links: [Details](https://aividcost.com/en/tools/heygen/) · [Free Credits ↗](https://heygen.com)
 
 ### D-ID — D-ID · Usage-based
-- Free Credits: Trial credits available
+- Site Perk: Trial credits available
 - Tags: API / Talking head
 - Strength: Lightweight talking-head API
 - Watch out: Talking-head only; narrow feature set
@@ -460,7 +460,7 @@ Tools that cover a single step of the chain
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Free Credits ↗](https://d-id.com)
 
 ### ElevenLabs — ElevenLabs · $22/mo
-- Free Credits: 10,000 credits per month
+- Site Perk: 10,000 credits per month
 - Strength: Voice quality and cloning benchmark
 - Watch out: Dubbing bills per output language; multilingual multiplies usage
 - Pricing: Starter $6 (30k) · Creator $22 (121k) · Pro $99 (600k) · Scale $299 (1.8M) · Business $990 (6M) credits
@@ -478,7 +478,7 @@ Tools that cover a single step of the chain
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://domoai.app)
 
 ### RunningHub — Haima Cloud · Compute-based
-- Free Credits: Sign-up compute credits
+- Site Perk: Sign-up compute credits
 - Tags: ComfyUI
 - Strength: Largest ComfyUI node and model library
 - Watch out: Node workflows have the steepest learning curve
@@ -486,7 +486,7 @@ Tools that cover a single step of the chain
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Free Credits ↗](https://runninghub.cn)
 
 ### LiblibAI — Liblib · Free + Pro
-- Free Credits: Free model downloads
+- Site Perk: Free model downloads
 - Tags: LoRA
 - Strength: Model and asset community, LoRA and character art
 - Watch out: Model and asset library, not a video maker

@@ -10,7 +10,7 @@ checked: 2026-12-19
 Low-barrier tools for a first finished clip. **8** tools in this layer.
 
 ### CapCut — ByteDance · $19.99/mo
-- Free Credits: Free tier + 200 sign-up credits
+- Site Perk: Free tier + 200 sign-up credits
 - Strength: Editing plus AI generation, TikTok-native workflow
 - Watch out: Templates limit deep customisation; check data compliance
 - Pricing: $19.99/mo. Full plan list on the vendor site.
@@ -23,7 +23,7 @@ Low-barrier tools for a first finished clip. **8** tools in this layer.
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://captions.ai)
 
 ### 白日梦 — Indie team · ~$4.3/mo
-- Free Credits: 500 Dream coins once on sign-up
+- Site Perk: 500 Dream coins once on sign-up
 - Strength: Novel-to-video for 6-minute clips, low-cost entry
 - Watch out: Budget-friendly entry; limited pro controls
 - Pricing: ~$4.3/mo. Full plan list on the vendor site.
