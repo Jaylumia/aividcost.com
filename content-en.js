@@ -33,6 +33,7 @@ window.EN = {
     "Krea": { n: "Krea", t: "Real-time multi-model canvas covering Seedance 2.5 and Kling 4.0; from $9/mo." },
     "Magnific（Freepik）": { n: "Magnific (Freepik)", t: "Widest model roster plus stock licensing, Spaces canvas and API; from €16/mo." },
     "Pollo AI": { n: "Pollo AI", t: "Aggregator with broad model coverage for short social video." },
+    "Kavel AI": { n: "Kavel AI", t: "33 image and video models on one credit balance: Seedance 2.5, Veo 3.1, Kling 4.0, LTX 2.5, MiniMax H3; cost shown before you generate." },
 
     "小云雀 AI": { n: "Xiaoyunque AI", t: "ByteDance's script-to-episode agent; up to 100 episodes, 100k-character script upload." },
     "火山剧创": { n: "Volcengine Drama", t: "Volcengine's enterprise drama pipeline staffed by multiple AI agents." },
@@ -112,7 +113,8 @@ window.EN = {
     "Muse": { s: "$0.08/sec", p: "Free in Muse app & Meta AI (limits unpublished) · Power $20/mo · Maximum $100/mo · API: Muse Video 2 $0.08/sec (input + output video billed), Muse Image 2 $0.01/image", f: "Free tier available, usage limits unpublished" },
     "HeyGen": { s: "$29/mo", p: "Creator $29 (600 credits) · Pro $49 (1,000) · Business $149 (1,500; extra seats $20)", f: "Free: 3 watermarked videos/mo" },
     "ElevenLabs": { s: "$22/mo", p: "Starter $6 (30k) · Creator $22 (121k) · Pro $99 (600k) · Scale $299 (1.8M) · Business $990 (6M) credits", f: "Free: 10,000 credits/mo" },
-    "Higgsfield": { s: "$9/mo", p: "Basic $9 (120 credits, yearly) · Plus $49/mo (yearly $25, 1,000) · Ultra $129/mo (yearly $45, 3,000)", f: "Credits by tier" }
+    "Higgsfield": { s: "$9/mo", p: "Basic $9 (120 credits, yearly) · Plus $49/mo (yearly $25, 1,000) · Ultra $129/mo (yearly $45, 3,000)", f: "Credits by tier" },
+    "Kavel AI": { s: "From $8.33/mo", p: "Starter $8.33/mo (billed $100/yr, 23,100 credits/yr) · Creator $24/mo yearly / $29.90 monthly · Pro $30/mo yearly / $49.90 monthly · One-time packs from $19.90 (2,800 credits, never expire)", f: "20 sign-in credits + daily check-in (up to ~100/week); free engine without an account (watermarked)" }
   },
   skill: {
     "即梦": "multi-shot narrative and anime-grade visuals, tied into CapCut",
@@ -173,6 +175,7 @@ window.EN = {
     "Krea": "64+ models side by side, LoRA training to lock a character",
     "Magnific（Freepik）": "widest model roster, 250M licensed assets and Spaces node canvas",
     "Pollo AI": "one-stop multi-model aggregator with flexible plans",
+    "Kavel AI": "33 image + video models on one credit balance, cost preview before every run, failed runs refunded",
     "LTX Studio": "storyboard-to-timeline narrative pipeline",
     "Morphic": "agent-orchestrated parallel generation on a live canvas",
     "Soup.video": "AI director planning shots and pacing, pay per use",
