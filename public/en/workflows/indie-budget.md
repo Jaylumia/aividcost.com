@@ -30,7 +30,7 @@ One or two people paying subscriptions for reliable output: Kling for hero shots
 - Watch out: ¥39 first month, then ¥79/mo; limited customisation
 - Pricing: ~$5.8 first mo. Full plan list on the vendor site.
 - Free tier: 每日签到赠积分（约 66/日）
-- Links: [Details](https://aividcost.com/en/pricing.html)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html)
 
 ### 白日梦 — Indie team · ~$4.3/mo
 - Site Perk: 500 Dream coins once on sign-up
@@ -38,7 +38,7 @@ One or two people paying subscriptions for reliable output: Kling for hero shots
 - Watch out: Budget-friendly entry; limited pro controls
 - Pricing: ~$4.3/mo. Full plan list on the vendor site.
 - Free tier: 免费：一次性 500 梦币
-- Links: [Details](https://aividcost.com/en/pricing.html) · [Free Credits ↗](https://aibrm.com)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [aibrm.com](https://aibrm.com)
 
 ### 可灵 AI — Kuaishou · From ~$8.7/mo
 - Site Perk: Daily credits for non-members
@@ -48,7 +48,7 @@ One or two people paying subscriptions for reliable output: Kling for hero shots
 - Pricing: Gold ¥58 · Platinum ¥234 · Diamond ¥586 · Black Diamond ¥4,049 per month
 - Free tier: Daily credits for non-members
 - Recent update: 12-14 Kling 4.5 Preview released
-- Links: [Details](https://aividcost.com/en/tools/kling-ai/) · [Free Credits ↗](https://klingai.com)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/kling-ai/) · [klingai.com](https://klingai.com)
 
 ### 海螺 AI — MiniMax · From ~$15.7/mo
 - Site Perk: Daily free quota + starter credit pack
@@ -57,7 +57,7 @@ One or two people paying subscriptions for reliable output: Kling for hero shots
 - Watch out: Audio is a relative weak spot; dub separately
 - Pricing: Basic ¥105/mo (¥55 promo, 1,000 shells) · Standard ¥385/mo (¥196 promo, 4,500) · Master ¥799/mo (¥463 promo, 10,000)
 - Free tier: Daily free quota; sign-up gift pack
-- Links: [Details](https://aividcost.com/en/tools/hailuo-ai/) · [Free Credits ↗](https://hailuoai.com)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/hailuo-ai/) · [hailuoai.com](https://hailuoai.com)
 
 [Zero-budget](https://aividcost.com/en/workflows/free-stack.html) [Indie budget](https://aividcost.com/en/workflows/indie-budget.html) [Studio pipeline](https://aividcost.com/en/workflows/studio-pipeline.html) [Pricing →](https://aividcost.com/en/pricing.html)
 

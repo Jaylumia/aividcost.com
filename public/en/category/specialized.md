@@ -15,7 +15,7 @@ Tools that cover a single step of the chain. **11** tools in this layer.
 - Watch out: Avatars still feel AI; best for presenter-style video
 - Pricing: From $29/mo. Full plan list on the vendor site.
 - Free tier: Basic：每月 500 积分、约 10 分钟，带水印
-- Links: [Details](https://aividcost.com/en/pricing.html) · [Free Credits ↗](https://synthesia.io)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [synthesia.io](https://synthesia.io)
 
 ### HeyGen — HeyGen · $29/mo
 - Site Perk: 3 watermarked videos per month
@@ -23,7 +23,7 @@ Tools that cover a single step of the chain. **11** tools in this layer.
 - Watch out: Lip-sync dubbing uses 6–10 credits/min; volume needs Pro
 - Pricing: Creator $29 (600 credits) · Pro $49 (1,000) · Business $149 (1,500; extra seats $20)
 - Free tier: Free: 3 watermarked videos/mo
-- Links: [Details](https://aividcost.com/en/tools/heygen/) · [Free Credits ↗](https://heygen.com)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/heygen/) · [heygen.com](https://heygen.com)
 
 ### D-ID — D-ID · Usage-based
 - Site Perk: Trial credits available
@@ -32,7 +32,7 @@ Tools that cover a single step of the chain. **11** tools in this layer.
 - Watch out: Talking-head only; narrow feature set
 - Pricing: Usage-based. Full plan list on the vendor site.
 - Free tier: 有试用额度
-- Links: [Details](https://aividcost.com/en/pricing.html) · [Free Credits ↗](https://d-id.com)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [d-id.com](https://d-id.com)
 
 ### ElevenLabs — ElevenLabs · $22/mo
 - Site Perk: 10,000 credits per month
@@ -40,19 +40,19 @@ Tools that cover a single step of the chain. **11** tools in this layer.
 - Watch out: Dubbing bills per output language; multilingual multiplies usage
 - Pricing: Starter $6 (30k) · Creator $22 (121k) · Pro $99 (600k) · Scale $299 (1.8M) · Business $990 (6M) credits
 - Free tier: Free: 10,000 credits/mo
-- Links: [Details](https://aividcost.com/en/tools/elevenlabs/) · [Free Credits ↗](https://elevenlabs.io)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/elevenlabs/) · [elevenlabs.io](https://elevenlabs.io)
 
 ### Descript — Descript · From $16/mo
 - Strength: Text-based editing, voice cloning and long-form
 - Pricing: From $16/mo. Full plan list on the vendor site.
 - Free tier: Free：60 分钟媒体时长/月
-- Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://descript.com)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [descript.com](https://descript.com)
 
 ### Domo AI — Domo AI · Credit-based
 - Strength: Footage restyling into animation
 - Pricing: Credit-based. Full plan list on the vendor site.
 - Free tier: 有免费额度
-- Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://domoai.app)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [domoai.app](https://domoai.app)
 
 ### RunningHub — Haima Cloud · Compute-based
 - Site Perk: Sign-up compute credits
@@ -61,7 +61,7 @@ Tools that cover a single step of the chain. **11** tools in this layer.
 - Watch out: Node workflows have the steepest learning curve
 - Pricing: Compute-based. Full plan list on the vendor site.
 - Free tier: 注册赠送算力
-- Links: [Details](https://aividcost.com/en/pricing.html) · [Free Credits ↗](https://runninghub.cn)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [runninghub.cn](https://runninghub.cn)
 
 ### LiblibAI — Liblib · Free + Pro
 - Site Perk: Free model downloads
@@ -70,24 +70,24 @@ Tools that cover a single step of the chain. **11** tools in this layer.
 - Watch out: Model and asset library, not a video maker
 - Pricing: Free + Pro. Full plan list on the vendor site.
 - Free tier: 免费可下载模型
-- Links: [Details](https://aividcost.com/en/pricing.html) · [Free Credits ↗](https://liblib.art)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [liblib.art](https://liblib.art)
 
 ### 蝉镜 — Chanmama · Plan-based
 - Strength: Digital human cloning and live streaming
 - Pricing: Plan-based. Full plan list on the vendor site.
 - Free tier: 有试用
-- Links: [Details](https://aividcost.com/en/pricing.html)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html)
 
 ### 有言 AI — Xmov (Mofa AI) · Plan-based
 - Strength: 3D avatar presenters for corporate video
 - Pricing: Plan-based. Full plan list on the vendor site.
 - Free tier: 有试用
-- Links: [Details](https://aividcost.com/en/pricing.html)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html)
 
 ### 摄图 AI — 699pic · Membership
 - Strength: Covers, posters and commercial-safe assets
 - Pricing: Membership. Full plan list on the vendor site.
-- Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://699pic.com)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [699pic.com](https://699pic.com)
 
 ## Keep reading
 

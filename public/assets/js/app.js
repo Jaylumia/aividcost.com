@@ -74,11 +74,6 @@
       if (!card) return;
       card.classList.remove("has-of");
       card.setAttribute("data-of", "0");
-      var cta = card.querySelector("[data-cta]");
-      if (cta) {
-        var def = cta.getAttribute("data-default-label");
-        if (def) cta.textContent = def;
-      }
     });
   }
 
@@ -113,6 +108,10 @@
     if (state.q && (el.getAttribute("data-q") || "").indexOf(state.q) === -1) return false;
     return true;
   }
+  function hostOf(u) {
+    try { return new URL(u, location.href).hostname.replace(/^www\./i, ""); } catch (e) { return String(u || "").replace(/^https?:\/\//, "").replace(/^www\./, "").replace(/\/.*$/, ""); }
+  }
+  var ARROW_SM = '<svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>';
   /* 表格比价视图：由已渲染卡片惰性生成，零重复数据源 */
   function ensureTableView() {
     if ($("#tableView")) return;
@@ -150,7 +149,7 @@
         '<td class="num cmp-price">' + esc(pr ? pr.textContent : "") + '</td>' +
         '<td class="cmp-perk">' + (of ? esc(of.textContent) : '<span class="dim">' + (zh ? "无公开福利" : "No public perk") + '</span>') + '</td>' +
         '<td class="cmp-bt' + (bt ? "" : " dim") + '">' + esc(note) + '</td>' +
-        '<td class="cmp-act">' + (ext ? '<a class="cmp-go" href="' + esc(ext) + '" target="_blank" rel="noopener nofollow sponsored" data-track-out>' + (zh ? "访问 ↗" : "Visit ↗") + '</a>' : "") + '</td>';
+        '<td class="cmp-act">' + (ext ? '<a class="cmp-go" href="' + esc(ext) + '" target="_blank" rel="noopener nofollow sponsored" data-track-out title="' + esc(ext) + '"><span class="dom">' + esc(hostOf(ext)) + '</span>' + ARROW_SM + '</a>' : "") + '</td>';
       tb.appendChild(tr);
     });
     sec.parentNode.insertBefore(box, sec.nextSibling);
@@ -577,26 +576,25 @@
     });
   }
 
-  /* ---------- 8. 桌面端深色精密 Hover Card：悬停卡片头部或 14px 预览图标，280ms 延迟 / 120ms 缓冲 / 可滑入停留 ---------- */
+  /* ---------- 8. 桌面端深色 Hover Card：悬停卡片头部（图标 / 名称 / 价格），240ms 延迟 / 120ms 缓冲 / 可滑入停留；无箭头、无预览按钮 ---------- */
   function bindHoverCard() {
     var fine = false;
     try { fine = window.matchMedia && window.matchMedia("(hover:hover) and (pointer:fine)").matches; } catch (e) {}
     if (!fine) return;
     var tip = $("#tip");
     if (!tip) return;
-    var openT = null, closeT = null, cur = null, pinned = false;
+    var openT = null, closeT = null, cur = null;
     var zh = lang === "zh";
     var L = zh
-      ? { est: "3 分钟成片 · 2.5×", bill: "计费与免费口径", spec: "核心规格", chk: "核验", warn: "避坑要点", str: "擅长", price: "完整定价", v: "已核验", vf: "待核验：官方域名未确认", un: "未检测：海外站点", nofree: "未公开免费额度" }
-      : { est: "3-min clip · 2.5× retries", bill: "Billing & free tier", spec: "Specs / tags", chk: "Verification", warn: "Watch out", str: "Strength", price: "Full pricing", v: "Verified", vf: "Pending: domain unconfirmed", un: "Unchecked: overseas", nofree: "Free tier not published" };
+      ? { est: "3 分钟成片 · 2.5×", bill: "计费与免费口径", spec: "核心规格", chk: "核验", warn: "避坑要点", str: "擅长", price: "完整定价", v: "已核验", vf: "待核验：官方域名未确认", un: "未检测：海外站点", nofree: "未公开免费额度", link: "查看完整评测与算账 →" }
+      : { est: "3-min clip · 2.5× retries", bill: "Billing & free tier", spec: "Specs / tags", chk: "Verification", warn: "Watch out", str: "Strength", price: "Full pricing", v: "Verified", vf: "Pending: domain unconfirmed", un: "Unchecked: overseas", nofree: "Free tier not published", link: "Full pricing & breakdown →" };
     function fill(c) {
       var ds = c.dataset;
       var vs = ds.vs || "";
       var chk = vs === "verified" ? L.v + (ds.vd ? " · " + ds.vd : "") : (vs === "unchecked" ? L.un : L.vf);
       var est = ds.est || "";
       var est2 = ds.est2 || "";
-      var html = '<span class="tip-arrow" aria-hidden="true"></span>' +
-        '<div class="tip-hd"><b class="tn">' + esc(ds.nl || ds.n) + '</b><span class="to">' + esc(ds.o || "") + '</span></div>' +
+      var html = '<div class="tip-hd"><b class="tn">' + esc(ds.nl || ds.n) + '</b><span class="to">' + esc(ds.o || "") + '</span></div>' +
         '<div class="tip-grid">' +
         '<div class="tg tg-wide"><span>' + esc(L.est) + '</span><b>' + esc(est) + (est2 ? '<i>' + esc(est2) + '</i>' : '') + '</b></div>' +
         '<div class="tg"><span>' + esc(L.bill) + '</span><b>' + esc(ds.f || L.nofree) + '</b></div>' +
@@ -604,51 +602,40 @@
         '<div class="tg tg-wide"><span>' + esc(L.chk) + '</span><b class="' + (vs === "verified" ? "ok" : "") + '"><span class="vs-dot"></span>' + esc(chk) + '</b></div>' +
         '</div>' +
         (ds.bt ? '<div class="tip-bt"><b>' + esc(L.warn) + '</b><p>' + esc(ds.bt) + '</p></div>' : (ds.k ? '<div class="tip-bt"><b>' + esc(L.str) + '</b><p>' + esc(ds.k) + '</p></div>' : '')) +
-        (ds.p ? '<div class="tip-pr"><b>' + esc(L.price) + '</b><p>' + ds.p + '</p></div>' : '');
+        (ds.p ? '<div class="tip-pr"><b>' + esc(L.price) + '</b><p>' + ds.p + '</p></div>' : '') +
+        (ds.link ? '<a class="tip-link" href="' + esc(ds.link) + '">' + esc(L.link) + '</a>' : '');
       tip.innerHTML = html;
     }
     function place(anchor) {
       var r = anchor.getBoundingClientRect();
-      var w = tip.offsetWidth || 288, h = tip.offsetHeight;
+      var w = tip.offsetWidth || 404, h = tip.offsetHeight;
       var vw = innerWidth, vh = innerHeight;
-      var ax = Math.round(r.left + Math.min(r.width, 168) / 2);
-      var x = Math.max(8, Math.min(vw - 8 - w, Math.round(ax - w / 2)));
+      var ax = Math.round(r.left + Math.min(r.width, 200) / 2);
+      var x = Math.max(16, Math.min(vw - 16 - w, Math.round(ax - w / 2)));
+      if (w >= vw - 32) x = 16;
       var below = r.bottom + 10, above = r.top - h - 10;
-      var flipUp = below + h > vh - 8 && above >= 8;
-      var y = flipUp ? above : Math.max(8, Math.min(vh - 8 - h, below));
+      var flipUp = below + h > vh - 12 && above >= 8;
+      var y = flipUp ? above : Math.max(8, Math.min(vh - 12 - h, below));
       tip.classList.toggle("above", flipUp);
       tip.classList.toggle("below", !flipUp);
       tip.style.left = x + "px";
       tip.style.top = Math.max(8, y) + "px";
-      tip.style.setProperty("--ax", Math.max(16, Math.min(w - 16, ax - x)) + "px");
-    }
-    function pvState(c, on) {
-      if (!c) return;
-      var pv = c.querySelector("[data-pv]");
-      if (pv) pv.setAttribute("aria-expanded", on ? "true" : "false");
     }
     function hideNow() {
       clearTimeout(openT); clearTimeout(closeT);
       tip.classList.remove("on");
-      pvState(cur, false);
-      cur = null; pinned = false;
+      cur = null;
     }
     function hideSoon() {
       clearTimeout(openT); clearTimeout(closeT);
-      closeT = setTimeout(function () {
-        tip.classList.remove("on");
-        pvState(cur, false);
-        cur = null; pinned = false;
-      }, 120);
+      closeT = setTimeout(function () { tip.classList.remove("on"); cur = null; }, 120);
     }
     function show(c, anchor) {
-      var prev = cur;
       cur = c;
       fill(c);
       tip.classList.add("below");
       place(anchor);
-      if (prev && prev !== c) pvState(prev, false);
-      requestAnimationFrame(function () { tip.classList.add("on"); pvState(c, true); });
+      requestAnimationFrame(function () { tip.classList.add("on"); });
     }
     d.addEventListener("pointerover", function (e) {
       if (e.pointerType && e.pointerType !== "mouse") return;
@@ -660,44 +647,25 @@
       if (!head) return;
       clearTimeout(closeT);
       if (cur === c && tip.classList.contains("on")) return;
-      if (cur && cur !== c) { tip.classList.remove("on"); pvState(cur, false); cur = null; pinned = false; }
+      if (cur && cur !== c) { tip.classList.remove("on"); cur = null; }
       clearTimeout(openT);
-      openT = setTimeout(function () { if (!tip.classList.contains("on") || cur !== c) show(c, head); }, 280);
+      openT = setTimeout(function () { show(c, head); }, 240);
     });
     d.addEventListener("pointerout", function (e) {
       var t = e.target;
       var head = t.closest ? t.closest(".c-top") : null;
       if (!head) return;
       var to = e.relatedTarget;
-      if (!to) { clearTimeout(openT); if (!pinned) hideSoon(); return; }
+      if (!to) { clearTimeout(openT); hideSoon(); return; }
       if (tip.contains(to) || head.contains(to)) return;
       clearTimeout(openT);
-      if (!pinned) hideSoon();
+      hideSoon();
     });
     tip.addEventListener("pointerenter", function () { clearTimeout(closeT); clearTimeout(openT); });
-    tip.addEventListener("pointerleave", function () { if (!pinned) hideSoon(); });
-    d.addEventListener("click", function (e) {
-      var pv = e.target.closest ? e.target.closest("[data-pv]") : null;
-      if (pv) {
-        e.preventDefault();
-        var c = pv.closest(".card");
-        if (cur === c && tip.classList.contains("on")) { hideNow(); return; }
-        clearTimeout(openT); clearTimeout(closeT);
-        pinned = true;
-        show(c, pv.closest(".c-top") || pv);
-        return;
-      }
-      if (!tip.contains(e.target)) hideNow();
-    });
-    d.addEventListener("keydown", function (e) {
-      if (e.key === "Escape" && tip.classList.contains("on")) { hideNow(); return; }
-      if ((e.key === "Enter" || e.key === " ") && e.target && e.target.closest && e.target.closest("[data-pv]")) {
-        e.preventDefault();
-        e.target.click();
-      }
-    });
-    addEventListener("scroll", function () { if (!pinned) hideNow(); }, { passive: true });
-    addEventListener("resize", function () { if (!pinned) hideNow(); });
+    tip.addEventListener("pointerleave", function () { hideSoon(); });
+    d.addEventListener("keydown", function (e) { if (e.key === "Escape" && tip.classList.contains("on")) hideNow(); });
+    addEventListener("scroll", function () { hideNow(); }, { passive: true });
+    addEventListener("resize", function () { hideNow(); });
   }
 
   /* ---------- 9. 语言提示条（提示而非强跳） ---------- */

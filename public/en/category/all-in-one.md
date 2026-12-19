@@ -16,31 +16,31 @@ End-to-end workspaces from script to finished episode. **22** tools in this laye
 - Watch out: Steep learning curve; no commercial licence on Lite
 - Pricing: $35/mo. Full plan list on the vendor site.
 - Free tier: Free：800 积分，仅个人使用
-- Links: [Details](https://aividcost.com/en/pricing.html) · [Free Credits ↗](https://ltx.studio)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [ltx.studio](https://ltx.studio)
 
 ### Morphic — Morphic · Subscription
 - Strength: Agent-orchestrated parallel generation on a live canvas
 - Pricing: Subscription. Full plan list on the vendor site.
 - Free tier: 有试用
-- Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://morphic.today)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [morphic.today](https://morphic.today)
 
 ### Soup.video — Soup · Pay per run
 - Strength: AI director planning shots and pacing, pay per use
 - Pricing: Pay per run. Full plan list on the vendor site.
 - Free tier: 充值即用，积分不过期
-- Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://soup.video)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [soup.video](https://soup.video)
 
 ### Sky Studio — Sky Studio · Pay per run
 - Strength: Character four-views and chat storyboarding, credits never expire
 - Pricing: Pay per run. Full plan list on the vendor site.
 - Free tier: 按量付费无订阅
-- Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://skystudioai.com)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [skystudioai.com](https://skystudioai.com)
 
 ### HypeStudio — Supercent (KR) · Closed beta
 - Strength: One-sentence full drama generation (closed beta)
 - Pricing: Closed beta. Full plan list on the vendor site.
 - Free tier: 需申请测试资格
-- Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://hypestudio.ai)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [hypestudio.ai](https://hypestudio.ai)
 
 ### 小云雀 AI — ByteDance / CapCut team · ~$5.8 first mo
 - Site Perk: Daily check-in credits
@@ -48,17 +48,17 @@ End-to-end workspaces from script to finished episode. **22** tools in this laye
 - Watch out: ¥39 first month, then ¥79/mo; limited customisation
 - Pricing: ~$5.8 first mo. Full plan list on the vendor site.
 - Free tier: 每日签到赠积分（约 66/日）
-- Links: [Details](https://aividcost.com/en/pricing.html)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html)
 
 ### 火山剧创 — ByteDance / Volcengine · Enterprise
 - Strength: Enterprise multi-agent short-drama workflow
 - Pricing: Enterprise. Full plan list on the vendor site.
-- Links: [Details](https://aividcost.com/en/pricing.html)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html)
 
 ### 纳逗 Pro — iQiyi · Per project
 - Strength: Film-grade storyboarding and VFX division of labour
 - Pricing: Per project. Full plan list on the vendor site.
-- Links: [Details](https://aividcost.com/en/pricing.html)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html)
 
 ### Seko — SenseTime · ~$86/yr
 - Site Perk: Free tier: daily credits (30 shots)
@@ -67,83 +67,83 @@ End-to-end workspaces from script to finished episode. **22** tools in this laye
 - Watch out: Weak on long scripts; higher tiers cost more
 - Pricing: ~$86/yr. Full plan list on the vendor site.
 - Free tier: 免费会员：每日赠积分，最多 30 分镜、1 集
-- Links: [Details](https://aividcost.com/en/pricing.html) · [Free Credits ↗](https://seko.sensetime.com)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [seko.sensetime.com](https://seko.sensetime.com)
 
 ### 天工短剧工作台 — Kunlun Tech · Credit-based
 - Strength: Multi-agent pipeline and asset extraction, built for overseas teams
 - Pricing: Credit-based. Full plan list on the vendor site.
 - Free tier: 有免费体验额度
-- Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://skyproduction.cn)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [skyproduction.cn](https://skyproduction.cn)
 
 ### 万镜一刻 — Alibaba Cloud · Usage-based
 - Tags: API
 - Strength: Alibaba Cloud API and enterprise kit
 - Pricing: Usage-based. Full plan list on the vendor site.
-- Links: [Details](https://aividcost.com/en/pricing.html)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html)
 
 ### LibTV — LiblibAI · Credit-based
 - Strength: Node canvas with 720° scene control
 - Pricing: Credit-based. Full plan list on the vendor site.
 - Free tier: 注册赠送积分
-- Links: [Details](https://aividcost.com/en/pricing.html)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html)
 
 ### 跳跃视界 — Indie team · Credit-based
 - Strength: Per-episode production, style transfer for export, job board
 - Pricing: Credit-based. Full plan list on the vendor site.
 - Free tier: 注册后可用
-- Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://tiaoyue.com)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [tiaoyue.com](https://tiaoyue.com)
 
 ### 有戏 AI — Fengping AI · Custom quote
 - Strength: Content testing and feedback loop for short dramas
 - Pricing: Custom quote. Full plan list on the vendor site.
-- Links: [Details](https://aividcost.com/en/pricing.html)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html)
 
 ### 巨日禄 AI — Zhihui Xingchen · Credit-based
 - Strength: Production-line comic drama from a long-running platform
 - Pricing: Credit-based. Full plan list on the vendor site.
 - Free tier: 有免费体验
-- Links: [Details](https://aividcost.com/en/pricing.html)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html)
 
 ### Aniv AI — Indie team · Free tier
 - Strength: Script-to-assembly workflow, beginner-friendly
 - Pricing: Free tier. Full plan list on the vendor site.
 - Free tier: 免费档可用
-- Links: [Details](https://aividcost.com/en/pricing.html)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html)
 
 ### 泡漫 — Zhangyue · Credit-based
 - Strength: Zhangyue web-novel IP adaptation
 - Pricing: Credit-based. Full plan list on the vendor site.
-- Links: [Details](https://aividcost.com/en/pricing.html)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html)
 
 ### 博乐一键 AI 短剧 — Bona Film · Custom quote
 - Strength: Photoreal humans with multi-protagonist consistency
 - Pricing: Custom quote. Full plan list on the vendor site.
-- Links: [Details](https://aividcost.com/en/pricing.html)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html)
 
 ### 漫剧工场 — Indie team · Open beta
 - Strength: Marketplace linking script owners and studios
 - Pricing: Open beta. Full plan list on the vendor site.
 - Free tier: 公测期可申请
-- Links: [Details](https://aividcost.com/en/pricing.html)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html)
 
 ### BeefTV — BeefTV (open source) · Open weights
 - Tags: MCP/CLI
 - Strength: Open-source local-first Agent canvas with MCP/CLI
 - Pricing: Open weights. Full plan list on the vendor site.
 - Free tier: 无需注册，本地工作区
-- Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://beeftv.app)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [beeftv.app](https://beeftv.app)
 
 ### 奇叙TV — Chengdu Yanjing Heyi · Credit-based
 - Strength: World-model camera capture and branching drama
 - Pricing: Credit-based. Full plan list on the vendor site.
 - Free tier: 平台积分计费说明公开
-- Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://qixu.tv)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [qixu.tv](https://qixu.tv)
 
 ### StoryForge — Independent · Free
 - Strength: Offline desktop suite for novels and comic drama
 - Pricing: Free. Full plan list on the vendor site.
 - Free tier: 全部功能免费，稿件存本机
-- Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://baogengtu.cn)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [baogengtu.cn](https://baogengtu.cn)
 
 ## Keep reading
 

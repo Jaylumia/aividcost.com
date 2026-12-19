@@ -31,7 +31,7 @@ checked: 2026-12-19
 - 避坑: 首月 39 元后恢复 79 元/月，自定义能力偏弱
 - 定价: 首月 ¥39（1,200 积分），次月起 ¥79/月 / 年付约 ¥759/年；超出积分可另购 500 积分/¥50
 - 免费额度: 每日签到赠积分（约 66/日）
-- 链接: [算细账](https://aividcost.com/pricing.html)
+- 链接: [完整评测与算账](https://aividcost.com/pricing.html)
 
 ### 白日梦 — 创业团队 · ¥29/月
 - 官网新人: 注册一次性送 500 梦币
@@ -40,7 +40,7 @@ checked: 2026-12-19
 - 避坑: 偏入门性价比，专业控制能力有限
 - 定价: 白银 ¥29/月（年付 ¥299，5,000 梦币） / 黄金 ¥89/月（年付 ¥899，25,000 梦币） · 钻石 ¥269/月（年付 ¥2,699，90,000 梦币）
 - 免费额度: 免费：一次性 500 梦币
-- 链接: [算细账](https://aividcost.com/pricing.html) · [领官网额度 ↗](https://aibrm.com)
+- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [aibrm.com](https://aibrm.com)
 
 ### 可灵 AI — 快手 · ¥58/月起
 - 官网新人: 非会员每日赠送灵感值
@@ -50,7 +50,7 @@ checked: 2026-12-19
 - 定价: 黄金 ¥58（660 灵感值） · 铂金 ¥234（3,000） / 钻石 ¥586（8,000） · 黑钻 ¥4,049（57,000） / 首购首月 7 折；新客 7 天试用 ¥5.99 起
 - 免费额度: 免费：非会员每日赠送灵感值
 - 近期更新: 12-14 Kling 4.5 Preview 发布
-- 链接: [算细账](https://aividcost.com/tools/kling-ai/) · [领官网额度 ↗](https://klingai.com)
+- 链接: [完整评测与算账](https://aividcost.com/tools/kling-ai/) · [klingai.com](https://klingai.com)
 
 ### 海螺 AI — MiniMax · ¥105/月起
 - 官网新人: 每日免费额度 + 新人积分礼包
@@ -59,7 +59,7 @@ checked: 2026-12-19
 - 避坑: 音频仍是相对短板，建议另行配音
 - 定价: 基础 ¥105/月（限时 ¥55，1,000 贝壳） / 标准 ¥385/月（限时 ¥196，4,500 贝壳） · 大师 ¥799/月（限时 ¥463，10,000 贝壳）
 - 免费额度: 每日免费额度；新人注册有积分礼包
-- 链接: [算细账](https://aividcost.com/tools/hailuo-ai/) · [领官网额度 ↗](https://hailuoai.com)
+- 链接: [完整评测与算账](https://aividcost.com/tools/hailuo-ai/) · [hailuoai.com](https://hailuoai.com)
 
 [零成本流](https://aividcost.com/workflows/free-stack.html) [独立性价比流](https://aividcost.com/workflows/indie-budget.html) [工作室批量流](https://aividcost.com/workflows/studio-pipeline.html) [价格对照 →](https://aividcost.com/pricing.html)
 

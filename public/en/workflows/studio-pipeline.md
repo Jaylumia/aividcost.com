@@ -27,29 +27,29 @@ Enterprise / quote · Quoted by episode count and compute · 30–60 min per epi
 - Strength: Industrial batch production, 30–60 min per episode, large template library
 - Pricing: Enterprise custom. Full plan list on the vendor site.
 - Free tier: 公测期邀请码
-- Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://namistory.com)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [namistory.com](https://namistory.com)
 
 ### 万兴剧厂 — Wondershare (300624.SZ) · Custom quote
 - Strength: Filmora finishing loop, balance of quality and throughput
 - Pricing: Custom quote. Full plan list on the vendor site.
 - Free tier: 白名单版限量体验
-- Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://reelmate.cn)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [reelmate.cn](https://reelmate.cn)
 
 ### WorkRally 我可接力 — Tencent Video · Enterprise custom
 - Strength: Tencent Video auto shot routing and copyright vault
 - Pricing: Enterprise custom. Full plan list on the vendor site.
-- Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://workrally.qq.com)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [workrally.qq.com](https://workrally.qq.com)
 
 ### 橙星梦工厂 — Funshion · Enterprise custom
 - Strength: Eight agents, script library and one-click distribution
 - Pricing: Enterprise custom. Full plan list on the vendor site.
-- Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://mgc.funshion.com)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [mgc.funshion.com](https://mgc.funshion.com)
 
 ### AniShort — OctoEight Digital · From ~$11.6/mo
 - Strength: Node-based dual-track pipeline, team seats, frame-level review
 - Pricing: From ~$11.6/mo. Full plan list on the vendor site.
 - Free tier: 提供免费体验入口
-- Links: [Details](https://aividcost.com/en/pricing.html)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html)
 
 [Zero-budget](https://aividcost.com/en/workflows/free-stack.html) [Indie budget](https://aividcost.com/en/workflows/indie-budget.html) [Studio pipeline](https://aividcost.com/en/workflows/studio-pipeline.html) [Pricing →](https://aividcost.com/en/pricing.html)
 

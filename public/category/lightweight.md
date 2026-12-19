@@ -16,40 +16,40 @@ checked: 2026-12-19
 - 避坑: 偏入门性价比，专业控制能力有限
 - 定价: 白银 ¥29/月（年付 ¥299，5,000 梦币） / 黄金 ¥89/月（年付 ¥899，25,000 梦币） · 钻石 ¥269/月（年付 ¥2,699，90,000 梦币）
 - 免费额度: 免费：一次性 500 梦币
-- 链接: [算细账](https://aividcost.com/pricing.html) · [领官网额度 ↗](https://aibrm.com)
+- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [aibrm.com](https://aibrm.com)
 
 ### 来画 — 来画科技 · 免费起
 - 能力标签: 数字人 / 模板化
 - 擅长: 模板化动画与数字人，多形态覆盖
 - 定价: 免费档 + 会员档
 - 免费额度: 免费档可用
-- 链接: [算细账](https://aividcost.com/pricing.html) · [访问官网 ↗](https://laihua.com)
+- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [laihua.com](https://laihua.com)
 
 ### 知漫剧 — 创业团队 · 免费起
 - 能力标签: 漫画转动态 / 零基础
 - 擅长: 静态漫画一键转动态漫剧
 - 定价: 免费档 + 付费档
 - 免费额度: 免费档可用
-- 链接: [算细账](https://aividcost.com/pricing.html)
+- 链接: [完整评测与算账](https://aividcost.com/pricing.html)
 
 ### 灵绘 AI — 国内团队 · 未公开
 - 能力标签: 短漫剧 / 工作台
 - 擅长: 短漫剧工作台，适合自媒体
 - 定价: 未公开价目表
-- 链接: [算细账](https://aividcost.com/pricing.html) · [访问官网 ↗](https://linghuiai.net)
+- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [linghuiai.net](https://linghuiai.net)
 
 ### 悠悠漫 — 国内团队 · 未公开
 - 能力标签: 漫剧 / 短剧
 - 擅长: 低门槛漫剧短剧，快速出样
 - 定价: 未公开价目表
-- 链接: [算细账](https://aividcost.com/pricing.html) · [访问官网 ↗](https://youyouman.com)
+- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [youyouman.com](https://youyouman.com)
 
 ### 快出片 — 快歌智能 · 免费+内购
 - 能力标签: 一键成片 / 新手
 - 擅长: 一键剧本到成片，新手跑通流程
 - 定价: 免费 + 内购解锁高清与去水印
 - 免费额度: 免费档可用
-- 链接: [算细账](https://aividcost.com/pricing.html)
+- 链接: [完整评测与算账](https://aividcost.com/pricing.html)
 
 ### CapCut — 字节跳动 · $19.99/月
 - 官网新人: 免费档可用，注册送 200 积分
@@ -59,14 +59,14 @@ checked: 2026-12-19
 - 定价: Pro $19.99（1,200 积分，年付 $179.99） / Ultra $79（8,645 积分） · Teams 约 $12.49/席
 - 免费额度: Free：基础剪辑与模板，注册送 200 积分
 - 近期更新: 12-18 Seedance 2.6 入口上线
-- 链接: [算细账](https://aividcost.com/pricing.html) · [领官网额度 ↗](https://capcut.com)
+- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [capcut.com](https://capcut.com)
 
 ### Captions — Captions · 订阅制
 - 能力标签: 移动端 / 自动字幕
 - 擅长: 移动端口播、自动字幕与眼神校正，30+ 语言配音
 - 定价: 订阅制，按功能档位
 - 免费额度: 有免费档
-- 链接: [算细账](https://aividcost.com/pricing.html) · [访问官网 ↗](https://captions.ai)
+- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [captions.ai](https://captions.ai)
 
 ## 相关阅读
 

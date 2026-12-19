@@ -33,7 +33,7 @@ checked: 2026-12-19
 - 定价: 基础 ¥69/月（725 积分） · 标准 ¥199/月（2,210 积分） / 高级 ¥998/月（12,320 积分） · 超级 ¥4,299/月（54,600 积分）
 - 免费额度: 注册赠送积分；基础与标准档含 Seedance 2.0 Fast / Mini 限时无限生成
 - 近期更新: 12-18 Seedance 2.6 已上架
-- 链接: [算细账](https://aividcost.com/tools/jimeng/) · [领官网额度 ↗](https://jimeng.jianying.com)
+- 链接: [完整评测与算账](https://aividcost.com/tools/jimeng/) · [jimeng.jianying.com](https://jimeng.jianying.com)
 
 ### 智谱清影 — 智谱 AI · 免费
 - 官网新人: 基础视频生成免费开放
@@ -42,7 +42,7 @@ checked: 2026-12-19
 - 避坑: 基础档能力有限，不建议作为主生产线
 - 定价: 基础视频生成功能免费开放
 - 免费额度: 基础功能免费
-- 链接: [算细账](https://aividcost.com/tools/zhipu-qingying/) · [领官网额度 ↗](https://chatglm.cn)
+- 链接: [完整评测与算账](https://aividcost.com/tools/zhipu-qingying/) · [chatglm.cn](https://chatglm.cn)
 
 ### 海螺 AI — MiniMax · ¥105/月起
 - 官网新人: 每日免费额度 + 新人积分礼包
@@ -51,7 +51,7 @@ checked: 2026-12-19
 - 避坑: 音频仍是相对短板，建议另行配音
 - 定价: 基础 ¥105/月（限时 ¥55，1,000 贝壳） / 标准 ¥385/月（限时 ¥196，4,500 贝壳） · 大师 ¥799/月（限时 ¥463，10,000 贝壳）
 - 免费额度: 每日免费额度；新人注册有积分礼包
-- 链接: [算细账](https://aividcost.com/tools/hailuo-ai/) · [领官网额度 ↗](https://hailuoai.com)
+- 链接: [完整评测与算账](https://aividcost.com/tools/hailuo-ai/) · [hailuoai.com](https://hailuoai.com)
 
 ### ElevenLabs — ElevenLabs · $22/月
 - 官网新人: 每月 10,000 积分
@@ -60,7 +60,7 @@ checked: 2026-12-19
 - 避坑: 配音按输出语言分别计费，多语种成倍消耗额度
 - 定价: Starter $6（30k） · Creator $22（121k） · Pro $99（600k） / Scale $299（1.8M） · Business $990（6M）
 - 免费额度: Free：每月 10,000 积分
-- 链接: [算细账](https://aividcost.com/tools/elevenlabs/) · [领官网额度 ↗](https://elevenlabs.io)
+- 链接: [完整评测与算账](https://aividcost.com/tools/elevenlabs/) · [elevenlabs.io](https://elevenlabs.io)
 
 ### CapCut — 字节跳动 · $19.99/月
 - 官网新人: 免费档可用，注册送 200 积分
@@ -70,7 +70,7 @@ checked: 2026-12-19
 - 定价: Pro $19.99（1,200 积分，年付 $179.99） / Ultra $79（8,645 积分） · Teams 约 $12.49/席
 - 免费额度: Free：基础剪辑与模板，注册送 200 积分
 - 近期更新: 12-18 Seedance 2.6 入口上线
-- 链接: [算细账](https://aividcost.com/pricing.html) · [领官网额度 ↗](https://capcut.com)
+- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [capcut.com](https://capcut.com)
 
 [零成本流](https://aividcost.com/workflows/free-stack.html) [独立性价比流](https://aividcost.com/workflows/indie-budget.html) [工作室批量流](https://aividcost.com/workflows/studio-pipeline.html) [价格对照 →](https://aividcost.com/pricing.html)
 

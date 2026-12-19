@@ -219,6 +219,8 @@ function renderCard(n) {
     const href = absUrl(a.attrs.href);
     return href ? `[${textOf(a)}](${href})` : "";
   }).filter(Boolean);
+  const dlink = d["data-link"] ? absUrl(d["data-link"]) : "";
+  if (dlink) links.unshift(`[${zh ? "完整评测与算账" : "Full pricing & breakdown"}](${dlink})`);
   if (links.length) lines.push(`- ${zh ? "链接" : "Links"}: ${links.join(" · ")}`);
   return lines.join("\n") + "\n";
 }

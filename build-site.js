@@ -133,7 +133,7 @@ function shell(p, body, pre) {
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 ${headMeta(p)}
-<link rel="stylesheet" href="/assets/css/ds.css?v=5">
+<link rel="stylesheet" href="/assets/css/ds.css?v=6">
 </head>
 <body>
 ${topbar(p.lang, pre, p.active || "", otherHref, SITES.length)}
@@ -538,7 +538,7 @@ function enHome() {
   <div class="hero-copy">
     <p class="eyebrow">AI video tools · Per-second pricing</p>
     <h1>AI Video Tools,<br>Priced per Second.</h1>
-    <p id="sub">Creation-side AI video tools from China and the West. Per-second pricing, official signup credits and one blunt caveat on every card.</p>
+    <p id="sub">Creation-side AI video tools from China and the West. Every card lists per-second pricing and official signup credits; hover for full plan pricing and blunt watch-outs.</p>
     <p class="hero-meta"><span>${total} tools</span><i aria-hidden="true"></i><span>Per-second verified</span><i aria-hidden="true"></i><span>Updated Dec 2026</span></p>
   </div>
   <div class="calc-hero" id="heroCalc" data-hero-calc aria-label="Instant scene cost">${enCalcHTML()}</div>

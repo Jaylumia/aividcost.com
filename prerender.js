@@ -30,7 +30,7 @@ const unkN = SITES.filter(s => s.v === "unchecked").length;
 const noN = SITES.filter(s => !s.u).length;
 const offerN = SITES.filter(s => s.of).length;
 
-const sub = `只收创作端工具：国内与海外，按五类分层，不含发行与分账。每张卡片写清单秒价、官网新人额度，以及一句避坑。`;
+const sub = `只收创作端工具：国内与海外，按五类分层，不含发行与分账。每张卡片写清单秒价与官网新人额度，悬停查看完整阶梯定价与避坑要点。`;
 
 // 首屏只保留一行极简元信息（圆点分隔），不再用方框统计表
 const stats =

@@ -103,6 +103,13 @@ function buildEst(s, zpr, isZh) {
   return { v: isZh ? "无公开单秒价" : "No public per-second rate", s: (isZh ? "按套餐 / 积分：" : "Plans / credits: ") + lab };
 }
 
+/* 官网域名清洗：去协议、www.、路径与尾斜杠（CTA 直接展示干净域名） */
+function cleanDomain(u) {
+  var host = String(u || "").toLowerCase().replace(/^https?:\/\//, "").replace(/^www\./, "").replace(/[/?#].*$/, "").replace(/\/+$/, "");
+  return host || "official site";
+}
+var ARROW_SVG = '<svg class="cta-arr" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>';
+
 module.exports = function makeCard(cfg) {
   var PRICE = cfg.PRICE || {};
   var EN = cfg.EN || {};
@@ -154,21 +161,16 @@ module.exports = function makeCard(cfg) {
       : "";
     var microsHtml = micros ? '<div class="micros">' + micros + "</div>" : "";
 
-    var l3 = bt
-      ? '<p class="bt"><i aria-hidden="true">' + IC_WARN + '</i><span><b>' + (isZh ? "避坑 · " : "Watch out · ") + "</b>" + esc(bt) + "</span></p>"
-      : '<p class="bt sk"><i aria-hidden="true">' + IC_STAR + '</i><span><b>' + (isZh ? "擅长 · " : "Strength · ") + "</b>" + esc(strength) + "</span></p>";
     var luHtml = s.lu ? '<div class="upd" data-update-date="' + esc(luDate) + '"><span class="dot"></span><time>' + esc(luDate.slice(5)) + "</time><span>" + esc(luTxt) + "</span></div>" : "";
 
     var slug = DETAIL[s.n] && DETAIL[s.n].slug;
     var detailHref = slug
       ? pre + (isZh ? "tools/" : "en/tools/") + slug + "/"
       : pre + (isZh ? "pricing.html" : "en/pricing.html");
-    var defLabel = isZh ? "访问官网 ↗" : "Visit site ↗";
-    var offLabel = isZh ? "领官网额度 ↗" : "Free Credits ↗";
     var cta;
     if (s.u) {
       var out = s.a || ("https://" + s.u);
-      cta = '<a class="btn btn-cta" data-cta href="' + esc(out) + '" target="_blank" rel="noopener nofollow sponsored" data-track-out data-default-label="' + esc(defLabel) + '" data-offer-label="' + esc(offLabel) + '">' + (hasOf ? offLabel : defLabel) + "</a>";
+      cta = '<a class="btn btn-cta" data-cta href="' + esc(out) + '" target="_blank" rel="noopener nofollow sponsored" data-track-out title="' + esc(out) + '"><span class="dom">' + esc(cleanDomain(s.u)) + "</span>" + ARROW_SVG + "</a>";
     } else {
       cta = '<span class="btn btn-cta is-off" aria-disabled="true">' + (isZh ? "待核验" : "Pending") + "</span>";
     }
@@ -187,7 +189,7 @@ module.exports = function makeCard(cfg) {
       'data-n="' + esc(s.n) + '"', 'data-nl="' + esc(nm) + '"', 'data-o="' + esc(org) + '"',
       'data-k="' + esc(strength) + '"', bt ? 'data-bt="' + esc(bt) + '"' : "",
       'data-p="' + esc(tipP) + '"', 'data-f="' + esc(tipF) + '"',
-      'data-est="' + esc(est.v) + '"', 'data-est2="' + esc(est.s) + '"', 'data-spec="' + esc(spec) + '"',
+      'data-est="' + esc(est.v) + '"', 'data-est2="' + esc(est.s) + '"', 'data-spec="' + esc(spec) + '"', 'data-link="' + esc(detailHref) + '"',
       'data-vs="' + vState + '"', 'data-vd="' + CHECKED + '"',
       'data-c="' + s.c + '"', 'data-rg="' + (s.rg || "cn") + '"', 'data-ok="' + (ok ? 1 : 0) + '"',
       'data-of="' + (hasOf ? 1 : 0) + '"', 'data-exp="' + esc(s.of && s.of.expiresAt ? s.of.expiresAt : "") + '"',
@@ -195,10 +197,9 @@ module.exports = function makeCard(cfg) {
     ].filter(Boolean).join(" ");
 
     return '<article ' + attrs + ">" +
-      '<div class="c-top">' + ico + '<div class="c-ttl"><div class="nm"><span class="nmt">' + esc(nm) + '</span></div><div class="og">' + esc(org) + '</div></div><div class="pr-lg' + (priceMute ? " mute" : "") + '">' + esc(label) + '</div><button type="button" class="pv" data-pv aria-label="' + (isZh ? "快速预览" : "Quick preview") + '" aria-expanded="false"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.2"/><path d="M12 11v5.2"/><circle cx="12" cy="7.9" r=".9" fill="currentColor" stroke="none"/></svg></button></div>' +
+      '<div class="c-top"><a class="ico-link" href="' + esc(detailHref) + '" tabindex="-1" aria-hidden="true">' + ico + '</a><div class="c-ttl"><div class="nm"><a class="nmlink" href="' + esc(detailHref) + '"><span class="nmt">' + esc(nm) + '</span></a></div><div class="og">' + esc(org) + '</div></div><div class="pr-lg' + (priceMute ? " mute" : "") + '">' + esc(label) + "</div></div>" +
       ofHtml + microsHtml +
-      l3 +
-      '<div class="c-foot">' + luHtml + '<div class="c-act"><a class="btn ghost" href="' + esc(detailHref) + '">' + (isZh ? "算细账" : "Details") + "</a>" + cta + "</div></div>" +
+      '<div class="c-foot">' + luHtml + '<div class="c-act">' + cta + "</div></div>" +
       "</article>";
   }
   return cardHTML;

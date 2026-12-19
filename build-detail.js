@@ -156,7 +156,7 @@ function buildPage(s, d, lang) {
 <script type="application/ld+json">
 ${JSON.stringify(ld, null, 1)}
 </script>
-<link rel="stylesheet" href="/assets/css/ds.css?v=5">
+<link rel="stylesheet" href="/assets/css/ds.css?v=6">
 </head>
 <body>
 <header class="hd"><div class="wrap hd-in">
