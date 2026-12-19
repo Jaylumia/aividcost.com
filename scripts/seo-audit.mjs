@@ -94,6 +94,13 @@ if (fs.existsSync(sitemapPath)) {
   }
 }
 
+// Markdown for Agents（$0 内容协商）：每个 HTML 页必须有同名 .md 镜像；.md 不得进入 sitemap.xml
+for (const f of htmlFiles) {
+  const mdFile = f.endsWith(".html") ? f.slice(0, -5) + ".md" : f + ".md";
+  if (!fs.existsSync(mdFile)) fixes.push(`[FIX] ${fileToUrl(f)} 缺少 Markdown 镜像: ${path.relative(SITE_ROOT, mdFile).split(path.sep).join("/")}`);
+}
+for (const sUrl of sitemapUrls) if (sUrl.toLowerCase().includes(".md")) fixes.push(`[FIX] sitemap.xml 不应包含 Markdown 镜像: ${sUrl}`);
+
 // 第一遍：收集全部页面 URL，用于判断某页是否存在双语镜像
 const allPageUrls = new Set(htmlFiles.map((f) => fileToUrl(f)));
 

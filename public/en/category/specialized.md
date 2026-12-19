@@ -1,0 +1,89 @@
+---
+title: "Single-step Tools: 11 AI video creation platforms compared"
+canonical: https://aividcost.com/en/category/specialized.html
+lang: en
+checked: 2026-12-19
+---
+
+# Single-step Tools
+
+Tools that cover a single step of the chain. **11** tools in this layer.
+
+### RunningHub — Haima Cloud · —
+- Site Perk: Sign-up compute credits
+- Tags: ComfyUI
+- Strength: largest ComfyUI node and model library
+- Watch out: Node workflows have the steepest learning curve
+- Links: [Details](https://aividcost.com/en/pricing.html) · [Free Credits ↗](https://runninghub.cn)
+
+### LiblibAI — Liblib · —
+- Site Perk: Free model downloads
+- Tags: LoRA
+- Strength: model and asset community, LoRA and character art
+- Watch out: Model and asset library, not a video maker
+- Links: [Details](https://aividcost.com/en/pricing.html) · [Free Credits ↗](https://liblib.art)
+
+### 蝉镜 — Chanmama · —
+- Strength: digital human cloning and live streaming
+- Links: [Details](https://aividcost.com/en/pricing.html)
+
+### 有言 AI — Xmov (Mofa AI) · —
+- Strength: 3D avatar presenters for corporate video
+- Links: [Details](https://aividcost.com/en/pricing.html)
+
+### 摄图 AI — 699pic · —
+- Strength: covers, posters and commercial-safe assets
+- Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://699pic.com)
+
+### Synthesia — Synthesia · —
+- Site Perk: Basic: ~10 free minutes/mo (watermarked)
+- Strength: corporate training avatars, 140+ languages, SCORM export
+- Watch out: Avatars still feel AI; best for presenter-style video
+- Links: [Details](https://aividcost.com/en/pricing.html) · [Free Credits ↗](https://synthesia.io)
+
+### HeyGen — HeyGen · $29/mo
+- Site Perk: 3 watermarked videos per month
+- Strength: lip-sync translation in 175+ languages, 4K export from Pro
+- Watch out: Lip-sync dubbing uses 6–10 credits/min; volume needs Pro
+- Pricing: Creator $29 (600 credits) · Pro $49 (1,000) · Business $149 (1,500; extra seats $20)
+- Free tier: Free: 3 watermarked videos/mo
+- Links: [Details](https://aividcost.com/en/tools/heygen/) · [Free Credits ↗](https://heygen.com)
+
+### D-ID — D-ID · —
+- Site Perk: Trial credits available
+- Tags: API / talking head
+- Strength: lightweight talking-head API
+- Watch out: Talking-head only; narrow feature set
+- Links: [Details](https://aividcost.com/en/pricing.html) · [Free Credits ↗](https://d-id.com)
+
+### ElevenLabs — ElevenLabs · $22/mo
+- Site Perk: 10,000 credits per month
+- Strength: voice quality and cloning benchmark
+- Watch out: Dubbing bills per output language; multilingual multiplies usage
+- Pricing: Starter $6 (30k) · Creator $22 (121k) · Pro $99 (600k) · Scale $299 (1.8M) · Business $990 (6M) credits
+- Free tier: Free: 10,000 credits/mo
+- Links: [Details](https://aividcost.com/en/tools/elevenlabs/) · [Free Credits ↗](https://elevenlabs.io)
+
+### Descript — Descript · —
+- Strength: text-based editing, voice cloning and long-form
+- Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://descript.com)
+
+### Domo AI — Domo AI · —
+- Strength: footage restyling into animation
+- Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://domoai.app)
+
+## Keep reading
+
+[All 72 tools →](https://aividcost.com/en/index.html) [Pricing comparison →](https://aividcost.com/en/pricing.html) [Seedance hub →](https://aividcost.com/en/seedance/index.html) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack.html)
+
+- **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
+- **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.
+- **No fake codes**: No invented discount codes or fake countdowns. Every signup perk points to the destination's own official page.
+
+**Affiliate disclosure (FTC):**Some outbound links on this site are affiliate links. If you sign up or purchase through them we may earn a commission, at no extra cost to you. It does not affect listing order, verification or the Watch out notes.
+
+Prices checked 2026-12-19 · Links checked 2026-12-18 · FX baseline 1 USD = 6.7 CNY · Listing is not an endorsement.
+
+[About](https://aividcost.com/en/about.html) [Privacy](https://aividcost.com/en/privacy.html) [Disclaimer](https://aividcost.com/en/disclaimer.html) [Contact](https://aividcost.com/en/contact.html) [Submit](https://aividcost.com/en/submit.html) [Partnership](https://aividcost.com/en/media-kit.html)
+
+Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com)

@@ -1,0 +1,25 @@
+# aividcost
+
+> AI 视频创作平台导航（中文 + English）：收录 72 个创作端工具（国内 48 / 海外 24），逐项标注单秒成本、官网新人免费额度、擅长与避坑短板。只收创作端，不含发行与分账平台；不售卖排名。
+
+## Markdown for agents
+
+- Every HTML page has a Markdown twin at the same path with `.md` (e.g. `/pricing.md`, `/en/seedance/2-6.md`).
+- Or send `Accept: text/markdown` to any page URL and this site returns the Markdown mirror.
+- Machine-readable index: https://aividcost.com/.well-known/ai-catalog.json · Sitemap: https://aividcost.com/sitemap.xml
+
+## Key pages
+
+- [价格对照 / Pricing](https://aividcost.com/pricing.html): 21+ AI video models per-second cost, subscription tiers, episode calculator. Markdown: https://aividcost.com/pricing.md
+- [English pricing](https://aividcost.com/en/pricing.html): same tables in English. Markdown: https://aividcost.com/en/pricing.md
+- [Seedance 专题](https://aividcost.com/seedance/): Seedance 2.6 / 3.0 / 2.5 versions, specs and prices. Markdown: https://aividcost.com/seedance/index.md
+- [Seedance 2.6](https://aividcost.com/seedance/2-6.html): flagship ¥1.5–6.0/sec, Flash ¥0.6–1.2/sec, native audio. Markdown: https://aividcost.com/seedance/2-6.md
+- [Seedance 3.0](https://aividcost.com/seedance/3-0.html): not released; confirmed vs unannounced. Markdown: https://aividcost.com/seedance/3-0.md
+- [AI 短剧工作流](https://aividcost.com/workflows/free-stack.html): zero-budget / indie / studio stacks. Markdown: https://aividcost.com/workflows/free-stack.md
+- [关于 / About](https://aividcost.com/about.html): scope, three-state link verification, pricing check dates. Markdown: https://aividcost.com/about.md
+- [English home](https://aividcost.com/en/): all 72 tools in English. Markdown: https://aividcost.com/en/index.md
+
+## Notes
+
+- Prices checked 2026-12-19; FX baseline 1 USD = 6.7 CNY. Links carry three states: verified / unchecked / pending.
+- Outbound links may be affiliate links (rel="sponsored"); this never affects listing order, verification or caveats.

@@ -1,0 +1,82 @@
+---
+title: "Zero-budget stack: AI video production stack (First clip at $0) | aividcost"
+canonical: https://aividcost.com/en/workflows/free-stack.html
+lang: en
+checked: 2026-12-19
+---
+
+# Zero-budget stack
+
+Everything on free credits: sign-up grants and daily free tiers are enough to finish one 30–60s sample.
+
+First clip at $0 · ¥0 per episode (within free tiers) · First clip: 1–2 hours
+
+## Pipeline
+
+| Step | What to use | Cost |
+| --- | --- | --- |
+| Script | Expand with built-in tools or a free chat model | ¥0 |
+| Character sheets | Jimeng: 260 sign-up credits | ¥0 |
+| Video | Zhipu Qingying (basic free) → Hailuo AI (daily credits) | ¥0 |
+| Voice | Built-in TTS, or ElevenLabs 10k free credits | ¥0 |
+| Edit | CapCut free tier | ¥0 |
+
+**Heads up：**Free tiers add watermarks or cap at 720p — check commercial terms before publishing; queues are long at peak.
+
+## Tools in this stack
+
+### 即梦 — ByteDance · From ¥69/mo
+- Site Perk: Sign-up credits (720p, watermarked)
+- Tags: Seedance
+- Strength: multi-shot narrative and anime-grade visuals, tied into CapCut
+- Watch out: Seedance queues run long at peak; free tier is watermarked
+- Pricing: Basic ¥69/mo (725 credits) · Standard ¥199/mo (2,210) · Advanced ¥998/mo (12,320) · Super ¥4,299/mo (54,600)
+- Free tier: Sign-up credits; unlimited Seedance 2.0 Fast / Mini on Basic and Standard
+- Recent update: 12-18 Seedance 2.6 now available
+- Links: [Details](https://aividcost.com/en/tools/jimeng/) · [Free Credits ↗](https://jimeng.jianying.com)
+
+### 智谱清影 — Zhipu AI · Free tier
+- Site Perk: Basic generation open for free
+- Strength: zero-cost basic generation
+- Watch out: Basic-tier capability only; not a main pipeline
+- Pricing: Basic video generation free
+- Free tier: Free basic generation
+- Links: [Details](https://aividcost.com/en/tools/zhipu-qingying/) · [Free Credits ↗](https://chatglm.cn)
+
+### 海螺 AI — MiniMax · From ¥105/mo
+- Site Perk: Daily free quota + starter credit pack
+- Tags: H3
+- Strength: high-motion action and native stereo audio
+- Watch out: Audio is a relative weak spot; dub separately
+- Pricing: Basic ¥105/mo (¥55 promo, 1,000 shells) · Standard ¥385/mo (¥196 promo, 4,500) · Master ¥799/mo (¥463 promo, 10,000)
+- Free tier: Daily free quota; sign-up gift pack
+- Links: [Details](https://aividcost.com/en/tools/hailuo-ai/) · [Free Credits ↗](https://hailuoai.com)
+
+### ElevenLabs — ElevenLabs · $22/mo
+- Site Perk: 10,000 credits per month
+- Strength: voice quality and cloning benchmark
+- Watch out: Dubbing bills per output language; multilingual multiplies usage
+- Pricing: Starter $6 (30k) · Creator $22 (121k) · Pro $99 (600k) · Scale $299 (1.8M) · Business $990 (6M) credits
+- Free tier: Free: 10,000 credits/mo
+- Links: [Details](https://aividcost.com/en/tools/elevenlabs/) · [Free Credits ↗](https://elevenlabs.io)
+
+### CapCut — ByteDance · —
+- Site Perk: Free tier + 200 sign-up credits
+- Strength: editing plus AI generation, TikTok-native workflow
+- Watch out: Templates limit deep customisation; check data compliance
+- Recent update: 12-18 Seedance 2.6 entry added
+- Links: [Details](https://aividcost.com/en/pricing.html) · [Free Credits ↗](https://capcut.com)
+
+[Zero-budget](https://aividcost.com/en/workflows/free-stack.html) [Indie budget](https://aividcost.com/en/workflows/indie-budget.html) [Studio pipeline](https://aividcost.com/en/workflows/studio-pipeline.html) [Pricing →](https://aividcost.com/en/pricing.html)
+
+- **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
+- **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.
+- **No fake codes**: No invented discount codes or fake countdowns. Every signup perk points to the destination's own official page.
+
+**Affiliate disclosure (FTC):**Some outbound links on this site are affiliate links. If you sign up or purchase through them we may earn a commission, at no extra cost to you. It does not affect listing order, verification or the Watch out notes.
+
+Prices checked 2026-12-19 · Links checked 2026-12-18 · FX baseline 1 USD = 6.7 CNY · Listing is not an endorsement.
+
+[About](https://aividcost.com/en/about.html) [Privacy](https://aividcost.com/en/privacy.html) [Disclaimer](https://aividcost.com/en/disclaimer.html) [Contact](https://aividcost.com/en/contact.html) [Submit](https://aividcost.com/en/submit.html) [Partnership](https://aividcost.com/en/media-kit.html)
+
+Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com)

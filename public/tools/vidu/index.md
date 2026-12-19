@@ -1,0 +1,68 @@
+---
+title: "Vidu 是什么？价格、免费额度与适用场景 - aividcost"
+canonical: https://aividcost.com/tools/vidu/
+lang: zh-CN
+checked: 2026-12-19
+---
+
+# Vidu 是什么？
+
+以参考生视频见长，多主体一致性控制较细。首尾帧控制能力强，适合人物戏与镜头语言较复杂的场景。
+
+视频生成模型 · 生数科技 · 定价 按积分 · 已核验 · 最后核对 2026-12-18
+
+- **定价**: 按积分
+- **免费额度**: 注册免费体验额度
+- **最适合**: 人物演绎
+- **不适合**: 工业化批量生产（更适合嵌入既有工作流）
+
+## Vidu 详细介绍
+
+vidu.cn。参考生视频是主要能力，首尾帧控制较细。S2 支持数字人与实时编辑。
+
+Vidu 属于「视频生成模型」一类，适合：人物演绎、镜头语言、动漫风内容。若需求为「工业化批量生产（更适合嵌入既有工作流）」，则不适合。
+
+## 关键参数
+
+- **厂商**: **生数科技**
+- **定位**: 视频生成模型
+- **擅长**: 参考生视频，多主体与首尾帧一致性强，单价低
+- **支持模型 / 能力**: Vidu Q4 / S2
+- **时长 / 上限**: 约 16 秒，2K / 4K
+- **一致性 / 控制**: 15 张参考图 + 3 段参考音频 · 多主体一致性
+- **定价**: 会员订阅 + 积分包，按模型和时长扣
+- **免费额度**: 注册免费体验额度
+- **适合谁**: 人物演绎、镜头语言、动漫风内容
+- **不适合谁**: 工业化批量生产（更适合嵌入既有工作流）
+- **官网**: vidu.cn
+- **最后核对**: 2026-12-18
+
+[访问官网 ↗](https://vidu.cn) [看单价对照 →](https://aividcost.com/pricing.html)
+
+## 同类对比
+
+[即梦](https://aividcost.com/tools/jimeng/) [可灵 AI](https://aividcost.com/tools/kling-ai/) [智谱清影](https://aividcost.com/tools/zhipu-qingying/) [通义万相](https://aividcost.com/tools/tongyi-wanxiang/) [PixVerse](https://aividcost.com/tools/pixverse/) [SkyReels](https://aividcost.com/tools/skyreels/) [海螺 AI](https://aividcost.com/tools/hailuo-ai/) [Runway](https://aividcost.com/tools/runway/) [Higgsfield](https://aividcost.com/tools/higgsfield/) [全部视频生成模型 →](https://aividcost.com/category/models.html)
+
+## 常见问题
+
+#### Vidu 多少钱？
+
+会员订阅 + 积分包，按模型和时长扣。免费额度：注册免费体验额度。
+
+#### Vidu 适合做什么，不适合什么？
+
+适合：人物演绎、镜头语言、动漫风内容。不适合：工业化批量生产（更适合嵌入既有工作流）。
+
+#### Vidu 官网是哪个？
+
+官网 vidu.cn。链接已实测可访问。
+
+- **独立人工核验**: 价格与免费额度按官网公开页逐项核对，链接分「已核验 / 未检测 / 待核验」三态，不售卖排名。
+- **更新节奏**: Seedance 2.6 / 3.0 等版本变动 24 小时内更新；价格核对日期标注在每张卡片与价格页。
+- **零折扣码**: 本站不放任何伪造折扣码或倒计时，所有新人福利均指向目标官网官方活动页。
+
+**联盟披露（FTC）：**本站部分外链为联盟推广链接。您通过链接注册或购买，我们可能获得佣金，不影响您的支付价格，也不影响收录顺序、核验结论与「避坑」内容。
+
+数据整理自官方发布、公开报道与第三方评测，最后核对 2026-12-18。报价与权益随时会变，以官网为准。收录不等于推荐。 [隐私政策](https://aividcost.com/privacy.html) · [免责声明](https://aividcost.com/disclaimer.html)
+
+联络：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com) · [模型与价格](https://aividcost.com/pricing.html)

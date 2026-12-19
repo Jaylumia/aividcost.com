@@ -1,0 +1,68 @@
+---
+title: "Runway 是什么？价格、免费额度与适用场景 - aividcost"
+canonical: https://aividcost.com/tools/runway/
+lang: zh-CN
+checked: 2026-12-19
+---
+
+# Runway 是什么？
+
+海外综合能力较均衡的一档，强项在后期：Aleph 2.0 支持先预览单帧再整段渲染，Act-Two 可迁移实拍表演。平台已接入 Seedance 2.5、Kling 4.0、HappyWan 与 Nano Banana Pro。
+
+视频生成模型 · Runway AI · 定价 $15/月 · 未检测 · 最后核对 2026-12-18
+
+- **定价**: $15/月
+- **免费额度**: Free：一次性 125 积分，永不过期
+- **最适合**: 剪辑控制
+- **不适合**: 只用单一模型、对价格敏感的个人
+
+## Runway 详细介绍
+
+runwayml.com。Standard $15（625 积分）/ Pro $35（2,250）/ Max $95（9,500），年付 $12 / $28 / $76。Gen-4.5 每 5 秒 60 积分；Aleph 2.0 每 5 秒 140 积分；Kling 4.0 1080p 每 5 秒 118 积分。平台另接入 Seedance 2.5、HappyWan、Nano Banana Pro，并提供 App Studio、Runway Ads 与 MCP。口碑：Gen-4.5 的画面上限获普遍认可，Aleph 帧级编辑被视为核心优势；常见抱怨集中在积分消耗快、高峰时段排队与客服响应慢。
+
+Runway 属于「视频生成模型」一类，适合：剪辑控制、电影感生成、需要多模型统一账单的团队。若需求为「只用单一模型、对价格敏感的个人」，则不适合。
+
+## 关键参数
+
+- **厂商**: **Runway AI**
+- **定位**: 视频生成模型
+- **擅长**: 电影感画质、Aleph 帧级编辑与表演迁移，多模型同账单
+- **支持模型 / 能力**: Gen-4.5 / Aleph 2.0 / Act-Two
+- **时长 / 上限**: Standard 625 积分/月（约 10 条 5 秒 Gen-4.5）
+- **一致性 / 控制**: 帧级编辑 · 表演捕捉 · 多模型聚合
+- **定价**: Standard $15（625 积分） · Pro $35（2,250） / Max $95（9,500） · 年付 $12 / $28 / $76 / 平台已含 Seedance 2.5、Kling 4.0、HappyWan、Nano Banana Pro
+- **免费额度**: Free：一次性 125 积分，永不过期
+- **适合谁**: 剪辑控制、电影感生成、需要多模型统一账单的团队
+- **不适合谁**: 只用单一模型、对价格敏感的个人
+- **官网**: runwayml.com
+- **最后核对**: 2026-12-18
+
+[访问官网 ↗](https://runwayml.com) [看单价对照 →](https://aividcost.com/pricing.html)
+
+## 同类对比
+
+[即梦](https://aividcost.com/tools/jimeng/) [可灵 AI](https://aividcost.com/tools/kling-ai/) [智谱清影](https://aividcost.com/tools/zhipu-qingying/) [通义万相](https://aividcost.com/tools/tongyi-wanxiang/) [Vidu](https://aividcost.com/tools/vidu/) [PixVerse](https://aividcost.com/tools/pixverse/) [SkyReels](https://aividcost.com/tools/skyreels/) [海螺 AI](https://aividcost.com/tools/hailuo-ai/) [Higgsfield](https://aividcost.com/tools/higgsfield/) [全部视频生成模型 →](https://aividcost.com/category/models.html)
+
+## 常见问题
+
+#### Runway 多少钱？
+
+Standard $15（625 积分） · Pro $35（2,250） Max $95（9,500） · 年付 $12 / $28 / $76 平台已含 Seedance 2.5、Kling 4.0、HappyWan、Nano Banana Pro。免费额度：Free：一次性 125 积分，永不过期。
+
+#### Runway 适合做什么，不适合什么？
+
+适合：剪辑控制、电影感生成、需要多模型统一账单的团队。不适合：只用单一模型、对价格敏感的个人。
+
+#### Runway 官网是哪个？
+
+官网 runwayml.com。该站为海外站点，本机网络未能连通，域名按官方填写。
+
+- **独立人工核验**: 价格与免费额度按官网公开页逐项核对，链接分「已核验 / 未检测 / 待核验」三态，不售卖排名。
+- **更新节奏**: Seedance 2.6 / 3.0 等版本变动 24 小时内更新；价格核对日期标注在每张卡片与价格页。
+- **零折扣码**: 本站不放任何伪造折扣码或倒计时，所有新人福利均指向目标官网官方活动页。
+
+**联盟披露（FTC）：**本站部分外链为联盟推广链接。您通过链接注册或购买，我们可能获得佣金，不影响您的支付价格，也不影响收录顺序、核验结论与「避坑」内容。
+
+数据整理自官方发布、公开报道与第三方评测，最后核对 2026-12-18。报价与权益随时会变，以官网为准。收录不等于推荐。 [隐私政策](https://aividcost.com/privacy.html) · [免责声明](https://aividcost.com/disclaimer.html)
+
+联络：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com) · [模型与价格](https://aividcost.com/pricing.html)

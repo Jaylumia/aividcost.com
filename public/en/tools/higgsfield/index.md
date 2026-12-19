@@ -1,0 +1,68 @@
+---
+title: "Higgsfield: pricing, free tier and who it is (not) for - aividcost"
+canonical: https://aividcost.com/en/tools/higgsfield/
+lang: en
+checked: 2026-12-19
+---
+
+# What is Higgsfield?
+
+30+ models in one bill; Soul ID, Cinema Studio, Lipsync; from $9/mo yearly.
+
+Video Generation Models · Higgsfield AI · Price $9/mo · Verified · Checked 2026-12-18
+
+- **Pricing**: $9/mo
+- **Free tier**: Credits by tier
+- **Best for**: Ads and short films
+- **Not for**: Buyers optimizing purely for the cheapest single model
+
+## Higgsfield in detail
+
+higgsfield.ai. Plans (Dec 2026): Basic $9/mo (120 credits, yearly), Plus $49/mo or $25 yearly (1,000 credits), Ultra $129/mo or $45 yearly (3,000 credits). #1 in global AI video-generation site traffic in March 2026 (24.7M visits). Community verdict: Soul ID identity lock and Marketing Studio (1,500+ ad templates) are the headline strengths; premium models such as Cinema Studio 4.0 burn credits quickly.
+
+Higgsfield sits in the "Video Generation Models" layer: Ads and short films, teams wanting many models in one bill. If your need is "Buyers optimizing purely for the cheapest single model", it is not the right fit.
+
+## Key specs
+
+- **Vendor**: **Higgsfield AI**
+- **Layer**: Video Generation Models
+- **Strength**: 30+ models on one bill, Soul ID identity lock, Cinema Studio camera control
+- **Models / capability**: 30+ models (Cinema Studio 4.0, Soul ID and more)
+- **Length / cap**: Credit based
+- **Consistency / control**: Character consistency · camera presets · lip-sync
+- **Pricing**: Basic $9 (120 credits, yearly) · Plus $49/mo (yearly $25, 1,000) · Ultra $129/mo (yearly $45, 3,000)
+- **Free tier**: Credits by tier
+- **Best for**: Ads and short films, teams wanting many models in one bill
+- **Not for**: Buyers optimizing purely for the cheapest single model
+- **Official site**: higgsfield.ai
+- **Last checked**: 2026-12-18
+
+[Visit official site ↗](https://higgsfield.ai) [Compare per-second cost →](https://aividcost.com/en/pricing.html)
+
+## Same category
+
+[Jimeng (Dreamina)](https://aividcost.com/en/tools/jimeng/) [Kling AI](https://aividcost.com/en/tools/kling-ai/) [Zhipu Qingying](https://aividcost.com/en/tools/zhipu-qingying/) [Tongyi Wanxiang](https://aividcost.com/en/tools/tongyi-wanxiang/) [Vidu](https://aividcost.com/en/tools/vidu/) [PixVerse](https://aividcost.com/en/tools/pixverse/) [SkyReels](https://aividcost.com/en/tools/skyreels/) [Hailuo AI](https://aividcost.com/en/tools/hailuo-ai/) [Runway](https://aividcost.com/en/tools/runway/) [All Video Generation Models →](https://aividcost.com/en/category/models.html)
+
+## FAQ
+
+#### How much does Higgsfield cost?
+
+Basic $9 (120 credits, yearly) · Plus $49/mo (yearly $25, 1,000) · Ultra $129/mo (yearly $45, 3,000). Free tier: Credits by tier.
+
+#### What is Higgsfield best for?
+
+Best for: Ads and short films, teams wanting many models in one bill. Not for: Buyers optimizing purely for the cheapest single model.
+
+#### What is the official site for Higgsfield?
+
+higgsfield.ai. Link tested reachable.
+
+- **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
+- **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.
+- **No fake codes**: No invented discount codes or fake countdowns. Every signup perk points to the destination's own official page.
+
+**Affiliate disclosure (FTC):**Some outbound links on this site are affiliate links. If you sign up or purchase through them we may earn a commission, at no extra cost to you. It does not affect listing order, verification or the Watch out notes.
+
+Compiled from official announcements, public reporting and third-party reviews; last checked 2026-12-18. Prices change — verify on the official site. Listing is not endorsement. [Privacy](https://aividcost.com/en/privacy.html) · [Disclaimer](https://aividcost.com/en/disclaimer.html)
+
+Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com) · [Pricing](https://aividcost.com/en/pricing.html)

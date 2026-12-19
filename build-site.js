@@ -347,7 +347,7 @@ ${w.steps.map(st => `<tr><td>${esc(st[0])}</td><td>${esc(st[1])}</td><td class="
 /* ---------------- legal / submit ---------------- */
 const LEGAL = [
   ["about.html", "about", "关于我们", "About", "我们收录什么、怎么核验", "What we list and how we verify",
-    "关于aividcost：收录范围、三态核验标准与编辑原则｜aividcost",
+    "关于 aividcost：收录范围、三态核验标准与编辑原则｜aividcost",
     `aividcost只收录 AI 视频创作端工具（不含发行平台），共 ${SITES.length} 个站点、5 大分类；说明收录范围、三态链接核验标准与价格核对方式。`,
     "About aividcost: what we list and how we verify links | aividcost",
     `aividcost lists ${SITES.length} creation-side AI video tools across five layers, with three link verification states and dated price checks.`],
