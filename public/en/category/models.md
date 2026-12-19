@@ -11,7 +11,7 @@ Foundation engines that generate footage; they do not assemble a drama. **25** t
 
 ### Runway — Runway AI · $15/mo
 - Site Perk: Free tier: 125 credits once
-- Tags: Gen-4.5 / Aleph 2.0
+- Tags: Gen-4.5 / Aleph 2.0 / Free tier
 - Strength: Cinematic quality, Aleph frame-level editing, performance capture and many models on one bill
 - Watch out: Credits burn fast; Standard covers only ~25s of Gen-4.5
 - Pricing: Standard $15 (625 credits) · Pro $35 (2,250) · Max $95 (9,500); yearly $12 / $28 / $76. Also hosts Seedance 2.5, Kling 4.0, HappyWan, Nano Banana Pro
@@ -20,7 +20,7 @@ Foundation engines that generate footage; they do not assemble a drama. **25** t
 
 ### 可灵 AI — Kuaishou · From ~$8.7/mo
 - Site Perk: Daily credits for non-members
-- Tags: Kling 4.5 Preview
+- Tags: Kling 4.5 Preview / Free tier
 - Strength: Large motion, stable long takes and native 4K realism
 - Watch out: Peak-hour queues; high-quality modes burn credits fast
 - Pricing: Gold ¥58 · Platinum ¥234 · Diamond ¥586 · Black Diamond ¥4,049 per month
@@ -30,7 +30,7 @@ Foundation engines that generate footage; they do not assemble a drama. **25** t
 
 ### 海螺 AI — MiniMax · From ~$15.7/mo
 - Site Perk: Daily free quota + starter credit pack
-- Tags: H3
+- Tags: H3 / Free tier
 - Strength: High-motion action and native stereo audio
 - Watch out: Audio is a relative weak spot; dub separately
 - Pricing: Basic ¥105/mo (¥55 promo, 1,000 shells) · Standard ¥385/mo (¥196 promo, 4,500) · Master ¥799/mo (¥463 promo, 10,000)
@@ -39,7 +39,7 @@ Foundation engines that generate footage; they do not assemble a drama. **25** t
 
 ### 即梦 — ByteDance · From ~$10.3/mo
 - Site Perk: Sign-up credits (720p, watermarked)
-- Tags: Seedance
+- Tags: Seedance / Free tier
 - Strength: Multi-shot narrative and anime-grade visuals, tied into CapCut
 - Watch out: Seedance queues run long at peak; free tier is watermarked
 - Pricing: Basic ¥69/mo (725 credits) · Standard ¥199/mo (2,210) · Advanced ¥998/mo (12,320) · Super ¥4,299/mo (54,600)
@@ -49,7 +49,7 @@ Foundation engines that generate footage; they do not assemble a drama. **25** t
 
 ### Vidu — Shengshu Technology · Credits
 - Site Perk: Free trial credits on sign-up
-- Tags: Q4 / 2K/4K
+- Tags: Q4 / 2K/4K / Free tier
 - Strength: Reference-to-video with strong multi-subject and keyframe control, low cost
 - Watch out: Weaker on long-form stability; best for short clips
 - Pricing: Subscription + credit packs, metered by model and duration
@@ -65,7 +65,7 @@ Foundation engines that generate footage; they do not assemble a drama. **25** t
 
 ### Pika — Pika Labs · From $10/mo
 - Site Perk: Free tier, all models, non-commercial
-- Tags: Pikaffects
+- Tags: Pikaffects / Free tier
 - Strength: Social effect templates, fast turnaround and low cost per clip
 - Watch out: No commercial licence on Free/Starter; 30s clip cap
 - Pricing: From $10/mo. Full plan list on the vendor site.
@@ -81,7 +81,7 @@ Foundation engines that generate footage; they do not assemble a drama. **25** t
 
 ### Muse — Meta · $0.08/s
 - Site Perk: Free tier available (limits unpublished)
-- Tags: Muse Video 2
+- Tags: Muse Video 2 / Free tier
 - Strength: Native synced audio, 4–30s single takes, automatic multi-shot stitching and chat-based video edits
 - Watch out: Consumer output is 720p / 24fps only; API bills input video per second too
 - Pricing: Free in Muse app & Meta AI (limits unpublished) · Power $20/mo · Maximum $100/mo · API: Muse Video 2 $0.08/sec (input + output video billed), Muse Image 2 $0.01/image
@@ -98,6 +98,7 @@ Foundation engines that generate footage; they do not assemble a drama. **25** t
 
 ### Krea — Krea AI · From $9/mo
 - Site Perk: 100 compute units per day
+- Tags: Free tier
 - Strength: 64+ models side by side, LoRA training to lock a character
 - Watch out: All video models need Pro ($42/mo)
 - Pricing: From $9/mo. Full plan list on the vendor site.
@@ -106,7 +107,7 @@ Foundation engines that generate footage; they do not assemble a drama. **25** t
 
 ### Kavel AI — Kavel · From $8.33/mo
 - Site Perk: 20 sign-in credits + daily check-in (~100/week); free engine without an account
-- Tags: Seedance 2.5
+- Tags: Seedance 2.5 / Free tier
 - Strength: 33 image + video models on one credit balance, cost preview before every run, failed runs refunded
 - Watch out: Free tier is watermarked with no commercial licence; credits pricing hides the real per-second cost
 - Pricing: Starter $8.33/mo (billed $100/yr, 23,100 credits/yr) · Creator $24/mo yearly / $29.90 monthly · Pro $30/mo yearly / $49.90 monthly · One-time packs from $19.90 (2,800 credits, never expire)
@@ -127,6 +128,7 @@ Foundation engines that generate footage; they do not assemble a drama. **25** t
 
 ### Pollo AI — Pollo · From €13/mo
 - Site Perk: Free credits available
+- Tags: Free tier
 - Strength: One-stop multi-model aggregator with flexible plans
 - Watch out: Aggregator pricing runs above direct; promos fluctuate
 - Pricing: From €13/mo. Full plan list on the vendor site.
@@ -150,6 +152,7 @@ Foundation engines that generate footage; they do not assemble a drama. **25** t
 
 ### 智谱清影 — Zhipu AI · Free tier
 - Site Perk: Basic generation open for free
+- Tags: Free tier
 - Strength: Zero-cost basic generation
 - Watch out: Basic-tier capability only; not a main pipeline
 - Pricing: Basic video generation free
@@ -158,7 +161,7 @@ Foundation engines that generate footage; they do not assemble a drama. **25** t
 
 ### PixVerse — AIsphere · Credits
 - Site Perk: Free credits available
-- Tags: V6 / CLI
+- Tags: V6 / CLI / Free tier
 - Strength: Social effect templates, multi-aspect ratios and CLI scripting
 - Watch out: Effect templates over long-form consistency
 - Pricing: Subscription + credits with effect templates
@@ -167,7 +170,7 @@ Foundation engines that generate footage; they do not assemble a drama. **25** t
 
 ### SkyReels — Kunlun Tech · Credits
 - Site Perk: Free trial credits
-- Tags: V4
+- Tags: V4 / Free tier
 - Strength: Multi-model aggregation, synced audio, overseas tie-in
 - Watch out: Aggregates several engines; no single best-in-class
 - Pricing: Subscription + credits; multi-model access
@@ -176,7 +179,7 @@ Foundation engines that generate footage; they do not assemble a drama. **25** t
 
 ### 火山引擎方舟 — ByteDance · Usage-based
 - Site Perk: New-account trial credits
-- Tags: API / Seedance 2.6
+- Tags: API / Seedance 2.6 / Free tier
 - Strength: Enterprise API for Seedance 2.6 / Seedream at scale
 - Watch out: Edit and Extend add input-video billing on top
 - Pricing: Usage-based. Full plan list on the vendor site.

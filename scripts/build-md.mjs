@@ -82,7 +82,7 @@ function findAll(n, pred, out = []) {
 function findAllCls(n, c) { return findAll(n, x => hasCls(x, c)); }
 
 const SKIP_TAGS = new Set(["script", "style", "svg", "noscript", "template", "input", "select", "button", "option", "textarea", "iframe", "head", "meta", "link", "canvas", "video", "source"]);
-const SKIP_CLS = new Set(["filterbar", "deepnav", "calc-ctrl", "calc-tabs", "calc-head", "calc-foot", "calc-top", "calc-more", "tip", "geo-banner", "crumb", "cmdk-backdrop", "tooltip", "sb", "m-top", "m-ctrl", "m-cats", "m-filters", "list-head", "sb-tip", "wh-tools"]);
+const SKIP_CLS = new Set(["filterbar", "deepnav", "calc-ctrl", "calc-tabs", "calc-head", "calc-foot", "calc-top", "calc-more", "tip", "geo-banner", "crumb", "cmdk-backdrop", "tooltip", "sb", "m-top", "m-ctrl", "m-cats", "m-filters", "list-head", "sb-tip", "wh-tools", "work-bar", "lang-switch", "sponsor-bar", "list-tools", "sort-seg", "sheet-backdrop"]);
 function skipNode(n) {
   if (!n || n.tag === "#text") return false;
   if (SKIP_TAGS.has(n.tag)) return true;
@@ -198,7 +198,7 @@ function renderCard(n) {
   const price = textOf(find(n, x => hasCls(x, "pr-lg")));
   const lines = [];
   lines.push(`### ${name}${org ? " — " + org : ""}${price ? " · " + price : ""}`);
-  const of = textOf(find(n, x => hasCls(x, "of")));
+  const of = (d["data-offer"] || "").trim() || textOf(find(n, x => hasCls(x, "of")));
   if (of) {
     const ofTxt = of.replace(/^✦\s*/, "").replace(/^\*\*(官网新人|Free Credits|Site Perk)\s*[:：]?\s*\*\*\s*/, "").replace(/^(官网新人|Free Credits|Site Perk)\s*[:：]?\s*/, "");
     lines.push(`- ${zh ? "官网新人" : "Site Perk"}: ${ofTxt}`);
@@ -414,6 +414,7 @@ function walk(dir, out = []) {
 
 const files = walk(PUB).sort();
 let written = 0, totalBytes = 0;
+const fullParts = [];
 for (const f of files) {
   const html = fs.readFileSync(f, "utf8");
   const rel = path.relative(PUB, f).replace(/\\/g, "/");
@@ -421,7 +422,9 @@ for (const f of files) {
   const out = f.replace(/\.html$/, ".md");
   fs.writeFileSync(out, md, "utf8");
   written++; totalBytes += Buffer.byteLength(md);
+  fullParts.push("<!-- page: /" + rel + " -->\n\n" + md);
 }
+fs.writeFileSync(path.join(PUB, "llms-full.txt"), "# aividcost — full Markdown bundle\n\nAll " + files.length + " pages. Canonical HTML stays at the same paths without the .md suffix; send Accept: text/markdown to any page URL for its mirror.\n\n" + fullParts.join("\n\n---\n\n"), "utf8");
 
 // llms.txt 与 .well-known/ai-catalog.json
 const sites = fs.existsSync(path.join(PUB, "data.js")) ? (() => {
@@ -441,7 +444,7 @@ const llms = `# aividcost
 - Every HTML page has a Markdown twin at the same path with \`.md\` (e.g. \`/pricing.md\`, \`/en/seedance/2-6.md\`).
 - Or send \`Accept: text/markdown\` to any page URL and this site returns the Markdown mirror.
 - Machine-readable index: ${DOM}/.well-known/ai-catalog.json · Sitemap: ${DOM}/sitemap.xml
-- API catalog (RFC 9727): ${DOM}/.well-known/api-catalog · Pricing data (JSON): ${DOM}/api/pricing.json
+- API catalog (RFC 9727): ${DOM}/.well-known/api-catalog · Pricing data (JSON): ${DOM}/api/pricing.json\n- Full Markdown bundle: ${DOM}/llms-full.txt
 
 ## Key pages
 
@@ -475,6 +478,7 @@ const catalog = {
     { type: "pricing", url: DOM + "/pricing.html", markdown: DOM + "/pricing.md" },
     { type: "sitemap", url: DOM + "/sitemap.xml", mediaType: "application/xml" },
     { type: "llms-txt", url: DOM + "/llms.txt", mediaType: "text/plain" },
+    { type: "llms-full-txt", url: DOM + "/llms-full.txt", mediaType: "text/plain" },
     { type: "markdown", url: DOM + "/en/seedance/2-6.md", mediaType: "text/markdown" },
     { type: "api-catalog", url: DOM + "/.well-known/api-catalog", mediaType: "application/linkset+json" },
     { type: "pricing-json", url: DOM + "/api/pricing.json", mediaType: "application/json" }

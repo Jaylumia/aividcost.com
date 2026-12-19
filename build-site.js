@@ -12,6 +12,7 @@ require(path.join(dir, "data.js"));
 require(path.join(dir, "detail-data.js"));
 require(path.join(dir, "content-en.js"));
 require(path.join(dir, "content-pages.js"));
+require(path.join(dir, "data", "sponsors.js"));
 
 const SITES = window.SITES, CATS = window.CATS, DETAIL = window.DETAIL;
 const EN = window.EN, PAGES = window.PAGES;
@@ -28,7 +29,15 @@ const DETAILS = Object.keys(DETAIL);
 const hasDetail = n => !!DETAIL[n];
 const cnN = SITES.filter(s => (s.rg || "cn") === "cn").length;
 const intlN = SITES.filter(s => s.rg === "intl").length;
-const cardHTML = makeCard({ PRICE, EN, DETAIL });
+const SPONSORS = window.SPONSORS || {};
+const cardHTML = makeCard({ PRICE, EN, DETAIL, pinned: { zh: ((SPONSORS.zh || {}).pinned || []), en: ((SPONSORS.en || {}).pinned || []) } });
+const PINNED_EN = (SPONSORS.en || {}).pinned || [];
+function pinFirstEn(list) {
+  return list.map((s, i) => ({ s, i })).sort((a, b) => {
+    const pa = (a.s.sponsored || PINNED_EN.indexOf(a.s.n) !== -1) ? 1 : 0, pb = (b.s.sponsored || PINNED_EN.indexOf(b.s.n) !== -1) ? 1 : 0;
+    return pb - pa || a.i - b.i;
+  }).map(x => x.s);
+}
 
 // 英文页：面向全球、支持英文界面与国际支付的工具排第一排，其余海外站次之，仅国内版最后；组内保持原顺序
 const EN_GLOBAL_FIRST = ["Runway", "可灵 AI", "海螺 AI", "即梦", "Vidu", "Luma Dream Machine", "Pika", "Google Veo 3.1 / Flow", "Muse", "Higgsfield", "Krea", "LTX Studio", "Kavel AI", "CapCut"];
@@ -135,7 +144,7 @@ function shell(p, body, pre) {
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 ${headMeta(p)}
-<link rel="stylesheet" href="/assets/css/ds.css?v=7">
+<link rel="stylesheet" href="/assets/css/ds.css?v=8">
 </head>
 <body class="app-body">
 <div class="shell" id="shell">
@@ -162,7 +171,7 @@ ${body}
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 ${headMeta(p)}
-<link rel="stylesheet" href="/assets/css/ds.css?v=7">
+<link rel="stylesheet" href="/assets/css/ds.css?v=8">
 </head>
 <body>
 ${topbar(p.lang, pre, p.active || "", otherHref, SITES.length)}
@@ -540,7 +549,7 @@ function enHome() {
   const R = "../";
   const total = SITES.length;
   const groups = CATS.map(c => {
-    const list = orderEn(SITES.filter(s => s.c === c.id));
+    const list = pinFirstEn(orderEn(SITES.filter(s => s.c === c.id)));
     return `<section class="cgroup" data-sec="${c.id}"><div class="sec-hd"><h2>${esc(EN.cats[c.id].name)}</h2><span class="nt">${esc(EN.cats[c.id].note)}</span><span class="cnt" data-cnt="${c.id}">${list.length} tools</span></div>
     <div class="grid">${list.map(s => cardHTML(s, "en", R)).join("")}</div>
     <div class="rel"><a href="${R}en/category/${CAT_SLUG[c.id]}.html">Explore ${esc(EN.cats[c.id].name)} →</a></div></section>`;
@@ -555,15 +564,16 @@ function enHome() {
   const cap = t => String(t || "").replace(/^[a-z]/, c => c.toUpperCase());
   const radarItems = recent.map(s => `<div class="rd-item" data-upd="${s.lu.date}"><span class="rd-dot"></span><time>${s.lu.date.slice(5)}</time><b class="rd-nm">${esc((EN.tools[s.n] || {}).n || s.n)}</b><span class="rd-tx">${esc(cap(s.lu.en))}</span></div>`).join("");
   return `<noscript><p class="note" style="margin:12px 0">JavaScript is off: every tool is listed below by category. Category filters, the calculator and hover details need JavaScript.</p></noscript>
+<div class="work-bar">
+  <p class="eyebrow">AI video tools · Per-second pricing</p>
+  ${wb.langSwitchHTML("en", R)}
+</div>
 <header class="work-head">
   <div class="wh-main">
-    <p class="eyebrow">AI video tools · Per-second pricing</p>
     <h1>AI Video Tools, Priced per Second.</h1>
     <p class="wh-sub" id="sub"><b>${total}</b> tools · Per-second verified · hover for full pricing and watch-outs</p>
   </div>
-  <div class="wh-tools">
-    <div class="seg view-seg" role="group" aria-label="View"><button type="button" data-view="list" class="on" aria-pressed="true">List</button><button type="button" data-view="table" aria-pressed="false">Table</button></div>
-  </div>
+  ${wb.sponsorBarHTML("en")}
 </header>
 
 <div class="calc-hero" id="heroCalc" data-hero-calc aria-label="Instant scene cost">${enCalcHTML()}</div>
@@ -575,9 +585,7 @@ function enHome() {
 
 ${wb.mobileControlsHTML("en")}
 
-<div class="list-head" id="listHead" aria-hidden="true">
-  <span>Tool</span><span>Signup perk &amp; specs</span><span class="lh-pr">Rate</span><span class="lh-go">Official site</span>
-</div>
+${wb.toolbarHTML("en")}
 
 <div id="sections">${groups}</div>
 <div class="empty" id="empty">No tools match these filters. Clear a filter and try again.</div>

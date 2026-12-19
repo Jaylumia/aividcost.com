@@ -81,10 +81,19 @@
   addEventListener("resize", refreshPills, { passive: true });
   addEventListener("load", refreshPills);
 
-  /* ---------- 2. 过期控制：7 日更新条、限时福利 ---------- */
+  /* ---------- 2. 过期控制：7 日更新条、限时福利（卡片 data-exp 到期自动撤下「免费额度」微标与弹层福利条） ---------- */
   function applyExpiry() {
     $$("[data-update-date]").forEach(function (el) {
       if (!isRecent(el.getAttribute("data-update-date"))) el.hidden = true;
+    });
+    $$(".card[data-exp]").forEach(function (card) {
+      var exp = card.getAttribute("data-exp");
+      if (!exp || !isExpired(exp)) return;
+      card.classList.remove("has-of");
+      card.setAttribute("data-of", "0");
+      card.removeAttribute("data-offer");
+      var m = card.querySelector(".micro-of");
+      if (m) m.hidden = true;
     });
     $$(".of[data-exp]").forEach(function (el) {
       var exp = el.getAttribute("data-exp");
@@ -118,8 +127,8 @@
     });
   }
 
-  /* ---------- 4. 首页筛选（纯 DOM 显隐，不重绘列表行；侧边栏 + 移动端控件共享同一状态） ---------- */
-  var state = { cat: "model", rg: "all", gift: false, ok: false, q: "", view: "list" };
+  /* ---------- 4. 首页筛选 + 排序（纯 DOM 显隐与重排；侧边栏 + 移动端控件共享同一状态） ---------- */
+  var state = { cat: "model", rg: "all", gift: false, ok: false, q: "", sort: "rec" };
   function rowShown(el) {
     if (state.cat !== "all" && el.getAttribute("data-c") !== state.cat) return false;
     if (state.rg !== "all" && el.getAttribute("data-rg") !== state.rg) return false;
@@ -128,72 +137,45 @@
     if (state.q && (el.getAttribute("data-q") || "").indexOf(state.q) === -1) return false;
     return true;
   }
-  function hostOf(u) {
-    try { return new URL(u, location.href).hostname.replace(/^www\./i, ""); } catch (e) { return String(u || "").replace(/^https?:\/\//, "").replace(/^www\./, "").replace(/\/.*$/, ""); }
+  function numOf(v, d) { var n = parseFloat(v); return isNaN(n) ? d : n; }
+  /* 排序：置顶推荐永远第 1 格；默认推荐按原 DOM 顺序，单价最低按 data-sp，最近更新按 data-lu */
+  function applySort() {
+    $$("#sections .grid").forEach(function (grid) {
+      var cards = Array.prototype.slice.call(grid.children).filter(function (n) { return n.classList && n.classList.contains("card"); });
+      if (!cards.length) return;
+      cards.sort(function (a, b) {
+        var pa = a.getAttribute("data-sponsored") === "1" ? 0 : 1, pb = b.getAttribute("data-sponsored") === "1" ? 0 : 1;
+        if (pa !== pb) return pa - pb;
+        if (state.sort === "price") {
+          var d = numOf(a.getAttribute("data-sp"), 9999) - numOf(b.getAttribute("data-sp"), 9999);
+          if (d) return d;
+        } else if (state.sort === "recent") {
+          var la = a.getAttribute("data-lu") || "", lb = b.getAttribute("data-lu") || "";
+          if (la !== lb) return lb.localeCompare(la);
+        }
+        return numOf(a.getAttribute("data-ord"), 0) - numOf(b.getAttribute("data-ord"), 0);
+      });
+      cards.forEach(function (c) { grid.appendChild(c); });
+    });
   }
-  var ARROW_SM = '<svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>';
-  /* 表格比价视图：由已渲染列表行惰性生成，零重复数据源 */
-  function ensureTableView() {
-    var box = d.getElementById("tableView");
-    if (box && box.getAttribute("data-ready") === "1") return;
-    var sec = $("#sections");
-    if (!sec) return;
-    if (!box) {
-      box = d.createElement("div");
-      box.id = "tableView";
-      box.className = "tblview";
-      box.hidden = true;
-      box.innerHTML = '<div class="tbl-wrap"><table class="cmp"><thead><tr>' +
-        '<th>' + (lang === "zh" ? "工具" : "Tool") + '</th>' +
-        '<th>' + (lang === "zh" ? "核心规格 / 标签" : "Specs / tags") + '</th>' +
-        '<th class="num">' + (lang === "zh" ? "单秒 / 月费" : "Rate / month") + '</th>' +
-        '<th>' + (lang === "zh" ? "官网新人额度" : "Signup perk") + '</th>' +
-        '<th>' + (lang === "zh" ? "避坑要点" : "Watch out") + '</th>' +
-        '<th></th></tr></thead><tbody></tbody></table></div>';
-      sec.parentNode.insertBefore(box, sec.nextSibling);
+  function syncSortUI() {
+    $$("[data-sort]").forEach(function (b) {
+      var on = b.getAttribute("data-sort") === state.sort;
+      b.classList.toggle("on", on);
+      b.setAttribute("aria-pressed", on ? "true" : "false");
+    });
+  }
+  function updateToolbar() {
+    var lt = $("#ltName");
+    if (!lt) return;
+    var name = state.cat === "all" ? (lang === "zh" ? "全部工具" : "All tools") : "";
+    if (state.cat !== "all") {
+      var sec = $('#sections [data-sec="' + state.cat + '"]');
+      var h = sec ? sec.querySelector(".sec-hd h2") : null;
+      name = h ? h.textContent.trim() : "";
     }
-    box.setAttribute("data-ready", "1");
-    var tb = box.querySelector("tbody");
-    if (!tb) return;
-    tb.innerHTML = "";
-    $$("#sections .card").forEach(function (c) {
-      var ico = c.querySelector(".ico");
-      var nm = c.querySelector(".nmt");
-      var og = c.querySelector(".og");
-      var pr = c.querySelector(".pr-lg");
-      var of = c.querySelector(".of span:last-child");
-      var bt = c.getAttribute("data-bt") || "";
-      var note = bt || c.getAttribute("data-k") || "";
-      var spec = c.getAttribute("data-spec") || "";
-      var cta = c.querySelector(".btn-cta");
-      var ext = cta && cta.tagName === "A" ? cta.getAttribute("href") : "";
-      var domEl = cta ? cta.querySelector(".dom") : null;
-      var dom = domEl ? domEl.textContent : hostOf(ext);
-      var tr = d.createElement("tr");
-      ["data-c", "data-rg", "data-ok", "data-of", "data-q"].forEach(function (k) { tr.setAttribute(k, c.getAttribute(k) || ""); });
-      tr.innerHTML =
-        '<td class="cmp-tool"><div class="cmp-toolin"><span class="cmp-ico">' + (ico ? ico.outerHTML : "") + '</span><span class="cmp-id"><b>' + esc(nm ? nm.textContent : "") + '</b><span>' + esc(og ? og.textContent : "") + '</span></span></div></td>' +
-        '<td class="cmp-spec">' + esc(spec) + '</td>' +
-        '<td class="num cmp-price">' + esc(pr ? pr.textContent : "") + '</td>' +
-        '<td class="cmp-perk">' + (of ? esc(of.textContent) : '<span class="dim">' + (lang === "zh" ? "无公开福利" : "No public perk") + '</span>') + '</td>' +
-        '<td class="cmp-bt' + (bt ? "" : " dim") + '">' + esc(note) + '</td>' +
-        '<td class="cmp-act">' + (ext ? '<a class="cmp-go" href="' + esc(ext) + '" target="_blank" rel="noopener nofollow sponsored" data-track-out title="' + esc(ext) + '"><span class="dom">' + esc(dom) + '</span>' + ARROW_SM + '</a>' : "") + '</td>';
-      tb.appendChild(tr);
-    });
-  }
-  function setView(v) {
-    state.view = v === "table" ? "table" : "list";
-    $$("[data-view]").forEach(function (x) {
-      var on = x.getAttribute("data-view") === state.view;
-      x.classList.toggle("on", on);
-      x.setAttribute("aria-pressed", on ? "true" : "false");
-    });
-    if (state.view === "table") ensureTableView();
-    var sec = $("#sections"), tbl = $("#tableView"), lh = $("#listHead");
-    if (sec) sec.hidden = state.view === "table";
-    if (tbl) tbl.hidden = state.view !== "table";
-    if (lh) lh.hidden = state.view !== "list";
-    applyFilters();
+    var vis = $$("#sections .card:not(.is-hidden)").length;
+    lt.innerHTML = esc(name) + ' <span class="lt-n">· ' + vis + "</span>";
   }
   function applyFilters() {
     var cards = $$("#sections .card");
@@ -206,15 +188,9 @@
       var cnt = sec.querySelector("[data-cnt]");
       if (cnt) cnt.textContent = vis ? (lang === "zh" ? vis + " 个站点" : vis + (vis === 1 ? " tool" : " tools")) : "";
     });
-    if (state.view === "table") {
-      ensureTableView();
-      var tbl = d.getElementById("tableView");
-      var visRows = 0;
-      if (tbl) $$("tbody tr", tbl).forEach(function (r) { var on = rowShown(r); r.hidden = !on; if (on) visRows++; });
-      total = visRows;
-    }
     var empty = $("#empty");
     if (empty) empty.style.display = total ? "none" : "block";
+    updateToolbar();
   }
   function syncFilterUI() {
     $$('[data-f="cat"]').forEach(function (b) {
@@ -232,8 +208,12 @@
   function setSwitch(on) { state.gift = !!on; syncFilterUI(); }
   function bindFilters() {
     d.addEventListener("click", function (e) {
-      var vb = e.target.closest ? e.target.closest("[data-view]") : null;
-      if (vb) { setView(vb.getAttribute("data-view")); return; }
+      var sb = e.target.closest ? e.target.closest("[data-sort]") : null;
+      if (sb) {
+        var sv = sb.getAttribute("data-sort") || "rec";
+        if (state.sort !== sv) { state.sort = sv; syncSortUI(); applySort(); }
+        return;
+      }
       var t = e.target.closest ? e.target.closest("[data-f]") : null;
       if (!t || t.tagName === "INPUT" || t.tagName === "LABEL") return;
       var kind = t.getAttribute("data-f");
@@ -270,6 +250,10 @@
     if (nav && window.ResizeObserver) {
       try { new ResizeObserver(function () { moveSbPill(); }).observe(nav); } catch (err) {}
     }
+    // 初始顺序（默认推荐排序与稳定回退）
+    $$("#sections .card").forEach(function (c, i) { if (!c.hasAttribute("data-ord")) c.setAttribute("data-ord", i); });
+    syncSortUI();
+    applySort();
     // URL 参数：?q= 与 ?gift=1 时切到"全部工具"；否则默认激活第一项"视频生成模型"
     try {
       var sp = new URLSearchParams(location.search);
@@ -630,96 +614,153 @@
     });
   }
 
-  /* ---------- 8. 桌面端深色 Hover Card：悬停卡片头部（图标 / 名称 / 价格），240ms 延迟 / 120ms 缓冲 / 可滑入停留；无箭头、无预览按钮 ---------- */
+  /* ---------- 8. 浅冷蓝灰 Hover Card（桌面悬停 220ms / 可移入停留）+ 触控端底部抽屉 ---------- */
   function bindHoverCard() {
-    var fine = false;
-    try { fine = window.matchMedia && window.matchMedia("(hover:hover) and (pointer:fine)").matches; } catch (e) {}
-    if (!fine) return;
     var tip = $("#tip");
-    if (!tip) return;
-    var openT = null, closeT = null, cur = null;
     var zh = lang === "zh";
-    var L = zh
-      ? { est: "3 分钟成片 · 2.5×", bill: "计费与免费口径", spec: "核心规格", chk: "核验", warn: "避坑要点", str: "擅长", price: "完整定价", v: "已核验", vf: "待核验：官方域名未确认", un: "未检测：海外站点", nofree: "未公开免费额度", link: "查看完整评测与算账 →" }
-      : { est: "3-min clip · 2.5× retries", bill: "Billing & free tier", spec: "Specs / tags", chk: "Verification", warn: "Watch out", str: "Strength", price: "Full pricing", v: "Verified", vf: "Pending: domain unconfirmed", un: "Unchecked: overseas", nofree: "Free tier not published", link: "Full pricing & breakdown →" };
-    function fill(c) {
+    var AR = '<svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>';
+    var STAR = '<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c.6 4.2 2.8 6.4 7 7-4.2.6-6.4 2.8-7 7-.6-4.2-2.8-6.4-7-7 4.2-.6 6.4-2.8 7-7z"/></svg>';
+    function buildTip(c) {
       var ds = c.dataset;
       var vs = ds.vs || "";
-      var chk = vs === "verified" ? L.v + (ds.vd ? " · " + ds.vd : "") : (vs === "unchecked" ? L.un : L.vf);
-      var est = ds.est || "";
-      var est2 = ds.est2 || "";
-      var html = '<div class="tip-hd"><b class="tn">' + esc(ds.nl || ds.n) + '</b><span class="to">' + esc(ds.o || "") + '</span></div>' +
+      var vTxt = vs === "verified" ? (zh ? "2026-12 已核验" : "Verified Dec 2026") : (vs === "unchecked" ? (zh ? "未检测" : "Unchecked") : (zh ? "待核验" : "Pending"));
+      var vCls = vs === "verified" ? "" : " other";
+      var spec = ds.spec || "—";
+      var bill = ds.f || (zh ? "免费额度未公开" : "Free tier not published");
+      var caveat = ds.bt || "";
+      var caveatLabel = zh ? "避坑要点" : "Watch out";
+      if (!caveat && ds.k) { caveat = ds.k; caveatLabel = zh ? "擅长要点" : "Strength"; }
+      var offer = (ds.of === "1" && ds.offer)
+        ? '<div class="tip-offer"><span class="to-ic" aria-hidden="true">' + STAR + '</span><b>' + (zh ? "官网新人额度" : "Site perk") + '</b><span class="tx">' + esc(ds.offer) + "</span></div>"
+        : "";
+      var estHtml = esc(ds.est || "") + (ds.est2 ? "<i>" + esc(ds.est2) + "</i>" : "");
+      var html = '<div class="tip-hd"><div class="th-main"><b class="tn">' + esc(ds.nl || ds.n) + '</b><span class="to">' + esc(ds.o || "") + '</span></div><span class="th-v' + vCls + '"><i></i>' + esc(vTxt) + "</span></div>" +
+        offer +
         '<div class="tip-grid">' +
-        '<div class="tg tg-wide"><span>' + esc(L.est) + '</span><b>' + esc(est) + (est2 ? '<i>' + esc(est2) + '</i>' : '') + '</b></div>' +
-        '<div class="tg"><span>' + esc(L.bill) + '</span><b>' + esc(ds.f || L.nofree) + '</b></div>' +
-        '<div class="tg"><span>' + esc(L.spec) + '</span><b>' + esc(ds.spec || "—") + '</b></div>' +
-        '<div class="tg tg-wide"><span>' + esc(L.chk) + '</span><b class="' + (vs === "verified" ? "ok" : "") + '"><span class="vs-dot"></span>' + esc(chk) + '</b></div>' +
-        '</div>' +
-        (ds.bt ? '<div class="tip-bt"><b>' + esc(L.warn) + '</b><p>' + esc(ds.bt) + '</p></div>' : (ds.k ? '<div class="tip-bt"><b>' + esc(L.str) + '</b><p>' + esc(ds.k) + '</p></div>' : '')) +
-        (ds.p ? '<div class="tip-pr"><b>' + esc(L.price) + '</b><p>' + ds.p + '</p></div>' : '') +
-        (ds.link ? '<a class="tip-link" href="' + esc(ds.link) + '">' + esc(L.link) + '</a>' : '');
-      tip.innerHTML = html;
+        '<div class="tg tg-est"><span>' + (zh ? "3 分钟成片预估（2.5×）" : "3-min clip est. (2.5×)") + '</span><b>' + estHtml + "</b></div>" +
+        '<div class="tg"><span>' + (zh ? "核心规格与计费口径" : "Specs & billing") + '</span><b>' + esc(spec) + "<i>" + esc(bill) + "</i></b></div>" +
+        "</div>";
+      if (ds.p) html += '<div class="tip-sec tip-pr"><b>' + (zh ? "完整定价" : "Full pricing") + "</b><p>" + ds.p + "</p></div>";
+      if (caveat) html += '<div class="tip-sec tip-warn"><b>' + caveatLabel + "</b><p>" + esc(caveat) + "</p></div>";
+      var cta = c.querySelector(".btn-cta");
+      var off = cta && cta.classList.contains("is-off");
+      var url = cta && cta.tagName === "A" ? cta.getAttribute("href") : "";
+      html += '<div class="tip-act">' +
+        (ds.link ? '<a class="tip-link" href="' + esc(ds.link) + '">' + (zh ? "完整算账与评测 →" : "Full review & breakdown →") + "</a>" : "<span></span>") +
+        (off || !url ? '<span class="tip-go is-off">' + (zh ? "待核验" : "Pending") + "</span>" : '<a class="tip-go" href="' + esc(url) + '" target="_blank" rel="noopener nofollow sponsored" data-track-out>' + (zh ? "直达官网" : "Visit site") + AR + "</a>") +
+        "</div>";
+      return html;
     }
-    function place(anchor) {
-      var r = anchor.getBoundingClientRect();
-      var w = tip.offsetWidth || 404, h = tip.offsetHeight;
-      var vw = innerWidth, vh = innerHeight;
-      var ax = Math.round(r.left + Math.min(r.width, 200) / 2);
-      var x = Math.max(16, Math.min(vw - 16 - w, Math.round(ax - w / 2)));
-      if (w >= vw - 32) x = 16;
-      var below = r.bottom + 10, above = r.top - h - 10;
-      var flipUp = below + h > vh - 12 && above >= 8;
-      var y = flipUp ? above : Math.max(8, Math.min(vh - 12 - h, below));
-      tip.classList.toggle("above", flipUp);
-      tip.classList.toggle("below", !flipUp);
-      tip.style.left = x + "px";
-      tip.style.top = Math.max(8, y) + "px";
+
+    var fine = false;
+    try { fine = window.matchMedia && window.matchMedia("(hover:hover) and (pointer:fine)").matches; } catch (e) {}
+
+    if (fine && tip) {
+      var openT = null, closeT = null, cur = null;
+      function place(anchor) {
+        var r = anchor.getBoundingClientRect();
+        var w = tip.offsetWidth || 432, h = tip.offsetHeight;
+        var vw = innerWidth, vh = innerHeight;
+        var ax = Math.round(r.left + Math.min(r.width, 220) / 2);
+        var x = Math.round(ax - w / 2);
+        var work = anchor.closest ? anchor.closest(".work") : null;
+        var wr = work ? work.getBoundingClientRect() : null;
+        var minX = Math.max(12, wr ? Math.round(wr.left) - 8 : 12);
+        var maxX = Math.min(vw - 16 - w, wr ? Math.round(wr.right) - w + 26 : vw - 16 - w);
+        if (maxX >= minX) x = Math.max(minX, Math.min(maxX, x));
+        else x = Math.max(16, Math.min(vw - 16 - w, x));
+        if (w >= vw - 32) x = 16;
+        var below = r.bottom + 22, above = r.top - h - 10;
+        var flipUp = below + h > vh - 12 && above >= 8;
+        var y = flipUp ? above : Math.max(8, Math.min(vh - 12 - h, below));
+        tip.classList.toggle("above", flipUp);
+        tip.classList.toggle("below", !flipUp);
+        tip.style.left = x + "px";
+        tip.style.top = Math.max(8, y) + "px";
+      }
+      var hideNow = function () { clearTimeout(openT); clearTimeout(closeT); tip.classList.remove("on"); cur = null; };
+      var hideSoon = function () { clearTimeout(openT); clearTimeout(closeT); closeT = setTimeout(function () { tip.classList.remove("on"); cur = null; }, 120); };
+      var show = function (c, anchor) {
+        cur = c;
+        tip.innerHTML = buildTip(c);
+        tip.classList.add("below");
+        tip.classList.remove("above");
+        tip.style.left = "0px"; tip.style.top = "0px";
+        tip.classList.add("measuring");
+        place(anchor);
+        tip.classList.remove("measuring");
+        requestAnimationFrame(function () { tip.classList.add("on"); });
+      };
+      d.addEventListener("pointerover", function (e) {
+        if (e.pointerType && e.pointerType !== "mouse") return;
+        var t = e.target;
+        if (tip.contains(t)) { clearTimeout(closeT); clearTimeout(openT); return; }
+        var c = t.closest ? t.closest(".card") : null;
+        if (!c) return;
+        var left = t.closest ? t.closest(".c-left") : null;
+        if (!left) return;
+        clearTimeout(closeT);
+        if (cur === c && tip.classList.contains("on")) return;
+        if (cur && cur !== c) { tip.classList.remove("on"); cur = null; }
+        clearTimeout(openT);
+        openT = setTimeout(function () { show(c, left); }, 220);
+      });
+      d.addEventListener("pointerout", function (e) {
+        var t = e.target;
+        var left = t.closest ? t.closest(".c-left") : null;
+        if (!left) return;
+        var to = e.relatedTarget;
+        if (!to) { clearTimeout(openT); hideSoon(); return; }
+        if (tip.contains(to) || left.contains(to)) return;
+        clearTimeout(openT);
+        hideSoon();
+      });
+      tip.addEventListener("pointerenter", function () { clearTimeout(closeT); clearTimeout(openT); });
+      tip.addEventListener("pointerleave", function () { hideSoon(); });
+      d.addEventListener("keydown", function (e) { if (e.key === "Escape" && tip.classList.contains("on")) hideNow(); });
+      addEventListener("scroll", function () { hideNow(); }, { passive: true });
+      addEventListener("resize", function () { hideNow(); });
+      return;
     }
-    function hideNow() {
-      clearTimeout(openT); clearTimeout(closeT);
-      tip.classList.remove("on");
-      cur = null;
+
+    /* 触控端：点击卡片空白区弹出同款配色底部抽屉（链接仍直接可用） */
+    var sheet = null, sheetBody = null, lastFocus = null;
+    function buildSheet() {
+      sheet = d.createElement("div");
+      sheet.className = "sheet-backdrop";
+      sheet.id = "sheet";
+      sheet.hidden = true;
+      sheet.innerHTML = '<div class="sheet-panel" role="dialog" aria-modal="true" aria-label="' + (zh ? "工具详情" : "Tool details") + '">' +
+        '<button type="button" class="sheet-x" aria-label="' + (zh ? "关闭" : "Close") + '">×</button><div class="sheet-body"></div></div>';
+      d.body.appendChild(sheet);
+      sheetBody = sheet.querySelector(".sheet-body");
+      sheet.addEventListener("click", function (e) {
+        if (e.target === sheet || (e.target.closest && e.target.closest(".sheet-x"))) closeSheet();
+      });
     }
-    function hideSoon() {
-      clearTimeout(openT); clearTimeout(closeT);
-      closeT = setTimeout(function () { tip.classList.remove("on"); cur = null; }, 120);
+    function closeSheet() {
+      if (!sheet || sheet.hidden) return;
+      sheet.classList.remove("on");
+      sheet.hidden = true;
+      d.body.style.overflow = "";
+      if (lastFocus && lastFocus.focus) { try { lastFocus.focus(); } catch (e) {} }
     }
-    function show(c, anchor) {
-      cur = c;
-      fill(c);
-      tip.classList.add("below");
-      place(anchor);
-      requestAnimationFrame(function () { tip.classList.add("on"); });
+    function openSheet(c) {
+      if (!sheet) buildSheet();
+      sheetBody.innerHTML = buildTip(c);
+      sheet.hidden = false;
+      lastFocus = d.activeElement;
+      d.body.style.overflow = "hidden";
+      requestAnimationFrame(function () { sheet.classList.add("on"); });
     }
-    d.addEventListener("pointerover", function (e) {
-      if (e.pointerType && e.pointerType !== "mouse") return;
-      var t = e.target;
-      if (tip.contains(t)) { clearTimeout(closeT); clearTimeout(openT); return; }
-      var c = t.closest ? t.closest(".card") : null;
+    d.addEventListener("click", function (e) {
+      if (sheet && !sheet.hidden) return;
+      if (e.target.closest && e.target.closest("a,button,input,label,select,textarea")) return;
+      var c = e.target.closest ? e.target.closest("#sections .card") : null;
       if (!c) return;
-      var head = t.closest ? t.closest(".c-id") : null;
-      if (!head) return;
-      clearTimeout(closeT);
-      if (cur === c && tip.classList.contains("on")) return;
-      if (cur && cur !== c) { tip.classList.remove("on"); cur = null; }
-      clearTimeout(openT);
-      openT = setTimeout(function () { show(c, head); }, 220);
+      openSheet(c);
     });
-    d.addEventListener("pointerout", function (e) {
-      var t = e.target;
-      var head = t.closest ? t.closest(".c-id") : null;
-      if (!head) return;
-      var to = e.relatedTarget;
-      if (!to) { clearTimeout(openT); hideSoon(); return; }
-      if (tip.contains(to) || head.contains(to)) return;
-      clearTimeout(openT);
-      hideSoon();
-    });
-    tip.addEventListener("pointerenter", function () { clearTimeout(closeT); clearTimeout(openT); });
-    tip.addEventListener("pointerleave", function () { hideSoon(); });
-    d.addEventListener("keydown", function (e) { if (e.key === "Escape" && tip.classList.contains("on")) hideNow(); });
-    addEventListener("scroll", function () { hideNow(); }, { passive: true });
-    addEventListener("resize", function () { hideNow(); });
+    d.addEventListener("keydown", function (e) { if (e.key === "Escape") closeSheet(); });
   }
 
   /* ---------- 9. 语言提示条（提示而非强跳） ---------- */

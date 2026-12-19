@@ -8,6 +8,7 @@
 - Or send `Accept: text/markdown` to any page URL and this site returns the Markdown mirror.
 - Machine-readable index: https://aividcost.com/.well-known/ai-catalog.json · Sitemap: https://aividcost.com/sitemap.xml
 - API catalog (RFC 9727): https://aividcost.com/.well-known/api-catalog · Pricing data (JSON): https://aividcost.com/api/pricing.json
+- Full Markdown bundle: https://aividcost.com/llms-full.txt
 
 ## Key pages
 

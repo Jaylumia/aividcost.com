@@ -11,7 +11,7 @@ End-to-end workspaces from script to finished episode. **22** tools in this laye
 
 ### LTX Studio — Lightricks · $35/mo
 - Site Perk: 800 credits once (personal use)
-- Tags: LTX-2.3
+- Tags: LTX-2.3 / Free tier
 - Strength: Storyboard-to-timeline narrative pipeline
 - Watch out: Steep learning curve; no commercial licence on Lite
 - Pricing: $35/mo. Full plan list on the vendor site.
@@ -44,6 +44,7 @@ End-to-end workspaces from script to finished episode. **22** tools in this laye
 
 ### 小云雀 AI — ByteDance / CapCut team · ~$5.8 first mo
 - Site Perk: Daily check-in credits
+- Tags: Free tier
 - Strength: Long scripts to episodes, character sheets and smart previz
 - Watch out: ¥39 first month, then ¥79/mo; limited customisation
 - Pricing: ~$5.8 first mo. Full plan list on the vendor site.
@@ -62,7 +63,7 @@ End-to-end workspaces from script to finished episode. **22** tools in this laye
 
 ### Seko — SenseTime · ~$86/yr
 - Site Perk: Free tier: daily credits (30 shots)
-- Tags: SekoIDX
+- Tags: SekoIDX / Free tier
 - Strength: Cross-episode consistency (SekoIDX) and multi-speaker lip-sync
 - Watch out: Weak on long scripts; higher tiers cost more
 - Pricing: ~$86/yr. Full plan list on the vendor site.

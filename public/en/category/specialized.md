@@ -11,6 +11,7 @@ Tools that cover a single step of the chain. **11** tools in this layer.
 
 ### Synthesia — Synthesia · From $29/mo
 - Site Perk: Basic: ~10 free minutes/mo (watermarked)
+- Tags: Free tier
 - Strength: Corporate training avatars, 140+ languages, SCORM export
 - Watch out: Avatars still feel AI; best for presenter-style video
 - Pricing: From $29/mo. Full plan list on the vendor site.
@@ -19,6 +20,7 @@ Tools that cover a single step of the chain. **11** tools in this layer.
 
 ### HeyGen — HeyGen · $29/mo
 - Site Perk: 3 watermarked videos per month
+- Tags: Free tier
 - Strength: Lip-sync translation in 175+ languages, 4K export from Pro
 - Watch out: Lip-sync dubbing uses 6–10 credits/min; volume needs Pro
 - Pricing: Creator $29 (600 credits) · Pro $49 (1,000) · Business $149 (1,500; extra seats $20)
@@ -27,7 +29,7 @@ Tools that cover a single step of the chain. **11** tools in this layer.
 
 ### D-ID — D-ID · Usage-based
 - Site Perk: Trial credits available
-- Tags: API / Talking head
+- Tags: API / Talking head / Free tier
 - Strength: Lightweight talking-head API
 - Watch out: Talking-head only; narrow feature set
 - Pricing: Usage-based. Full plan list on the vendor site.
@@ -36,6 +38,7 @@ Tools that cover a single step of the chain. **11** tools in this layer.
 
 ### ElevenLabs — ElevenLabs · $22/mo
 - Site Perk: 10,000 credits per month
+- Tags: Free tier
 - Strength: Voice quality and cloning benchmark
 - Watch out: Dubbing bills per output language; multilingual multiplies usage
 - Pricing: Starter $6 (30k) · Creator $22 (121k) · Pro $99 (600k) · Scale $299 (1.8M) · Business $990 (6M) credits
@@ -56,7 +59,7 @@ Tools that cover a single step of the chain. **11** tools in this layer.
 
 ### RunningHub — Haima Cloud · Compute-based
 - Site Perk: Sign-up compute credits
-- Tags: ComfyUI
+- Tags: ComfyUI / Free tier
 - Strength: Largest ComfyUI node and model library
 - Watch out: Node workflows have the steepest learning curve
 - Pricing: Compute-based. Full plan list on the vendor site.
@@ -65,7 +68,7 @@ Tools that cover a single step of the chain. **11** tools in this layer.
 
 ### LiblibAI — Liblib · Free + Pro
 - Site Perk: Free model downloads
-- Tags: LoRA
+- Tags: LoRA / Free tier
 - Strength: Model and asset community, LoRA and character art
 - Watch out: Model and asset library, not a video maker
 - Pricing: Free + Pro. Full plan list on the vendor site.

@@ -26,6 +26,7 @@ One or two people paying subscriptions for reliable output: Kling for hero shots
 
 ### 小云雀 AI — ByteDance / CapCut team · ~$5.8 first mo
 - Site Perk: Daily check-in credits
+- Tags: Free tier
 - Strength: Long scripts to episodes, character sheets and smart previz
 - Watch out: ¥39 first month, then ¥79/mo; limited customisation
 - Pricing: ~$5.8 first mo. Full plan list on the vendor site.
@@ -34,6 +35,7 @@ One or two people paying subscriptions for reliable output: Kling for hero shots
 
 ### 白日梦 — Indie team · ~$4.3/mo
 - Site Perk: 500 Dream coins once on sign-up
+- Tags: Free tier
 - Strength: Novel-to-video for 6-minute clips, low-cost entry
 - Watch out: Budget-friendly entry; limited pro controls
 - Pricing: ~$4.3/mo. Full plan list on the vendor site.
@@ -42,7 +44,7 @@ One or two people paying subscriptions for reliable output: Kling for hero shots
 
 ### 可灵 AI — Kuaishou · From ~$8.7/mo
 - Site Perk: Daily credits for non-members
-- Tags: Kling 4.5 Preview
+- Tags: Kling 4.5 Preview / Free tier
 - Strength: Large motion, stable long takes and native 4K realism
 - Watch out: Peak-hour queues; high-quality modes burn credits fast
 - Pricing: Gold ¥58 · Platinum ¥234 · Diamond ¥586 · Black Diamond ¥4,049 per month
@@ -52,7 +54,7 @@ One or two people paying subscriptions for reliable output: Kling for hero shots
 
 ### 海螺 AI — MiniMax · From ~$15.7/mo
 - Site Perk: Daily free quota + starter credit pack
-- Tags: H3
+- Tags: H3 / Free tier
 - Strength: High-motion action and native stereo audio
 - Watch out: Audio is a relative weak spot; dub separately
 - Pricing: Basic ¥105/mo (¥55 promo, 1,000 shells) · Standard ¥385/mo (¥196 promo, 4,500) · Master ¥799/mo (¥463 promo, 10,000)

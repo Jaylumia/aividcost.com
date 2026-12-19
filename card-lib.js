@@ -110,10 +110,35 @@ function cleanDomain(u) {
 }
 var ARROW_SVG = '<svg class="cta-arr" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>';
 
+/* 排序用「单价」估算（折算 CNY / 秒等效）：有单秒价取单秒低价，只有月费按月费/450 秒折算，免费/开源靠前，积分/未知靠后 */
+function priceKey(zpr) {
+  var txt = [(zpr && zpr.s) || "", (zpr && zpr.p) || ""].join(" ");
+  var m = /(?:¥|\$|€)\s*([\d.]+)(?:\s*[–\-~]\s*([\d.]+))?\s*\/\s*(?:秒|s\b|sec)/i.exec(txt);
+  if (m) {
+    var v = parseFloat(m[1]);
+    if (/^\$/.test(m[0])) v *= 6.7;
+    else if (/^€/.test(m[0])) v *= 7.3;
+    return Math.round(v * 1000) / 1000;
+  }
+  var mm = /(?:¥|\$|€)\s*([\d.]+)(?:\s*[–\-~]\s*([\d.]+))?\s*\/\s*(?:月|mo)/i.exec(txt);
+  if (mm) {
+    var v2 = parseFloat(mm[1]);
+    if (/^\$/.test(mm[0])) v2 *= 6.7;
+    else if (/^€/.test(mm[0])) v2 *= 7.3;
+    return Math.round((v2 / 450) * 1000) / 1000;
+  }
+  var s1 = (zpr && zpr.s) || "";
+  if (/免费|free/i.test(s1)) return 0.001;
+  if (/开源/i.test(s1)) return 0.002;
+  if (/按积分|按量|按次|按算力|按套餐|credits|usage|pay per|compute|plan/i.test(s1)) return 50;
+  return 9999;
+}
+
 module.exports = function makeCard(cfg) {
   var PRICE = cfg.PRICE || {};
   var EN = cfg.EN || {};
   var DETAIL = cfg.DETAIL || {};
+  var PINNED = cfg.pinned || {};
   var CHECKED = cfg.checked || "2026-12-19";
 
   function cardHTML(s, lang, pre) {
@@ -145,20 +170,20 @@ module.exports = function makeCard(cfg) {
     var hasOf = !!s.of;
     var ok = !!s.u && s.v !== "unchecked";
     var vState = s.v === "unchecked" ? "unchecked" : (s.u ? "verified" : "pending");
+    var pinList = isZh ? (PINNED.zh || []) : (PINNED.en || []);
+    var isPinned = !!(s.sponsored || pinList.indexOf(s.n) !== -1);
 
     var tagList = (s.t || []).filter(function (t) {
       if (zpr && t === zpr.s) return false;
       if (PRICEY.test(t) || /^[¥$€]/.test(t)) return false;
+      if (hasOf && /^(免费额度|免费档|免费|free|free tier|free credits)$/i.test(t)) return false;
       if (!isZh && CJK.test(t)) return false;
       return true;
     }).map(function (t) { return isZh ? t : sent(t); });
     var micros = tagList.slice(0, 2).map(function (t) { return '<span class="micro">' + esc(t) + "</span>"; }).join("");
+    if (hasOf) micros += '<span class="micro micro-of">' + (isZh ? "免费额度" : "Free tier") + "</span>";
     var spec = tagList.join(" · ") || strength;
     var est = buildEst(s, zpr, isZh);
-
-    var ofHtml = hasOf
-      ? '<div class="of" data-exp="' + esc(s.of.expiresAt || "") + '"><span class="of-ic" aria-hidden="true">' + IC_STAR + '</span><b>' + (isZh ? "官网新人：" : "Site Perk:") + "</b><span>" + esc(ofTxt) + "</span></div>"
-      : "";
     var microsHtml = micros ? '<div class="micros">' + micros + "</div>" : "";
 
     var luHtml = s.lu
@@ -187,23 +212,28 @@ module.exports = function makeCard(cfg) {
       : [en.n || s.n, s.n, org, en.t || "", strength, bt, ofTxt, luTxt, (s.t || []).join(" ")].join(" ")).toLowerCase();
 
     var attrs = [
-      'class="card mt-' + s.c + (hasOf ? " has-of" : "") + '"',
+      'class="card mt-' + s.c + (hasOf ? " has-of" : "") + (isPinned ? " is-pinned" : "") + '"',
       'data-n="' + esc(s.n) + '"', 'data-nl="' + esc(nm) + '"', 'data-o="' + esc(org) + '"',
       'data-k="' + esc(strength) + '"', bt ? 'data-bt="' + esc(bt) + '"' : "",
       'data-p="' + esc(tipP) + '"', 'data-f="' + esc(tipF) + '"',
       'data-est="' + esc(est.v) + '"', 'data-est2="' + esc(est.s) + '"', 'data-spec="' + esc(spec) + '"', 'data-link="' + esc(detailHref) + '"',
       'data-vs="' + vState + '"', 'data-vd="' + CHECKED + '"',
       'data-c="' + s.c + '"', 'data-rg="' + (s.rg || "cn") + '"', 'data-ok="' + (ok ? 1 : 0) + '"',
-      'data-of="' + (hasOf ? 1 : 0) + '"', 'data-exp="' + esc(s.of && s.of.expiresAt ? s.of.expiresAt : "") + '"',
+      'data-of="' + (hasOf ? 1 : 0) + '"', hasOf ? 'data-offer="' + esc(ofTxt) + '"' : "",
+      'data-exp="' + esc(s.of && s.of.expiresAt ? s.of.expiresAt : "") + '"',
+      'data-sp="' + priceKey(zpr) + '"', 'data-lu="' + esc(luDate) + '"',
+      isPinned ? 'data-sponsored="1"' : "",
       'data-q="' + esc(q) + '"'
     ].filter(Boolean).join(" ");
 
     return '<article ' + attrs + ">" +
       '<div class="c-top">' +
-      '<div class="c-id"><a class="ico-link" href="' + esc(detailHref) + '" tabindex="-1" aria-hidden="true">' + ico + '</a><div class="c-ttl"><div class="nm"><a class="nmlink" href="' + esc(detailHref) + '"><span class="nmt">' + esc(nm) + '</span></a>' + luHtml + '</div><div class="og">' + esc(org) + "</div></div></div>" +
-      '<div class="c-perk">' + ofHtml + microsHtml + "</div>" +
-      '<div class="pr-lg' + (priceMute ? " mute" : "") + '">' + esc(label) + "</div>" +
-      '<div class="c-act">' + cta + "</div>" +
+      '<div class="c-left"><a class="ico-link" href="' + esc(detailHref) + '" tabindex="-1" aria-hidden="true">' + ico + '</a><div class="c-ttl">' +
+      '<div class="nm"><a class="nmlink" href="' + esc(detailHref) + '"><span class="nmt">' + esc(nm) + "</span></a>" +
+      (isPinned ? '<span class="pin-tag">' + (isZh ? "推荐" : "Featured") + "</span>" : "") + luHtml + "</div>" +
+      '<div class="og">' + esc(org) + "</div>" + microsHtml + "</div></div>" +
+      '<div class="c-right"><div class="pr-lg' + (priceMute ? " mute" : "") + '">' + esc(label) + "</div>" +
+      '<div class="c-act">' + cta + "</div></div>" +
       "</div></article>";
   }
   return cardHTML;

@@ -1,7 +1,7 @@
 /**
- * 横版工作台（App-Shell）共享外壳：左侧悬浮侧边栏 + 移动端顶栏/分类条 + 线性动效图标。
- * 中文首页（prerender.js 注入模板）与英文首页（build-site.js shell）共用，零外部依赖。
- * 依赖：调用前 window.SITES / window.CATS（中文名）/ window.EN.cats（英文名）已加载。
+ * 横版工作台（App-Shell）共享外壳：左侧悬浮侧边栏 + 右上语言切换 + 顶部原生赞助位 + 排序工具条 + 移动端控件 + 线性动效图标。
+ * 中文首页（prerender.js 注入模板）与英文首页（build-site.js appShell）共用，零外部依赖。
+ * 依赖：调用前 window.SITES / window.CATS / window.EN / window.SPONSORS 已加载。
  */
 const esc = s => String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
@@ -10,6 +10,8 @@ const LOGO_SVG = '<svg class="brand-icon" width="28" height="28" viewBox="0 0 32
 const ICON_SEARCH = '<svg class="ric-s" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.6"/><path d="M10.4 10.4 14 14"/></svg>';
 const ICON_COLLAPSE = '<svg class="sb-col-ic" viewBox="0 0 20 20" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.6" y="3.4" width="14.8" height="13.2" rx="2.4"/><path d="M8 3.8v12.4"/><path d="M12.9 7.8 10.9 10l2 2.2"/></svg>';
 const ICON_GIFT = '<svg class="gift-ic" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg>';
+const SP_IC = '<svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 1.9l1.65 4.15L13.8 7.7l-4.15 1.65L8 13.5 6.35 9.35 2.2 7.7l4.15-1.65z"/></svg>';
+const SP_ARROW = '<svg viewBox="0 0 16 16" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M5.8 4.5h5.7v5.7"/></svg>';
 
 /* 侧边栏线性图标（16×16，stroke 1.65，子路径悬停微动效由 ds.css 驱动） */
 const ICONS = {
@@ -29,15 +31,18 @@ function catItems(lang) {
   const sites = (window.SITES || []);
   const cats = (window.CATS || []);
   const EN = window.EN || {};
+  const shorts = { model: "Video Models", onestop: "All-in-one Drama", industrial: "Industrial Pipelines", light: "Lightweight", single: "Single-step Tools" };
   const items = cats.map(c => ({
     v: c.id,
     icon: c.id,
-    label: zh ? c.name : ({ model: "Video Models", onestop: "All-in-one Drama", industrial: "Industrial Pipelines", light: "Lightweight", single: "Single-step Tools" }[c.id] || (EN.cats && EN.cats[c.id] && EN.cats[c.id].name) || c.name),
+    label: zh ? c.name : (shorts[c.id] || (EN.cats && EN.cats[c.id] && EN.cats[c.id].name) || c.name),
+    full: zh ? c.name : ((EN.cats && EN.cats[c.id] && EN.cats[c.id].name) || c.name),
     count: sites.filter(s => s.c === c.id).length
   }));
   items.push({
     v: "all", icon: "all",
     label: zh ? "全部工具" : "All tools",
+    full: zh ? "全部工具" : "All tools",
     count: sites.length
   });
   return items;
@@ -48,7 +53,6 @@ function sidebarHTML(lang, pre) {
   const sites = window.SITES || [];
   const offerN = sites.filter(s => s.of).length;
   const home = pre + (zh ? "index.html" : "en/index.html");
-  const otherHref = zh ? pre + "en/index.html" : pre + "index.html";
   const pricingHref = pre + (zh ? "pricing.html" : "en/pricing.html");
   const seedanceHref = pre + (zh ? "seedance/2-6.html" : "en/seedance/2-6.html");
   const I = {
@@ -69,7 +73,7 @@ function sidebarHTML(lang, pre) {
   };
   const cats = catItems(lang);
   const catBtns = cats.map((c, i) =>
-    `<button type="button" class="sb-item${i === 0 ? " on" : ""}" data-f="cat" data-v="${c.v}" data-tip="${esc(c.label)}" aria-label="${esc(c.label)}" aria-pressed="${i === 0}">` +
+    `<button type="button" class="sb-item${i === 0 ? " on" : ""}" data-f="cat" data-v="${c.v}" data-tip="${esc(c.full)}" aria-label="${esc(c.full)}" aria-pressed="${i === 0}">` +
     `<span class="sb-ic">${ICONS[c.icon] || ICONS.all}</span><span class="sb-label">${esc(c.label)}</span><span class="sb-count">${c.count}</span></button>`
   ).join("");
   return `<aside class="sb" id="sb" aria-label="${I.nav}">
@@ -111,19 +115,60 @@ function sidebarHTML(lang, pre) {
     </div>
   </div>
   <div class="sb-dock">
-    <div class="sb-langseg" role="group" aria-label="Language">
-      ${zh
-        ? `<span class="on" aria-current="true">中文</span><a href="${otherHref}" data-lang-switch lang="en">EN</a>`
-        : `<a href="${otherHref}" data-lang-switch lang="zh-CN">中文</a><span class="on" aria-current="true">EN</span>`}
-    </div>
     <span class="sb-verify" data-tip="${esc(I.verify)}" aria-label="${esc(I.verify)}"><i aria-hidden="true"></i><span>${I.verify}</span></span>
   </div>
 </aside>`;
 }
 
-function mobileTopHTML(lang, pre) {
+/* 右上角语言切换胶囊（主工作区顶行） */
+function langSwitchHTML(lang, pre) {
+  const zh = lang === "zh";
+  const href = zh ? pre + "en/index.html" : pre + "index.html";
+  return `<div class="seg lang-switch" role="group" aria-label="${zh ? "语言" : "Language"}">` +
+    (zh
+      ? `<span class="on" aria-current="true">中文</span><a href="${href}" data-lang-switch hreflang="en" lang="en">EN</a>`
+      : `<a href="${href}" data-lang-switch hreflang="zh-CN" lang="zh-CN">中文</a><span class="on" aria-current="true">EN</span>`) +
+    `</div>`;
+}
+
+/* 顶部标题右侧原生赞助条（配置见 data/sponsors.js） */
+function sponsorBarHTML(lang) {
+  const zh = lang === "zh";
+  const SP = ((window.SPONSORS || {})[zh ? "zh" : "en"]) || {};
+  const t = SP.top || {};
+  if (!t.href) return "";
+  const ext = t.external !== false && /^https?:/i.test(t.href);
+  const rel = ext ? ' target="_blank" rel="noopener nofollow sponsored" data-track-out' : "";
+  return `<aside class="sponsor-bar" aria-label="${esc(t.label || (zh ? "赞助推荐" : "Featured"))}">
+  <span class="sp-badge">${esc(t.label || (zh ? "赞助推荐" : "Featured"))}</span>
+  <span class="sp-ic" aria-hidden="true">${SP_IC}</span>
+  <span class="sp-tx">${esc(t.text || "")}</span>
+  <a class="sp-cta" href="${esc(t.href)}"${rel}>${esc(t.cta || (zh ? "了解详情" : "Explore"))}${SP_ARROW}</a>
+  <a class="sp-co" href="mailto:partners@aividcost.com">${esc(t.sponsorLabel || (zh ? "合作" : "Sponsor"))}</a>
+</aside>`;
+}
+
+/* 列表区工具条：左侧当前分类名与数量，右侧极简排序分段 */
+function toolbarHTML(lang) {
   const zh = lang === "zh";
   const sites = window.SITES || [];
+  const cats = window.CATS || [];
+  const EN = window.EN || {};
+  const c = cats[0];
+  const n = c ? sites.filter(s => s.c === c.id).length : sites.length;
+  const name = c ? (zh ? c.name : ((EN.cats && EN.cats[c.id] && EN.cats[c.id].name) || c.name)) : "";
+  return `<div class="list-tools">
+  <span class="lt-name" id="ltName">${esc(name)} <span class="lt-n">· ${n}</span></span>
+  <div class="seg sort-seg" role="group" aria-label="${zh ? "排序" : "Sort"}">
+    <button type="button" data-sort="rec" class="on" aria-pressed="true">${zh ? "默认推荐" : "Recommended"}</button>
+    <button type="button" data-sort="price" aria-pressed="false">${zh ? "单价最低" : "Lowest"}</button>
+    <button type="button" data-sort="recent" aria-pressed="false">${zh ? "最近更新" : "Updated"}</button>
+  </div>
+</div>`;
+}
+
+function mobileTopHTML(lang, pre) {
+  const zh = lang === "zh";
   const home = pre + (zh ? "index.html" : "en/index.html");
   const otherHref = zh ? pre + "en/index.html" : pre + "index.html";
   return `<div class="m-top">
@@ -151,13 +196,8 @@ function mobileControlsHTML(lang) {
       <button type="button" data-f="rg" data-v="intl">${zh ? "海外" : "Global"}</button>
     </div>
     <label class="switch m-switch"><input type="checkbox" data-f="gift"><span class="sw"></span><span class="sl">${ICON_GIFT}${zh ? "官网新人额度" : "Signup credits"}<span class="dim"> (${offerN})</span></span></label>
-    <span class="sp"></span>
-    <div class="seg view-seg m-view" role="group" aria-label="${zh ? "视图" : "View"}">
-      <button type="button" data-view="list" class="on" aria-pressed="true">${zh ? "列表" : "List"}</button>
-      <button type="button" data-view="table" aria-pressed="false">${zh ? "表格" : "Table"}</button>
-    </div>
   </div>
 </div>`;
 }
 
-module.exports = { sidebarHTML, mobileTopHTML, mobileControlsHTML, catItems, LOGO_SVG, ICONS, ICON_GIFT };
+module.exports = { sidebarHTML, langSwitchHTML, sponsorBarHTML, toolbarHTML, mobileTopHTML, mobileControlsHTML, catItems, LOGO_SVG, ICONS, ICON_GIFT };

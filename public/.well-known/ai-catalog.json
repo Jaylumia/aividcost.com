@@ -45,6 +45,11 @@
       "mediaType": "text/plain"
     },
     {
+      "type": "llms-full-txt",
+      "url": "https://aividcost.com/llms-full.txt",
+      "mediaType": "text/plain"
+    },
+    {
       "type": "markdown",
       "url": "https://aividcost.com/en/seedance/2-6.md",
       "mediaType": "text/markdown"

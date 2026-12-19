@@ -11,12 +11,14 @@ global.window = {};
 require(path.join(dir, "data.js"));
 require(path.join(dir, "detail-data.js"));
 require(path.join(dir, "content-en.js"));
+require(path.join(dir, "data", "sponsors.js"));
 const wb = require(path.join(dir, "workbench-lib.js"));
 const SITES = window.SITES;
 const CATS = window.CATS;
 const SCENES = window.SCENES || [];
 const PRICE = require(path.join(dir, "price-data.js"));
-const card = require(path.join(dir, "card-lib.js"))({ PRICE, EN: window.EN, DETAIL: window.DETAIL || {} });
+const SPONSORS = window.SPONSORS || {};
+const card = require(path.join(dir, "card-lib.js"))({ PRICE, EN: window.EN, DETAIL: window.DETAIL || {}, pinned: { zh: ((SPONSORS.zh || {}).pinned || []), en: ((SPONSORS.en || {}).pinned || []) } });
 
 let html = fs.readFileSync(path.join(dir, "public", "index.html"), "utf8");
 
@@ -70,8 +72,16 @@ const radarHtml =
   <div class="radar" data-radar-fallback hidden><span class="rl">最新核验单秒成本</span><span class="rd-item"><span class="rd-tx">MAGI-2 ¥0.5/秒（1080p）</span></span><span class="rd-item"><span class="rd-tx">Seedance 2.6 Flash ¥0.6/秒（720p）</span></span><span class="rd-item"><span class="rd-tx">可灵 API ¥0.6–1.2/秒</span></span></div>
 </div>`;
 
+const PINNED_ZH = (SPONSORS.zh || {}).pinned || [];
+function pinFirst(list, pins) {
+  return list.map((s, i) => ({ s, i })).sort((a, b) => {
+    const pa = (a.s.sponsored || pins.indexOf(a.s.n) !== -1) ? 1 : 0, pb = (b.s.sponsored || pins.indexOf(b.s.n) !== -1) ? 1 : 0;
+    return pb - pa || a.i - b.i;
+  }).map(x => x.s);
+}
 const sections = CATS.map((c, i) => {
   const list = SITES.filter(s => s.c === c.id);
+  const ordered = pinFirst(list, PINNED_ZH);
   return `
   <section class="sec" data-sec="${c.id}" id="sec-${c.id}">
     <div class="sec-hd">
@@ -80,7 +90,7 @@ const sections = CATS.map((c, i) => {
       <span class="nt">${esc(c.note)}</span>
       <span class="cnt" data-cnt="${c.id}">${list.length} 个站点</span>
     </div>
-    <div class="grid">${list.map(s => card(s, "zh", "")).join("")}
+    <div class="grid">${ordered.map(s => card(s, "zh", "")).join("")}
     </div>
   </section>`;
 }).join("");
@@ -93,6 +103,9 @@ function wrap(tag, content) {
 
 html = wrap("SIDEBAR", wb.sidebarHTML("zh", ""));
 html = wrap("MTOP", wb.mobileTopHTML("zh", ""));
+html = wrap("LANG", wb.langSwitchHTML("zh", ""));
+html = wrap("SPONSOR", wb.sponsorBarHTML("zh"));
+html = wrap("TOOLBAR", wb.toolbarHTML("zh"));
 html = wrap("MOBILE", wb.mobileControlsHTML("zh"));
 html = wrap("SUB", `<p class="wh-sub" id="sub">${sub}</p>`);
 html = wrap("HERO", `<div class="calc-hero" id="heroCalc" data-hero-calc aria-label="3 秒场景算账">${calcHTML()}</div>`);
