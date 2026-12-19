@@ -14,6 +14,7 @@ export default {
     newResponse.headers.set("X-Content-Type-Options", "nosniff");
     newResponse.headers.set("Referrer-Policy", "strict-origin-when-cross-origin");
     newResponse.headers.set("X-Frame-Options", "SAMEORIGIN");
+    newResponse.headers.set("Strict-Transport-Security", "max-age=31536000; includeSubDomains");
 
     if (url.hostname.endsWith(".workers.dev")) {
       newResponse.headers.set("X-Robots-Tag", "noindex, nofollow");

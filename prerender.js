@@ -120,6 +120,23 @@ html = html.replace(/<meta property="og:description" content="[^"]*">/, `<meta p
 html = html.replace(/<meta name="twitter:description" content="[^"]*">/, `<meta name="twitter:description" content="${SITES.length} 个 AI 视频创作平台，国内 + 海外，带报价与核验状态。">`);
 html = html.replace(/"description": "收录 \d+ 个国内外 AI 视频创作平台[^"]*"/, `"description": "收录 ${SITES.length} 个国内外 AI 视频创作平台，含真实报价与链接核验状态。"`);
 
+// JSON-LD 的 ItemList 从 data.js 重建，避免新增站点后结构化数据与页面卡片脱节
+html = html.replace(/(<script type="application\/ld\+json">)([\s\S]*?)(<\/script>)/g, (all, open, body, close) => {
+  if (!body.includes('"ItemList"')) return all;
+  const graph = JSON.parse(body);
+  const nodes = graph["@graph"] || [graph];
+  const il = nodes.find(o => o["@type"] === "ItemList");
+  if (!il) return all;
+  const list = SITES.filter(s => s.u);
+  il.numberOfItems = list.length;
+  il.itemListElement = list.map((s, i) => ({
+    "@type": "ListItem",
+    position: i + 1,
+    item: { "@type": "SoftwareApplication", name: s.n, applicationCategory: "MultimediaApplication", operatingSystem: "Web", url: "https://" + s.u }
+  }));
+  return open + "\n" + JSON.stringify(graph, null, 1) + "\n" + close;
+});
+
 fs.writeFileSync(path.join(dir, "public", "index.html"), html, "utf8");
 // 同步一份 data.js 到站点根，供首页脚本读取（源文件在仓库根，public/ 才是部署目录）
 fs.copyFileSync(path.join(dir, "data.js"), path.join(dir, "public", "data.js"));

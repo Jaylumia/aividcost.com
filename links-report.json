@@ -1,17 +1,425 @@
 {
-  "checkedAt": "2026-12-18T02:52:44.455Z",
-  "total": 70,
-  "probed": 1,
+  "checkedAt": "2026-12-19T03:02:56.097Z",
+  "total": 71,
+  "probed": 52,
   "skippedNoDomain": 19,
-  "reachable": 1,
-  "blocked": 0,
+  "reachable": 40,
+  "blocked": 3,
   "broken": 0,
-  "unreachable": 0,
+  "unreachable": 10,
   "regressions": [],
   "results": [
     {
+      "name": "摄图 AI",
+      "host": "699pic.com",
+      "status": 200,
+      "kind": "reachable",
+      "prev": "ok",
+      "reason": null
+    },
+    {
+      "name": "白日梦",
+      "host": "aibrm.com",
+      "status": 200,
+      "kind": "reachable",
+      "prev": "ok",
+      "reason": null
+    },
+    {
+      "name": "StoryForge",
+      "host": "baogengtu.cn",
+      "status": 200,
+      "kind": "reachable",
+      "prev": "ok",
+      "reason": null
+    },
+    {
+      "name": "BeefTV",
+      "host": "beeftv.app",
+      "status": 200,
+      "kind": "reachable",
+      "prev": "ok",
+      "reason": null
+    },
+    {
+      "name": "CapCut",
+      "host": "capcut.com",
+      "status": 200,
+      "kind": "reachable",
+      "prev": "ok",
+      "reason": null
+    },
+    {
+      "name": "Captions",
+      "host": "captions.ai",
+      "status": 200,
+      "kind": "reachable",
+      "prev": "ok",
+      "reason": null
+    },
+    {
+      "name": "智谱清影",
+      "host": "chatglm.cn",
+      "status": 200,
+      "kind": "reachable",
+      "prev": "ok",
+      "reason": null
+    },
+    {
+      "name": "D-ID",
+      "host": "d-id.com",
+      "status": 403,
+      "kind": "blocked",
+      "prev": "ok",
+      "reason": null
+    },
+    {
+      "name": "Descript",
+      "host": "descript.com",
+      "status": 200,
+      "kind": "reachable",
+      "prev": "ok",
+      "reason": null
+    },
+    {
+      "name": "Domo AI",
+      "host": "domoai.app",
+      "status": 200,
+      "kind": "reachable",
+      "prev": "ok",
+      "reason": null
+    },
+    {
+      "name": "ElevenLabs",
+      "host": "elevenlabs.io",
+      "status": 200,
+      "kind": "reachable",
+      "prev": "ok",
+      "reason": null
+    },
+    {
+      "name": "Adobe Firefly Video",
+      "host": "firefly.adobe.com",
+      "status": 200,
+      "kind": "reachable",
+      "prev": "ok",
+      "reason": null
+    },
+    {
+      "name": "海螺 AI",
+      "host": "hailuoai.com",
+      "status": 200,
+      "kind": "reachable",
+      "prev": "ok",
+      "reason": null
+    },
+    {
+      "name": "HeyGen",
+      "host": "heygen.com",
+      "status": 0,
+      "kind": "unreachable",
+      "prev": "unchecked",
+      "reason": "timeout"
+    },
+    {
+      "name": "Higgsfield",
+      "host": "higgsfield.ai",
+      "status": 200,
+      "kind": "reachable",
+      "prev": "ok",
+      "reason": null
+    },
+    {
+      "name": "腾讯混元视频",
+      "host": "hunyuan.tencent.com",
+      "status": 200,
+      "kind": "reachable",
+      "prev": "ok",
+      "reason": null
+    },
+    {
+      "name": "HypeStudio",
+      "host": "hypestudio.ai",
+      "status": 200,
+      "kind": "reachable",
+      "prev": "ok",
+      "reason": null
+    },
+    {
+      "name": "即梦",
+      "host": "jimeng.jianying.com",
+      "status": 200,
+      "kind": "reachable",
+      "prev": "ok",
+      "reason": null
+    },
+    {
+      "name": "可灵 AI",
+      "host": "klingai.com",
+      "status": 200,
+      "kind": "reachable",
+      "prev": "ok",
+      "reason": null
+    },
+    {
+      "name": "Krea",
+      "host": "krea.ai",
+      "status": 0,
+      "kind": "unreachable",
+      "prev": "unchecked",
+      "reason": "timeout"
+    },
+    {
+      "name": "Google Veo 3.1 / Flow",
+      "host": "labs.google",
+      "status": 0,
+      "kind": "unreachable",
+      "prev": "unchecked",
+      "reason": "timeout"
+    },
+    {
+      "name": "来画",
+      "host": "laihua.com",
+      "status": 200,
+      "kind": "reachable",
+      "prev": "ok",
+      "reason": null
+    },
+    {
+      "name": "LiblibAI",
+      "host": "liblib.art",
+      "status": 200,
+      "kind": "reachable",
+      "prev": "ok",
+      "reason": null
+    },
+    {
+      "name": "灵绘 AI",
+      "host": "linghuiai.net",
+      "status": 200,
+      "kind": "reachable",
+      "prev": "ok",
+      "reason": null
+    },
+    {
       "name": "LTX Studio",
       "host": "ltx.studio",
+      "status": 200,
+      "kind": "reachable",
+      "prev": "ok",
+      "reason": null
+    },
+    {
+      "name": "Luma Dream Machine",
+      "host": "lumalabs.ai",
+      "status": 0,
+      "kind": "unreachable",
+      "prev": "unchecked",
+      "reason": "timeout"
+    },
+    {
+      "name": "Magnific（Freepik）",
+      "host": "magnific.ai",
+      "status": 403,
+      "kind": "blocked",
+      "prev": "ok",
+      "reason": null
+    },
+    {
+      "name": "橙星梦工厂",
+      "host": "mgc.funshion.com",
+      "status": 200,
+      "kind": "reachable",
+      "prev": "ok",
+      "reason": null
+    },
+    {
+      "name": "Morphic",
+      "host": "morphic.today",
+      "status": 0,
+      "kind": "unreachable",
+      "prev": "unchecked",
+      "reason": "timeout"
+    },
+    {
+      "name": "Muse",
+      "host": "muse.ai",
+      "status": 0,
+      "kind": "unreachable",
+      "prev": "unchecked",
+      "reason": "TypeError"
+    },
+    {
+      "name": "纳米漫剧流水线",
+      "host": "namistory.com",
+      "status": 200,
+      "kind": "reachable",
+      "prev": "ok",
+      "reason": null
+    },
+    {
+      "name": "Pika",
+      "host": "pika.art",
+      "status": 0,
+      "kind": "unreachable",
+      "prev": "unchecked",
+      "reason": "timeout"
+    },
+    {
+      "name": "PixVerse",
+      "host": "pixverse.ai",
+      "status": 200,
+      "kind": "reachable",
+      "prev": "ok",
+      "reason": null
+    },
+    {
+      "name": "Pollo AI",
+      "host": "pollo.ai",
+      "status": 0,
+      "kind": "unreachable",
+      "prev": "unchecked",
+      "reason": "timeout"
+    },
+    {
+      "name": "HappyWan",
+      "host": "qianwen.com",
+      "status": 200,
+      "kind": "reachable",
+      "prev": "ok",
+      "reason": null
+    },
+    {
+      "name": "奇叙TV",
+      "host": "qixu.tv",
+      "status": 200,
+      "kind": "reachable",
+      "prev": "ok",
+      "reason": null
+    },
+    {
+      "name": "万兴剧厂",
+      "host": "reelmate.cn",
+      "status": 200,
+      "kind": "reachable",
+      "prev": "ok",
+      "reason": null
+    },
+    {
+      "name": "RunningHub",
+      "host": "runninghub.cn",
+      "status": 200,
+      "kind": "reachable",
+      "prev": "ok",
+      "reason": null
+    },
+    {
+      "name": "Runway",
+      "host": "runwayml.com",
+      "status": 0,
+      "kind": "unreachable",
+      "prev": "unchecked",
+      "reason": "TypeError"
+    },
+    {
+      "name": "MAGI-2",
+      "host": "sand.ai",
+      "status": 200,
+      "kind": "reachable",
+      "prev": "ok",
+      "reason": null
+    },
+    {
+      "name": "Seko",
+      "host": "seko.sensetime.com",
+      "status": 200,
+      "kind": "reachable",
+      "prev": "ok",
+      "reason": null
+    },
+    {
+      "name": "天工短剧工作台",
+      "host": "skyproduction.cn",
+      "status": 200,
+      "kind": "reachable",
+      "prev": "ok",
+      "reason": null
+    },
+    {
+      "name": "SkyReels",
+      "host": "skyreels.ai",
+      "status": 405,
+      "kind": "blocked",
+      "prev": "ok",
+      "reason": null
+    },
+    {
+      "name": "Sky Studio",
+      "host": "skystudioai.com",
+      "status": 200,
+      "kind": "reachable",
+      "prev": "ok",
+      "reason": null
+    },
+    {
+      "name": "Soup.video",
+      "host": "soup.video",
+      "status": 200,
+      "kind": "reachable",
+      "prev": "ok",
+      "reason": null
+    },
+    {
+      "name": "Synthesia",
+      "host": "synthesia.io",
+      "status": 200,
+      "kind": "reachable",
+      "prev": "ok",
+      "reason": null
+    },
+    {
+      "name": "跳跃视界",
+      "host": "tiaoyue.com",
+      "status": 200,
+      "kind": "reachable",
+      "prev": "ok",
+      "reason": null
+    },
+    {
+      "name": "通义万相",
+      "host": "tongyi.aliyun.com",
+      "status": 200,
+      "kind": "reachable",
+      "prev": "ok",
+      "reason": null
+    },
+    {
+      "name": "Vidu",
+      "host": "vidu.cn",
+      "status": 200,
+      "kind": "reachable",
+      "prev": "ok",
+      "reason": null
+    },
+    {
+      "name": "火山引擎方舟",
+      "host": "volcengine.com",
+      "status": 200,
+      "kind": "reachable",
+      "prev": "ok",
+      "reason": null
+    },
+    {
+      "name": "WorkRally 我可接力",
+      "host": "workrally.qq.com",
+      "status": 200,
+      "kind": "reachable",
+      "prev": "ok",
+      "reason": null
+    },
+    {
+      "name": "悠悠漫",
+      "host": "youyouman.com",
       "status": 200,
       "kind": "reachable",
       "prev": "ok",

@@ -82,7 +82,8 @@ function extractAttr(tag, attr) {
   return m ? m[2].trim() : "";
 }
 
-const htmlFiles = walkHtml(SITE_ROOT).sort();
+// 404.html 是错误页（noindex、无 canonical），不参与收录体检
+const htmlFiles = walkHtml(SITE_ROOT).filter((f) => !/[\\/]404\.html$/.test(f)).sort();
 const sitemapPath = path.join(SITE_ROOT, "sitemap.xml");
 const sitemapUrls = new Set();
 

@@ -795,7 +795,7 @@ function addSm(zh, en, mod) {
 addSm("index.html", "en/index.html", "2026-12-19");
 addSm("pricing.html", "en/pricing.html", "2026-12-19");
 DETAILS.forEach(n => addSm(`tools/${DETAIL[n].slug}/index.html`, `en/tools/${DETAIL[n].slug}/index.html`, "2026-12-18"));
-CATS.forEach(c => addSm(`category/${CAT_SLUG[c.id]}.html`, `en/category/${CAT_SLUG[c.id]}.html`, "2026-12-18"));
+CATS.forEach(c => addSm(`category/${CAT_SLUG[c.id]}.html`, `en/category/${CAT_SLUG[c.id]}.html`, "2026-12-19"));
 ["index.html", "2-6.html", "3-0.html", "2-5.html", "2-0.html"].forEach(f => addSm("seedance/" + f, "en/seedance/" + f, "2026-12-19"));
 PAGES.workflows.zh.forEach(w => addSm("workflows/" + w.id + ".html", "en/workflows/" + w.id + ".html", "2026-12-18"));
 ["about.html", "privacy.html", "disclaimer.html", "contact.html", "submit.html", "media-kit.html"].forEach(f => addSm(f, "en/" + f, "2026-12-18"));
