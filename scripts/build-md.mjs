@@ -432,6 +432,7 @@ const llms = `# aividcost
 - Every HTML page has a Markdown twin at the same path with \`.md\` (e.g. \`/pricing.md\`, \`/en/seedance/2-6.md\`).
 - Or send \`Accept: text/markdown\` to any page URL and this site returns the Markdown mirror.
 - Machine-readable index: ${DOM}/.well-known/ai-catalog.json · Sitemap: ${DOM}/sitemap.xml
+- API catalog (RFC 9727): ${DOM}/.well-known/api-catalog · Pricing data (JSON): ${DOM}/api/pricing.json
 
 ## Key pages
 
@@ -465,9 +466,127 @@ const catalog = {
     { type: "pricing", url: DOM + "/pricing.html", markdown: DOM + "/pricing.md" },
     { type: "sitemap", url: DOM + "/sitemap.xml", mediaType: "application/xml" },
     { type: "llms-txt", url: DOM + "/llms.txt", mediaType: "text/plain" },
-    { type: "markdown", url: DOM + "/en/seedance/2-6.md", mediaType: "text/markdown" }
+    { type: "markdown", url: DOM + "/en/seedance/2-6.md", mediaType: "text/markdown" },
+    { type: "api-catalog", url: DOM + "/.well-known/api-catalog", mediaType: "application/linkset+json" },
+    { type: "pricing-json", url: DOM + "/api/pricing.json", mediaType: "application/json" }
   ]
 };
 fs.writeFileSync(path.join(PUB, ".well-known", "ai-catalog.json"), JSON.stringify(catalog, null, 2) + "\n", "utf8");
 
-console.log(`md mirrors: ${written} files, ${(totalBytes / 1024).toFixed(0)} KB total; llms.txt + .well-known/ai-catalog.json written`);
+// ---------------------------------------------------------------------------
+// Agent-facing machine-readable outputs（与 ai-catalog 同一轮构建生成，避免手写漂移）：
+//   1) /api/pricing.json          — 全部工具的机器可读价格 / 官网福利 / 避坑 / 链接核验索引
+//   2) /.well-known/api-catalog   — RFC 9727 / RFC 9264 linkset（无扩展名，不能叫 api-catalog.json）
+// ---------------------------------------------------------------------------
+function loadWindowScript(rel) {
+  const w = {};
+  const file = path.join(ROOT, rel);
+  if (!fs.existsSync(file)) return w;
+  try { new Function("window", fs.readFileSync(file, "utf8"))(w); } catch (e) { console.warn(`[agent] skip ${rel}: ${e.message}`); }
+  return w;
+}
+
+function cleanText(v) {
+  return String(v == null ? "" : v).replace(/<br\s*\/?>/gi, " · ").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim() || null;
+}
+
+(function buildAgentFiles() {
+  const price = (() => {
+    const file = path.join(ROOT, "price-data.js");
+    if (!fs.existsSync(file)) return {};
+    try {
+      const m = { exports: {} };
+      new Function("module", "exports", fs.readFileSync(file, "utf8"))(m, m.exports);
+      return m.exports || {};
+    } catch (e) { console.warn("[agent] price-data.js:", e.message); return {}; }
+  })();
+  const data = loadWindowScript("data.js");
+  const SITES = data.SITES || [];
+  const CATS = data.CATS || [];
+  const DETAIL = loadWindowScript("detail-data.js").DETAIL || {};
+  const EN = loadWindowScript("content-en.js").EN || {};
+  const EN_TOOLS = EN.tools || {}, EN_PRICE = EN.price || {}, EN_SKILL = EN.skill || {}, EN_ORGS = EN.orgs || {}, EN_CATS = EN.cats || {};
+  const catZh = Object.fromEntries(CATS.map(c => [c.id, c.name]));
+  const linkStatus = s => (!s.u ? "pending" : s.v === "unchecked" ? "unchecked" : "verified");
+  const urlOf = s => (s.u ? (/^https?:\/\//.test(s.u) ? s.u : "https://" + s.u) : null);
+
+  const tools = SITES.map(s => {
+    const en = EN_TOOLS[s.n] || {};
+    const d = DETAIL[s.n];
+    const zhPrice = price[s.n] || null;
+    const enPrice = EN_PRICE[s.n] || null;
+    return {
+      name: s.n,
+      nameEn: en.n || s.n,
+      org: s.o || null,
+      orgEn: EN_ORGS[s.o] || null,
+      region: s.rg === "intl" ? "intl" : "cn",
+      category: s.c || null,
+      categoryZh: catZh[s.c] || null,
+      categoryEn: (EN_CATS[s.c] || {}).name || null,
+      url: urlOf(s),
+      linkStatus: linkStatus(s),
+      tags: s.t || [],
+      strength: { zh: s.k || null, en: EN_SKILL[s.n] || null },
+      caveat: s.bt ? { zh: s.bt.zh || null, en: s.bt.en || null } : null,
+      officialOffer: s.of ? { tier: s.of.tier || "official-free", zh: s.of.zh || null, en: s.of.en || null, verifiedAt: s.of.verifiedAt || null, expiresAt: s.of.expiresAt || null } : null,
+      pricing: {
+        zh: zhPrice ? { from: cleanText(zhPrice.s), plans: cleanText(zhPrice.p), free: cleanText(zhPrice.f) } : null,
+        en: enPrice ? { from: cleanText(enPrice.s), plans: cleanText(enPrice.p), free: cleanText(enPrice.f) } : null
+      },
+      latestUpdate: s.lu ? { date: s.lu.date || null, zh: s.lu.zh || null, en: s.lu.en || null } : null,
+      detailPage: d ? `${DOM}/tools/${d.slug}/` : null,
+      detailPageEn: d ? `${DOM}/en/tools/${d.slug}/` : null
+    };
+  });
+
+  const cnN = tools.filter(t => t.region === "cn").length, intlN = tools.length - cnN;
+  const index = {
+    name: "aividcost pricing index",
+    description: `Machine-readable index of ${tools.length} AI video creation tools (China ${cnN} / global ${intlN}): pricing, official signup offers, strengths, caveats and link verification status.`,
+    url: `${DOM}/api/pricing.json`,
+    site: `${DOM}/`,
+    license: `Free to use with attribution to ${DOM}`,
+    inLanguage: ["zh-CN", "en"],
+    checkedAt: CHECKED,
+    fx: { from: "USD", to: "CNY", rate: 6.7 },
+    count: tools.length,
+    counts: {
+      cn: cnN,
+      intl: intlN,
+      verifiedLinks: tools.filter(t => t.linkStatus === "verified").length,
+      officialOffers: tools.filter(t => t.officialOffer).length
+    },
+    notes: [
+      "Prices are checked against each vendor's public pages; checkedAt is the check date. FX baseline 1 USD = 6.7 CNY.",
+      "linkStatus: verified = reachable from our test network; unchecked = site not reachable from our network, URL taken from official sources; pending = product exists but official domain is unconfirmed (url is null).",
+      "officialOffer is the vendor's own public signup credit or free tier. This site issues no coupon codes; confirm terms on the vendor site.",
+      "pricing.en is null where no verified English price record exists; pricing.zh is the source of record.",
+      "Outbound tool URLs may be affiliate links; this does not affect listing order, verification or caveats.",
+      "strength, caveat and latestUpdate are editorial notes, not vendor claims."
+    ],
+    tools
+  };
+  fs.mkdirSync(path.join(PUB, "api"), { recursive: true });
+  const pricingPath = path.join(PUB, "api", "pricing.json");
+  fs.writeFileSync(pricingPath, JSON.stringify(index, null, 1) + "\n", "utf8");
+
+  // RFC 9727: 顶层唯一键 linkset；RFC 9264: anchor + service-desc / service-doc 数组
+  const linkset = {
+    linkset: [
+      {
+        anchor: `${DOM}/api/pricing.json`,
+        "service-desc": [
+          { href: `${DOM}/api/pricing.json`, type: "application/json" }
+        ],
+        "service-doc": [
+          { href: `${DOM}/llms.txt`, type: "text/plain" },
+          { href: `${DOM}/pricing.md`, type: "text/markdown" }
+        ]
+      }
+    ]
+  };
+  fs.writeFileSync(path.join(PUB, ".well-known", "api-catalog"), JSON.stringify(linkset, null, 2) + "\n", "utf8");
+
+  console.log(`md mirrors: ${written} files, ${(totalBytes / 1024).toFixed(0)} KB total; llms.txt + .well-known/ai-catalog.json + .well-known/api-catalog + api/pricing.json (${tools.length} tools, ${(fs.statSync(pricingPath).size / 1024).toFixed(1)} KB) written`);
+})();

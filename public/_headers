@@ -10,3 +10,13 @@
   Cache-Control: public, max-age=2592000, immutable
 /assets/js/*
   Cache-Control: public, max-age=600, must-revalidate
+
+# 机器可读数据（API Catalog 实际由 Worker 返回，这里只作静态兜底；pricing.json 纯静态直出）
+/api/*
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=600, must-revalidate
+
+/.well-known/api-catalog
+  Content-Type: application/linkset+json; profile="https://www.rfc-editor.org/info/rfc9727"
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=600, must-revalidate

@@ -94,6 +94,10 @@ if (fs.existsSync(sitemapPath)) {
   }
 }
 
+const fixes = [];
+const pageSummaries = [];
+const anchorMap = { zh: new Map(), en: new Map() };
+
 // Markdown for Agents（$0 内容协商）：每个 HTML 页必须有同名 .md 镜像；.md 不得进入 sitemap.xml
 for (const f of htmlFiles) {
   const mdFile = f.endsWith(".html") ? f.slice(0, -5) + ".md" : f + ".md";
@@ -101,12 +105,56 @@ for (const f of htmlFiles) {
 }
 for (const sUrl of sitemapUrls) if (sUrl.toLowerCase().includes(".md")) fixes.push(`[FIX] sitemap.xml 不应包含 Markdown 镜像: ${sUrl}`);
 
+// Agent Readiness：RFC 9727 API Catalog（.well-known/api-catalog，无扩展名）+ /api/pricing.json
+{
+  const catPath = path.join(SITE_ROOT, ".well-known", "api-catalog");
+  if (!fs.existsSync(catPath)) {
+    fixes.push("[FIX] 缺少 RFC 9727 API Catalog: .well-known/api-catalog（注意无扩展名）");
+  } else {
+    try {
+      const cat = JSON.parse(fs.readFileSync(catPath, "utf8"));
+      const keys = Object.keys(cat);
+      if (keys.length !== 1 || keys[0] !== "linkset" || !Array.isArray(cat.linkset) || cat.linkset.length === 0) {
+        fixes.push("[FIX] .well-known/api-catalog 必须是顶层仅含 linkset 数组的 RFC 9264 linkset JSON");
+      } else {
+        for (const entry of cat.linkset) {
+          if (!entry.anchor) fixes.push("[FIX] api-catalog linkset 条目缺少 anchor");
+          for (const rel of ["service-desc", "service-doc"]) {
+            for (const link of entry[rel] || []) {
+              if (!link.href || !link.type) {
+                fixes.push(`[FIX] api-catalog ${rel} 条目缺少 href/type`);
+              } else if (link.href.startsWith(DOMAIN)) {
+                const local = link.href.slice(DOMAIN.length).replace(/^\/+/, "");
+                if (!local || !fs.existsSync(path.join(SITE_ROOT, local))) fixes.push(`[FIX] api-catalog 引用的资源不存在: ${link.href}`);
+              }
+            }
+          }
+        }
+      }
+    } catch (e) {
+      fixes.push(`[FIX] .well-known/api-catalog 不是合法 JSON: ${e.message}`);
+    }
+  }
+  const pjPath = path.join(SITE_ROOT, "api", "pricing.json");
+  if (!fs.existsSync(pjPath)) {
+    fixes.push("[FIX] 缺少 api/pricing.json（api-catalog 的 service-desc 目标）");
+  } else {
+    try {
+      const pj = JSON.parse(fs.readFileSync(pjPath, "utf8"));
+      if (pj.url !== `${DOMAIN}/api/pricing.json`) fixes.push("[FIX] api/pricing.json 的 url 字段与实际地址不一致");
+      if (!Array.isArray(pj.tools) || pj.tools.length === 0) fixes.push("[FIX] api/pricing.json 的 tools 为空");
+      else if (pj.count !== pj.tools.length) fixes.push("[FIX] api/pricing.json count 与 tools 数量不一致");
+    } catch (e) {
+      fixes.push(`[FIX] api/pricing.json 不是合法 JSON: ${e.message}`);
+    }
+  }
+  for (const sUrl of sitemapUrls) {
+    if (/\/api\/|api-catalog|ai-catalog\.json/i.test(sUrl)) fixes.push(`[FIX] sitemap.xml 不应包含机器可读数据文件: ${sUrl}`);
+  }
+}
+
 // 第一遍：收集全部页面 URL，用于判断某页是否存在双语镜像
 const allPageUrls = new Set(htmlFiles.map((f) => fileToUrl(f)));
-
-const fixes = [];
-const pageSummaries = [];
-const anchorMap = { zh: new Map(), en: new Map() };
 
 for (const file of htmlFiles) {
   const html = fs.readFileSync(file, "utf8");

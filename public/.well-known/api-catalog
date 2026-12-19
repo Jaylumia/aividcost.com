@@ -1,0 +1,23 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://aividcost.com/api/pricing.json",
+      "service-desc": [
+        {
+          "href": "https://aividcost.com/api/pricing.json",
+          "type": "application/json"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://aividcost.com/llms.txt",
+          "type": "text/plain"
+        },
+        {
+          "href": "https://aividcost.com/pricing.md",
+          "type": "text/markdown"
+        }
+      ]
+    }
+  ]
+}

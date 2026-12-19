@@ -20,7 +20,7 @@
       "!/llms-full.txt",
       "!/data.js",
       "!/api/*",
-      "!/.well-known/*"
+      "!/.well-known/ai-catalog.json"
     ]
   }
 }

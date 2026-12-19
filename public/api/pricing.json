@@ -1,0 +1,2784 @@
+{
+ "name": "aividcost pricing index",
+ "description": "Machine-readable index of 72 AI video creation tools (China 48 / global 24): pricing, official signup offers, strengths, caveats and link verification status.",
+ "url": "https://aividcost.com/api/pricing.json",
+ "site": "https://aividcost.com/",
+ "license": "Free to use with attribution to https://aividcost.com",
+ "inLanguage": [
+  "zh-CN",
+  "en"
+ ],
+ "checkedAt": "2026-12-19",
+ "fx": {
+  "from": "USD",
+  "to": "CNY",
+  "rate": 6.7
+ },
+ "count": 72,
+ "counts": {
+  "cn": 48,
+  "intl": 24,
+  "verifiedLinks": 44,
+  "officialOffers": 25
+ },
+ "notes": [
+  "Prices are checked against each vendor's public pages; checkedAt is the check date. FX baseline 1 USD = 6.7 CNY.",
+  "linkStatus: verified = reachable from our test network; unchecked = site not reachable from our network, URL taken from official sources; pending = product exists but official domain is unconfirmed (url is null).",
+  "officialOffer is the vendor's own public signup credit or free tier. This site issues no coupon codes; confirm terms on the vendor site.",
+  "pricing.en is null where no verified English price record exists; pricing.zh is the source of record.",
+  "Outbound tool URLs may be affiliate links; this does not affect listing order, verification or caveats.",
+  "strength, caveat and latestUpdate are editorial notes, not vendor claims."
+ ],
+ "tools": [
+  {
+   "name": "即梦",
+   "nameEn": "Jimeng (Dreamina)",
+   "org": "字节跳动",
+   "orgEn": "ByteDance",
+   "region": "cn",
+   "category": "model",
+   "categoryZh": "视频生成模型",
+   "categoryEn": "Video Generation Models",
+   "url": "https://jimeng.jianying.com",
+   "linkStatus": "verified",
+   "tags": [
+    "Seedance",
+    "免费额度",
+    "剪映打通"
+   ],
+   "strength": {
+    "zh": "多镜头叙事与二次元画质，剪映生态打通",
+    "en": "multi-shot narrative and anime-grade visuals, tied into CapCut"
+   },
+   "caveat": {
+    "zh": "高峰时段 Seedance 排队久，免费额度带水印",
+    "en": "Seedance queues run long at peak; free tier is watermarked"
+   },
+   "officialOffer": {
+    "tier": "official-free",
+    "zh": "注册赠送积分（720P 带水印）",
+    "en": "Sign-up credits (720p, watermarked)",
+    "verifiedAt": "2026-12-19",
+    "expiresAt": null
+   },
+   "pricing": {
+    "zh": {
+     "from": "¥69/月起",
+     "plans": "基础 ¥69/月（725 积分） · 标准 ¥199/月（2,210 积分） · 高级 ¥998/月（12,320 积分） · 超级 ¥4,299/月（54,600 积分）",
+     "free": "注册赠送积分；基础与标准档含 Seedance 2.0 Fast / Mini 限时无限生成"
+    },
+    "en": {
+     "from": "From ¥69/mo",
+     "plans": "Basic ¥69/mo (725 credits) · Standard ¥199/mo (2,210) · Advanced ¥998/mo (12,320) · Super ¥4,299/mo (54,600)",
+     "free": "Sign-up credits; unlimited Seedance 2.0 Fast / Mini on Basic and Standard"
+    }
+   },
+   "latestUpdate": {
+    "date": "2026-12-18",
+    "zh": "Seedance 2.6 已上架",
+    "en": "Seedance 2.6 now available"
+   },
+   "detailPage": "https://aividcost.com/tools/jimeng/",
+   "detailPageEn": "https://aividcost.com/en/tools/jimeng/"
+  },
+  {
+   "name": "可灵 AI",
+   "nameEn": "Kling AI",
+   "org": "快手",
+   "orgEn": "Kuaishou",
+   "region": "cn",
+   "category": "model",
+   "categoryZh": "视频生成模型",
+   "categoryEn": "Video Generation Models",
+   "url": "https://klingai.com",
+   "linkStatus": "verified",
+   "tags": [
+    "Kling 4.5 Preview",
+    "45 秒直出",
+    "样片模式"
+   ],
+   "strength": {
+    "zh": "大动态动作、长镜头人物稳定与 4K 写实",
+    "en": "large motion, stable long takes and native 4K realism"
+   },
+   "caveat": {
+    "zh": "标准通道高峰期排队拉长，高清档积分消耗快",
+    "en": "Peak-hour queues; high-quality modes burn credits fast"
+   },
+   "officialOffer": {
+    "tier": "official-free",
+    "zh": "非会员每日赠送灵感值",
+    "en": "Daily credits for non-members",
+    "verifiedAt": "2026-12-19",
+    "expiresAt": null
+   },
+   "pricing": {
+    "zh": {
+     "from": "¥58/月起",
+     "plans": "黄金 ¥58（660 灵感值） · 铂金 ¥234（3,000） · 钻石 ¥586（8,000） · 黑钻 ¥4,049（57,000） · 首购首月 7 折；新客 7 天试用 ¥5.99 起",
+     "free": "免费：非会员每日赠送灵感值"
+    },
+    "en": {
+     "from": "From ¥58/mo",
+     "plans": "Gold ¥58 · Platinum ¥234 · Diamond ¥586 · Black Diamond ¥4,049 per month",
+     "free": "Daily credits for non-members"
+    }
+   },
+   "latestUpdate": {
+    "date": "2026-12-14",
+    "zh": "Kling 4.5 Preview 发布",
+    "en": "Kling 4.5 Preview released"
+   },
+   "detailPage": "https://aividcost.com/tools/kling-ai/",
+   "detailPageEn": "https://aividcost.com/en/tools/kling-ai/"
+  },
+  {
+   "name": "海螺 AI",
+   "nameEn": "Hailuo AI",
+   "org": "MiniMax",
+   "orgEn": null,
+   "region": "cn",
+   "category": "model",
+   "categoryZh": "视频生成模型",
+   "categoryEn": "Video Generation Models",
+   "url": "https://hailuoai.com",
+   "linkStatus": "verified",
+   "tags": [
+    "H3",
+    "开源",
+    "原生音频"
+   ],
+   "strength": {
+    "zh": "高动态动作与原生双声道音画",
+    "en": "high-motion action and native stereo audio"
+   },
+   "caveat": {
+    "zh": "音频仍是相对短板，建议另行配音",
+    "en": "Audio is a relative weak spot; dub separately"
+   },
+   "officialOffer": {
+    "tier": "official-free",
+    "zh": "每日免费额度 + 新人积分礼包",
+    "en": "Daily free quota + starter credit pack",
+    "verifiedAt": "2026-12-19",
+    "expiresAt": null
+   },
+   "pricing": {
+    "zh": {
+     "from": "¥105/月起",
+     "plans": "基础 ¥105/月（限时 ¥55，1,000 贝壳） · 标准 ¥385/月（限时 ¥196，4,500 贝壳） · 大师 ¥799/月（限时 ¥463，10,000 贝壳）",
+     "free": "每日免费额度；新人注册有积分礼包"
+    },
+    "en": {
+     "from": "From ¥105/mo",
+     "plans": "Basic ¥105/mo (¥55 promo, 1,000 shells) · Standard ¥385/mo (¥196 promo, 4,500) · Master ¥799/mo (¥463 promo, 10,000)",
+     "free": "Daily free quota; sign-up gift pack"
+    }
+   },
+   "latestUpdate": null,
+   "detailPage": "https://aividcost.com/tools/hailuo-ai/",
+   "detailPageEn": "https://aividcost.com/en/tools/hailuo-ai/"
+  },
+  {
+   "name": "Vidu",
+   "nameEn": "Vidu",
+   "org": "生数科技",
+   "orgEn": "Shengshu Technology",
+   "region": "cn",
+   "category": "model",
+   "categoryZh": "视频生成模型",
+   "categoryEn": "Video Generation Models",
+   "url": "https://vidu.cn",
+   "linkStatus": "verified",
+   "tags": [
+    "Q4",
+    "参考生视频",
+    "2K/4K"
+   ],
+   "strength": {
+    "zh": "参考生视频，多主体与首尾帧一致性强，单价低",
+    "en": "reference-to-video with strong multi-subject and keyframe control, low cost"
+   },
+   "caveat": {
+    "zh": "长片与时序稳定性一般，适合短片段",
+    "en": "Weaker on long-form stability; best for short clips"
+   },
+   "officialOffer": {
+    "tier": "official-free",
+    "zh": "注册送免费体验额度",
+    "en": "Free trial credits on sign-up",
+    "verifiedAt": "2026-12-19",
+    "expiresAt": null
+   },
+   "pricing": {
+    "zh": {
+     "from": "按积分",
+     "plans": "会员订阅 + 积分包，按模型和时长扣",
+     "free": "注册免费体验额度"
+    },
+    "en": {
+     "from": "Credits",
+     "plans": "Subscription + credit packs, metered by model and duration",
+     "free": "Free trial credits"
+    }
+   },
+   "latestUpdate": null,
+   "detailPage": "https://aividcost.com/tools/vidu/",
+   "detailPageEn": "https://aividcost.com/en/tools/vidu/"
+  },
+  {
+   "name": "通义万相",
+   "nameEn": "Tongyi Wanxiang",
+   "org": "阿里巴巴",
+   "orgEn": "Alibaba",
+   "region": "cn",
+   "category": "model",
+   "categoryZh": "视频生成模型",
+   "categoryEn": "Video Generation Models",
+   "url": "https://tongyi.aliyun.com",
+   "linkStatus": "verified",
+   "tags": [
+    "Wan 3.0",
+    "API",
+    "私有化"
+   ],
+   "strength": {
+    "zh": "API 开放与私有化部署，长时段性价比",
+    "en": "open API and private deployment, long-form value"
+   },
+   "caveat": {
+    "zh": "能力均衡，非单项最强",
+    "en": "Balanced but not best-in-class on any one axis"
+   },
+   "officialOffer": null,
+   "pricing": {
+    "zh": {
+     "from": "按量",
+     "plans": "API 按量计费，支持私有化部署",
+     "free": "免费体验额度"
+    },
+    "en": {
+     "from": "API from ¥0.3/s",
+     "plans": "HappyWan API: ¥0.3 (480p) / ¥0.6 (720p) / ¥1.2 (1080p) per second",
+     "free": "Trial credits"
+    }
+   },
+   "latestUpdate": null,
+   "detailPage": "https://aividcost.com/tools/tongyi-wanxiang/",
+   "detailPageEn": "https://aividcost.com/en/tools/tongyi-wanxiang/"
+  },
+  {
+   "name": "腾讯混元视频",
+   "nameEn": "Tencent HunyuanVideo",
+   "org": "腾讯",
+   "orgEn": "Tencent",
+   "region": "cn",
+   "category": "model",
+   "categoryZh": "视频生成模型",
+   "categoryEn": "Video Generation Models",
+   "url": "https://hunyuan.tencent.com",
+   "linkStatus": "verified",
+   "tags": [
+    "开源",
+    "本地部署",
+    "8.3B"
+   ],
+   "strength": {
+    "zh": "开源可本地部署，8.3B 轻量",
+    "en": "open weights for local runs, 8.3B lightweight"
+   },
+   "caveat": null,
+   "officialOffer": null,
+   "pricing": {
+    "zh": {
+     "from": "免费",
+     "plans": "开源 8.3B，本地只花硬件钱",
+     "free": "GitHub / HuggingFace 免费下载"
+    },
+    "en": null
+   },
+   "latestUpdate": null,
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "智谱清影",
+   "nameEn": "Zhipu Qingying",
+   "org": "智谱 AI",
+   "orgEn": "Zhipu AI",
+   "region": "cn",
+   "category": "model",
+   "categoryZh": "视频生成模型",
+   "categoryEn": "Video Generation Models",
+   "url": "https://chatglm.cn",
+   "linkStatus": "verified",
+   "tags": [
+    "免费",
+    "基础生成"
+   ],
+   "strength": {
+    "zh": "零成本入门，基础生成免费",
+    "en": "zero-cost basic generation"
+   },
+   "caveat": {
+    "zh": "基础档能力有限，不建议作为主生产线",
+    "en": "Basic-tier capability only; not a main pipeline"
+   },
+   "officialOffer": {
+    "tier": "official-free",
+    "zh": "基础视频生成免费开放",
+    "en": "Basic generation open for free",
+    "verifiedAt": "2026-12-19",
+    "expiresAt": null
+   },
+   "pricing": {
+    "zh": {
+     "from": "免费",
+     "plans": "基础视频生成功能免费开放",
+     "free": "基础功能免费"
+    },
+    "en": {
+     "from": "Free tier",
+     "plans": "Basic video generation free",
+     "free": "Free basic generation"
+    }
+   },
+   "latestUpdate": null,
+   "detailPage": "https://aividcost.com/tools/zhipu-qingying/",
+   "detailPageEn": "https://aividcost.com/en/tools/zhipu-qingying/"
+  },
+  {
+   "name": "PixVerse",
+   "nameEn": "PixVerse",
+   "org": "爱诗科技",
+   "orgEn": "AIsphere",
+   "region": "cn",
+   "category": "model",
+   "categoryZh": "视频生成模型",
+   "categoryEn": "Video Generation Models",
+   "url": "https://pixverse.ai",
+   "linkStatus": "verified",
+   "tags": [
+    "V6",
+    "CLI",
+    "节点画布"
+   ],
+   "strength": {
+    "zh": "社媒特效模板、多画幅与批量脚本",
+    "en": "social effect templates, multi-aspect ratios and CLI scripting"
+   },
+   "caveat": {
+    "zh": "偏模板特效，长叙事与角色一致性一般",
+    "en": "Effect templates over long-form consistency"
+   },
+   "officialOffer": {
+    "tier": "official-free",
+    "zh": "提供免费额度",
+    "en": "Free credits available",
+    "verifiedAt": "2026-12-19",
+    "expiresAt": null
+   },
+   "pricing": {
+    "zh": {
+     "from": "按积分",
+     "plans": "订阅 + 积分，含特效模板",
+     "free": "免费额度"
+    },
+    "en": {
+     "from": "Credits",
+     "plans": "Subscription + credits with effect templates",
+     "free": "Free credits"
+    }
+   },
+   "latestUpdate": null,
+   "detailPage": "https://aividcost.com/tools/pixverse/",
+   "detailPageEn": "https://aividcost.com/en/tools/pixverse/"
+  },
+  {
+   "name": "SkyReels",
+   "nameEn": "SkyReels",
+   "org": "昆仑万维",
+   "orgEn": "Kunlun Tech",
+   "region": "cn",
+   "category": "model",
+   "categoryZh": "视频生成模型",
+   "categoryEn": "Video Generation Models",
+   "url": "https://skyreels.ai",
+   "linkStatus": "verified",
+   "tags": [
+    "V4",
+    "音画同出",
+    "出海"
+   ],
+   "strength": {
+    "zh": "多引擎聚合，音画同出与短剧出海",
+    "en": "multi-model aggregation, synced audio, overseas tie-in"
+   },
+   "caveat": {
+    "zh": "聚合多家引擎，单项能力非最强",
+    "en": "Aggregates several engines; no single best-in-class"
+   },
+   "officialOffer": {
+    "tier": "official-free",
+    "zh": "提供免费体验额度",
+    "en": "Free trial credits",
+    "verifiedAt": "2026-12-19",
+    "expiresAt": null
+   },
+   "pricing": {
+    "zh": {
+     "from": "按积分",
+     "plans": "订阅 + 积分，集成多家引擎",
+     "free": "免费体验额度"
+    },
+    "en": {
+     "from": "Credits",
+     "plans": "Subscription + credits; multi-model access",
+     "free": "Free trial credits"
+    }
+   },
+   "latestUpdate": null,
+   "detailPage": "https://aividcost.com/tools/skyreels/",
+   "detailPageEn": "https://aividcost.com/en/tools/skyreels/"
+  },
+  {
+   "name": "火山引擎方舟",
+   "nameEn": "Volcengine Ark",
+   "org": "字节跳动",
+   "orgEn": "ByteDance",
+   "region": "cn",
+   "category": "model",
+   "categoryZh": "视频生成模型",
+   "categoryEn": "Video Generation Models",
+   "url": "https://volcengine.com",
+   "linkStatus": "verified",
+   "tags": [
+    "API",
+    "Seedance 2.6",
+    "企业"
+   ],
+   "strength": {
+    "zh": "企业级 API，Seedance 2.6 / Seedream 批量调用",
+    "en": "enterprise API for Seedance 2.6 / Seedream at scale"
+   },
+   "caveat": {
+    "zh": "含视频输入的编辑/续写会叠加输入计费",
+    "en": "Edit and Extend add input-video billing on top"
+   },
+   "officialOffer": {
+    "tier": "official-free",
+    "zh": "新账号试用额度",
+    "en": "New-account trial credits",
+    "verifiedAt": "2026-12-19",
+    "expiresAt": null
+   },
+   "pricing": {
+    "zh": {
+     "from": "按量",
+     "plans": "Seedance 2.6：720p ¥1.5 / 1080p ¥3.7 / 4K ¥6.0 每秒；Flash ¥0.6 / ¥1.2。Seedream 同按量计费",
+     "free": "新账号试用额度"
+    },
+    "en": null
+   },
+   "latestUpdate": {
+    "date": "2026-12-18",
+    "zh": "Seedance 2.6 API 上线",
+    "en": "Seedance 2.6 API live"
+   },
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "百度蒸汽机 MuseSteamer",
+   "nameEn": "Baidu MuseSteamer",
+   "org": "百度",
+   "orgEn": "Baidu",
+   "region": "cn",
+   "category": "model",
+   "categoryZh": "视频生成模型",
+   "categoryEn": "Video Generation Models",
+   "url": null,
+   "linkStatus": "pending",
+   "tags": [
+    "多人对话",
+    "中文语料",
+    "待核验"
+   ],
+   "strength": {
+    "zh": "多人对话与中文语音还原",
+    "en": "multi-speaker dialogue and Chinese voice detail"
+   },
+   "caveat": null,
+   "officialOffer": null,
+   "pricing": {
+    "zh": {
+     "from": "未公开",
+     "plans": "企业 / API 报价，需商务询价",
+     "free": null
+    },
+    "en": null
+   },
+   "latestUpdate": null,
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "讯飞绘镜",
+   "nameEn": "iFlytek Huijing",
+   "org": "科大讯飞",
+   "orgEn": "iFlytek",
+   "region": "cn",
+   "category": "model",
+   "categoryZh": "视频生成模型",
+   "categoryEn": "Video Generation Models",
+   "url": null,
+   "linkStatus": "pending",
+   "tags": [
+    "PPT 成片",
+    "科普",
+    "待核验"
+   ],
+   "strength": {
+    "zh": "PPT 转视频与知识类配音",
+    "en": "PPT-to-video and explainer content"
+   },
+   "caveat": null,
+   "officialOffer": null,
+   "pricing": {
+    "zh": {
+     "from": "未公开",
+     "plans": "按套餐，PPT 成片与配音有免费档",
+     "free": "免费档可用"
+    },
+    "en": null
+   },
+   "latestUpdate": null,
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "HappyWan",
+   "nameEn": "HappyWan",
+   "org": "阿里巴巴",
+   "orgEn": "Alibaba",
+   "region": "cn",
+   "category": "model",
+   "categoryZh": "视频生成模型",
+   "categoryEn": "Video Generation Models",
+   "url": "https://qianwen.com",
+   "linkStatus": "verified",
+   "tags": [
+    "45 秒直出",
+    "70 组参考",
+    "0.3 元/秒起"
+   ],
+   "strength": {
+    "zh": "45 秒直出、70 组参考，1080p 单价最低档",
+    "en": "45s single pass, 70 references, lowest 1080p API tier"
+   },
+   "caveat": null,
+   "officialOffer": null,
+   "pricing": {
+    "zh": {
+     "from": "¥1.2/秒",
+     "plans": "API 按秒：480p ¥0.3 · 720p ¥0.6 · 1080p ¥1.2",
+     "free": "千问创作首次生成限时免费"
+    },
+    "en": null
+   },
+   "latestUpdate": null,
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "MAGI-2",
+   "nameEn": "MAGI-2",
+   "org": "Sand.ai",
+   "orgEn": null,
+   "region": "cn",
+   "category": "model",
+   "categoryZh": "视频生成模型",
+   "categoryEn": "Video Generation Models",
+   "url": "https://sand.ai",
+   "linkStatus": "verified",
+   "tags": [
+    "30 秒 1080p",
+    "¥0.5/秒",
+    "将开源"
+   ],
+   "strength": {
+    "zh": "开源 480B 大模型，1080p 约 ¥0.5/秒",
+    "en": "open-weights 480B model at about ¥0.5/sec for 1080p"
+   },
+   "caveat": null,
+   "officialOffer": null,
+   "pricing": {
+    "zh": {
+     "from": "¥0.5/秒",
+     "plans": "1080p 每秒 ¥0.5，30 秒成片约 ¥15",
+     "free": "API 已开放申请；个人可在 LibTV 体验"
+    },
+    "en": null
+   },
+   "latestUpdate": null,
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "小云雀 AI",
+   "nameEn": "Xiaoyunque AI",
+   "org": "字节跳动 / 剪映",
+   "orgEn": "ByteDance / CapCut team",
+   "region": "cn",
+   "category": "onestop",
+   "categoryZh": "一站式 AI 剧 / 漫剧平台",
+   "categoryEn": "All-in-one AI Drama Platforms",
+   "url": null,
+   "linkStatus": "pending",
+   "tags": [
+    "剧本直出",
+    "100 集",
+    "39 元/月起"
+   ],
+   "strength": {
+    "zh": "长剧本直出剧集、角色三视图与智能预演",
+    "en": "long scripts to episodes, character sheets and smart previz"
+   },
+   "caveat": {
+    "zh": "首月 39 元后恢复 79 元/月，自定义能力偏弱",
+    "en": "¥39 first month, then ¥79/mo; limited customisation"
+   },
+   "officialOffer": {
+    "tier": "official-free",
+    "zh": "每日签到赠积分",
+    "en": "Daily check-in credits",
+    "verifiedAt": "2026-12-19",
+    "expiresAt": null
+   },
+   "pricing": {
+    "zh": {
+     "from": "¥39 首月",
+     "plans": "首月 ¥39（1,200 积分），次月起 ¥79/月 · 年付约 ¥759/年；超出积分可另购 500 积分/¥50",
+     "free": "每日签到赠积分（约 66/日）"
+    },
+    "en": null
+   },
+   "latestUpdate": null,
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "火山剧创",
+   "nameEn": "Volcengine Drama",
+   "org": "字节 / 火山引擎",
+   "orgEn": "ByteDance / Volcengine",
+   "region": "cn",
+   "category": "onestop",
+   "categoryZh": "一站式 AI 剧 / 漫剧平台",
+   "categoryEn": "All-in-one AI Drama Platforms",
+   "url": null,
+   "linkStatus": "pending",
+   "tags": [
+    "多智能体",
+    "企业级",
+    "待核验"
+   ],
+   "strength": {
+    "zh": "企业级多智能体协作与全链路短剧",
+    "en": "enterprise multi-agent short-drama workflow"
+   },
+   "caveat": null,
+   "officialOffer": null,
+   "pricing": {
+    "zh": {
+     "from": "企业订阅",
+     "plans": "企业级订阅，未公开价目表",
+     "free": null
+    },
+    "en": null
+   },
+   "latestUpdate": null,
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "纳逗 Pro",
+   "nameEn": "Nadou Pro",
+   "org": "爱奇艺",
+   "orgEn": "iQiyi",
+   "region": "cn",
+   "category": "onestop",
+   "categoryZh": "一站式 AI 剧 / 漫剧平台",
+   "categoryEn": "All-in-one AI Drama Platforms",
+   "url": null,
+   "linkStatus": "pending",
+   "tags": [
+    "影视级",
+    "分镜",
+    "待核验"
+   ],
+   "strength": {
+    "zh": "影视级分镜与视效分工，成片质感",
+    "en": "film-grade storyboarding and VFX division of labour"
+   },
+   "caveat": null,
+   "officialOffer": null,
+   "pricing": {
+    "zh": {
+     "from": "按项目",
+     "plans": "按项目议价，偏影视级交付",
+     "free": null
+    },
+    "en": null
+   },
+   "latestUpdate": null,
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "Seko",
+   "nameEn": "Seko",
+   "org": "商汤科技",
+   "orgEn": "SenseTime",
+   "region": "cn",
+   "category": "onestop",
+   "categoryZh": "一站式 AI 剧 / 漫剧平台",
+   "categoryEn": "All-in-one AI Drama Platforms",
+   "url": "https://seko.sensetime.com",
+   "linkStatus": "verified",
+   "tags": [
+    "SekoIDX",
+    "多人对口型",
+    "576 元/年起"
+   ],
+   "strength": {
+    "zh": "跨集角色一致（SekoIDX）与多人独立口型",
+    "en": "cross-episode consistency (SekoIDX) and multi-speaker lip-sync"
+   },
+   "caveat": {
+    "zh": "长文本解析偏弱，高阶档价格较高",
+    "en": "Weak on long scripts; higher tiers cost more"
+   },
+   "officialOffer": {
+    "tier": "official-free",
+    "zh": "免费会员每日赠积分（30 分镜）",
+    "en": "Free tier: daily credits (30 shots)",
+    "verifiedAt": "2026-12-19",
+    "expiresAt": null
+   },
+   "pricing": {
+    "zh": {
+     "from": "¥576/年",
+     "plans": "标准 ¥576/年（6,000 积分，50 分镜/10 集） · 高级 ¥2,880/年（36,000 积分，80 分镜/50 集） · 至尊 ¥8,400/年 · 团队版 ¥7,200 起/年（4 席位起）",
+     "free": "免费会员：每日赠积分，最多 30 分镜、1 集"
+    },
+    "en": null
+   },
+   "latestUpdate": null,
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "天工短剧工作台",
+   "nameEn": "Tiangong Drama Workbench",
+   "org": "昆仑万维",
+   "orgEn": "Kunlun Tech",
+   "region": "cn",
+   "category": "onestop",
+   "categoryZh": "一站式 AI 剧 / 漫剧平台",
+   "categoryEn": "All-in-one AI Drama Platforms",
+   "url": "https://skyproduction.cn",
+   "linkStatus": "verified",
+   "tags": [
+    "多 Agent",
+    "资产库",
+    "出海"
+   ],
+   "strength": {
+    "zh": "多 Agent 拆解流程、资产提取，偏出海",
+    "en": "multi-agent pipeline and asset extraction, built for overseas teams"
+   },
+   "caveat": null,
+   "officialOffer": null,
+   "pricing": {
+    "zh": {
+     "from": "按积分",
+     "plans": "积分制，按生成时长与模型扣",
+     "free": "有免费体验额度"
+    },
+    "en": null
+   },
+   "latestUpdate": null,
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "万镜一刻",
+   "nameEn": "Wanjing Yike",
+   "org": "阿里云",
+   "orgEn": "Alibaba Cloud",
+   "region": "cn",
+   "category": "onestop",
+   "categoryZh": "一站式 AI 剧 / 漫剧平台",
+   "categoryEn": "All-in-one AI Drama Platforms",
+   "url": null,
+   "linkStatus": "pending",
+   "tags": [
+    "短漫剧",
+    "API",
+    "待核验"
+   ],
+   "strength": {
+    "zh": "阿里云生态 API 与企业套件",
+    "en": "Alibaba Cloud API and enterprise kit"
+   },
+   "caveat": null,
+   "officialOffer": null,
+   "pricing": {
+    "zh": {
+     "from": "按量",
+     "plans": "API 计费 + 企业套件",
+     "free": null
+    },
+    "en": null
+   },
+   "latestUpdate": null,
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "LibTV",
+   "nameEn": "LibTV",
+   "org": "LiblibAI",
+   "orgEn": null,
+   "region": "cn",
+   "category": "onestop",
+   "categoryZh": "一站式 AI 剧 / 漫剧平台",
+   "categoryEn": "All-in-one AI Drama Platforms",
+   "url": null,
+   "linkStatus": "pending",
+   "tags": [
+    "节点画布",
+    "720 全景",
+    "待核验"
+   ],
+   "strength": {
+    "zh": "节点画布与 720° 全景，细粒度可控",
+    "en": "node canvas with 720° scene control"
+   },
+   "caveat": null,
+   "officialOffer": null,
+   "pricing": {
+    "zh": {
+     "from": "按积分",
+     "plans": "会员 + 积分，促销期低至约 ¥0.2 / 秒",
+     "free": "注册赠送积分"
+    },
+    "en": null
+   },
+   "latestUpdate": null,
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "跳跃视界",
+   "nameEn": "Tiaoyue",
+   "org": "创业团队",
+   "orgEn": "Indie team",
+   "region": "cn",
+   "category": "onestop",
+   "categoryZh": "一站式 AI 剧 / 漫剧平台",
+   "categoryEn": "All-in-one AI Drama Platforms",
+   "url": "https://tiaoyue.com",
+   "linkStatus": "verified",
+   "tags": [
+    "按集制作",
+    "转绘出海",
+    "3D 导演台"
+   ],
+   "strength": {
+    "zh": "按集制作、转绘出海与接单广场",
+    "en": "per-episode production, style transfer for export, job board"
+   },
+   "caveat": null,
+   "officialOffer": null,
+   "pricing": {
+    "zh": {
+     "from": "按积分",
+     "plans": "积分消耗 + 会员套餐，常有季度优惠",
+     "free": "注册后可用"
+    },
+    "en": null
+   },
+   "latestUpdate": null,
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "有戏 AI",
+   "nameEn": "Youxi AI",
+   "org": "风平智能",
+   "orgEn": "Fengping AI",
+   "region": "cn",
+   "category": "onestop",
+   "categoryZh": "一站式 AI 剧 / 漫剧平台",
+   "categoryEn": "All-in-one AI Drama Platforms",
+   "url": null,
+   "linkStatus": "pending",
+   "tags": [
+    "出海",
+    "内容测试",
+    "待核验"
+   ],
+   "strength": {
+    "zh": "短剧内容测试与运营闭环，算力不清零",
+    "en": "content testing and feedback loop for short dramas"
+   },
+   "caveat": null,
+   "officialOffer": null,
+   "pricing": {
+    "zh": {
+     "from": "商务定制",
+     "plans": "商务定制报价，按项目与出海需求谈",
+     "free": null
+    },
+    "en": null
+   },
+   "latestUpdate": null,
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "巨日禄 AI",
+   "nameEn": "Jurilu AI",
+   "org": "智绘星辰",
+   "orgEn": "Zhihui Xingchen",
+   "region": "cn",
+   "category": "onestop",
+   "categoryZh": "一站式 AI 剧 / 漫剧平台",
+   "categoryEn": "All-in-one AI Drama Platforms",
+   "url": null,
+   "linkStatus": "pending",
+   "tags": [
+    "动漫视频",
+    "早期产品",
+    "待核验"
+   ],
+   "strength": {
+    "zh": "产能型漫剧流水线，老牌动漫视频工具",
+    "en": "production-line comic drama from a long-running platform"
+   },
+   "caveat": null,
+   "officialOffer": null,
+   "pricing": {
+    "zh": {
+     "from": "按积分",
+     "plans": "按积分计费",
+     "free": "有免费体验"
+    },
+    "en": null
+   },
+   "latestUpdate": null,
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "Aniv AI",
+   "nameEn": "Aniv AI",
+   "org": "创业团队",
+   "orgEn": "Indie team",
+   "region": "cn",
+   "category": "onestop",
+   "categoryZh": "一站式 AI 剧 / 漫剧平台",
+   "categoryEn": "All-in-one AI Drama Platforms",
+   "url": null,
+   "linkStatus": "pending",
+   "tags": [
+    "零基础",
+    "剧本端",
+    "待核验"
+   ],
+   "strength": {
+    "zh": "剧本到合成一体化，对新手友好",
+    "en": "script-to-assembly workflow, beginner-friendly"
+   },
+   "caveat": null,
+   "officialOffer": null,
+   "pricing": {
+    "zh": {
+     "from": "免费起",
+     "plans": "免费档 + 会员档",
+     "free": "免费档可用"
+    },
+    "en": null
+   },
+   "latestUpdate": null,
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "泡漫",
+   "nameEn": "Paoman",
+   "org": "掌阅科技",
+   "orgEn": "Zhangyue",
+   "region": "cn",
+   "category": "onestop",
+   "categoryZh": "一站式 AI 剧 / 漫剧平台",
+   "categoryEn": "All-in-one AI Drama Platforms",
+   "url": null,
+   "linkStatus": "pending",
+   "tags": [
+    "IP 改编",
+    "掌阅",
+    "待核验"
+   ],
+   "strength": {
+    "zh": "掌阅网文 IP 改编全流程",
+    "en": "Zhangyue web-novel IP adaptation"
+   },
+   "caveat": null,
+   "officialOffer": null,
+   "pricing": {
+    "zh": {
+     "from": "按积分",
+     "plans": "按积分计费，绑定掌阅 IP 体系",
+     "free": null
+    },
+    "en": null
+   },
+   "latestUpdate": null,
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "博乐一键 AI 短剧",
+   "nameEn": "Bole One-click Drama",
+   "org": "博纳影业",
+   "orgEn": "Bona Film",
+   "region": "cn",
+   "category": "onestop",
+   "categoryZh": "一站式 AI 剧 / 漫剧平台",
+   "categoryEn": "All-in-one AI Drama Platforms",
+   "url": null,
+   "linkStatus": "pending",
+   "tags": [
+    "超写实",
+    "多主角一致",
+    "待核验"
+   ],
+   "strength": {
+    "zh": "超写实真人与多主角一致性",
+    "en": "photoreal humans with multi-protagonist consistency"
+   },
+   "caveat": null,
+   "officialOffer": null,
+   "pricing": {
+    "zh": {
+     "from": "商务定制",
+     "plans": "商务定制，偏机构合作",
+     "free": null
+    },
+    "en": null
+   },
+   "latestUpdate": null,
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "漫剧工场",
+   "nameEn": "Manju Factory",
+   "org": "创业团队",
+   "orgEn": "Indie team",
+   "region": "cn",
+   "category": "onestop",
+   "categoryZh": "一站式 AI 剧 / 漫剧平台",
+   "categoryEn": "All-in-one AI Drama Platforms",
+   "url": null,
+   "linkStatus": "pending",
+   "tags": [
+    "发行一体",
+    "公测中",
+    "待核验"
+   ],
+   "strength": {
+    "zh": "剧本方与制作方撮合，创作发行一体",
+    "en": "marketplace linking script owners and studios"
+   },
+   "caveat": null,
+   "officialOffer": null,
+   "pricing": {
+    "zh": {
+     "from": "公测中",
+     "plans": "公测阶段，未公开定价",
+     "free": "公测期可申请"
+    },
+    "en": null
+   },
+   "latestUpdate": null,
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "BeefTV",
+   "nameEn": "BeefTV",
+   "org": "BeefTV（开源）",
+   "orgEn": "BeefTV (open source)",
+   "region": "cn",
+   "category": "onestop",
+   "categoryZh": "一站式 AI 剧 / 漫剧平台",
+   "categoryEn": "All-in-one AI Drama Platforms",
+   "url": "https://beeftv.app",
+   "linkStatus": "verified",
+   "tags": [
+    "开源",
+    "本地优先",
+    "MCP/CLI"
+   ],
+   "strength": {
+    "zh": "开源本地优先，Agent + MCP 可编程画布",
+    "en": "open-source local-first Agent canvas with MCP/CLI"
+   },
+   "caveat": null,
+   "officialOffer": null,
+   "pricing": {
+    "zh": {
+     "from": "开源免费",
+     "plans": "开源免费，云端模型按你自己的渠道付费",
+     "free": "无需注册，本地工作区"
+    },
+    "en": null
+   },
+   "latestUpdate": null,
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "奇叙TV",
+   "nameEn": "Qixu TV",
+   "org": "成都衍境合一",
+   "orgEn": "Chengdu Yanjing Heyi",
+   "region": "cn",
+   "category": "onestop",
+   "categoryZh": "一站式 AI 剧 / 漫剧平台",
+   "categoryEn": "All-in-one AI Drama Platforms",
+   "url": "https://qixu.tv",
+   "linkStatus": "verified",
+   "tags": [
+    "世界模型",
+    "互动影游",
+    "按积分"
+   ],
+   "strength": {
+    "zh": "世界模型录运镜与互动分支剧",
+    "en": "world-model camera capture and branching drama"
+   },
+   "caveat": null,
+   "officialOffer": null,
+   "pricing": {
+    "zh": {
+     "from": "按积分",
+     "plans": "购买积分按用量扣费，无需订阅会员",
+     "free": "平台积分计费说明公开"
+    },
+    "en": null
+   },
+   "latestUpdate": null,
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "StoryForge",
+   "nameEn": "StoryForge",
+   "org": "独立工具",
+   "orgEn": "Independent",
+   "region": "cn",
+   "category": "onestop",
+   "categoryZh": "一站式 AI 剧 / 漫剧平台",
+   "categoryEn": "All-in-one AI Drama Platforms",
+   "url": "https://baogengtu.cn",
+   "linkStatus": "verified",
+   "tags": [
+    "本地优先",
+    "桌面端",
+    "免费"
+   ],
+   "strength": {
+    "zh": "桌面端本地运行，小说与漫剧一条龙",
+    "en": "offline desktop suite for novels and comic drama"
+   },
+   "caveat": null,
+   "officialOffer": null,
+   "pricing": {
+    "zh": {
+     "from": "免费",
+     "plans": "免费使用，功能全开，本地运行",
+     "free": "全部功能免费，稿件存本机"
+    },
+    "en": null
+   },
+   "latestUpdate": null,
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "纳米漫剧流水线",
+   "nameEn": "Nami Drama Pipeline",
+   "org": "360 集团",
+   "orgEn": "360 Group",
+   "region": "cn",
+   "category": "industrial",
+   "categoryZh": "工业级流水线",
+   "categoryEn": "Industrial Pipelines",
+   "url": "https://namistory.com",
+   "linkStatus": "verified",
+   "tags": [
+    "工业级",
+    "世界模型",
+    "企业定制"
+   ],
+   "strength": {
+    "zh": "工业级批量，30–60 分钟一集，模板与资产多",
+    "en": "industrial batch production, 30–60 min per episode, large template library"
+   },
+   "caveat": null,
+   "officialOffer": null,
+   "pricing": {
+    "zh": {
+     "from": "企业定制",
+     "plans": "企业定制，按集数 / 席位数 / 算力包谈",
+     "free": "公测期邀请码"
+    },
+    "en": null
+   },
+   "latestUpdate": null,
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "WorkRally 我可接力",
+   "nameEn": "WorkRally",
+   "org": "腾讯视频",
+   "orgEn": "Tencent Video",
+   "region": "cn",
+   "category": "industrial",
+   "categoryZh": "工业级流水线",
+   "categoryEn": "Industrial Pipelines",
+   "url": "https://workrally.qq.com",
+   "linkStatus": "verified",
+   "tags": [
+    "流水线",
+    "版权存证",
+    "企业"
+   ],
+   "strength": {
+    "zh": "腾讯视频 Auto 分镜调度与版权存证",
+    "en": "Tencent Video auto shot routing and copyright vault"
+   },
+   "caveat": null,
+   "officialOffer": null,
+   "pricing": {
+    "zh": {
+     "from": "企业定制",
+     "plans": "企业定制，未公开价目表",
+     "free": null
+    },
+    "en": null
+   },
+   "latestUpdate": null,
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "万兴剧厂",
+   "nameEn": "Wondershare ReelMate",
+   "org": "万兴科技 300624",
+   "orgEn": "Wondershare (300624.SZ)",
+   "region": "cn",
+   "category": "industrial",
+   "categoryZh": "工业级流水线",
+   "categoryEn": "Industrial Pipelines",
+   "url": "https://reelmate.cn",
+   "linkStatus": "verified",
+   "tags": [
+    "多模型",
+    "后剪辑闭环",
+    "上市公司"
+   ],
+   "strength": {
+    "zh": "万兴喵影后剪辑闭环，质量与量产平衡",
+    "en": "Filmora finishing loop, balance of quality and throughput"
+   },
+   "caveat": null,
+   "officialOffer": null,
+   "pricing": {
+    "zh": {
+     "from": "商务定制",
+     "plans": "商务定制，按团队规模与产能档",
+     "free": "白名单版限量体验"
+    },
+    "en": null
+   },
+   "latestUpdate": null,
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "橙星梦工厂",
+   "nameEn": "Chengxing Dream Factory",
+   "org": "风行在线",
+   "orgEn": "Funshion",
+   "region": "cn",
+   "category": "industrial",
+   "categoryZh": "工业级流水线",
+   "categoryEn": "Industrial Pipelines",
+   "url": "https://mgc.funshion.com",
+   "linkStatus": "verified",
+   "tags": [
+    "八大智能体",
+    "IP 池",
+    "发行一体"
+   ],
+   "strength": {
+    "zh": "八大智能体与剧本广场，一键分发变现",
+    "en": "eight agents, script library and one-click distribution"
+   },
+   "caveat": null,
+   "officialOffer": null,
+   "pricing": {
+    "zh": {
+     "from": "企业定制",
+     "plans": "企业定制，含分发与达人资源",
+     "free": null
+    },
+    "en": null
+   },
+   "latestUpdate": null,
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "AI 漫工坊",
+   "nameEn": "AI Man Gongfang",
+   "org": "大咖数据",
+   "orgEn": "Daka Data",
+   "region": "cn",
+   "category": "industrial",
+   "categoryZh": "工业级流水线",
+   "categoryEn": "Industrial Pipelines",
+   "url": null,
+   "linkStatus": "pending",
+   "tags": [
+    "全链路",
+    "系列化",
+    "待核验"
+   ],
+   "strength": {
+    "zh": "从剧本到成片全链路，减少导出导入",
+    "en": "full chain with fewer imports and exports"
+   },
+   "caveat": null,
+   "officialOffer": null,
+   "pricing": {
+    "zh": {
+     "from": "商务定制",
+     "plans": "商务定制报价",
+     "free": null
+    },
+    "en": null
+   },
+   "latestUpdate": null,
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "AniShort",
+   "nameEn": "AniShort",
+   "org": "八点八数字科技",
+   "orgEn": "OctoEight Digital",
+   "region": "cn",
+   "category": "industrial",
+   "categoryZh": "工业级流水线",
+   "categoryEn": "Industrial Pipelines",
+   "url": null,
+   "linkStatus": "pending",
+   "tags": [
+    "888–5888 元/年",
+    "团队协同",
+    "待核验"
+   ],
+   "strength": {
+    "zh": "节点化双轨流水线与团队协作、帧级审片",
+    "en": "node-based dual-track pipeline, team seats, frame-level review"
+   },
+   "caveat": null,
+   "officialOffer": null,
+   "pricing": {
+    "zh": {
+     "from": "¥78/月起",
+     "plans": "个人版 ¥89 起/月（首月 ¥78，780 积分） · 旗舰 ¥668/月（5,880 积分） · 团队版 ¥888 / 2,888 / 5,888 / 8,888 每年（5–50 席位）",
+     "free": "提供免费体验入口"
+    },
+    "en": null
+   },
+   "latestUpdate": null,
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "白日梦",
+   "nameEn": "Daydream (Bairimeng)",
+   "org": "创业团队",
+   "orgEn": "Indie team",
+   "region": "cn",
+   "category": "light",
+   "categoryZh": "轻量一键成片",
+   "categoryEn": "Lightweight One-click",
+   "url": "https://aibrm.com",
+   "linkStatus": "verified",
+   "tags": [
+    "6 分钟单条",
+    "29 元/月",
+    "小说推文"
+   ],
+   "strength": {
+    "zh": "小说推文，单条最长 6 分钟，性价比入门",
+    "en": "novel-to-video for 6-minute clips, low-cost entry"
+   },
+   "caveat": {
+    "zh": "偏入门性价比，专业控制能力有限",
+    "en": "Budget-friendly entry; limited pro controls"
+   },
+   "officialOffer": {
+    "tier": "official-free",
+    "zh": "注册一次性送 500 梦币",
+    "en": "500 Dream coins once on sign-up",
+    "verifiedAt": "2026-12-19",
+    "expiresAt": null
+   },
+   "pricing": {
+    "zh": {
+     "from": "¥29/月",
+     "plans": "白银 ¥29/月（年付 ¥299，5,000 梦币） · 黄金 ¥89/月（年付 ¥899，25,000 梦币） · 钻石 ¥269/月（年付 ¥2,699，90,000 梦币）",
+     "free": "免费：一次性 500 梦币"
+    },
+    "en": null
+   },
+   "latestUpdate": null,
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "来画",
+   "nameEn": "Laihua",
+   "org": "来画科技",
+   "orgEn": "Laihua Tech",
+   "region": "cn",
+   "category": "light",
+   "categoryZh": "轻量一键成片",
+   "categoryEn": "Lightweight One-click",
+   "url": "https://laihua.com",
+   "linkStatus": "verified",
+   "tags": [
+    "数字人",
+    "模板化",
+    "多形态"
+   ],
+   "strength": {
+    "zh": "模板化动画与数字人，多形态覆盖",
+    "en": "template animation and avatars across formats"
+   },
+   "caveat": null,
+   "officialOffer": null,
+   "pricing": {
+    "zh": {
+     "from": "免费起",
+     "plans": "免费档 + 会员档",
+     "free": "免费档可用"
+    },
+    "en": null
+   },
+   "latestUpdate": null,
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "知漫剧",
+   "nameEn": "Zhi Manju",
+   "org": "创业团队",
+   "orgEn": "Indie team",
+   "region": "cn",
+   "category": "light",
+   "categoryZh": "轻量一键成片",
+   "categoryEn": "Lightweight One-click",
+   "url": null,
+   "linkStatus": "pending",
+   "tags": [
+    "漫画转动态",
+    "零基础",
+    "待核验"
+   ],
+   "strength": {
+    "zh": "静态漫画一键转动态漫剧",
+    "en": "static comics to motion drama in one click"
+   },
+   "caveat": null,
+   "officialOffer": null,
+   "pricing": {
+    "zh": {
+     "from": "免费起",
+     "plans": "免费档 + 付费档",
+     "free": "免费档可用"
+    },
+    "en": null
+   },
+   "latestUpdate": null,
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "灵绘 AI",
+   "nameEn": "Linghui AI",
+   "org": "国内团队",
+   "orgEn": "China indie team",
+   "region": "cn",
+   "category": "light",
+   "categoryZh": "轻量一键成片",
+   "categoryEn": "Lightweight One-click",
+   "url": "https://linghuiai.net",
+   "linkStatus": "verified",
+   "tags": [
+    "短漫剧",
+    "工作台"
+   ],
+   "strength": {
+    "zh": "短漫剧工作台，适合自媒体",
+    "en": "comic-drama workbench for individual creators"
+   },
+   "caveat": null,
+   "officialOffer": null,
+   "pricing": {
+    "zh": {
+     "from": "未公开",
+     "plans": "未公开价目表",
+     "free": null
+    },
+    "en": null
+   },
+   "latestUpdate": null,
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "悠悠漫",
+   "nameEn": "Youyouman",
+   "org": "国内团队",
+   "orgEn": "China indie team",
+   "region": "cn",
+   "category": "light",
+   "categoryZh": "轻量一键成片",
+   "categoryEn": "Lightweight One-click",
+   "url": "https://youyouman.com",
+   "linkStatus": "verified",
+   "tags": [
+    "漫剧",
+    "短剧",
+    "零门槛"
+   ],
+   "strength": {
+    "zh": "低门槛漫剧短剧，快速出样",
+    "en": "low-barrier comic-drama drafts"
+   },
+   "caveat": null,
+   "officialOffer": null,
+   "pricing": {
+    "zh": {
+     "from": "未公开",
+     "plans": "未公开价目表",
+     "free": null
+    },
+    "en": null
+   },
+   "latestUpdate": null,
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "快出片",
+   "nameEn": "Kuai Chupian",
+   "org": "快歌智能",
+   "orgEn": "Kuaige AI",
+   "region": "cn",
+   "category": "light",
+   "categoryZh": "轻量一键成片",
+   "categoryEn": "Lightweight One-click",
+   "url": null,
+   "linkStatus": "pending",
+   "tags": [
+    "一键成片",
+    "新手",
+    "待核验"
+   ],
+   "strength": {
+    "zh": "一键剧本到成片，新手跑通流程",
+    "en": "one-click script-to-video for first-timers"
+   },
+   "caveat": null,
+   "officialOffer": null,
+   "pricing": {
+    "zh": {
+     "from": "免费+内购",
+     "plans": "免费 + 内购解锁高清与去水印",
+     "free": "免费档可用"
+    },
+    "en": null
+   },
+   "latestUpdate": null,
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "RunningHub",
+   "nameEn": "RunningHub",
+   "org": "海马云",
+   "orgEn": "Haima Cloud",
+   "region": "cn",
+   "category": "single",
+   "categoryZh": "单点补位工具",
+   "categoryEn": "Single-step Tools",
+   "url": "https://runninghub.cn",
+   "linkStatus": "verified",
+   "tags": [
+    "工作流",
+    "ComfyUI",
+    "按算力"
+   ],
+   "strength": {
+    "zh": "ComfyUI 节点工作流，模型与节点最全",
+    "en": "largest ComfyUI node and model library"
+   },
+   "caveat": {
+    "zh": "节点式工作流学习成本最高",
+    "en": "Node workflows have the steepest learning curve"
+   },
+   "officialOffer": {
+    "tier": "official-free",
+    "zh": "注册赠送算力",
+    "en": "Sign-up compute credits",
+    "verifiedAt": "2026-12-19",
+    "expiresAt": null
+   },
+   "pricing": {
+    "zh": {
+     "from": "按算力",
+     "plans": "按算力时长计费，节点自由组合",
+     "free": "注册赠送算力"
+    },
+    "en": null
+   },
+   "latestUpdate": null,
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "LiblibAI",
+   "nameEn": "LiblibAI",
+   "org": "哩布哩布",
+   "orgEn": "Liblib",
+   "region": "cn",
+   "category": "single",
+   "categoryZh": "单点补位工具",
+   "categoryEn": "Single-step Tools",
+   "url": "https://liblib.art",
+   "linkStatus": "verified",
+   "tags": [
+    "模型社区",
+    "素材",
+    "LoRA"
+   ],
+   "strength": {
+    "zh": "模型与素材社区，LoRA 与角色立绘",
+    "en": "model and asset community, LoRA and character art"
+   },
+   "caveat": {
+    "zh": "偏素材与模型库，不是成片工具",
+    "en": "Model and asset library, not a video maker"
+   },
+   "officialOffer": {
+    "tier": "official-free",
+    "zh": "模型免费下载",
+    "en": "Free model downloads",
+    "verifiedAt": "2026-12-19",
+    "expiresAt": null
+   },
+   "pricing": {
+    "zh": {
+     "from": "免费+会员",
+     "plans": "模型免费下载，会员解锁算力与商用",
+     "free": "免费可下载模型"
+    },
+    "en": null
+   },
+   "latestUpdate": null,
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "蝉镜",
+   "nameEn": "Chanjing",
+   "org": "蝉妈妈",
+   "orgEn": "Chanmama",
+   "region": "cn",
+   "category": "single",
+   "categoryZh": "单点补位工具",
+   "categoryEn": "Single-step Tools",
+   "url": null,
+   "linkStatus": "pending",
+   "tags": [
+    "数字人",
+    "口播",
+    "待核验"
+   ],
+   "strength": {
+    "zh": "数字人口播与直播克隆，模板多",
+    "en": "digital human cloning and live streaming"
+   },
+   "caveat": null,
+   "officialOffer": null,
+   "pricing": {
+    "zh": {
+     "from": "按套餐",
+     "plans": "套餐订阅，按数字人与时长",
+     "free": "有试用"
+    },
+    "en": null
+   },
+   "latestUpdate": null,
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "有言 AI",
+   "nameEn": "Youyan AI",
+   "org": "魔珐科技",
+   "orgEn": "Xmov (Mofa AI)",
+   "region": "cn",
+   "category": "single",
+   "categoryZh": "单点补位工具",
+   "categoryEn": "Single-step Tools",
+   "url": null,
+   "linkStatus": "pending",
+   "tags": [
+    "3D 数字人",
+    "企业宣传",
+    "待核验"
+   ],
+   "strength": {
+    "zh": "3D 数字人口播与企业宣传",
+    "en": "3D avatar presenters for corporate video"
+   },
+   "caveat": null,
+   "officialOffer": null,
+   "pricing": {
+    "zh": {
+     "from": "按套餐",
+     "plans": "套餐订阅，按 3D 形象与时长",
+     "free": "有试用"
+    },
+    "en": null
+   },
+   "latestUpdate": null,
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "摄图 AI",
+   "nameEn": "Shetu AI",
+   "org": "摄图网",
+   "orgEn": "699pic",
+   "region": "cn",
+   "category": "single",
+   "categoryZh": "单点补位工具",
+   "categoryEn": "Single-step Tools",
+   "url": "https://699pic.com",
+   "linkStatus": "verified",
+   "tags": [
+    "素材",
+    "可商用",
+    "封面"
+   ],
+   "strength": {
+    "zh": "封面海报与可商用素材",
+    "en": "covers, posters and commercial-safe assets"
+   },
+   "caveat": null,
+   "officialOffer": null,
+   "pricing": {
+    "zh": {
+     "from": "按会员",
+     "plans": "会员 / 按张计费，含可商用授权",
+     "free": null
+    },
+    "en": null
+   },
+   "latestUpdate": null,
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "Runway",
+   "nameEn": "Runway",
+   "org": "Runway AI",
+   "orgEn": null,
+   "region": "intl",
+   "category": "model",
+   "categoryZh": "视频生成模型",
+   "categoryEn": "Video Generation Models",
+   "url": "https://runwayml.com",
+   "linkStatus": "unchecked",
+   "tags": [
+    "Gen-4.5",
+    "Aleph 2.0",
+    "帧级编辑"
+   ],
+   "strength": {
+    "zh": "电影感画质、Aleph 帧级编辑与表演迁移，多模型同账单",
+    "en": "cinematic quality, Aleph frame-level editing, performance capture and many models on one bill"
+   },
+   "caveat": {
+    "zh": "积分消耗快，Standard 仅够约 25 秒 Gen-4.5",
+    "en": "Credits burn fast; Standard covers only ~25s of Gen-4.5"
+   },
+   "officialOffer": {
+    "tier": "official-free",
+    "zh": "免费档一次性 125 积分",
+    "en": "Free tier: 125 credits once",
+    "verifiedAt": "2026-12-19",
+    "expiresAt": null
+   },
+   "pricing": {
+    "zh": {
+     "from": "$15/月",
+     "plans": "Standard $15（625 积分） · Pro $35（2,250） · Max $95（9,500） · 年付 $12 / $28 / $76 · 平台已含 Seedance 2.5、Kling 4.0、HappyWan、Nano Banana Pro",
+     "free": "Free：一次性 125 积分，永不过期"
+    },
+    "en": {
+     "from": "$15/mo",
+     "plans": "Standard $15 (625 credits) · Pro $35 (2,250) · Max $95 (9,500); yearly $12 / $28 / $76. Also hosts Seedance 2.5, Kling 4.0, HappyWan, Nano Banana Pro",
+     "free": "Free: 125 credits once, never expire"
+    }
+   },
+   "latestUpdate": null,
+   "detailPage": "https://aividcost.com/tools/runway/",
+   "detailPageEn": "https://aividcost.com/en/tools/runway/"
+  },
+  {
+   "name": "Muse",
+   "nameEn": "Muse",
+   "org": "Meta",
+   "orgEn": null,
+   "region": "intl",
+   "category": "model",
+   "categoryZh": "视频生成模型",
+   "categoryEn": "Video Generation Models",
+   "url": "https://muse.ai",
+   "linkStatus": "unchecked",
+   "tags": [
+    "Muse Video 2",
+    "原生音频",
+    "30 秒"
+   ],
+   "strength": {
+    "zh": "原生音画同步、4–30 秒单镜，多镜头自动拼接与对话式改片",
+    "en": "native synced audio, 4–30s single takes, automatic multi-shot stitching and chat-based video edits"
+   },
+   "caveat": {
+    "zh": "消费端只出 720p / 24fps；API 输入视频同样按秒计费，重试成本翻倍",
+    "en": "Consumer output is 720p / 24fps only; API bills input video per second too"
+   },
+   "officialOffer": {
+    "tier": "official-free",
+    "zh": "免费档可用（用量限额未公开）",
+    "en": "Free tier available (limits unpublished)",
+    "verifiedAt": "2026-12-19",
+    "expiresAt": null
+   },
+   "pricing": {
+    "zh": {
+     "from": "$0.08/秒",
+     "plans": "消费端：Muse App / muse.ai 免费档（用量限额未公开） · Power $20/月 · Maximum $100/月（Muse 订阅） · API：Muse Video 2 $0.08/秒（≈¥0.54，输入视频也计费）· Muse Image 2 $0.01/张",
+     "free": "免费档可用，限额未公开"
+    },
+    "en": {
+     "from": "$0.08/sec",
+     "plans": "Free in Muse app & Meta AI (limits unpublished) · Power $20/mo · Maximum $100/mo · API: Muse Video 2 $0.08/sec (input + output video billed), Muse Image 2 $0.01/image",
+     "free": "Free tier available, usage limits unpublished"
+    }
+   },
+   "latestUpdate": {
+    "date": "2026-12-16",
+    "zh": "Muse Video 2 / Muse Image 2 发布",
+    "en": "Muse Video 2 and Muse Image 2 launched"
+   },
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "Google Veo 3.1 / Flow",
+   "nameEn": "Google Veo 3.1 / Flow",
+   "org": "Google",
+   "orgEn": null,
+   "region": "intl",
+   "category": "model",
+   "categoryZh": "视频生成模型",
+   "categoryEn": "Video Generation Models",
+   "url": "https://labs.google",
+   "linkStatus": "unchecked",
+   "tags": [
+    "Veo 3.1",
+    "原生音频",
+    "4K"
+   ],
+   "strength": {
+    "zh": "物理材质最真实、原生音画同步，Flow 按镜头编排",
+    "en": "most realistic physics and native audio, with Flow for shot-by-shot planning"
+   },
+   "caveat": null,
+   "officialOffer": null,
+   "pricing": {
+    "zh": {
+     "from": "$19.99/月",
+     "plans": "随 Google 订阅：AI Plus $4.99（200 积分） · AI Pro $19.99（1,000 积分）",
+     "free": "有限体验额度"
+    },
+    "en": null
+   },
+   "latestUpdate": null,
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "Luma Dream Machine",
+   "nameEn": "Luma Dream Machine",
+   "org": "Luma AI",
+   "orgEn": null,
+   "region": "intl",
+   "category": "model",
+   "categoryZh": "视频生成模型",
+   "categoryEn": "Video Generation Models",
+   "url": "https://lumalabs.ai",
+   "linkStatus": "unchecked",
+   "tags": [
+    "Ray 3.2",
+    "关键帧",
+    "氛围感"
+   ],
+   "strength": {
+    "zh": "图生视频最多 16 个关键帧、16 位色彩，氛围感强",
+    "en": "up to 16 keyframes in image-to-video, 16-bit colour, strong atmosphere"
+   },
+   "caveat": null,
+   "officialOffer": null,
+   "pricing": {
+    "zh": {
+     "from": "$30/月",
+     "plans": "Plus $30（10,000 积分） · Pro $90（40,000） · Ultra $300（150,000）；覆盖 Luma 与第三方模型",
+     "free": "定价页未列出免费档"
+    },
+    "en": null
+   },
+   "latestUpdate": null,
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "Pika",
+   "nameEn": "Pika",
+   "org": "Pika Labs",
+   "orgEn": null,
+   "region": "intl",
+   "category": "model",
+   "categoryZh": "视频生成模型",
+   "categoryEn": "Video Generation Models",
+   "url": "https://pika.art",
+   "linkStatus": "unchecked",
+   "tags": [
+    "Pikaffects",
+    "特效",
+    "快速"
+   ],
+   "strength": {
+    "zh": "社媒特效模板与快节奏出片，单条成本低",
+    "en": "social effect templates, fast turnaround and low cost per clip"
+   },
+   "caveat": {
+    "zh": "免费与 Starter 档不支持商用，单条上限 30 秒",
+    "en": "No commercial licence on Free/Starter; 30s clip cap"
+   },
+   "officialOffer": {
+    "tier": "official-free",
+    "zh": "免费档可用全部模型（不含商用）",
+    "en": "Free tier, all models, non-commercial",
+    "verifiedAt": "2026-12-19",
+    "expiresAt": null
+   },
+   "pricing": {
+    "zh": {
+     "from": "$10/月起",
+     "plans": "Starter $10（600 积分） · Creator $35（2,600） · Fancy $95（8,550）；接入 Seedance 2.5、HappyWan 等",
+     "free": "Free：全部模型、无水印，但不含商用授权"
+    },
+    "en": null
+   },
+   "latestUpdate": null,
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "Adobe Firefly Video",
+   "nameEn": "Adobe Firefly Video",
+   "org": "Adobe",
+   "orgEn": null,
+   "region": "intl",
+   "category": "model",
+   "categoryZh": "视频生成模型",
+   "categoryEn": "Video Generation Models",
+   "url": "https://firefly.adobe.com",
+   "linkStatus": "verified",
+   "tags": [
+    "商用安全",
+    "Adobe 生态",
+    "品牌工作流"
+   ],
+   "strength": {
+    "zh": "授权素材训练、商用最稳妥，Premiere 内直接生成",
+    "en": "licensed-data training for commercial safety, runs inside Premiere"
+   },
+   "caveat": null,
+   "officialOffer": null,
+   "pricing": {
+    "zh": {
+     "from": "按积分",
+     "plans": "含在 Creative Cloud 订阅内，按生成积分扣",
+     "free": "每月赠送生成积分"
+    },
+    "en": null
+   },
+   "latestUpdate": null,
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "Higgsfield",
+   "nameEn": "Higgsfield",
+   "org": "Higgsfield AI",
+   "orgEn": null,
+   "region": "intl",
+   "category": "model",
+   "categoryZh": "视频生成模型",
+   "categoryEn": "Video Generation Models",
+   "url": "https://higgsfield.ai",
+   "linkStatus": "verified",
+   "tags": [
+    "30+ 模型",
+    "Soul ID",
+    "15 美元/月起"
+   ],
+   "strength": {
+    "zh": "30+ 模型一账通，Soul ID 锁人设、Cinema Studio 控运镜",
+    "en": "30+ models on one bill, Soul ID identity lock, Cinema Studio camera control"
+   },
+   "caveat": null,
+   "officialOffer": null,
+   "pricing": {
+    "zh": {
+     "from": "$9/月起",
+     "plans": "Basic $9（120 积分，年付） · Plus $49/月（年付 $25，1,000） · Ultra $129/月（年付 $45，3,000）",
+     "free": "按档位发放积分"
+    },
+    "en": {
+     "from": "$9/mo",
+     "plans": "Basic $9 (120 credits, yearly) · Plus $49/mo (yearly $25, 1,000) · Ultra $129/mo (yearly $45, 3,000)",
+     "free": "Credits by tier"
+    }
+   },
+   "latestUpdate": null,
+   "detailPage": "https://aividcost.com/tools/higgsfield/",
+   "detailPageEn": "https://aividcost.com/en/tools/higgsfield/"
+  },
+  {
+   "name": "Krea",
+   "nameEn": "Krea",
+   "org": "Krea AI",
+   "orgEn": null,
+   "region": "intl",
+   "category": "model",
+   "categoryZh": "视频生成模型",
+   "categoryEn": "Video Generation Models",
+   "url": "https://krea.ai",
+   "linkStatus": "unchecked",
+   "tags": [
+    "实时生成",
+    "9 美元/月起",
+    "多模型"
+   ],
+   "strength": {
+    "zh": "64+ 模型实时对比，可训练 LoRA 锁定角色",
+    "en": "64+ models side by side, LoRA training to lock a character"
+   },
+   "caveat": {
+    "zh": "全量视频模型需 Pro 档（$42/月）",
+    "en": "All video models need Pro ($42/mo)"
+   },
+   "officialOffer": {
+    "tier": "official-free",
+    "zh": "每日 100 计算单元",
+    "en": "100 compute units per day",
+    "verifiedAt": "2026-12-19",
+    "expiresAt": null
+   },
+   "pricing": {
+    "zh": {
+     "from": "$9/月起",
+     "plans": "Basic $9（5,000 单元，年付 $5.25） · Pro $42（20,000，年付 $21） · Max $94（40,000，年付 $28）",
+     "free": "Free：每日 100 计算单元"
+    },
+    "en": null
+   },
+   "latestUpdate": null,
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "Magnific（Freepik）",
+   "nameEn": "Magnific (Freepik)",
+   "org": "Freepik",
+   "orgEn": null,
+   "region": "intl",
+   "category": "model",
+   "categoryZh": "视频生成模型",
+   "categoryEn": "Video Generation Models",
+   "url": "https://magnific.ai",
+   "linkStatus": "verified",
+   "tags": [
+    "模型最全",
+    "节点画布",
+    "图库授权"
+   ],
+   "strength": {
+    "zh": "模型覆盖最广，2.5 亿版权素材与 Spaces 节点画布",
+    "en": "widest model roster, 250M licensed assets and Spaces node canvas"
+   },
+   "caveat": null,
+   "officialOffer": null,
+   "pricing": {
+    "zh": {
+     "from": "€16/月起",
+     "plans": "Premium €16（年付 €12，240K 积分/年） · Plus €36（年付 €27，600K） · Pro €88（年付 €66，1.5M）",
+     "free": "积分有效期 1 年，不清零"
+    },
+    "en": null
+   },
+   "latestUpdate": null,
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "Pollo AI",
+   "nameEn": "Pollo AI",
+   "org": "Pollo",
+   "orgEn": null,
+   "region": "intl",
+   "category": "model",
+   "categoryZh": "视频生成模型",
+   "categoryEn": "Video Generation Models",
+   "url": "https://pollo.ai",
+   "linkStatus": "unchecked",
+   "tags": [
+    "聚合站",
+    "短视频",
+    "多模型"
+   ],
+   "strength": {
+    "zh": "多模型一站式聚合，套餐档位灵活",
+    "en": "one-stop multi-model aggregator with flexible plans"
+   },
+   "caveat": {
+    "zh": "聚合平台单价高于直购，促销价波动大",
+    "en": "Aggregator pricing runs above direct; promos fluctuate"
+   },
+   "officialOffer": {
+    "tier": "official-free",
+    "zh": "提供免费额度",
+    "en": "Free credits available",
+    "verifiedAt": "2026-12-19",
+    "expiresAt": null
+   },
+   "pricing": {
+    "zh": {
+     "from": "€13/月起",
+     "plans": "Lite 约 €13/月（400 积分） · Pro 约 €25/月（800） · Ultra 约 €116/月（5,000）；常有折扣，以结算页为准",
+     "free": "有免费额度"
+    },
+    "en": null
+   },
+   "latestUpdate": null,
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "Kavel AI",
+   "nameEn": "Kavel AI",
+   "org": "Kavel",
+   "orgEn": null,
+   "region": "intl",
+   "category": "model",
+   "categoryZh": "视频生成模型",
+   "categoryEn": "Video Generation Models",
+   "url": "https://www.kavel.ai",
+   "linkStatus": "verified",
+   "tags": [
+    "Seedance 2.5",
+    "33 模型",
+    "积分一账通"
+   ],
+   "strength": {
+    "zh": "33 个图像与视频模型一账通，生成前先显示积分成本",
+    "en": "33 image + video models on one credit balance, cost preview before every run, failed runs refunded"
+   },
+   "caveat": {
+    "zh": "免费档带水印、无商用授权；按积分计价，单秒成本要自己折算",
+    "en": "Free tier is watermarked with no commercial licence; credits pricing hides the real per-second cost"
+   },
+   "officialOffer": {
+    "tier": "official-free",
+    "zh": "20 注册积分 + 每日签到（约 100/周）；免登录可用免费引擎",
+    "en": "20 sign-in credits + daily check-in (~100/week); free engine without an account",
+    "verifiedAt": "2026-12-19",
+    "expiresAt": null
+   },
+   "pricing": {
+    "zh": {
+     "from": "$8.33/月起",
+     "plans": "Starter $8.33/月（年付 $100，23,100 积分/年） · Creator $24/月（年付 $288；月付 $29.9，75,000 积分/年） · Pro $30/月（年付 $360；月付 $49.9，94,500 积分/年） · 一次性积分包 $19.90 起（2,800 积分，永不过期）",
+     "free": "免费：20 注册积分 + 每日签到（约 100/周）；免登录可用免费引擎（带水印）"
+    },
+    "en": {
+     "from": "From $8.33/mo",
+     "plans": "Starter $8.33/mo (billed $100/yr, 23,100 credits/yr) · Creator $24/mo yearly / $29.90 monthly · Pro $30/mo yearly / $49.90 monthly · One-time packs from $19.90 (2,800 credits, never expire)",
+     "free": "20 sign-in credits + daily check-in (up to ~100/week); free engine without an account (watermarked)"
+    }
+   },
+   "latestUpdate": null,
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "LTX Studio",
+   "nameEn": "LTX Studio",
+   "org": "Lightricks",
+   "orgEn": null,
+   "region": "intl",
+   "category": "onestop",
+   "categoryZh": "一站式 AI 剧 / 漫剧平台",
+   "categoryEn": "All-in-one AI Drama Platforms",
+   "url": "https://ltx.studio",
+   "linkStatus": "verified",
+   "tags": [
+    "分镜流水线",
+    "LTX-2.3",
+    "35 美元/月起"
+   ],
+   "strength": {
+    "zh": "分镜到时间线剪辑的完整叙事流水线",
+    "en": "storyboard-to-timeline narrative pipeline"
+   },
+   "caveat": {
+    "zh": "学习曲线较陡，Lite 档不含商用授权",
+    "en": "Steep learning curve; no commercial licence on Lite"
+   },
+   "officialOffer": {
+    "tier": "official-free",
+    "zh": "一次性 800 积分（个人使用）",
+    "en": "800 credits once (personal use)",
+    "verifiedAt": "2026-12-19",
+    "expiresAt": null
+   },
+   "pricing": {
+    "zh": {
+     "from": "$35/月",
+     "plans": "Lite $15（8k 积分） · Standard $35（28k） · Pro $125（110k）；Standard 起含 Kling 3.0、Seedance 2.0、Nano Banana 2",
+     "free": "Free：800 积分，仅个人使用"
+    },
+    "en": null
+   },
+   "latestUpdate": null,
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "Morphic",
+   "nameEn": "Morphic",
+   "org": "Morphic",
+   "orgEn": null,
+   "region": "intl",
+   "category": "onestop",
+   "categoryZh": "一站式 AI 剧 / 漫剧平台",
+   "categoryEn": "All-in-one AI Drama Platforms",
+   "url": "https://morphic.today",
+   "linkStatus": "unchecked",
+   "tags": [
+    "Agent 编排",
+    "实时画布",
+    "团队协作"
+   ],
+   "strength": {
+    "zh": "Agent 自动编排多模型并行生成，实时画布",
+    "en": "agent-orchestrated parallel generation on a live canvas"
+   },
+   "caveat": null,
+   "officialOffer": null,
+   "pricing": {
+    "zh": {
+     "from": "订阅制",
+     "plans": "订阅制，团队按席位与额度上限",
+     "free": "有试用"
+    },
+    "en": null
+   },
+   "latestUpdate": null,
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "Soup.video",
+   "nameEn": "Soup.video",
+   "org": "Soup",
+   "orgEn": null,
+   "region": "intl",
+   "category": "onestop",
+   "categoryZh": "一站式 AI 剧 / 漫剧平台",
+   "categoryEn": "All-in-one AI Drama Platforms",
+   "url": "https://soup.video",
+   "linkStatus": "verified",
+   "tags": [
+    "AI 导演",
+    "按次付费",
+    "不订阅"
+   ],
+   "strength": {
+    "zh": "AI 导演式规划分镜与节奏，按次付费",
+    "en": "AI director planning shots and pacing, pay per use"
+   },
+   "caveat": null,
+   "officialOffer": null,
+   "pricing": {
+    "zh": {
+     "from": "按次计费",
+     "plans": "不订阅，1 积分 = $0.01，充值 $5 起",
+     "free": "充值即用，积分不过期"
+    },
+    "en": null
+   },
+   "latestUpdate": null,
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "Sky Studio",
+   "nameEn": "Sky Studio",
+   "org": "Sky Studio",
+   "orgEn": null,
+   "region": "intl",
+   "category": "onestop",
+   "categoryZh": "一站式 AI 剧 / 漫剧平台",
+   "categoryEn": "All-in-one AI Drama Platforms",
+   "url": "https://skystudioai.com",
+   "linkStatus": "verified",
+   "tags": [
+    "角色四视图",
+    "积分不过期",
+    "隐私承诺"
+   ],
+   "strength": {
+    "zh": "角色四视图与对话式分镜，积分不过期",
+    "en": "character four-views and chat storyboarding, credits never expire"
+   },
+   "caveat": null,
+   "officialOffer": null,
+   "pricing": {
+    "zh": {
+     "from": "按次计费",
+     "plans": "按量付费，积分不过期",
+     "free": "按量付费无订阅"
+    },
+    "en": null
+   },
+   "latestUpdate": null,
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "HypeStudio",
+   "nameEn": "HypeStudio",
+   "org": "Supercent（韩）",
+   "orgEn": "Supercent (KR)",
+   "region": "intl",
+   "category": "onestop",
+   "categoryZh": "一站式 AI 剧 / 漫剧平台",
+   "categoryEn": "All-in-one AI Drama Platforms",
+   "url": "https://hypestudio.ai",
+   "linkStatus": "verified",
+   "tags": [
+    "一句话成剧",
+    "封闭测试",
+    "英语市场"
+   ],
+   "strength": {
+    "zh": "一句话生成整部短剧（封闭测试）",
+    "en": "one-sentence full drama generation (closed beta)"
+   },
+   "caveat": null,
+   "officialOffer": null,
+   "pricing": {
+    "zh": {
+     "from": "封闭测试",
+     "plans": "封闭测试（CBT）阶段，未公开定价",
+     "free": "需申请测试资格"
+    },
+    "en": null
+   },
+   "latestUpdate": null,
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "CapCut",
+   "nameEn": "CapCut",
+   "org": "字节跳动",
+   "orgEn": "ByteDance",
+   "region": "intl",
+   "category": "light",
+   "categoryZh": "轻量一键成片",
+   "categoryEn": "Lightweight One-click",
+   "url": "https://capcut.com",
+   "linkStatus": "verified",
+   "tags": [
+    "免费起",
+    "TikTok 原生",
+    "9.99 美元/月"
+   ],
+   "strength": {
+    "zh": "剪辑与 AI 生成一体，TikTok 原生工作流",
+    "en": "editing plus AI generation, TikTok-native workflow"
+   },
+   "caveat": {
+    "zh": "深度定制受模板限制，品牌方需注意数据合规",
+    "en": "Templates limit deep customisation; check data compliance"
+   },
+   "officialOffer": {
+    "tier": "official-free",
+    "zh": "免费档可用，注册送 200 积分",
+    "en": "Free tier + 200 sign-up credits",
+    "verifiedAt": "2026-12-19",
+    "expiresAt": null
+   },
+   "pricing": {
+    "zh": {
+     "from": "$19.99/月",
+     "plans": "Pro $19.99（1,200 积分，年付 $179.99） · Ultra $79（8,645 积分） · Teams 约 $12.49/席",
+     "free": "Free：基础剪辑与模板，注册送 200 积分"
+    },
+    "en": null
+   },
+   "latestUpdate": {
+    "date": "2026-12-18",
+    "zh": "Seedance 2.6 入口上线",
+    "en": "Seedance 2.6 entry added"
+   },
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "Captions",
+   "nameEn": "Captions",
+   "org": "Captions",
+   "orgEn": null,
+   "region": "intl",
+   "category": "light",
+   "categoryZh": "轻量一键成片",
+   "categoryEn": "Lightweight One-click",
+   "url": "https://captions.ai",
+   "linkStatus": "verified",
+   "tags": [
+    "移动端",
+    "自动字幕",
+    "数字人"
+   ],
+   "strength": {
+    "zh": "移动端口播、自动字幕与眼神校正，30+ 语言配音",
+    "en": "mobile talking-head, auto captions, eye contact, 30+ language dubbing"
+   },
+   "caveat": null,
+   "officialOffer": null,
+   "pricing": {
+    "zh": {
+     "from": "订阅制",
+     "plans": "订阅制，按功能档位",
+     "free": "有免费档"
+    },
+    "en": null
+   },
+   "latestUpdate": null,
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "Synthesia",
+   "nameEn": "Synthesia",
+   "org": "Synthesia",
+   "orgEn": null,
+   "region": "intl",
+   "category": "single",
+   "categoryZh": "单点补位工具",
+   "categoryEn": "Single-step Tools",
+   "url": "https://synthesia.io",
+   "linkStatus": "verified",
+   "tags": [
+    "数字人",
+    "30+ 语言",
+    "企业"
+   ],
+   "strength": {
+    "zh": "企业培训数字人，140+ 语言，可导出 SCORM",
+    "en": "corporate training avatars, 140+ languages, SCORM export"
+   },
+   "caveat": {
+    "zh": "数字人仍有 AI 感，只适合口播类内容",
+    "en": "Avatars still feel AI; best for presenter-style video"
+   },
+   "officialOffer": {
+    "tier": "official-free",
+    "zh": "Basic 免费约 10 分钟/月（带水印）",
+    "en": "Basic: ~10 free minutes/mo (watermarked)",
+    "verifiedAt": "2026-12-19",
+    "expiresAt": null
+   },
+   "pricing": {
+    "zh": {
+     "from": "$29/月起",
+     "plans": "Basic $0（500 积分/月，带水印） · Starter $29（年付 $18） · Pro $89（年付 $48）；140+ 语言",
+     "free": "Basic：每月 500 积分、约 10 分钟，带水印"
+    },
+    "en": null
+   },
+   "latestUpdate": null,
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "HeyGen",
+   "nameEn": "HeyGen",
+   "org": "HeyGen",
+   "orgEn": null,
+   "region": "intl",
+   "category": "single",
+   "categoryZh": "单点补位工具",
+   "categoryEn": "Single-step Tools",
+   "url": "https://heygen.com",
+   "linkStatus": "unchecked",
+   "tags": [
+    "数字人",
+    "翻译配音",
+    "营销"
+   ],
+   "strength": {
+    "zh": "175+ 语言口型翻译与数字人口播，Pro 档支持 4K",
+    "en": "lip-sync translation in 175+ languages, 4K export from Pro"
+   },
+   "caveat": {
+    "zh": "口型翻译每分钟扣 6–10 积分，量大需 Pro 档",
+    "en": "Lip-sync dubbing uses 6–10 credits/min; volume needs Pro"
+   },
+   "officialOffer": {
+    "tier": "official-free",
+    "zh": "每月 3 条带水印视频",
+    "en": "3 watermarked videos per month",
+    "verifiedAt": "2026-12-19",
+    "expiresAt": null
+   },
+   "pricing": {
+    "zh": {
+     "from": "$29/月",
+     "plans": "Creator $29（600 积分） · Pro $49（1,000 积分） · Business $149（1,500 积分，另加席位 $20）",
+     "free": "Free：每月 3 条带水印"
+    },
+    "en": {
+     "from": "$29/mo",
+     "plans": "Creator $29 (600 credits) · Pro $49 (1,000) · Business $149 (1,500; extra seats $20)",
+     "free": "Free: 3 watermarked videos/mo"
+    }
+   },
+   "latestUpdate": null,
+   "detailPage": "https://aividcost.com/tools/heygen/",
+   "detailPageEn": "https://aividcost.com/en/tools/heygen/"
+  },
+  {
+   "name": "D-ID",
+   "nameEn": "D-ID",
+   "org": "D-ID",
+   "orgEn": null,
+   "region": "intl",
+   "category": "single",
+   "categoryZh": "单点补位工具",
+   "categoryEn": "Single-step Tools",
+   "url": "https://d-id.com",
+   "linkStatus": "verified",
+   "tags": [
+    "API",
+    "talking head",
+    "轻量"
+   ],
+   "strength": {
+    "zh": "说话头 API，轻量嵌入自有系统",
+    "en": "lightweight talking-head API"
+   },
+   "caveat": {
+    "zh": "只做说话头，功能较单一",
+    "en": "Talking-head only; narrow feature set"
+   },
+   "officialOffer": {
+    "tier": "official-free",
+    "zh": "提供试用额度",
+    "en": "Trial credits available",
+    "verifiedAt": "2026-12-19",
+    "expiresAt": null
+   },
+   "pricing": {
+    "zh": {
+     "from": "按量",
+     "plans": "API 按次计费，适合嵌入自有系统",
+     "free": "有试用额度"
+    },
+    "en": null
+   },
+   "latestUpdate": null,
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "ElevenLabs",
+   "nameEn": "ElevenLabs",
+   "org": "ElevenLabs",
+   "orgEn": null,
+   "region": "intl",
+   "category": "single",
+   "categoryZh": "单点补位工具",
+   "categoryEn": "Single-step Tools",
+   "url": "https://elevenlabs.io",
+   "linkStatus": "verified",
+   "tags": [
+    "配音标准",
+    "29+ 语言",
+    "22 美元/月"
+   ],
+   "strength": {
+    "zh": "配音音质与音色克隆的行业参照",
+    "en": "voice quality and cloning benchmark"
+   },
+   "caveat": {
+    "zh": "配音按输出语言分别计费，多语种成倍消耗额度",
+    "en": "Dubbing bills per output language; multilingual multiplies usage"
+   },
+   "officialOffer": {
+    "tier": "official-free",
+    "zh": "每月 10,000 积分",
+    "en": "10,000 credits per month",
+    "verifiedAt": "2026-12-19",
+    "expiresAt": null
+   },
+   "pricing": {
+    "zh": {
+     "from": "$22/月",
+     "plans": "Starter $6（30k） · Creator $22（121k） · Pro $99（600k） · Scale $299（1.8M） · Business $990（6M）",
+     "free": "Free：每月 10,000 积分"
+    },
+    "en": {
+     "from": "$22/mo",
+     "plans": "Starter $6 (30k) · Creator $22 (121k) · Pro $99 (600k) · Scale $299 (1.8M) · Business $990 (6M) credits",
+     "free": "Free: 10,000 credits/mo"
+    }
+   },
+   "latestUpdate": null,
+   "detailPage": "https://aividcost.com/tools/elevenlabs/",
+   "detailPageEn": "https://aividcost.com/en/tools/elevenlabs/"
+  },
+  {
+   "name": "Descript",
+   "nameEn": "Descript",
+   "org": "Descript",
+   "orgEn": null,
+   "region": "intl",
+   "category": "single",
+   "categoryZh": "单点补位工具",
+   "categoryEn": "Single-step Tools",
+   "url": "https://descript.com",
+   "linkStatus": "verified",
+   "tags": [
+    "文本剪辑",
+    "声音克隆",
+    "长内容"
+   ],
+   "strength": {
+    "zh": "改文字即改视频，声音克隆与长内容剪辑",
+    "en": "text-based editing, voice cloning and long-form"
+   },
+   "caveat": null,
+   "officialOffer": null,
+   "pricing": {
+    "zh": {
+     "from": "$16/月起",
+     "plans": "Hobbyist $16（10 小时媒体） · Creator $24（30 小时） · Business $50（40 小时，1,500 AI 积分）",
+     "free": "Free：60 分钟媒体时长/月"
+    },
+    "en": null
+   },
+   "latestUpdate": null,
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "Domo AI",
+   "nameEn": "Domo AI",
+   "org": "Domo AI",
+   "orgEn": null,
+   "region": "intl",
+   "category": "single",
+   "categoryZh": "单点补位工具",
+   "categoryEn": "Single-step Tools",
+   "url": "https://domoai.app",
+   "linkStatus": "verified",
+   "tags": [
+    "视频转绘",
+    "真人转动漫",
+    "出海"
+   ],
+   "strength": {
+    "zh": "实拍整段转绘为动画，真人转动漫",
+    "en": "footage restyling into animation"
+   },
+   "caveat": null,
+   "officialOffer": null,
+   "pricing": {
+    "zh": {
+     "from": "按积分",
+     "plans": "订阅 + 积分，按转绘时长扣",
+     "free": "有免费额度"
+    },
+    "en": null
+   },
+   "latestUpdate": null,
+   "detailPage": null,
+   "detailPageEn": null
+  }
+ ]
+}

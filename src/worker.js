@@ -5,11 +5,27 @@
 //    Content-Signal、Link），普通浏览器只拿 HTML；缺失 .md 时平滑回退 HTML，绝不 500。
 // 4) 安全响应头（Worker 经手的响应不会套用 _headers）
 
+// 5) RFC 9727 API Catalog（/.well-known/api-catalog，无扩展名）：GET/HEAD/OPTIONS 直出 linkset JSON，
+//    精确 Content-Type 只能由 Worker 给，静态直出会变成 octet-stream。
+
 const DOM = "https://aividcost.com";
+const API_CATALOG_PATH = "/.well-known/api-catalog";
+const API_CATALOG_TYPE = 'application/linkset+json; profile="https://www.rfc-editor.org/info/rfc9727"';
+const API_CATALOG_LINK = `<${DOM}${API_CATALOG_PATH}>; rel="api-catalog"; type="application/linkset+json"`;
+// 兜底内容：与 scripts/build-md.mjs 生成的 public/.well-known/api-catalog 保持一致（静态文件缺失时仍可 200）
+const API_CATALOG_FALLBACK = JSON.stringify({
+  linkset: [{
+    anchor: `${DOM}/api/pricing.json`,
+    "service-desc": [{ href: `${DOM}/api/pricing.json`, type: "application/json" }],
+    "service-doc": [{ href: `${DOM}/llms.txt`, type: "text/plain" }, { href: `${DOM}/pricing.md`, type: "text/markdown" }]
+  }]
+}, null, 2) + "\n";
 const LINKS = [
   `<${DOM}/sitemap.xml>; rel="sitemap"; type="application/xml"`,
   `<${DOM}/llms.txt>; rel="describedby"; type="text/markdown"`,
-  `<${DOM}/.well-known/ai-catalog.json>; rel="service-desc"; type="application/json"`
+  `<${DOM}/.well-known/ai-catalog.json>; rel="service-desc"; type="application/json"`,
+  API_CATALOG_LINK,
+  `<${DOM}/api/pricing.json>; rel="service-desc"; type="application/json"`
 ].join(", ");
 const CONTENT_SIGNAL = "search=yes, ai-input=yes, ai-train=yes";
 const MARKDOWN_TYPE = "text/markdown; charset=utf-8";
@@ -67,6 +83,31 @@ function applySecurity(headers, url) {
   if (url.hostname.endsWith(".workers.dev")) headers.set("X-Robots-Tag", "noindex, nofollow");
 }
 
+async function serveApiCatalog(request, env, url) {
+  const method = request.method.toUpperCase();
+  const headers = new Headers();
+  applySecurity(headers, url);
+  headers.set("Content-Type", API_CATALOG_TYPE);
+  headers.set("Link", `${API_CATALOG_LINK}, <${DOM}/api/pricing.json>; rel="service-desc"; type="application/json", <${DOM}/llms.txt>; rel="service-doc"; type="text/plain"`);
+  headers.set("Access-Control-Allow-Origin", "*");
+  headers.set("Access-Control-Allow-Methods", "GET, HEAD, OPTIONS");
+  headers.set("Access-Control-Allow-Headers", "Accept");
+  headers.set("Cache-Control", "public, max-age=600, must-revalidate");
+  if (method === "OPTIONS") return new Response(null, { status: 204, headers });
+  if (method !== "GET" && method !== "HEAD") {
+    return new Response("Method Not Allowed", { status: 405, headers: new Headers({ Allow: "GET, HEAD, OPTIONS", "Access-Control-Allow-Origin": "*" }) });
+  }
+  let body = API_CATALOG_FALLBACK;
+  try {
+    const res = await env.ASSETS.fetch(new Request(new URL(API_CATALOG_PATH, url.origin).toString(), { method: "GET", headers: { Accept: "*/*" } }));
+    if (res.status === 200) {
+      const text = await res.text();
+      if (text.trim().startsWith("{")) body = text;
+    }
+  } catch { /* keep fallback */ }
+  return new Response(method === "HEAD" ? null : body, { status: 200, headers });
+}
+
 async function serveMarkdown(request, env, url, mdPath) {
   const assetUrl = new URL(mdPath, url.origin);
   const assetRes = await env.ASSETS.fetch(new Request(assetUrl.toString(), { method: "GET", headers: { Accept: "*/*" } }));
@@ -108,6 +149,10 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     const method = request.method.toUpperCase();
+    const pathname = url.pathname;
+
+    // 0) RFC 9727 API Catalog：精确 Content-Type + Link + CORS，不参与 Markdown 协商；GET/HEAD/OPTIONS 均在此处理
+    if (pathname.replace(/\/+$/, "") === API_CATALOG_PATH) return serveApiCatalog(request, env, url);
 
     if (method !== "GET" && method !== "HEAD") {
       const res = await env.ASSETS.fetch(request);
@@ -115,8 +160,6 @@ export default {
       applySecurity(headers, url);
       return new Response(res.body, { status: res.status, statusText: res.statusText, headers });
     }
-
-    const pathname = url.pathname;
 
     // 1) 直接请求 .md（如 /en/pricing.md）：直出 Markdown，带同样的协商响应头
     if (/\.md$/i.test(pathname)) {

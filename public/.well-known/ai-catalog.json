@@ -48,6 +48,16 @@
       "type": "markdown",
       "url": "https://aividcost.com/en/seedance/2-6.md",
       "mediaType": "text/markdown"
+    },
+    {
+      "type": "api-catalog",
+      "url": "https://aividcost.com/.well-known/api-catalog",
+      "mediaType": "application/linkset+json"
+    },
+    {
+      "type": "pricing-json",
+      "url": "https://aividcost.com/api/pricing.json",
+      "mediaType": "application/json"
     }
   ]
 }
