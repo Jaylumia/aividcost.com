@@ -11,9 +11,7 @@ AI video tools · Per-second pricing
 
 Creation-side AI video tools from China and the West. Per-second pricing, official signup credits and one blunt caveat on every card.
 
-- **72** Tools
-- **Per-second** Verified
-- **Dec 2026** Updated
+72 toolsPer-second verifiedUpdated Dec 2026
 
 3-min Anime · 180s · at 2.5× retries
 

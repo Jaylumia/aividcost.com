@@ -28,13 +28,10 @@ function iconBase(u) {
   return String(u || "").toLowerCase().replace(/^https?:\/\//, "").replace(/^www\./, "").replace(/\/.*$/, "").replace(/[^a-z0-9]+/g, "_");
 }
 
-/* 首字母徽章的主题微渐变色相：按分类定基准，按名称做小范围偏移 */
-var CAT_HUE = { model: 215, onestop: 158, industrial: 262, light: 180, single: 38 };
-function hueOf(s) {
-  var base = CAT_HUE[s.c] != null ? CAT_HUE[s.c] : 215, h = 0, str = String(s.n || "");
-  for (var i = 0; i < str.length; i++) h = (h * 31 + str.charCodeAt(i)) % 37;
-  return (base + h - 18 + 360) % 360;
-}
+/* 内联线性图标（14px / stroke 1.65，颜色走 CSS currentColor，零 emoji） */
+var IC_GIFT = '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg>';
+var IC_STAR = '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c.6 4.2 2.8 6.4 7 7-4.2.6-6.4 2.8-7 7-.6-4.2-2.8-6.4-7-7 4.2-.6 6.4-2.8 7-7z"/></svg>';
+var IC_WARN = '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.8 20.9 19a1.1 1.1 0 0 1-1 1.7H4.1a1.1 1.1 0 0 1-1-1.7L12 3.8z"/><path d="M12 9.6v4.5"/><circle cx="12" cy="17.1" r=".7" fill="currentColor" stroke="none"/></svg>';
 
 /* 英文句首大写（修复 open weights 这类小写开头） */
 function sent(t) {
@@ -99,11 +96,10 @@ module.exports = function makeCard(cfg) {
     var priceMute = !numeric && !freeish;
 
     var initial = CJK.test(nm) ? (nm.replace(/[^\u3400-\u9fff]/g, "").slice(0, 1) || nm.slice(0, 1)) : nm.trim().slice(0, 1).toUpperCase();
-    var hue = hueOf(s);
     var iconFile = ICON_MAP[iconBase(s.u)];
     var ico = iconFile
-      ? '<span class="ico" style="--h:' + hue + '"><img src="/assets/icons/' + iconFile + '" alt="" width="18" height="18" loading="lazy" decoding="async" onerror="this.remove();this.parentNode.classList.add(\'ico-fb\')"><b class="ico-b">' + esc(initial) + "</b></span>"
-      : '<span class="ico ico-fb" style="--h:' + hue + '"><b class="ico-b">' + esc(initial) + "</b></span>";
+      ? '<span class="ico"><img src="/assets/icons/' + iconFile + '" alt="" width="18" height="18" loading="lazy" decoding="async" onerror="this.remove();this.parentNode.classList.add(\'ico-fb\')"><b class="ico-b">' + esc(initial) + "</b></span>"
+      : '<span class="ico ico-fb"><b class="ico-b">' + esc(initial) + "</b></span>";
 
     var hasOf = !!s.of;
     var ok = !!s.u && s.v !== "unchecked";
@@ -117,13 +113,13 @@ module.exports = function makeCard(cfg) {
     }).slice(0, 2).map(function (t) { return '<span class="micro">' + esc(isZh ? t : sent(t)) + "</span>"; }).join("");
 
     var ofHtml = hasOf
-      ? '<div class="of" data-exp="' + esc(s.of.expiresAt || "") + '"><span class="of-ic" aria-hidden="true">✦</span><b>' + (isZh ? "官网新人：" : "Site Perk:") + "</b><span>" + esc(ofTxt) + "</span></div>"
+      ? '<div class="of" data-exp="' + esc(s.of.expiresAt || "") + '"><span class="of-ic" aria-hidden="true">' + IC_STAR + '</span><b>' + (isZh ? "官网新人：" : "Site Perk:") + "</b><span>" + esc(ofTxt) + "</span></div>"
       : "";
     var microsHtml = micros ? '<div class="micros">' + micros + "</div>" : "";
 
     var l3 = bt
-      ? '<p class="bt"><i aria-hidden="true">⚠</i><span><b>' + (isZh ? "避坑 · " : "Watch out · ") + "</b>" + esc(bt) + "</span></p>"
-      : '<p class="bt sk"><i aria-hidden="true">✦</i><span><b>' + (isZh ? "擅长 · " : "Strength · ") + "</b>" + esc(strength) + "</span></p>";
+      ? '<p class="bt"><i aria-hidden="true">' + IC_WARN + '</i><span><b>' + (isZh ? "避坑 · " : "Watch out · ") + "</b>" + esc(bt) + "</span></p>"
+      : '<p class="bt sk"><i aria-hidden="true">' + IC_STAR + '</i><span><b>' + (isZh ? "擅长 · " : "Strength · ") + "</b>" + esc(strength) + "</span></p>";
     var luHtml = s.lu ? '<div class="upd" data-update-date="' + esc(luDate) + '"><span class="dot"></span><time>' + esc(luDate.slice(5)) + "</time><span>" + esc(luTxt) + "</span></div>" : "";
 
     var slug = DETAIL[s.n] && DETAIL[s.n].slug;

@@ -32,11 +32,9 @@ const offerN = SITES.filter(s => s.of).length;
 
 const sub = `只收创作端工具：国内与海外，按五类分层，不含发行与分账。每张卡片写清单秒价、官网新人额度，以及一句避坑。`;
 
-// 首屏只保留 3 项干净指标（不暴露未核验数量）
+// 首屏只保留一行极简元信息（圆点分隔），不再用方框统计表
 const stats =
-  `<div class="st"><b>${SITES.length}</b><span>工具</span></div>` +
-  `<div class="st"><b>按秒</b><span>单价核验</span></div>` +
-  `<div class="st"><b>2026-12</b><span>最近更新</span></div>`;
+  `<p class="hero-meta" id="stats"><span>${SITES.length} 个创作端工具</span><i aria-hidden="true"></i><span>单秒价人工核验</span><i aria-hidden="true"></i><span>2026-12 更新</span></p>`;
 
 const chips =
   `<button type="button" class="chip on" data-f="cat" data-v="all">全部类型<span>${SITES.length}</span></button>` +
@@ -61,7 +59,7 @@ function calcHTML() {
   }).join("");
   return `<div class="calc-head"><span class="ch-t">3 秒场景算账</span><span class="ch-r"><span class="ch-live">实时测算</span><span class="cur-seg" role="group" aria-label="货币"><button type="button" class="on" data-cur="CNY">CNY ¥</button><button type="button" data-cur="USD">USD $</button></span></span></div>` +
     `<div class="calc-tabs" role="tablist" aria-label="3 秒场景算账">${tabs}</div>` +
-    `<div class="calc-ctrl"><label for="retryRange">抽卡倍率</label><input id="retryRange" type="range" min="1" max="5" step="0.5" value="2.5" aria-label="抽卡倍率"><output>2.5×</output></div>` +
+    `<div class="calc-ctrl"><label for="retryRange">抽卡倍率</label><input id="retryRange" type="range" min="1" max="5" step="0.5" value="2.5" style="--pct:37.5%" aria-label="抽卡倍率"><output>2.5×</output></div>` +
     `<div class="calc-meta" data-calc-meta>${esc(sc.tab ? sc.tab.zh : sc.zh)} · ${sc.sec} 秒 · 按 2.5× 倍率估算</div>` +
     `<div class="calc-results" data-calc-results>${rowsHtml}</div>` +
     `<div class="calc-foot"><span>口径：时长 × 单秒价 × 倍率，按区间下限排序</span><a href="pricing.html">打开 3 分钟测算器 →</a></div>`;
@@ -98,7 +96,7 @@ function wrap(tag, content) {
 }
 
 html = wrap("SUB", `<p id="sub">${sub}</p>`);
-html = wrap("STATS", `<div class="hero-stats stats" id="stats">${stats}</div>`);
+html = wrap("STATS", stats);
 html = wrap("HERO", `<div class="calc-hero" id="heroCalc" data-hero-calc aria-label="3 秒场景算账">${calcHTML()}</div>`);
 html = wrap("RADAR", radarHtml);
 html = wrap("CHIPS", chips);

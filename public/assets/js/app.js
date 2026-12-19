@@ -30,6 +30,37 @@
   function isRecent(s) { var v = utcDaysAgo(s); return v >= 0 && v <= 7; }
   function isExpired(s) { var v = utcDaysAgo(s); return !isNaN(v) && v > 0; }
 
+  /* ---------- 2.5 弹性滑动指示器（场景 Tabs / 分类 Tabs，零依赖） ---------- */
+  function movePill(track, btn) {
+    if (!track) return;
+    var pill = track.querySelector(".pill");
+    var first = !track.classList.contains("js-pill");
+    if (!pill) {
+      pill = d.createElement("span");
+      pill.className = "pill";
+      pill.setAttribute("aria-hidden", "true");
+      track.insertBefore(pill, track.firstChild);
+    }
+    var target = btn || track.querySelector(".on");
+    if (!target) return;
+    if (first) pill.style.transition = "none";
+    pill.style.left = target.offsetLeft + "px";
+    pill.style.width = target.offsetWidth + "px";
+    if (first) {
+      void pill.offsetWidth;
+      pill.style.transition = "";
+      track.classList.add("js-pill");
+    }
+  }
+  function refreshPills() {
+    var ct = $("#heroCalc .calc-tabs");
+    if (ct) movePill(ct);
+    var ch = $("#filterbar .fb-row.chips");
+    if (ch) movePill(ch);
+  }
+  addEventListener("resize", refreshPills, { passive: true });
+  addEventListener("load", refreshPills);
+
   /* ---------- 2. 过期控制：7 日更新条、限时福利 ---------- */
   function applyExpiry() {
     $$("[data-update-date]").forEach(function (el) {
@@ -112,6 +143,7 @@
       if (kind === "cat") {
         state.cat = t.getAttribute("data-v");
         $$('[data-f="cat"]', bar).forEach(function (x) { x.classList.toggle("on", x === t); });
+        movePill(t.parentElement, t);
         applyFilters();
       } else if (kind === "rg") {
         state.rg = t.getAttribute("data-v");
@@ -247,10 +279,13 @@
       var b = e.target.closest ? e.target.closest("[data-scene-idx]") : null;
       if (!b) return;
       heroCalc.idx = +b.getAttribute("data-scene-idx");
-      buildHeroSkeleton(box);
+      $$(".calc-tab", box).forEach(function (t) {
+        var on = t === b;
+        t.classList.toggle("on", on);
+        t.setAttribute("aria-selected", on ? "true" : "false");
+      });
+      movePill(box.querySelector(".calc-tabs"), b);
       updateHeroCalc(box);
-      var tab = box.querySelector('.calc-tab[aria-selected="true"]');
-      if (tab && tab.focus) tab.focus();
     });
     box.addEventListener("input", function (e) {
       if (!e.target || e.target.id !== "retryRange") return;
@@ -566,6 +601,7 @@
     bindHoverCard();
     bindGeoBanner();
     if (bar) applyFilters();
+    refreshPills();
   }
   if (d.readyState === "loading") d.addEventListener("DOMContentLoaded", boot);
   else boot();
