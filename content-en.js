@@ -1,4 +1,4 @@
-/** 英文站内容层：分类、70 个工具的一句话英文描述、12 个详情页英文编辑字段、UI 文案。 */
+/** 英文站内容层：分类、71 个工具的一句话英文描述、12 个详情页英文编辑字段、UI 文案。 */
 window.EN = {
   cats: {
     model: { name: "Video Generation Models", note: "Foundation engines that generate footage; they do not assemble a drama" },
@@ -24,6 +24,7 @@ window.EN = {
     "HappyWan": { n: "HappyWan", t: "Alibaba's 45s all-in-one model with 70 multimodal references; from ¥0.3/sec." },
     "MAGI-2": { n: "MAGI-2", t: "Sand.ai's 480B open-weights model; 30s 1080p at ¥0.5/sec." },
     "Runway": { n: "Runway", t: "Gen-4.5 and Aleph 2.0, now with Kling 4.0, Seedance 2.5 and HappyWan on one bill; from $15/mo." },
+    "Muse": { n: "Muse", t: "Meta's personal AI agent with Muse Video 2: 4–30s 720p clips, native synced audio, multi-shot stories; API $0.08/sec." },
     "Google Veo 3.1 / Flow": { n: "Google Veo 3.1 / Flow", t: "Google's 4K audio-native Veo 3.1, with Flow as its directing UI." },
     "Luma Dream Machine": { n: "Luma Dream Machine", t: "Ray 3.2 plus Kling 4.0, Seedance 2.5 and H3 on one plan; from $30/mo." },
     "Pika": { n: "Pika", t: "Fast social effects plus Seedance 2.5 and HappyWan access; from $10/mo." },
@@ -108,6 +109,7 @@ window.EN = {
     "SkyReels": { s: "Credits", p: "Subscription + credits; multi-model access", f: "Free trial credits" },
     "海螺 AI": { s: "From ¥105/mo", p: "Basic ¥105/mo (¥55 promo, 1,000 shells) · Standard ¥385/mo (¥196 promo, 4,500) · Master ¥799/mo (¥463 promo, 10,000)", f: "Daily free quota; sign-up gift pack" },
     "Runway": { s: "$15/mo", p: "Standard $15 (625 credits) · Pro $35 (2,250) · Max $95 (9,500); yearly $12 / $28 / $76. Also hosts Seedance 2.5, Kling 4.0, HappyWan, Nano Banana Pro", f: "Free: 125 credits once, never expire" },
+    "Muse": { s: "$0.08/sec", p: "Free in Muse app & Meta AI (limits unpublished) · Power $20/mo · Maximum $100/mo · API: Muse Video 2 $0.08/sec (input + output video billed), Muse Image 2 $0.01/image", f: "Free tier available, usage limits unpublished" },
     "HeyGen": { s: "$29/mo", p: "Creator $29 (600 credits) · Pro $49 (1,000) · Business $149 (1,500; extra seats $20)", f: "Free: 3 watermarked videos/mo" },
     "ElevenLabs": { s: "$22/mo", p: "Starter $6 (30k) · Creator $22 (121k) · Pro $99 (600k) · Scale $299 (1.8M) · Business $990 (6M) credits", f: "Free: 10,000 credits/mo" },
     "Higgsfield": { s: "$9/mo", p: "Basic $9 (120 credits, yearly) · Plus $49/mo (yearly $25, 1,000) · Ultra $129/mo (yearly $45, 3,000)", f: "Credits by tier" }
@@ -162,6 +164,7 @@ window.EN = {
     "有言 AI": "3D avatar presenters for corporate video",
     "摄图 AI": "covers, posters and commercial-safe assets",
     "Runway": "cinematic quality, Aleph frame-level editing, performance capture and many models on one bill",
+    "Muse": "native synced audio, 4–30s single takes, automatic multi-shot stitching and chat-based video edits",
     "Google Veo 3.1 / Flow": "most realistic physics and native audio, with Flow for shot-by-shot planning",
     "Luma Dream Machine": "up to 16 keyframes in image-to-video, 16-bit colour, strong atmosphere",
     "Pika": "social effect templates, fast turnaround and low cost per clip",

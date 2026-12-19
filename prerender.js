@@ -1,5 +1,5 @@
 /**
- * 预渲染：把 70 张卡片、统计数字、分类 chip 写进 index.html 静态源码，
+ * 预渲染：把全部卡片（当前 71 张）、统计数字、分类 chip 写进 index.html 静态源码，
  * 让不执行 JS 的爬虫也能读到完整内容（搜索引擎收录的关键）。
  * 用法：node prerender.js
  * 改完 data.js 或价格后重跑一次即可。
@@ -118,6 +118,7 @@ html = html.replace(/<meta name="description" content="[^"]*">/, `<meta name="de
 html = html.replace(/<meta property="og:title" content="[^"]*">/, `<meta property="og:title" content="AI 视频创作平台导航｜${SITES.length} 个 AI 短剧 / 漫剧制作工具">`);
 html = html.replace(/<meta property="og:description" content="[^"]*">/, `<meta property="og:description" content="国内 ${cnN} 家 + 海外 ${intlN} 家，按模型层、一站式平台、工业流水线、轻量成片、单点工具五类收录，标注真实报价与免费额度。">`);
 html = html.replace(/<meta name="twitter:description" content="[^"]*">/, `<meta name="twitter:description" content="${SITES.length} 个 AI 视频创作平台，国内 + 海外，带报价与核验状态。">`);
+html = html.replace(/"description": "收录 \d+ 个国内外 AI 视频创作平台[^"]*"/, `"description": "收录 ${SITES.length} 个国内外 AI 视频创作平台，含真实报价与链接核验状态。"`);
 
 fs.writeFileSync(path.join(dir, "public", "index.html"), html, "utf8");
 // 同步一份 data.js 到站点根，供首页脚本读取（源文件在仓库根，public/ 才是部署目录）

@@ -305,7 +305,7 @@ CATS.forEach(c => {
 <nav class="crumb"><a href="${pre}index.html">首页</a> / <span>${esc(c.name)}</span></nav>
 <header class="hero"><h1>${esc(c.name)}</h1><p class="lead">${esc(c.note)}。共 <b>${list.length}</b> 个平台，按收录顺序排列。</p></header>
 <section><div class="grid">${list.map(s => cardHTML(s, "zh", pre)).join("")}</div></section>
-<section><h2>相关阅读</h2><div class="rel"><a href="${pre}index.html">全部 70 个平台 →</a><a href="${pre}pricing.html">价格对照 →</a><a href="${pre}seedance/index.html">Seedance 专题 →</a><a href="${pre}workflows/free-stack.html">三套工作流 →</a></div></section>`
+<section><h2>相关阅读</h2><div class="rel"><a href="${pre}index.html">全部 ${SITES.length} 个平台 →</a><a href="${pre}pricing.html">价格对照 →</a><a href="${pre}seedance/index.html">Seedance 专题 →</a><a href="${pre}workflows/free-stack.html">三套工作流 →</a></div></section>`
   };
   build(zh);
   const en = {
@@ -318,7 +318,7 @@ CATS.forEach(c => {
 <nav class="crumb"><a href="${pre}en/index.html">Home</a> / <span>${esc(EN.cats[c.id].name)}</span></nav>
 <header class="hero"><h1>${esc(EN.cats[c.id].name)}</h1><p class="lead">${esc(EN.cats[c.id].note)}. <b>${list.length}</b> tools in this layer.</p></header>
 <section><div class="grid">${list.map(s => cardHTML(s, "en", pre)).join("")}</div></section>
-<section><h2>Keep reading</h2><div class="rel"><a href="${pre}en/index.html">All 70 tools →</a><a href="${pre}en/pricing.html">Pricing comparison →</a><a href="${pre}en/seedance/index.html">Seedance hub →</a><a href="${pre}en/workflows/free-stack.html">Workflow stacks →</a></div></section>`
+<section><h2>Keep reading</h2><div class="rel"><a href="${pre}en/index.html">All ${SITES.length} tools →</a><a href="${pre}en/pricing.html">Pricing comparison →</a><a href="${pre}en/seedance/index.html">Seedance hub →</a><a href="${pre}en/workflows/free-stack.html">Workflow stacks →</a></div></section>`
   };
   build(en);
 });
@@ -493,9 +493,9 @@ ${w.steps.map(st => `<tr><td>${esc(st[0])}</td><td>${esc(st[1])}</td><td class="
 const LEGAL = [
   ["about.html", "about", "关于我们", "About", "我们收录什么、怎么核验", "What we list and how we verify",
     "关于剧造导航：收录范围、三态核验标准与编辑原则｜剧造导航",
-    "剧造导航只收录 AI 视频创作端工具（不含发行平台），共 70 个站点、5 大分类；说明收录范围、三态链接核验标准与价格核对方式。",
+    `剧造导航只收录 AI 视频创作端工具（不含发行平台），共 ${SITES.length} 个站点、5 大分类；说明收录范围、三态链接核验标准与价格核对方式。`,
     "About Juzhao Directory: what we list and how we verify links | Juzhao Directory",
-    "Juzhao Directory lists 70 creation-side AI video tools across five layers, with three link verification states and dated price checks."],
+    `Juzhao Directory lists ${SITES.length} creation-side AI video tools across five layers, with three link verification states and dated price checks.`],
   ["privacy.html", "privacy", "隐私政策", "Privacy Policy", "数据、Cookie、localStorage 与统计说明", "Data, cookies, localStorage and analytics",
     "隐私政策：数据收集、Cookie 与本地存储说明｜剧造导航",
     "剧造导航为静态信息站，不收集个人信息；仅用浏览器 localStorage 保存主题与语言偏好，并以 geo_hint Cookie 提供语言提示。",
@@ -643,9 +643,9 @@ function enHome() {
     { "@type": "FAQPage", "mainEntity": faq.map(f => ({ "@type": "Question", "name": f[0], "acceptedAnswer": { "@type": "Answer", "text": f[1] } })) }
   ] };
   return `<header class="hero">
-<h1>AI Video Creation Tools Directory<br>48 Chinese and 22 Global Platforms</h1>
-<p class="lead">A manually checked directory of AI video creation tools: 48 Chinese and 22 global platforms across five layers, with per-second pricing, link verification status and explicit <b>not for</b> notes. Distribution platforms are excluded.</p>
-<div class="meta"><span class="tag ac">70 tools</span><span class="tag ok">${SITES.filter(s => s.u && s.v !== "unchecked").length} links verified</span><span class="tag">FX baseline 1 USD = 6.7 CNY</span><span class="tag">Checked 2026-12-18</span></div>
+<h1>AI Video Creation Tools Directory<br>${cnN} Chinese and ${intlN} Global Platforms</h1>
+<p class="lead">A manually checked directory of AI video creation tools: ${cnN} Chinese and ${intlN} global platforms across five layers, with per-second pricing, link verification status and explicit <b>not for</b> notes. Distribution platforms are excluded.</p>
+<div class="meta"><span class="tag ac">${SITES.length} tools</span><span class="tag ok">${SITES.filter(s => s.u && s.v !== "unchecked").length} links verified</span><span class="tag">FX baseline 1 USD = 6.7 CNY</span><span class="tag">Checked 2026-12-18</span></div>
 <div class="cta"><a class="btn" href="${R}en/pricing.html">Compare pricing →</a><a class="btn ghost" href="${R}en/seedance/index.html">Seedance hub</a><a class="btn ghost" href="${R}en/workflows/free-stack.html">3 workflow stacks</a></div>
 </header>
 ${(() => {
@@ -671,8 +671,8 @@ ${groups}
 <div class="note"><b>Not an endorsement.</b> Listing is not a recommendation. Pricing, caps and policies change frequently; verify on official sites. Industry data indicates that about 98.7% of AI micro-dramas in China do not break even within six months. Tools address throughput, not editorial or distribution judgement.</div>`;
 }
 build({ lang: "en", path: "en/index.html", og: "home", alt: { zh: "index.html", en: "en/index.html" },
-  title: "70 AI Video Creation Tools (Global and China): Pricing and Verification | Juzhao Directory",
-  desc: "A manually verified directory of 70 AI video creation tools: 48 Chinese and 22 global platforms. Per-second pricing, link verification status and explicit not-for notes.",
+  title: `${SITES.length} AI Video Creation Tools (Global and China): Pricing and Verification | Juzhao Directory`,
+  desc: `A manually verified directory of ${SITES.length} AI video creation tools: ${cnN} Chinese and ${intlN} global platforms. Per-second pricing, link verification status and explicit not-for notes.`,
   jsonld: [{ "@context": "https://schema.org", "@type": "WebSite", "name": "Juzhao Directory", "url": DOM + "/en/", "inLanguage": "en" },
     { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
       { "@type": "Question", "name": "Which AI video generator should I start with?", "acceptedAnswer": { "@type": "Answer", "text": "For a first free clip try Jimeng (sign-up credits), Hailuo AI or Zhipu Qingying. If you will pay, Kling AI starts at ¥58/mo, Runway at $15/mo." } },
@@ -685,7 +685,7 @@ build({ lang: "en", path: "en/index.html", og: "home", alt: { zh: "index.html", 
 /* ---------------- English pricing ---------------- */
 const EP_NUM = [
   ["0.6", "1.2"], ["0.66", null], ["0.644", null], ["1.9296", null], ["3.86", null], ["6.428", null],
-  ["3.7", null], ["1.2", null]
+  ["3.7", null], ["1.2", null], ["0.54", null]
 ];
 
 function enPricing() {
@@ -742,6 +742,7 @@ ${T.episode.map((r, i) => {
 <tr><td>Synthesia</td><td class="num">$29/mo (yearly $18)</td><td>Basic: 500 credits/mo, watermarked</td></tr>
 <tr><td>Descript</td><td class="num">$16/mo</td><td>10 media hours; Creator $24 (30 h)</td></tr>
 <tr><td>Jimeng</td><td class="num">¥69/mo (725 credits)</td><td>Standard ¥199 (2,210) · Advanced ¥998 (12,320)</td></tr>
+<tr><td>Muse (Meta)</td><td class="num">$0 / 20 / 100</td><td>Free tier, limits unpublished; API $0.08/sec</td></tr>
 </tbody></table></section>
 <section><div class="rel"><a href="${R}en/tools/kling-ai/">Kling AI detail →</a><a href="${R}en/tools/runway/">Runway detail →</a><a href="${R}en/seedance/index.html">Seedance hub →</a></div></section>`;
 }
