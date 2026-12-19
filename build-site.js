@@ -102,7 +102,7 @@ function headMeta(p) {
 <meta name="description" content="${esc(p.desc)}">
 <link rel="canonical" href="${url}">
 ${hreflang}<meta name="robots" content="index,follow,max-image-preview:large">
-<meta name="theme-color" content="#FAFAFA">
+<meta name="theme-color" content="#F2F2F3">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <meta property="og:type" content="${p.ogtype || "website"}">
 <meta property="og:site_name" content="aividcost">
@@ -133,7 +133,7 @@ function shell(p, body, pre) {
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 ${headMeta(p)}
-<link rel="stylesheet" href="/assets/css/ds.css?v=4">
+<link rel="stylesheet" href="/assets/css/ds.css?v=5">
 </head>
 <body>
 ${topbar(p.lang, pre, p.active || "", otherHref, SITES.length)}
@@ -505,12 +505,12 @@ function enCalcHTML() {
     const delta = i === 0 ? "Lowest" : "+" + money(r.min - base);
     return `<a class="cr${i === 0 ? " top" : ""}" href="${esc(r.it.href)}"><span class="cr-n">${esc(nm)}</span><span class="cr-t">${total}</span><span class="cr-p">${rate(r.it.ps)}</span><span class="cr-d${i === 0 ? " low" : " up"}">${delta}</span></a>`;
   }).join("");
-  return `<div class="calc-head"><span class="ch-t">Instant Scene Cost</span><span class="ch-r"><span class="ch-live">Live estimate</span><span class="cur-seg" role="group" aria-label="Currency"><button type="button" data-cur="CNY">CNY ¥</button><button type="button" class="on" data-cur="USD">USD $</button></span></span></div>` +
+  return `<div class="calc-inner"><div class="calc-head"><span class="ch-t">Instant Scene Cost</span><span class="ch-r"><span class="ch-live">Live estimate</span><span class="cur-seg" role="group" aria-label="Currency"><button type="button" data-cur="CNY">CNY ¥</button><button type="button" class="on" data-cur="USD">USD $</button></span></span></div>` +
     `<div class="calc-tabs" role="tablist" aria-label="Instant Scene Cost">${tabs}</div>` +
     `<div class="calc-ctrl"><label for="retryRange">Retry multiplier</label><input id="retryRange" type="range" min="1" max="5" step="0.5" value="2.5" style="--pct:37.5%" aria-label="Retry multiplier"><output>2.5×</output></div>` +
     `<div class="calc-meta" data-calc-meta>${esc(sc.tab ? sc.tab.en : sc.en)} · ${sc.sec}s · at 2.5× retries</div>` +
     `<div class="calc-results" data-calc-results>${rowsHtml}</div>` +
-    `<div class="calc-foot"><span>Estimate: duration × per-second rate × multiplier; ranked by low end</span><a href="pricing.html">Open the 3-minute calculator →</a></div>`;
+    `<div class="calc-foot"><span>Estimate: duration × per-second rate × multiplier; ranked by low end</span><a href="pricing.html">Open the 3-minute calculator →</a></div></div>`;
 }
 
 function enHome() {
@@ -563,6 +563,7 @@ function enHome() {
       <button type="button" data-f="rg" data-v="intl">Global</button>
     </div>
     <button type="button" class="chip" data-f="ok" data-v="1">Verified only</button>
+    <div class="seg view-seg" role="group" aria-label="View"><button type="button" data-view="grid" class="on" aria-pressed="true">Grid</button><button type="button" data-view="table" aria-pressed="false">Table</button></div>
   </div>
 </div>
 

@@ -14,6 +14,7 @@ Tools that cover a single step of the chain. **11** tools in this layer.
 - Strength: Corporate training avatars, 140+ languages, SCORM export
 - Watch out: Avatars still feel AI; best for presenter-style video
 - Pricing: From $29/mo. Full plan list on the vendor site.
+- Free tier: Basic：每月 500 积分、约 10 分钟，带水印
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Free Credits ↗](https://synthesia.io)
 
 ### HeyGen — HeyGen · $29/mo
@@ -30,6 +31,7 @@ Tools that cover a single step of the chain. **11** tools in this layer.
 - Strength: Lightweight talking-head API
 - Watch out: Talking-head only; narrow feature set
 - Pricing: Usage-based. Full plan list on the vendor site.
+- Free tier: 有试用额度
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Free Credits ↗](https://d-id.com)
 
 ### ElevenLabs — ElevenLabs · $22/mo
@@ -43,11 +45,13 @@ Tools that cover a single step of the chain. **11** tools in this layer.
 ### Descript — Descript · From $16/mo
 - Strength: Text-based editing, voice cloning and long-form
 - Pricing: From $16/mo. Full plan list on the vendor site.
+- Free tier: Free：60 分钟媒体时长/月
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://descript.com)
 
 ### Domo AI — Domo AI · Credit-based
 - Strength: Footage restyling into animation
 - Pricing: Credit-based. Full plan list on the vendor site.
+- Free tier: 有免费额度
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://domoai.app)
 
 ### RunningHub — Haima Cloud · Compute-based
@@ -56,6 +60,7 @@ Tools that cover a single step of the chain. **11** tools in this layer.
 - Strength: Largest ComfyUI node and model library
 - Watch out: Node workflows have the steepest learning curve
 - Pricing: Compute-based. Full plan list on the vendor site.
+- Free tier: 注册赠送算力
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Free Credits ↗](https://runninghub.cn)
 
 ### LiblibAI — Liblib · Free + Pro
@@ -64,16 +69,19 @@ Tools that cover a single step of the chain. **11** tools in this layer.
 - Strength: Model and asset community, LoRA and character art
 - Watch out: Model and asset library, not a video maker
 - Pricing: Free + Pro. Full plan list on the vendor site.
+- Free tier: 免费可下载模型
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Free Credits ↗](https://liblib.art)
 
 ### 蝉镜 — Chanmama · Plan-based
 - Strength: Digital human cloning and live streaming
 - Pricing: Plan-based. Full plan list on the vendor site.
+- Free tier: 有试用
 - Links: [Details](https://aividcost.com/en/pricing.html)
 
 ### 有言 AI — Xmov (Mofa AI) · Plan-based
 - Strength: 3D avatar presenters for corporate video
 - Pricing: Plan-based. Full plan list on the vendor site.
+- Free tier: 有试用
 - Links: [Details](https://aividcost.com/en/pricing.html)
 
 ### 摄图 AI — 699pic · Membership

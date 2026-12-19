@@ -60,6 +60,7 @@ Foundation engines that generate footage; they do not assemble a drama. **25** t
 - Tags: Ray 3.2
 - Strength: Up to 16 keyframes in image-to-video, 16-bit colour, strong atmosphere
 - Pricing: $30/mo. Full plan list on the vendor site.
+- Free tier: 定价页未列出免费档
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://lumalabs.ai)
 
 ### Pika — Pika Labs · From $10/mo
@@ -68,12 +69,14 @@ Foundation engines that generate footage; they do not assemble a drama. **25** t
 - Strength: Social effect templates, fast turnaround and low cost per clip
 - Watch out: No commercial licence on Free/Starter; 30s clip cap
 - Pricing: From $10/mo. Full plan list on the vendor site.
+- Free tier: Free：全部模型、无水印，但不含商用授权
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Free Credits ↗](https://pika.art)
 
 ### Google Veo 3.1 / Flow — Google · $19.99/mo
 - Tags: Veo 3.1 / 4K
 - Strength: Most realistic physics and native audio, with Flow for shot-by-shot planning
 - Pricing: $19.99/mo. Full plan list on the vendor site.
+- Free tier: 有限体验额度
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://labs.google)
 
 ### Muse — Meta · $0.08/s
@@ -98,6 +101,7 @@ Foundation engines that generate footage; they do not assemble a drama. **25** t
 - Strength: 64+ models side by side, LoRA training to lock a character
 - Watch out: All video models need Pro ($42/mo)
 - Pricing: From $9/mo. Full plan list on the vendor site.
+- Free tier: Free：每日 100 计算单元
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Free Credits ↗](https://krea.ai)
 
 ### Kavel AI — Kavel · From $8.33/mo
@@ -112,11 +116,13 @@ Foundation engines that generate footage; they do not assemble a drama. **25** t
 ### Adobe Firefly Video — Adobe · Credit-based
 - Strength: Licensed-data training for commercial safety, runs inside Premiere
 - Pricing: Credit-based. Full plan list on the vendor site.
+- Free tier: 每月赠送生成积分
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://firefly.adobe.com)
 
 ### Magnific（Freepik） — Freepik · From €16/mo
 - Strength: Widest model roster, 250M licensed assets and Spaces node canvas
 - Pricing: From €16/mo. Full plan list on the vendor site.
+- Free tier: 积分有效期 1 年，不清零
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://magnific.ai)
 
 ### Pollo AI — Pollo · From €13/mo
@@ -124,6 +130,7 @@ Foundation engines that generate footage; they do not assemble a drama. **25** t
 - Strength: One-stop multi-model aggregator with flexible plans
 - Watch out: Aggregator pricing runs above direct; promos fluctuate
 - Pricing: From €13/mo. Full plan list on the vendor site.
+- Free tier: 有免费额度
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Free Credits ↗](https://pollo.ai)
 
 ### 通义万相 — Alibaba · API from ~$0.045/s
@@ -138,6 +145,7 @@ Foundation engines that generate footage; they do not assemble a drama. **25** t
 - Tags: 8.3B
 - Strength: Open weights for local runs, 8.3B lightweight
 - Pricing: Free. Full plan list on the vendor site.
+- Free tier: GitHub / HuggingFace 免费下载
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://hunyuan.tencent.com)
 
 ### 智谱清影 — Zhipu AI · Free tier
@@ -172,6 +180,7 @@ Foundation engines that generate footage; they do not assemble a drama. **25** t
 - Strength: Enterprise API for Seedance 2.6 / Seedream at scale
 - Watch out: Edit and Extend add input-video billing on top
 - Pricing: Usage-based. Full plan list on the vendor site.
+- Free tier: 新账号试用额度
 - Recent update: 12-18 Seedance 2.6 API live
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Free Credits ↗](https://volcengine.com)
 
@@ -183,16 +192,19 @@ Foundation engines that generate footage; they do not assemble a drama. **25** t
 ### 讯飞绘镜 — iFlytek · Check site
 - Strength: PPT-to-video and explainer content
 - Pricing: Check site. Full plan list on the vendor site.
+- Free tier: 免费档可用
 - Links: [Details](https://aividcost.com/en/pricing.html)
 
 ### HappyWan — Alibaba · ~$0.18/s
 - Strength: 45s single pass, 70 references, lowest 1080p API tier
 - Pricing: ~$0.18/s. Full plan list on the vendor site.
+- Free tier: 千问创作首次生成限时免费
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://qianwen.com)
 
 ### MAGI-2 — Sand.ai · ~$0.075/s
 - Strength: Open-weights 480B model at about ¥0.5/sec for 1080p
 - Pricing: ~$0.075/s. Full plan list on the vendor site.
+- Free tier: API 已开放申请；个人可在 LibTV 体验
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://sand.ai)
 
 ## Keep reading

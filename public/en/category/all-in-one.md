@@ -15,26 +15,31 @@ End-to-end workspaces from script to finished episode. **22** tools in this laye
 - Strength: Storyboard-to-timeline narrative pipeline
 - Watch out: Steep learning curve; no commercial licence on Lite
 - Pricing: $35/mo. Full plan list on the vendor site.
+- Free tier: Free：800 积分，仅个人使用
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Free Credits ↗](https://ltx.studio)
 
 ### Morphic — Morphic · Subscription
 - Strength: Agent-orchestrated parallel generation on a live canvas
 - Pricing: Subscription. Full plan list on the vendor site.
+- Free tier: 有试用
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://morphic.today)
 
 ### Soup.video — Soup · Pay per run
 - Strength: AI director planning shots and pacing, pay per use
 - Pricing: Pay per run. Full plan list on the vendor site.
+- Free tier: 充值即用，积分不过期
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://soup.video)
 
 ### Sky Studio — Sky Studio · Pay per run
 - Strength: Character four-views and chat storyboarding, credits never expire
 - Pricing: Pay per run. Full plan list on the vendor site.
+- Free tier: 按量付费无订阅
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://skystudioai.com)
 
 ### HypeStudio — Supercent (KR) · Closed beta
 - Strength: One-sentence full drama generation (closed beta)
 - Pricing: Closed beta. Full plan list on the vendor site.
+- Free tier: 需申请测试资格
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://hypestudio.ai)
 
 ### 小云雀 AI — ByteDance / CapCut team · ~$5.8 first mo
@@ -42,6 +47,7 @@ End-to-end workspaces from script to finished episode. **22** tools in this laye
 - Strength: Long scripts to episodes, character sheets and smart previz
 - Watch out: ¥39 first month, then ¥79/mo; limited customisation
 - Pricing: ~$5.8 first mo. Full plan list on the vendor site.
+- Free tier: 每日签到赠积分（约 66/日）
 - Links: [Details](https://aividcost.com/en/pricing.html)
 
 ### 火山剧创 — ByteDance / Volcengine · Enterprise
@@ -60,11 +66,13 @@ End-to-end workspaces from script to finished episode. **22** tools in this laye
 - Strength: Cross-episode consistency (SekoIDX) and multi-speaker lip-sync
 - Watch out: Weak on long scripts; higher tiers cost more
 - Pricing: ~$86/yr. Full plan list on the vendor site.
+- Free tier: 免费会员：每日赠积分，最多 30 分镜、1 集
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Free Credits ↗](https://seko.sensetime.com)
 
 ### 天工短剧工作台 — Kunlun Tech · Credit-based
 - Strength: Multi-agent pipeline and asset extraction, built for overseas teams
 - Pricing: Credit-based. Full plan list on the vendor site.
+- Free tier: 有免费体验额度
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://skyproduction.cn)
 
 ### 万镜一刻 — Alibaba Cloud · Usage-based
@@ -76,11 +84,13 @@ End-to-end workspaces from script to finished episode. **22** tools in this laye
 ### LibTV — LiblibAI · Credit-based
 - Strength: Node canvas with 720° scene control
 - Pricing: Credit-based. Full plan list on the vendor site.
+- Free tier: 注册赠送积分
 - Links: [Details](https://aividcost.com/en/pricing.html)
 
 ### 跳跃视界 — Indie team · Credit-based
 - Strength: Per-episode production, style transfer for export, job board
 - Pricing: Credit-based. Full plan list on the vendor site.
+- Free tier: 注册后可用
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://tiaoyue.com)
 
 ### 有戏 AI — Fengping AI · Custom quote
@@ -91,11 +101,13 @@ End-to-end workspaces from script to finished episode. **22** tools in this laye
 ### 巨日禄 AI — Zhihui Xingchen · Credit-based
 - Strength: Production-line comic drama from a long-running platform
 - Pricing: Credit-based. Full plan list on the vendor site.
+- Free tier: 有免费体验
 - Links: [Details](https://aividcost.com/en/pricing.html)
 
 ### Aniv AI — Indie team · Free tier
 - Strength: Script-to-assembly workflow, beginner-friendly
 - Pricing: Free tier. Full plan list on the vendor site.
+- Free tier: 免费档可用
 - Links: [Details](https://aividcost.com/en/pricing.html)
 
 ### 泡漫 — Zhangyue · Credit-based
@@ -111,22 +123,26 @@ End-to-end workspaces from script to finished episode. **22** tools in this laye
 ### 漫剧工场 — Indie team · Open beta
 - Strength: Marketplace linking script owners and studios
 - Pricing: Open beta. Full plan list on the vendor site.
+- Free tier: 公测期可申请
 - Links: [Details](https://aividcost.com/en/pricing.html)
 
 ### BeefTV — BeefTV (open source) · Open weights
 - Tags: MCP/CLI
 - Strength: Open-source local-first Agent canvas with MCP/CLI
 - Pricing: Open weights. Full plan list on the vendor site.
+- Free tier: 无需注册，本地工作区
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://beeftv.app)
 
 ### 奇叙TV — Chengdu Yanjing Heyi · Credit-based
 - Strength: World-model camera capture and branching drama
 - Pricing: Credit-based. Full plan list on the vendor site.
+- Free tier: 平台积分计费说明公开
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://qixu.tv)
 
 ### StoryForge — Independent · Free
 - Strength: Offline desktop suite for novels and comic drama
 - Pricing: Free. Full plan list on the vendor site.
+- Free tier: 全部功能免费，稿件存本机
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://baogengtu.cn)
 
 ## Keep reading

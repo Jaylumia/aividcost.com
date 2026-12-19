@@ -104,20 +104,75 @@
   }
 
   /* ---------- 4. 首页筛选（纯 DOM 显隐，不重绘卡片） ---------- */
-  var state = { cat: "all", rg: "all", gift: false, ok: false, q: "" };
+  var state = { cat: "all", rg: "all", gift: false, ok: false, q: "", view: "grid" };
+  function rowShown(el) {
+    if (state.cat !== "all" && el.getAttribute("data-c") !== state.cat) return false;
+    if (state.rg !== "all" && el.getAttribute("data-rg") !== state.rg) return false;
+    if (state.gift && el.getAttribute("data-of") !== "1") return false;
+    if (state.ok && el.getAttribute("data-ok") !== "1") return false;
+    if (state.q && (el.getAttribute("data-q") || "").indexOf(state.q) === -1) return false;
+    return true;
+  }
+  /* 表格比价视图：由已渲染卡片惰性生成，零重复数据源 */
+  function ensureTableView() {
+    if ($("#tableView")) return;
+    var sec = $("#sections");
+    if (!sec) return;
+    var zh = lang === "zh";
+    var box = d.createElement("div");
+    box.id = "tableView";
+    box.className = "tblview";
+    box.hidden = true;
+    box.innerHTML = '<div class="tbl-wrap"><table class="cmp"><thead><tr>' +
+      '<th>' + (zh ? "工具" : "Tool") + '</th>' +
+      '<th>' + (zh ? "核心规格 / 标签" : "Specs / tags") + '</th>' +
+      '<th class="num">' + (zh ? "单秒 / 月费" : "Rate / month") + '</th>' +
+      '<th>' + (zh ? "官网新人额度" : "Signup perk") + '</th>' +
+      '<th>' + (zh ? "避坑要点" : "Watch out") + '</th>' +
+      '<th></th></tr></thead><tbody></tbody></table></div>';
+    var tb = box.querySelector("tbody");
+    $$("#sections .card").forEach(function (c) {
+      var ico = c.querySelector(".ico");
+      var nm = c.querySelector(".nmt");
+      var og = c.querySelector(".og");
+      var pr = c.querySelector(".pr-lg");
+      var of = c.querySelector(".of span:last-child");
+      var bt = c.getAttribute("data-bt") || "";
+      var note = bt || c.getAttribute("data-k") || "";
+      var spec = c.getAttribute("data-spec") || "";
+      var cta = c.querySelector(".btn-cta");
+      var ext = cta && cta.tagName === "A" ? cta.getAttribute("href") : "";
+      var tr = d.createElement("tr");
+      ["data-c", "data-rg", "data-ok", "data-of", "data-q"].forEach(function (k) { tr.setAttribute(k, c.getAttribute(k) || ""); });
+      tr.innerHTML =
+        '<td class="cmp-tool"><div class="cmp-toolin"><span class="cmp-ico">' + (ico ? ico.outerHTML : "") + '</span><span class="cmp-id"><b>' + esc(nm ? nm.textContent : "") + '</b><span>' + esc(og ? og.textContent : "") + '</span></span></div></td>' +
+        '<td class="cmp-spec">' + esc(spec) + '</td>' +
+        '<td class="num cmp-price">' + esc(pr ? pr.textContent : "") + '</td>' +
+        '<td class="cmp-perk">' + (of ? esc(of.textContent) : '<span class="dim">' + (zh ? "无公开福利" : "No public perk") + '</span>') + '</td>' +
+        '<td class="cmp-bt' + (bt ? "" : " dim") + '">' + esc(note) + '</td>' +
+        '<td class="cmp-act">' + (ext ? '<a class="cmp-go" href="' + esc(ext) + '" target="_blank" rel="noopener nofollow sponsored" data-track-out>' + (zh ? "访问 ↗" : "Visit ↗") + '</a>' : "") + '</td>';
+      tb.appendChild(tr);
+    });
+    sec.parentNode.insertBefore(box, sec.nextSibling);
+  }
+  function setView(v) {
+    state.view = v === "table" ? "table" : "grid";
+    $$("#filterbar [data-view]").forEach(function (x) {
+      var on = x.getAttribute("data-view") === state.view;
+      x.classList.toggle("on", on);
+      x.setAttribute("aria-pressed", on ? "true" : "false");
+    });
+    if (state.view === "table") ensureTableView();
+    var sec = $("#sections"), tbl = $("#tableView");
+    if (sec) sec.hidden = state.view === "table";
+    if (tbl) tbl.hidden = state.view !== "table";
+    applyFilters();
+  }
   var bar = $("#filterbar");
   function applyFilters() {
     if (!bar) return;
     var cards = $$("#sections .card");
-    cards.forEach(function (c) {
-      var show = true;
-      if (state.cat !== "all" && c.getAttribute("data-c") !== state.cat) show = false;
-      if (show && state.rg !== "all" && c.getAttribute("data-rg") !== state.rg) show = false;
-      if (show && state.gift && c.getAttribute("data-of") !== "1") show = false;
-      if (show && state.ok && c.getAttribute("data-ok") !== "1") show = false;
-      if (show && state.q && (c.getAttribute("data-q") || "").indexOf(state.q) === -1) show = false;
-      c.classList.toggle("is-hidden", !show);
-    });
+    cards.forEach(function (c) { c.classList.toggle("is-hidden", !rowShown(c)); });
     var total = 0;
     $$("#sections [data-sec]").forEach(function (sec) {
       var vis = $$(".card:not(.is-hidden)", sec).length;
@@ -126,6 +181,13 @@
       var cnt = sec.querySelector("[data-cnt]");
       if (cnt) cnt.textContent = vis ? (lang === "zh" ? vis + " 个站点" : vis + (vis === 1 ? " tool" : " tools")) : "";
     });
+    if (state.view === "table") {
+      ensureTableView();
+      var tbl = $("#tableView");
+      var visRows = 0;
+      if (tbl) $$("tbody tr", tbl).forEach(function (r) { var on = rowShown(r); r.hidden = !on; if (on) visRows++; });
+      total = visRows;
+    }
     var empty = $("#empty");
     if (empty) empty.style.display = total ? "none" : "block";
   }
@@ -137,6 +199,8 @@
   function bindFilters() {
     if (!bar) return;
     bar.addEventListener("click", function (e) {
+      var vb = e.target.closest ? e.target.closest("[data-view]") : null;
+      if (vb) { setView(vb.getAttribute("data-view")); return; }
       var t = e.target.closest ? e.target.closest("[data-f]") : null;
       if (!t) return;
       var kind = t.getAttribute("data-f");
@@ -216,6 +280,7 @@
     var SC = window.SCENES || [];
     if (!SC.length) { box.innerHTML = ""; return false; }
     box.innerHTML =
+      '<div class="calc-inner">' +
       '<div class="calc-head"><span class="ch-t">' + esc(T.title) + '</span><span class="ch-r"><span class="ch-live">' + esc(T.live) + "</span>" + curSeg() + "</span></div>" +
       '<div class="calc-tabs" role="tablist" aria-label="' + esc(T.title) + '">' +
       SC.map(function (s, i) {
@@ -227,7 +292,7 @@
       "<output>" + heroCalc.mult.toFixed(1) + "×</output></div>" +
       '<div class="calc-meta" data-calc-meta></div>' +
       '<div class="calc-results" data-calc-results></div>' +
-      '<div class="calc-foot"><span>' + esc(T.foot) + '</span><a href="' + T.pricing + '">' + esc(T.link) + "</a></div>";
+      '<div class="calc-foot"><span>' + esc(T.foot) + '</span><a href="' + T.pricing + '">' + esc(T.link) + "</a></div></div>";
     return true;
   }
   function updateHeroCalc(box) {
@@ -512,61 +577,127 @@
     });
   }
 
-  /* ---------- 8. 桌面端 Hover Card（触摸端不绑定） ---------- */
+  /* ---------- 8. 桌面端深色精密 Hover Card：悬停卡片头部或 14px 预览图标，280ms 延迟 / 120ms 缓冲 / 可滑入停留 ---------- */
   function bindHoverCard() {
     var fine = false;
     try { fine = window.matchMedia && window.matchMedia("(hover:hover) and (pointer:fine)").matches; } catch (e) {}
     if (!fine) return;
     var tip = $("#tip");
     if (!tip) return;
-    var timer = null;
-    var LAB = lang === "zh"
-      ? { k: "擅长", p: "定价", b: "避坑", f: "免费额度", v: "已核验", vfail: "待核验：官方域名未确认", un: "未检测：海外站点，域名取自官方来源" }
-      : { k: "Strength", p: "Pricing", b: "Watch out", f: "Free tier", v: "Verified", vfail: "Pending: official domain unconfirmed", un: "Unchecked: not reachable from our network; URL from official sources" };
-    var SEP = lang === "zh" ? "：" : ": ";
+    var openT = null, closeT = null, cur = null, pinned = false;
+    var zh = lang === "zh";
+    var L = zh
+      ? { est: "3 分钟成片 · 2.5×", bill: "计费与免费口径", spec: "核心规格", chk: "核验", warn: "避坑要点", str: "擅长", price: "完整定价", v: "已核验", vf: "待核验：官方域名未确认", un: "未检测：海外站点", nofree: "未公开免费额度" }
+      : { est: "3-min clip · 2.5× retries", bill: "Billing & free tier", spec: "Specs / tags", chk: "Verification", warn: "Watch out", str: "Strength", price: "Full pricing", v: "Verified", vf: "Pending: domain unconfirmed", un: "Unchecked: overseas", nofree: "Free tier not published" };
     function fill(c) {
       var ds = c.dataset;
-      var html = '<div class="tn">' + esc(ds.nl || ds.n) + '</div><div class="to">' + esc(ds.o || "") + "</div>";
-      if (ds.k) html += '<span class="tl">' + LAB.k + '</span><div class="tp">' + esc(ds.k) + "</div>";
-      if (ds.bt) html += '<div class="tf warn"><b>' + LAB.b + SEP + "</b>" + esc(ds.bt) + "</div>";
-      html += '<span class="tl">' + LAB.p + '</span><div class="tp">' + (ds.p || (lang === "zh" ? "未公开报价，需商务询价" : "No public price list")) + "</div>";
-      if (ds.f) html += '<div class="tf"><b>' + LAB.f + SEP + "</b>" + esc(ds.f) + "</div>";
       var vs = ds.vs || "";
-      var vtxt = vs === "verified" ? LAB.v + (ds.vd ? " · " + ds.vd : "") : (vs === "unchecked" ? LAB.un : LAB.vfail);
-      html += '<div class="tf vstate ' + (vs === "verified" ? "ok" : "other") + '"><span class="vs-dot"></span>' + esc(vtxt) + "</div>";
+      var chk = vs === "verified" ? L.v + (ds.vd ? " · " + ds.vd : "") : (vs === "unchecked" ? L.un : L.vf);
+      var est = ds.est || "";
+      var est2 = ds.est2 || "";
+      var html = '<span class="tip-arrow" aria-hidden="true"></span>' +
+        '<div class="tip-hd"><b class="tn">' + esc(ds.nl || ds.n) + '</b><span class="to">' + esc(ds.o || "") + '</span></div>' +
+        '<div class="tip-grid">' +
+        '<div class="tg tg-wide"><span>' + esc(L.est) + '</span><b>' + esc(est) + (est2 ? '<i>' + esc(est2) + '</i>' : '') + '</b></div>' +
+        '<div class="tg"><span>' + esc(L.bill) + '</span><b>' + esc(ds.f || L.nofree) + '</b></div>' +
+        '<div class="tg"><span>' + esc(L.spec) + '</span><b>' + esc(ds.spec || "—") + '</b></div>' +
+        '<div class="tg tg-wide"><span>' + esc(L.chk) + '</span><b class="' + (vs === "verified" ? "ok" : "") + '"><span class="vs-dot"></span>' + esc(chk) + '</b></div>' +
+        '</div>' +
+        (ds.bt ? '<div class="tip-bt"><b>' + esc(L.warn) + '</b><p>' + esc(ds.bt) + '</p></div>' : (ds.k ? '<div class="tip-bt"><b>' + esc(L.str) + '</b><p>' + esc(ds.k) + '</p></div>' : '')) +
+        (ds.p ? '<div class="tip-pr"><b>' + esc(L.price) + '</b><p>' + ds.p + '</p></div>' : '');
       tip.innerHTML = html;
     }
-    function place(c) {
-      var r = c.getBoundingClientRect();
-      tip.style.width = Math.max(260, Math.min(360, Math.round(r.width) + 8)) + "px";
-      var th = tip.offsetHeight;
-      var x = Math.round(r.left);
-      if (x + tip.offsetWidth > innerWidth - 8) x = Math.max(8, innerWidth - 8 - tip.offsetWidth);
-      var y = Math.round(r.bottom + 9);
-      tip.classList.remove("above");
-      tip.classList.add("below");
-      if (y + th > innerHeight - 8) { y = Math.round(r.top - th - 9); tip.classList.remove("below"); tip.classList.add("above"); }
-      if (y < 8) y = 8;
-      tip.style.left = Math.max(8, x) + "px";
-      tip.style.top = y + "px";
+    function place(anchor) {
+      var r = anchor.getBoundingClientRect();
+      var w = tip.offsetWidth || 288, h = tip.offsetHeight;
+      var vw = innerWidth, vh = innerHeight;
+      var ax = Math.round(r.left + Math.min(r.width, 168) / 2);
+      var x = Math.max(8, Math.min(vw - 8 - w, Math.round(ax - w / 2)));
+      var below = r.bottom + 10, above = r.top - h - 10;
+      var flipUp = below + h > vh - 8 && above >= 8;
+      var y = flipUp ? above : Math.max(8, Math.min(vh - 8 - h, below));
+      tip.classList.toggle("above", flipUp);
+      tip.classList.toggle("below", !flipUp);
+      tip.style.left = x + "px";
+      tip.style.top = Math.max(8, y) + "px";
+      tip.style.setProperty("--ax", Math.max(16, Math.min(w - 16, ax - x)) + "px");
     }
-    function hide() { clearTimeout(timer); tip.classList.remove("on"); }
+    function pvState(c, on) {
+      if (!c) return;
+      var pv = c.querySelector("[data-pv]");
+      if (pv) pv.setAttribute("aria-expanded", on ? "true" : "false");
+    }
+    function hideNow() {
+      clearTimeout(openT); clearTimeout(closeT);
+      tip.classList.remove("on");
+      pvState(cur, false);
+      cur = null; pinned = false;
+    }
+    function hideSoon() {
+      clearTimeout(openT); clearTimeout(closeT);
+      closeT = setTimeout(function () {
+        tip.classList.remove("on");
+        pvState(cur, false);
+        cur = null; pinned = false;
+      }, 120);
+    }
+    function show(c, anchor) {
+      var prev = cur;
+      cur = c;
+      fill(c);
+      tip.classList.add("below");
+      place(anchor);
+      if (prev && prev !== c) pvState(prev, false);
+      requestAnimationFrame(function () { tip.classList.add("on"); pvState(c, true); });
+    }
     d.addEventListener("pointerover", function (e) {
       if (e.pointerType && e.pointerType !== "mouse") return;
-      var c = e.target.closest ? e.target.closest(".card") : null;
+      var t = e.target;
+      if (tip.contains(t)) { clearTimeout(closeT); clearTimeout(openT); return; }
+      var c = t.closest ? t.closest(".card") : null;
       if (!c) return;
-      clearTimeout(timer);
-      timer = setTimeout(function () { fill(c); place(c); tip.classList.add("on"); }, 70);
+      var head = t.closest ? t.closest(".c-top") : null;
+      if (!head) return;
+      clearTimeout(closeT);
+      if (cur === c && tip.classList.contains("on")) return;
+      if (cur && cur !== c) { tip.classList.remove("on"); pvState(cur, false); cur = null; pinned = false; }
+      clearTimeout(openT);
+      openT = setTimeout(function () { if (!tip.classList.contains("on") || cur !== c) show(c, head); }, 280);
     });
     d.addEventListener("pointerout", function (e) {
-      var c = e.target.closest ? e.target.closest(".card") : null;
-      if (!c) return;
+      var t = e.target;
+      var head = t.closest ? t.closest(".c-top") : null;
+      if (!head) return;
       var to = e.relatedTarget;
-      if (to && c.contains(to)) return;
-      hide();
+      if (!to) { clearTimeout(openT); if (!pinned) hideSoon(); return; }
+      if (tip.contains(to) || head.contains(to)) return;
+      clearTimeout(openT);
+      if (!pinned) hideSoon();
     });
-    addEventListener("scroll", hide, { passive: true });
-    addEventListener("resize", hide);
+    tip.addEventListener("pointerenter", function () { clearTimeout(closeT); clearTimeout(openT); });
+    tip.addEventListener("pointerleave", function () { if (!pinned) hideSoon(); });
+    d.addEventListener("click", function (e) {
+      var pv = e.target.closest ? e.target.closest("[data-pv]") : null;
+      if (pv) {
+        e.preventDefault();
+        var c = pv.closest(".card");
+        if (cur === c && tip.classList.contains("on")) { hideNow(); return; }
+        clearTimeout(openT); clearTimeout(closeT);
+        pinned = true;
+        show(c, pv.closest(".c-top") || pv);
+        return;
+      }
+      if (!tip.contains(e.target)) hideNow();
+    });
+    d.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && tip.classList.contains("on")) { hideNow(); return; }
+      if ((e.key === "Enter" || e.key === " ") && e.target && e.target.closest && e.target.closest("[data-pv]")) {
+        e.preventDefault();
+        e.target.click();
+      }
+    });
+    addEventListener("scroll", function () { if (!pinned) hideNow(); }, { passive: true });
+    addEventListener("resize", function () { if (!pinned) hideNow(); });
   }
 
   /* ---------- 9. 语言提示条（提示而非强跳） ---------- */

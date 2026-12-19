@@ -65,6 +65,7 @@ First clip at $0 · ¥0 per episode (within free tiers) · First clip: 1–2 hou
 - Strength: Editing plus AI generation, TikTok-native workflow
 - Watch out: Templates limit deep customisation; check data compliance
 - Pricing: $19.99/mo. Full plan list on the vendor site.
+- Free tier: Free：基础剪辑与模板，注册送 200 积分
 - Recent update: 12-18 Seedance 2.6 entry added
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Free Credits ↗](https://capcut.com)
 

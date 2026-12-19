@@ -140,7 +140,7 @@ function buildPage(s, d, lang) {
 <link rel="alternate" hreflang="en" href="${DOM}/${enPath}">
 <link rel="alternate" hreflang="x-default" href="${DOM}/${enPath}">
 <meta name="robots" content="index,follow,max-image-preview:large">
-<meta name="theme-color" content="#FAFAFA">
+<meta name="theme-color" content="#F2F2F3">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="aividcost">
@@ -156,7 +156,7 @@ function buildPage(s, d, lang) {
 <script type="application/ld+json">
 ${JSON.stringify(ld, null, 1)}
 </script>
-<link rel="stylesheet" href="/assets/css/ds.css?v=4">
+<link rel="stylesheet" href="/assets/css/ds.css?v=5">
 </head>
 <body>
 <header class="hd"><div class="wrap hd-in">

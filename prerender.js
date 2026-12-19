@@ -57,12 +57,12 @@ function calcHTML() {
     const delta = i === 0 ? "最低" : "+" + fmt(r.min - base);
     return `<a class="cr${i === 0 ? " top" : ""}" href="${esc(r.it.href)}"><span class="cr-n">${esc(nm)}</span><span class="cr-t">${total}</span><span class="cr-p">${rate(r.it.ps)}</span><span class="cr-d${i === 0 ? " low" : " up"}">${delta}</span></a>`;
   }).join("");
-  return `<div class="calc-head"><span class="ch-t">3 秒场景算账</span><span class="ch-r"><span class="ch-live">实时测算</span><span class="cur-seg" role="group" aria-label="货币"><button type="button" class="on" data-cur="CNY">CNY ¥</button><button type="button" data-cur="USD">USD $</button></span></span></div>` +
+  return `<div class="calc-inner"><div class="calc-head"><span class="ch-t">3 秒场景算账</span><span class="ch-r"><span class="ch-live">实时测算</span><span class="cur-seg" role="group" aria-label="货币"><button type="button" class="on" data-cur="CNY">CNY ¥</button><button type="button" data-cur="USD">USD $</button></span></span></div>` +
     `<div class="calc-tabs" role="tablist" aria-label="3 秒场景算账">${tabs}</div>` +
     `<div class="calc-ctrl"><label for="retryRange">抽卡倍率</label><input id="retryRange" type="range" min="1" max="5" step="0.5" value="2.5" style="--pct:37.5%" aria-label="抽卡倍率"><output>2.5×</output></div>` +
     `<div class="calc-meta" data-calc-meta>${esc(sc.tab ? sc.tab.zh : sc.zh)} · ${sc.sec} 秒 · 按 2.5× 倍率估算</div>` +
     `<div class="calc-results" data-calc-results>${rowsHtml}</div>` +
-    `<div class="calc-foot"><span>口径：时长 × 单秒价 × 倍率，按区间下限排序</span><a href="pricing.html">打开 3 分钟测算器 →</a></div>`;
+    `<div class="calc-foot"><span>口径：时长 × 单秒价 × 倍率，按区间下限排序</span><a href="pricing.html">打开 3 分钟测算器 →</a></div></div>`;
 }
 
 /* 7 日雷达：紧凑单行条，按事件去重（Seedance 2.6 / Muse Video 2 / Kling 4.5 Preview 各一条） */

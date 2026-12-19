@@ -12,6 +12,7 @@ Batch production pipelines priced by throughput. **6** tools in this layer.
 ### 纳米漫剧流水线 — 360 Group · Enterprise custom
 - Strength: Industrial batch production, 30–60 min per episode, large template library
 - Pricing: Enterprise custom. Full plan list on the vendor site.
+- Free tier: 公测期邀请码
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://namistory.com)
 
 ### WorkRally 我可接力 — Tencent Video · Enterprise custom
@@ -22,6 +23,7 @@ Batch production pipelines priced by throughput. **6** tools in this layer.
 ### 万兴剧厂 — Wondershare (300624.SZ) · Custom quote
 - Strength: Filmora finishing loop, balance of quality and throughput
 - Pricing: Custom quote. Full plan list on the vendor site.
+- Free tier: 白名单版限量体验
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://reelmate.cn)
 
 ### 橙星梦工厂 — Funshion · Enterprise custom
@@ -37,6 +39,7 @@ Batch production pipelines priced by throughput. **6** tools in this layer.
 ### AniShort — OctoEight Digital · From ~$11.6/mo
 - Strength: Node-based dual-track pipeline, team seats, frame-level review
 - Pricing: From ~$11.6/mo. Full plan list on the vendor site.
+- Free tier: 提供免费体验入口
 - Links: [Details](https://aividcost.com/en/pricing.html)
 
 ## Keep reading

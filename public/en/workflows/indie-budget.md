@@ -29,6 +29,7 @@ One or two people paying subscriptions for reliable output: Kling for hero shots
 - Strength: Long scripts to episodes, character sheets and smart previz
 - Watch out: ¥39 first month, then ¥79/mo; limited customisation
 - Pricing: ~$5.8 first mo. Full plan list on the vendor site.
+- Free tier: 每日签到赠积分（约 66/日）
 - Links: [Details](https://aividcost.com/en/pricing.html)
 
 ### 白日梦 — Indie team · ~$4.3/mo
@@ -36,6 +37,7 @@ One or two people paying subscriptions for reliable output: Kling for hero shots
 - Strength: Novel-to-video for 6-minute clips, low-cost entry
 - Watch out: Budget-friendly entry; limited pro controls
 - Pricing: ~$4.3/mo. Full plan list on the vendor site.
+- Free tier: 免费：一次性 500 梦币
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Free Credits ↗](https://aibrm.com)
 
 ### 可灵 AI — Kuaishou · From ~$8.7/mo

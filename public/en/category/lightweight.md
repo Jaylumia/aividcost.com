@@ -14,12 +14,14 @@ Low-barrier tools for a first finished clip. **8** tools in this layer.
 - Strength: Editing plus AI generation, TikTok-native workflow
 - Watch out: Templates limit deep customisation; check data compliance
 - Pricing: $19.99/mo. Full plan list on the vendor site.
+- Free tier: Free：基础剪辑与模板，注册送 200 积分
 - Recent update: 12-18 Seedance 2.6 entry added
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Free Credits ↗](https://capcut.com)
 
 ### Captions — Captions · Subscription
 - Strength: Mobile talking-head, auto captions, eye contact, 30+ language dubbing
 - Pricing: Subscription. Full plan list on the vendor site.
+- Free tier: 有免费档
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://captions.ai)
 
 ### 白日梦 — Indie team · ~$4.3/mo
@@ -27,16 +29,19 @@ Low-barrier tools for a first finished clip. **8** tools in this layer.
 - Strength: Novel-to-video for 6-minute clips, low-cost entry
 - Watch out: Budget-friendly entry; limited pro controls
 - Pricing: ~$4.3/mo. Full plan list on the vendor site.
+- Free tier: 免费：一次性 500 梦币
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Free Credits ↗](https://aibrm.com)
 
 ### 来画 — Laihua Tech · Free tier
 - Strength: Template animation and avatars across formats
 - Pricing: Free tier. Full plan list on the vendor site.
+- Free tier: 免费档可用
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://laihua.com)
 
 ### 知漫剧 — Indie team · Free tier
 - Strength: Static comics to motion drama in one click
 - Pricing: Free tier. Full plan list on the vendor site.
+- Free tier: 免费档可用
 - Links: [Details](https://aividcost.com/en/pricing.html)
 
 ### 灵绘 AI — China indie team · Check site
@@ -52,6 +57,7 @@ Low-barrier tools for a first finished clip. **8** tools in this layer.
 ### 快出片 — Kuaige AI · Free + IAP
 - Strength: One-click script-to-video for first-timers
 - Pricing: Free + IAP. Full plan list on the vendor site.
+- Free tier: 免费档可用
 - Links: [Details](https://aividcost.com/en/pricing.html)
 
 ## Keep reading
