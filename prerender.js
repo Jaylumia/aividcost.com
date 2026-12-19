@@ -1,7 +1,7 @@
 /**
- * 预渲染：把全部站点的 4 层决策卡、统计数字、筛选 Tabs、首屏活算账、7 日雷达写进 index.html 静态源码，
+ * 预渲染（中文首页）：把侧边栏、移动端控件、全部 72 条列表行、7 日更新条、横向算账条写进 index.html 静态源码，
  * 让不执行 JS 的爬虫也能读到完整内容；JS 只做显示/隐藏与交互增强。
- * 用法：node prerender.js（改完 data.js / 价格后重跑；随后跑 build-detail.js、build-site.js）
+ * 用法：node prerender.js（改完 data.js / 价格后重跑；随后跑 build-detail.js、build-site.js、scripts/build-md.mjs）
  */
 const fs = require("fs");
 const path = require("path");
@@ -11,6 +11,7 @@ global.window = {};
 require(path.join(dir, "data.js"));
 require(path.join(dir, "detail-data.js"));
 require(path.join(dir, "content-en.js"));
+const wb = require(path.join(dir, "workbench-lib.js"));
 const SITES = window.SITES;
 const CATS = window.CATS;
 const SCENES = window.SCENES || [];
@@ -26,23 +27,15 @@ const count = id => SITES.filter(s => s.c === id).length;
 const cnN = SITES.filter(s => (s.rg || "cn") === "cn").length;
 const intlN = SITES.filter(s => s.rg === "intl").length;
 const okN = SITES.filter(isOk).length;
-const unkN = SITES.filter(s => s.v === "unchecked").length;
-const noN = SITES.filter(s => !s.u).length;
 const offerN = SITES.filter(s => s.of).length;
 
-const sub = `只收创作端工具：国内与海外，按五类分层，不含发行与分账。每张卡片写清单秒价与官网新人额度，悬停查看完整阶梯定价与避坑要点。`;
+// 首屏一行精简副标：工具数 · 单秒价核验 · 悬停查看完整定价与避坑（不含"卡片写清避坑"字样）
+const sub = `<b>${SITES.length}</b> 个工具 · 单秒价核验 · 悬停查看完整定价与避坑`;
 
-// 首屏只保留一行极简元信息（圆点分隔），不再用方框统计表
-const stats =
-  `<p class="hero-meta" id="stats"><span>${SITES.length} 个创作端工具</span><i aria-hidden="true"></i><span>单秒价人工核验</span><i aria-hidden="true"></i><span>2026-12 更新</span></p>`;
-
-const chips =
-  `<button type="button" class="chip on" data-f="cat" data-v="all">全部类型<span>${SITES.length}</span></button>` +
-  CATS.map(c => `<button type="button" class="chip" data-f="cat" data-v="${c.id}">${esc(c.name)}<span>${count(c.id)}</span></button>`).join("");
-
-/* 首屏「3 秒场景算账」静态默认态（场景 0、默认 2.5×、CNY；与 app.js 渲染结构一致，JS 接管后原地更新） */
+/* 横向双层凹槽算账条：上半行 场景 Tabs + 倍率滑块 + 货币切换 + 完整测算器；下半行 3 列 Top3 结果（默认场景 0 / 2.5× / CNY） */
 function fmt(v) { return "¥" + Math.round(v).toLocaleString("en-US"); }
 function rate(ps) { return ps[1] > ps[0] ? "¥" + ps[0] + "–" + ps[1] + "/秒" : "¥" + ps[0] + "/秒"; }
+function secText(sc, mult) { return String(Math.round(sc.sec * mult * 10) / 10); }
 function calcHTML() {
   if (!SCENES.length) return "";
   const sc = SCENES[0], mult = 2.5;
@@ -55,17 +48,20 @@ function calcHTML() {
     const nm = typeof r.it.n === "string" ? r.it.n : r.it.n.zh;
     const total = r.max > r.min ? fmt(r.min) + "–" + fmt(r.max).replace("¥", "") : fmt(r.min);
     const delta = i === 0 ? "最低" : "+" + fmt(r.min - base);
-    return `<a class="cr${i === 0 ? " top" : ""}" href="${esc(r.it.href)}"><span class="cr-n">${esc(nm)}</span><span class="cr-t">${total}</span><span class="cr-p">${rate(r.it.ps)}</span><span class="cr-d${i === 0 ? " low" : " up"}">${delta}</span></a>`;
+    return `<a class="cr${i === 0 ? " top" : ""}" href="${esc(r.it.href)}"><span class="cr-n">${esc(nm)}</span><span class="cr-d${i === 0 ? " low" : " up"}">${delta}</span><span class="cr-t">${total}</span><span class="cr-p">${esc(rate(r.it.ps))} × ${secText(sc, mult)} 秒</span></a>`;
   }).join("");
-  return `<div class="calc-inner"><div class="calc-head"><span class="ch-t">3 秒场景算账</span><span class="ch-r"><span class="ch-live">实时测算</span><span class="cur-seg" role="group" aria-label="货币"><button type="button" class="on" data-cur="CNY">CNY ¥</button><button type="button" data-cur="USD">USD $</button></span></span></div>` +
+  return `<div class="calc-inner">` +
+    `<div class="calc-top">` +
     `<div class="calc-tabs" role="tablist" aria-label="3 秒场景算账">${tabs}</div>` +
     `<div class="calc-ctrl"><label for="retryRange">抽卡倍率</label><input id="retryRange" type="range" min="1" max="5" step="0.5" value="2.5" style="--pct:37.5%" aria-label="抽卡倍率"><output>2.5×</output></div>` +
-    `<div class="calc-meta" data-calc-meta>${esc(sc.tab ? sc.tab.zh : sc.zh)} · ${sc.sec} 秒 · 按 2.5× 倍率估算</div>` +
+    `<span class="cur-seg" role="group" aria-label="货币"><button type="button" class="on" data-cur="CNY">CNY ¥</button><button type="button" data-cur="USD">USD $</button></span>` +
+    `<a class="calc-more" href="pricing.html">完整测算器 →</a>` +
+    `</div>` +
     `<div class="calc-results" data-calc-results>${rowsHtml}</div>` +
-    `<div class="calc-foot"><span>口径：时长 × 单秒价 × 倍率，按区间下限排序</span><a href="pricing.html">打开 3 分钟测算器 →</a></div></div>`;
+    `</div>`;
 }
 
-/* 7 日雷达：紧凑单行条，按事件去重（Seedance 2.6 / Muse Video 2 / Kling 4.5 Preview 各一条） */
+/* 7 日更新条：紧凑单行，按事件去重（Seedance 2.6 / Muse Video 2 / Kling 4.5 Preview 各一条） */
 const recent = (window.pickUpdates ? window.pickUpdates(3) : SITES.filter(s => s.lu).slice(0, 3));
 const radarHtml =
   `<div class="radar-wrap" data-radar>
@@ -95,16 +91,15 @@ function wrap(tag, content) {
   return html.replace(re, `<!--PRERENDER_${tag}-->${content}<!--/PRERENDER_${tag}-->`);
 }
 
-html = wrap("SUB", `<p id="sub">${sub}</p>`);
-html = wrap("STATS", stats);
+html = wrap("SIDEBAR", wb.sidebarHTML("zh", ""));
+html = wrap("MTOP", wb.mobileTopHTML("zh", ""));
+html = wrap("MOBILE", wb.mobileControlsHTML("zh"));
+html = wrap("SUB", `<p class="wh-sub" id="sub">${sub}</p>`);
 html = wrap("HERO", `<div class="calc-hero" id="heroCalc" data-hero-calc aria-label="3 秒场景算账">${calcHTML()}</div>`);
 html = wrap("RADAR", radarHtml);
-html = wrap("CHIPS", chips);
 html = wrap("SECTIONS", `<div id="sections">${sections}</div>`);
 
 // 文案里的数量与数据同步
-html = html.replace(/(<p class="eyebrow">)[\s\S]*?(<\/p>)/, `$1AI 视频创作工具索引$2`);
-html = html.replace(/(<span class="ct">搜索 )\d+( 个平台…<\/span>)/, `$1${SITES.length}$2`);
 html = html.replace(/(id="giftN">)[^<]*(<\/span>)/, `$1 (${offerN})$2`);
 html = html.replace(/<title>[^<]*<\/title>/, `<title>AI 视频创作平台导航｜${SITES.length} 个 AI 短剧 / 漫剧制作工具（国内 + 海外）- aividcost</title>`);
 html = html.replace(/<meta name="description" content="[^"]*">/, `<meta name="description" content="收录 ${SITES.length} 个 AI 视频创作平台：即梦、可灵、海螺、Seko、纳米漫剧流水线、Runway、LTX Studio 等，国内 ${cnN} 家 + 海外 ${intlN} 家，分模型层、一站式短剧平台、工业流水线、轻量成片、单点工具五类，标注真实报价与免费额度。">`);

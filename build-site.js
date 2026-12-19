@@ -18,6 +18,7 @@ const EN = window.EN, PAGES = window.PAGES;
 const DOM = "https://aividcost.com";
 const PRICE = require(path.join(dir, "price-data.js"));
 const makeCard = require(path.join(dir, "card-lib.js"));
+const wb = require(path.join(dir, "workbench-lib.js"));
 
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const S = SITES;
@@ -102,7 +103,7 @@ function headMeta(p) {
 <meta name="description" content="${esc(p.desc)}">
 <link rel="canonical" href="${url}">
 ${hreflang}<meta name="robots" content="index,follow,max-image-preview:large">
-<meta name="theme-color" content="#F2F2F3">
+<meta name="theme-color" content="#F3F3F5">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <meta property="og:type" content="${p.ogtype || "website"}">
 <meta property="og:site_name" content="aividcost">
@@ -127,13 +128,41 @@ function shell(p, body, pre) {
   const geo = t
     ? { msg: "检测到您的浏览器语言为英文，是否切换至英文版？", btn: "Switch to English", no: "无需切换" }
     : { msg: "It looks like your browser is in Chinese. Switch to 中文?", btn: "切换到中文", no: "Dismiss" };
+  if (p.appShell) {
+    return `<!DOCTYPE html>
+<html lang="${t ? "zh-CN" : "en"}">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+${headMeta(p)}
+<link rel="stylesheet" href="/assets/css/ds.css?v=7">
+</head>
+<body class="app-body">
+<div class="shell" id="shell">
+${wb.sidebarHTML(p.lang, pre)}
+<div class="main" id="main">
+${wb.mobileTopHTML(p.lang, pre)}
+<main class="work" id="top">
+${body}
+</main>
+</div>
+</div>
+<div id="geobanner" class="geo-banner" hidden data-lang="${p.lang}" data-msg="${esc(geo.msg)}" data-btn="${esc(geo.btn)}" data-no="${esc(geo.no)}"></div>
+<div class="tip" id="tip" role="tooltip"></div>
+<div class="sb-tip" id="sbTip" role="tooltip"></div>
+<script src="${pre}data.js" defer></script>
+<script src="${pre}assets/js/search-index.js" defer></script>
+<script src="${pre}assets/js/app.js" defer></script>
+</body>
+</html>`;
+  }
   return `<!DOCTYPE html>
 <html lang="${t ? "zh-CN" : "en"}">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 ${headMeta(p)}
-<link rel="stylesheet" href="/assets/css/ds.css?v=6">
+<link rel="stylesheet" href="/assets/css/ds.css?v=7">
 </head>
 <body>
 ${topbar(p.lang, pre, p.active || "", otherHref, SITES.length)}
@@ -487,15 +516,14 @@ ${pk.map(r => `      <tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td class="num">
     body: () => body });
 });
 
-/* ---------------- English home ---------------- */
-
-/* ---------- 英文页排序与算账静态输出 ---------- */
+/* ---------------- English home（横版工作台） ---------------- */
 function enCalcHTML() {
   const SC = window.SCENES || [];
   if (!SC.length) return "";
   const RATE = 6.7, sc = SC[0], mult = 2.5;
   const money = v => { const u = v / RATE; return "$" + (u >= 100 ? Math.round(u).toLocaleString("en-US") : (Math.round(u * 10) / 10).toFixed(1)); };
   const rate = ps => { const n = v => String(Math.round(v * 100) / 100); const a = n(ps[0] / RATE), b = n(ps[1] / RATE); return ps[1] > ps[0] ? "$" + a + "–" + b + "/s" : "$" + a + "/s"; };
+  const secTxt = String(Math.round(sc.sec * mult * 10) / 10);
   const tabs = SC.map((s, i) => `<button type="button" class="calc-tab${i === 0 ? " on" : ""}" role="tab" aria-selected="${i === 0}" data-scene-idx="${i}">${esc(s.tab ? s.tab.en : s.en)}</button>`).join("");
   const rows = sc.items.map(it => ({ it, min: it.ps[0] * sc.sec * mult, max: it.ps[1] * sc.sec * mult })).sort((a, b) => a.min - b.min).slice(0, 3);
   const base = rows.length ? rows[0].min : 0;
@@ -503,25 +531,17 @@ function enCalcHTML() {
     const nm = typeof r.it.n === "string" ? r.it.n : (r.it.n.en || r.it.n.zh);
     const total = r.max > r.min ? money(r.min) + "–" + money(r.max).replace("$", "") : money(r.min);
     const delta = i === 0 ? "Lowest" : "+" + money(r.min - base);
-    return `<a class="cr${i === 0 ? " top" : ""}" href="${esc(r.it.href)}"><span class="cr-n">${esc(nm)}</span><span class="cr-t">${total}</span><span class="cr-p">${rate(r.it.ps)}</span><span class="cr-d${i === 0 ? " low" : " up"}">${delta}</span></a>`;
+    return `<a class="cr${i === 0 ? " top" : ""}" href="${esc(r.it.href)}"><span class="cr-n">${esc(nm)}</span><span class="cr-d${i === 0 ? " low" : " up"}">${delta}</span><span class="cr-t">${total}</span><span class="cr-p">${esc(rate(r.it.ps))} × ${secTxt}s</span></a>`;
   }).join("");
-  return `<div class="calc-inner"><div class="calc-head"><span class="ch-t">Instant Scene Cost</span><span class="ch-r"><span class="ch-live">Live estimate</span><span class="cur-seg" role="group" aria-label="Currency"><button type="button" data-cur="CNY">CNY ¥</button><button type="button" class="on" data-cur="USD">USD $</button></span></span></div>` +
-    `<div class="calc-tabs" role="tablist" aria-label="Instant Scene Cost">${tabs}</div>` +
-    `<div class="calc-ctrl"><label for="retryRange">Retry multiplier</label><input id="retryRange" type="range" min="1" max="5" step="0.5" value="2.5" style="--pct:37.5%" aria-label="Retry multiplier"><output>2.5×</output></div>` +
-    `<div class="calc-meta" data-calc-meta>${esc(sc.tab ? sc.tab.en : sc.en)} · ${sc.sec}s · at 2.5× retries</div>` +
-    `<div class="calc-results" data-calc-results>${rowsHtml}</div>` +
-    `<div class="calc-foot"><span>Estimate: duration × per-second rate × multiplier; ranked by low end</span><a href="pricing.html">Open the 3-minute calculator →</a></div></div>`;
+  return `<div class="calc-inner"><div class="calc-top"><div class="calc-tabs" role="tablist" aria-label="Instant Scene Cost">${tabs}</div><div class="calc-ctrl"><label for="retryRange">Retry multiplier</label><input id="retryRange" type="range" min="1" max="5" step="0.5" value="2.5" style="--pct:37.5%" aria-label="Retry multiplier"><output>2.5×</output></div><span class="cur-seg" role="group" aria-label="Currency"><button type="button" data-cur="CNY">CNY ¥</button><button type="button" class="on" data-cur="USD">USD $</button></span><a class="calc-more" href="pricing.html">Full calculator →</a></div><div class="calc-results" data-calc-results>${rowsHtml}</div></div>`;
 }
 
 function enHome() {
   const R = "../";
   const total = SITES.length;
-  const okN = SITES.filter(s => s.u && s.v !== "unchecked").length;
-  const offerN = SITES.filter(s => s.of).length;
   const groups = CATS.map(c => {
     const list = orderEn(SITES.filter(s => s.c === c.id));
-    return `<section class="cgroup" data-sec="${c.id}"><h2>${esc(EN.cats[c.id].name)} <span>(${list.length})</span></h2>
-    <p>${esc(EN.cats[c.id].note)}</p>
+    return `<section class="cgroup" data-sec="${c.id}"><div class="sec-hd"><h2>${esc(EN.cats[c.id].name)}</h2><span class="nt">${esc(EN.cats[c.id].note)}</span><span class="cnt" data-cnt="${c.id}">${list.length} tools</span></div>
     <div class="grid">${list.map(s => cardHTML(s, "en", R)).join("")}</div>
     <div class="rel"><a href="${R}en/category/${CAT_SLUG[c.id]}.html">Explore ${esc(EN.cats[c.id].name)} →</a></div></section>`;
   }).join("");
@@ -529,53 +549,61 @@ function enHome() {
     ["Which AI video generator should I start with?", "For a first free clip try Jimeng (sign-up credits), Hailuo AI or Zhipu Qingying. If you will pay, Kling AI starts at ¥58/mo, Runway at $15/mo."],
     ["How much does AI video cost per second?", "From about ¥0.5/sec (MAGI-2) and ¥1.2/sec (HappyWan) to ~¥6.43/sec (Veo 3.1 with audio). See the pricing page for a full table."],
     ["Is Seedance better than Kling?", "Seedance 2.5 produces multi-shot scenes with dialogue in one pass; Kling 4.5 Preview is stronger on long continuous takes and costs far less per second via API."],
-    ["What does the link status mean?", "Verified: the official URL was reachable from our test network; the check date is stamped in each card's hover panel. Unchecked: overseas sites our network could not reach; the URL comes from official sources. Pending: the product exists but its domain is unconfirmed, so no link is given."]
+    ["What does the link status mean?", "Verified: the official URL was reachable from our test network; the check date is stamped in each row's hover panel. Unchecked: overseas sites our network could not reach; the URL comes from official sources. Pending: the product exists but its domain is unconfirmed, so no link is given."]
   ];
   const recent = window.pickUpdates ? window.pickUpdates(3) : SITES.filter(s => s.lu).sort((a, b) => b.lu.date.localeCompare(a.lu.date)).slice(0, 3);
   const cap = t => String(t || "").replace(/^[a-z]/, c => c.toUpperCase());
   const radarItems = recent.map(s => `<div class="rd-item" data-upd="${s.lu.date}"><span class="rd-dot"></span><time>${s.lu.date.slice(5)}</time><b class="rd-nm">${esc((EN.tools[s.n] || {}).n || s.n)}</b><span class="rd-tx">${esc(cap(s.lu.en))}</span></div>`).join("");
-  return `<section class="hero hero-grid">
-  <div class="hero-copy">
+  return `<noscript><p class="note" style="margin:12px 0">JavaScript is off: every tool is listed below by category. Category filters, the calculator and hover details need JavaScript.</p></noscript>
+<header class="work-head">
+  <div class="wh-main">
     <p class="eyebrow">AI video tools · Per-second pricing</p>
-    <h1>AI Video Tools,<br>Priced per Second.</h1>
-    <p id="sub">Creation-side AI video tools from China and the West. Every card lists per-second pricing and official signup credits; hover for full plan pricing and blunt watch-outs.</p>
-    <p class="hero-meta"><span>${total} tools</span><i aria-hidden="true"></i><span>Per-second verified</span><i aria-hidden="true"></i><span>Updated Dec 2026</span></p>
+    <h1>AI Video Tools, Priced per Second.</h1>
+    <p class="wh-sub" id="sub"><b>${total}</b> tools · Per-second verified · hover for full pricing and watch-outs</p>
   </div>
-  <div class="calc-hero" id="heroCalc" data-hero-calc aria-label="Instant scene cost">${enCalcHTML()}</div>
-</section>
+  <div class="wh-tools">
+    <div class="seg view-seg" role="group" aria-label="View"><button type="button" data-view="list" class="on" aria-pressed="true">List</button><button type="button" data-view="table" aria-pressed="false">Table</button></div>
+  </div>
+</header>
+
+<div class="calc-hero" id="heroCalc" data-hero-calc aria-label="Instant scene cost">${enCalcHTML()}</div>
 
 <div class="radar-wrap" data-radar>
   <div class="radar radar-row" data-radar-list><span class="rl"><span class="rd-dot"></span>7-day updates</span>${radarItems}</div>
   <div class="radar" data-radar-fallback hidden><span class="rl">Verified per-second lows</span><span class="rd-item"><span class="rd-tx">MAGI-2 ¥0.5/s (1080p)</span></span><span class="rd-item"><span class="rd-tx">Seedance 2.6 Flash ¥0.6/s (720p)</span></span><span class="rd-item"><span class="rd-tx">Kling API ¥0.6–1.2/s</span></span></div>
 </div>
 
-<div class="filterbar" id="filterbar" aria-label="Filter tools">
-  <div class="fb-row chips" role="tablist">
-    <button type="button" class="chip on" data-f="cat" data-v="all">All<span>${total}</span></button>
-    ${CATS.map(c => `<button type="button" class="chip" data-f="cat" data-v="${c.id}">${esc(EN.cats[c.id].name)}<span>${SITES.filter(s => s.c === c.id).length}</span></button>`).join("")}
-  </div>
-  <div class="fb-row">
-    <label class="switch"><input type="checkbox" data-f="gift"><span class="sw"></span><span class="sl"><svg class="gift-ic" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg> Free signup credits only<span class="dim"> (${offerN})</span></span></label>
-    <span class="sp"></span>
-    <div class="seg" role="group" aria-label="Region">
-      <button type="button" data-f="rg" data-v="all" class="on">All</button>
-      <button type="button" data-f="rg" data-v="cn">China</button>
-      <button type="button" data-f="rg" data-v="intl">Global</button>
-    </div>
-    <button type="button" class="chip" data-f="ok" data-v="1">Verified only</button>
-    <div class="seg view-seg" role="group" aria-label="View"><button type="button" data-view="grid" class="on" aria-pressed="true">Grid</button><button type="button" data-view="table" aria-pressed="false">Table</button></div>
-  </div>
+${wb.mobileControlsHTML("en")}
+
+<div class="list-head" id="listHead" aria-hidden="true">
+  <span>Tool</span><span>Signup perk &amp; specs</span><span class="lh-pr">Rate</span><span class="lh-go">Official site</span>
 </div>
 
 <div id="sections">${groups}</div>
 <div class="empty" id="empty">No tools match these filters. Clear a filter and try again.</div>
 
-<section><h2>Featured deep dives</h2><div class="rel">${DETAILS.map(n => `<a href="${R}en/tools/${DETAIL[n].slug}/">${esc((EN.tools[n] || {}).n || n)}</a>`).join("")}</div></section>
-<section><h2>FAQ</h2><div class="faq">${faq.map(f => `<details><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join("")}</div></section>
-<div class="note"><b>Not an endorsement.</b> Listing is not a recommendation. Pricing, caps and policies change frequently; verify on official sites. Industry data indicates that about 98.7% of AI micro-dramas in China do not break even within six months. Tools address throughput, not editorial or distribution judgement.</div>`;
+<section class="sec" id="deepdives">
+  <div class="sec-hd"><span class="idx">07</span><h2>Featured deep dives</h2><span class="nt">12 in-depth reviews: capability, pricing and who each is not for</span></div>
+  <div class="deepnav">${DETAILS.map(n => `<a href="${R}en/tools/${DETAIL[n].slug}/">${esc((EN.tools[n] || {}).n || n)}</a>`).join("")}</div>
+</section>
+<section class="sec" id="faq">
+  <div class="sec-hd"><span class="idx">08</span><h2>FAQ</h2><span class="nt">Four things to ask before picking a tool</span></div>
+  <div class="faq">${faq.map(f => `<details><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join("")}</div>
+</section>
+<footer class="ft">
+  <div class="ft-note">
+    <div class="fn"><b>Independent checks</b><span>Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.</span></div>
+    <div class="fn"><b>Update cadence</b><span>Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on rows and pricing tables.</span></div>
+    <div class="fn"><b>No fake codes</b><span>No invented discount codes or fake countdowns. Every signup perk points to the destination's own official page.</span></div>
+  </div>
+  <p class="ft-disc"><b>Affiliate disclosure (FTC):</b> Some outbound links on this site are affiliate links. If you sign up or purchase through them we may earn a commission, at no extra cost to you. It does not affect listing order, verification or the Watch out notes.</p>
+  <p>Prices checked 2026-12-19 · Links checked 2026-12-18 · FX baseline 1 USD = 6.7 CNY · Listing is not an endorsement. Industry data indicates that about 98.7% of AI micro-dramas in China do not break even within six months. Tools address throughput, not editorial or distribution judgement.</p>
+  <p class="ft-mail"><span>Contact:</span> <a href="mailto:hello@aividcost.com">hello@aividcost.com</a><span>·</span><a href="mailto:partners@aividcost.com">partners@aividcost.com</a><span>·</span><a href="${R}en/pricing.html">Pricing</a><span>·</span><a href="${R}llms.txt">llms.txt</a></p>
+  <div class="fl"><a href="${R}en/about.html">About</a><a href="${R}en/privacy.html">Privacy</a><a href="${R}en/disclaimer.html">Disclaimer</a><a href="${R}en/contact.html">Contact</a><a href="${R}en/submit.html">Submit</a><a href="${R}en/media-kit.html">Partnership</a></div>
+</footer>`;
 }
 
-build({ lang: "en", path: "en/index.html", og: "home", alt: { zh: "index.html", en: "en/index.html" },
+build({ lang: "en", path: "en/index.html", og: "home", alt: { zh: "index.html", en: "en/index.html" }, appShell: true,
   title: `${SITES.length} AI Video Creation Tools (Global and China): Pricing and Verification | aividcost`,
   desc: `A manually verified directory of ${SITES.length} AI video creation tools: ${cnN} Chinese and ${intlN} global platforms. Per-second pricing, link verification status and explicit not-for notes.`,
   jsonld: [{ "@context": "https://schema.org", "@type": "WebSite", "name": "aividcost", "url": DOM + "/en/", "inLanguage": "en" },
@@ -583,7 +611,7 @@ build({ lang: "en", path: "en/index.html", og: "home", alt: { zh: "index.html", 
       { "@type": "Question", "name": "Which AI video generator should I start with?", "acceptedAnswer": { "@type": "Answer", "text": "For a first free clip try Jimeng (sign-up credits), Hailuo AI or Zhipu Qingying. If you will pay, Kling AI starts at ¥58/mo, Runway at $15/mo." } },
       { "@type": "Question", "name": "How much does AI video cost per second?", "acceptedAnswer": { "@type": "Answer", "text": "From about ¥0.5/sec (MAGI-2) and ¥1.2/sec (HappyWan) to ~¥6.43/sec (Veo 3.1 with audio). See the pricing page for a full table." } },
       { "@type": "Question", "name": "Is Seedance better than Kling?", "acceptedAnswer": { "@type": "Answer", "text": "Seedance 2.5 produces multi-shot scenes with dialogue in one pass; Kling 4.5 Preview is stronger on long continuous takes and costs far less per second via API." } },
-      { "@type": "Question", "name": "What does the link status mean?", "acceptedAnswer": { "@type": "Answer", "text": "Verified: the official URL was reachable from our test network; the check date is stamped in each card's hover panel. Unchecked: overseas sites our network could not reach; the URL comes from official sources. Pending: the product exists but its domain is unconfirmed, so no link is given." } }
+      { "@type": "Question", "name": "What does the link status mean?", "acceptedAnswer": { "@type": "Answer", "text": "Verified: the official URL was reachable from our test network; the check date is stamped in each row's hover panel. Unchecked: overseas sites our network could not reach; the URL comes from official sources. Pending: the product exists but its domain is unconfirmed, so no link is given." } }
     ] }],
   body: () => enHome() });
 

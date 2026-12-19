@@ -7,17 +7,13 @@ checked: 2026-12-19
 
 AI 视频创作工具索引
 
-# 全网 AI 视频工具， 按秒算清真实成本。
+# 全网 AI 视频工具，按秒算清真实成本
 
-只收创作端工具：国内与海外，按五类分层，不含发行与分账。每张卡片写清单秒价与官网新人额度，悬停查看完整阶梯定价与避坑要点。
+**72** 个工具 · 单秒价核验 · 悬停查看完整定价与避坑
 
-72 个创作端工具单秒价人工核验2026-12 更新
-
-3分钟漫剧 · 180 秒 · 按 2.5× 倍率估算
-
-- **MAGI-2** ¥0.5/秒 → ¥225（最低） https://aividcost.com/pricing.html
-- **可灵 API** ¥0.6–1.2/秒 → ¥270–540（+¥45） https://aividcost.com/pricing.html
-- **Seedance 2.6 Flash** ¥1.2/秒 → ¥540（+¥315） https://aividcost.com/seedance/2-6.html
+- **MAGI-2** ¥0.5/秒 × 450 秒 → ¥225（最低） https://aividcost.com/pricing.html
+- **可灵 API** ¥0.6–1.2/秒 × 450 秒 → ¥270–540（+¥45） https://aividcost.com/pricing.html
+- **Seedance 2.6 Flash** ¥1.2/秒 × 450 秒 → ¥540（+¥315） https://aividcost.com/seedance/2-6.html
 
 7 日更新
 
@@ -594,6 +590,10 @@ _解决单一环节的补位工具_
 
 没有匹配的站点。换个筛选条件或关键词试试。
 
+## 热门模型深度评测
+
+_12 篇逐项评测：能力、价格对照与适合谁_
+
 ## 常见问题
 
 _选平台前最常问的四件事_
@@ -614,12 +614,8 @@ _选平台前最常问的四件事_
 
 按 3 分钟（180 秒）计算，可灵 API 约 108–216 元，Runway Standard 约 347 元，Veo 3.1 约 1,157 元，均未计入 2–3 次重试。详细对照见价格页。
 
-## 热门模型深度评测
-
-_12 篇逐项评测：能力、价格对照与适合谁_
-
 - **独立人工核验**: 价格与免费额度按官网公开页逐项核对，链接分「已核验 / 未检测 / 待核验」三态，不售卖排名。
-- **更新节奏**: Seedance 2.6 / 3.0 等版本变动 24 小时内更新；价格核对日期标注在每张卡片与价格页。
+- **更新节奏**: Seedance 2.6 / 3.0 等版本变动 24 小时内更新；价格核对日期标注在列表行与价格页。
 - **零折扣码**: 本站不放任何伪造折扣码或倒计时，所有新人福利均指向目标官网官方活动页。
 
 **联盟披露（FTC）：**本站部分外链为联盟推广链接。您通过链接注册或购买，我们可能获得佣金，不影响您的支付价格，也不影响收录顺序、核验结论与「避坑」内容。
@@ -630,6 +626,6 @@ _12 篇逐项评测：能力、价格对照与适合谁_
 
 **不构成推荐**：收录不等于推荐。该领域平台迭代较快，支持模型、集数上限与报价可能随时调整，使用前请以官网为准。制作只是起点：行业数据显示约 98.7% 的 AI 漫剧上线半年内无法回本，工具解决的是产能问题，不替代选题与发行判断。
 
-联络：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com) · [模型与价格](https://aividcost.com/pricing.html)
+联络：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com) · [模型与价格](https://aividcost.com/pricing.html) · [llms.txt](https://aividcost.com/llms.txt)
 
 [关于我们](https://aividcost.com/about.html) [价格对照](https://aividcost.com/pricing.html) [提交工具](https://aividcost.com/submit.html) [商务合作](https://aividcost.com/media-kit.html) [隐私政策](https://aividcost.com/privacy.html) [免责声明](https://aividcost.com/disclaimer.html) [联系](https://aividcost.com/contact.html)

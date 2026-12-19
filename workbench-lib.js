@@ -1,0 +1,163 @@
+/**
+ * 横版工作台（App-Shell）共享外壳：左侧悬浮侧边栏 + 移动端顶栏/分类条 + 线性动效图标。
+ * 中文首页（prerender.js 注入模板）与英文首页（build-site.js shell）共用，零外部依赖。
+ * 依赖：调用前 window.SITES / window.CATS（中文名）/ window.EN.cats（英文名）已加载。
+ */
+const esc = s => String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+
+const LOGO_SVG = '<svg class="brand-icon" width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="8" fill="#111113" stroke="rgba(255,255,255,0.14)" stroke-width="1"/><path d="M11.2 8.4C11.2 7.3 12.4 6.6 13.3 7.2L23.2 13.4C24.1 14 24.1 15.2 23.2 15.8L13.3 22C12.4 22.6 11.2 21.9 11.2 20.8V8.4Z" fill="#FAFAFA"/><rect x="6.5" y="17" width="19" height="5" rx="1" fill="#111113"/><rect x="7.5" y="18" width="17" height="3.2" rx="0.8" fill="#10B981"/><path d="M10 18V19.5M12.5 18V19M15 18V19.7M17.5 18V19M20 18V19.5M22.5 18V19" stroke="#111113" stroke-width="1.1" stroke-linecap="square"/></svg>';
+
+const ICON_SEARCH = '<svg class="ric-s" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.6"/><path d="M10.4 10.4 14 14"/></svg>';
+const ICON_COLLAPSE = '<svg class="sb-col-ic" viewBox="0 0 20 20" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.6" y="3.4" width="14.8" height="13.2" rx="2.4"/><path d="M8 3.8v12.4"/><path d="M12.9 7.8 10.9 10l2 2.2"/></svg>';
+const ICON_GIFT = '<svg class="gift-ic" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg>';
+
+/* 侧边栏线性图标（16×16，stroke 1.65，子路径悬停微动效由 ds.css 驱动） */
+const ICONS = {
+  model: '<svg class="ric ric-model" viewBox="0 0 16 16" aria-hidden="true"><rect x="1.9" y="3" width="12.2" height="10" rx="2.2"/><path class="ra" d="M6.5 5.7 10 8l-3.5 2.3z"/></svg>',
+  onestop: '<svg class="ric ric-onestop" viewBox="0 0 16 16" aria-hidden="true"><path class="ra" d="M8 2.2 13.5 4.9 8 7.6 2.5 4.9z"/><path class="rb" d="M2.7 8.1 8 10.7l5.3-2.6"/><path class="rc" d="M2.7 10.9 8 13.5l5.3-2.6"/></svg>',
+  industrial: '<svg class="ric ric-industrial" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.6 4.4h10.8M2.6 8h10.8M2.6 11.6h10.8"/><circle class="ra" cx="5.6" cy="4.4" r="1.6"/><circle class="rb" cx="10.4" cy="8" r="1.6"/><circle class="rc" cx="7" cy="11.6" r="1.6"/></svg>',
+  light: '<svg class="ric ric-light" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.6 13.4 9.2 6.8"/><g class="ra"><path d="M11 2.2l.6 1.7 1.7.6-1.7.6-.6 1.7-.7-1.7-1.7-.6 1.7-.6z"/><path d="M13.4 9.2l.4 1.1 1.1.4-1.1.4-.4 1.1-.4-1.1-1.1-.4 1.1-.4z"/></g></svg>',
+  single: '<svg class="ric ric-single" viewBox="0 0 16 16" aria-hidden="true"><g class="ra"><path d="M3 3h3.9v1.5a1.3 1.3 0 1 0 2.6 0V3H13v3.9h-1.5a1.3 1.3 0 1 0 0 2.6H13V13H9.5v-1.5a1.3 1.3 0 1 0-2.6 0V13H3V9.1h1.5a1.3 1.3 0 1 0 0-2.6H3z"/></g></svg>',
+  all: '<svg class="ric ric-all" viewBox="0 0 16 16" aria-hidden="true"><rect class="ra" x="2.4" y="2.4" width="4.6" height="4.6" rx="1.1"/><rect class="rb" x="9" y="2.4" width="4.6" height="4.6" rx="1.1"/><rect class="rc" x="2.4" y="9" width="4.6" height="4.6" rx="1.1"/><rect class="rd" x="9" y="9" width="4.6" height="4.6" rx="1.1"/></svg>',
+  calc: '<svg class="ric ric-calc" viewBox="0 0 16 16" aria-hidden="true"><rect x="2.6" y="2.2" width="10.8" height="11.6" rx="2"/><path d="M5.2 5.3h5.6"/><path class="ra" d="M5.2 8.2h.01M8 8.2h.01M10.8 8.2h.01M5.2 10.8h.01M8 10.8h.01M10.8 10.8h.01"/></svg>',
+  bolt: '<svg class="ric ric-bolt" viewBox="0 0 16 16" aria-hidden="true"><g class="ra"><path d="M8.9 1.7 3.2 8.9h4.1l-.5 5.4 6.2-7.5H8.4z"/></g></svg>'
+};
+
+/* 分类顺序：5 个分类 + 全部工具（最后一项），默认激活第一项"视频生成模型" */
+function catItems(lang) {
+  const zh = lang === "zh";
+  const sites = (window.SITES || []);
+  const cats = (window.CATS || []);
+  const EN = window.EN || {};
+  const items = cats.map(c => ({
+    v: c.id,
+    icon: c.id,
+    label: zh ? c.name : ({ model: "Video Models", onestop: "All-in-one Drama", industrial: "Industrial Pipelines", light: "Lightweight", single: "Single-step Tools" }[c.id] || (EN.cats && EN.cats[c.id] && EN.cats[c.id].name) || c.name),
+    count: sites.filter(s => s.c === c.id).length
+  }));
+  items.push({
+    v: "all", icon: "all",
+    label: zh ? "全部工具" : "All tools",
+    count: sites.length
+  });
+  return items;
+}
+
+function sidebarHTML(lang, pre) {
+  const zh = lang === "zh";
+  const sites = window.SITES || [];
+  const offerN = sites.filter(s => s.of).length;
+  const home = pre + (zh ? "index.html" : "en/index.html");
+  const otherHref = zh ? pre + "en/index.html" : pre + "index.html";
+  const pricingHref = pre + (zh ? "pricing.html" : "en/pricing.html");
+  const seedanceHref = pre + (zh ? "seedance/2-6.html" : "en/seedance/2-6.html");
+  const I = {
+    nav: zh ? "侧边栏导航" : "Sidebar navigation",
+    cats: zh ? "分类" : "Categories", catsE: zh ? "CATEGORIES" : "",
+    filters: zh ? "筛选" : "Filters", filtersE: zh ? "FILTERS" : "",
+    guides: zh ? "专题" : "Guides", guidesE: zh ? "GUIDES" : "",
+    all: zh ? "全部" : "All", cn: zh ? "国内" : "China", intl: zh ? "海外" : "Global",
+    allM: zh ? "全" : "A", cnM: zh ? "内" : "C", intlM: zh ? "外" : "G",
+    gift: zh ? "官网新人免费额度" : "Free signup credits",
+    giftShort: zh ? "官网新人额度" : "Signup credits",
+    pricing: zh ? "3 分钟完整测算器" : "3-minute calculator",
+    seedance: "Seedance 2.6 / 3.0",
+    verify: zh ? "2026-12 已核验" : "Verified Dec 2026",
+    search: zh ? `搜索 ${sites.length} 个平台…` : `Search ${sites.length} tools…`,
+    collapse: zh ? "折叠侧边栏 [" : "Collapse sidebar [",
+    searchAria: zh ? "打开搜索面板" : "Open command palette"
+  };
+  const cats = catItems(lang);
+  const catBtns = cats.map((c, i) =>
+    `<button type="button" class="sb-item${i === 0 ? " on" : ""}" data-f="cat" data-v="${c.v}" data-tip="${esc(c.label)}" aria-label="${esc(c.label)}" aria-pressed="${i === 0}">` +
+    `<span class="sb-ic">${ICONS[c.icon] || ICONS.all}</span><span class="sb-label">${esc(c.label)}</span><span class="sb-count">${c.count}</span></button>`
+  ).join("");
+  return `<aside class="sb" id="sb" aria-label="${I.nav}">
+  <div class="sb-head">
+    <a class="brand-logo" href="${home}" aria-label="aividcost home">${LOGO_SVG}<span class="brand-wordmark">aivid<span class="brand-accent">cost</span></span></a>
+    <button type="button" class="sb-collapse" data-sb-toggle aria-label="${esc(I.collapse)}" aria-expanded="true" data-tip="${esc(I.collapse)}">${ICON_COLLAPSE}</button>
+  </div>
+  <div class="sb-search">
+    <button type="button" class="cmdk-btn sb-cmdk" data-cmdk aria-label="${esc(I.searchAria)}" data-tip="${esc(I.search)}">${ICON_SEARCH}<span class="ct">${esc(I.search)}</span><kbd data-cmdk-kbd>Ctrl K</kbd></button>
+  </div>
+  <div class="sb-scroll">
+    <div class="sb-group">
+      <div class="sb-hd"><span>${I.cats}</span>${I.catsE ? `<i>${I.catsE}</i>` : ""}</div>
+      <div class="sb-nav" data-sb-nav>
+        <span class="sb-pill" aria-hidden="true"></span>
+        ${catBtns}
+      </div>
+    </div>
+    <div class="sb-group sb-filters">
+      <div class="sb-hd"><span>${I.filters}</span>${I.filtersE ? `<i>${I.filtersE}</i>` : ""}</div>
+      <div class="seg sb-seg" role="group" aria-label="${zh ? "地区" : "Region"}">
+        <button type="button" data-f="rg" data-v="all" class="on" aria-label="${I.all}"><span class="lbl-full">${I.all}</span><span class="lbl-mini">${I.allM}</span></button>
+        <button type="button" data-f="rg" data-v="cn" aria-label="${I.cn}"><span class="lbl-full">${I.cn}</span><span class="lbl-mini">${I.cnM}</span></button>
+        <button type="button" data-f="rg" data-v="intl" aria-label="${I.intl}"><span class="lbl-full">${I.intl}</span><span class="lbl-mini">${I.intlM}</span></button>
+      </div>
+      <label class="switch sb-switch" data-tip="${esc(I.gift)}">
+        <input type="checkbox" data-f="gift" aria-label="${esc(I.gift)}"><span class="sw"></span>
+        <span class="sl">${ICON_GIFT}<span class="sb-sw-tx">${esc(I.giftShort)}</span><span class="dim" id="giftN"> (${offerN})</span></span>
+      </label>
+    </div>
+    <div class="sb-group sb-guides">
+      <div class="sb-hd"><span>${I.guides}</span>${I.guidesE ? `<i>${I.guidesE}</i>` : ""}</div>
+      <a class="sb-item sb-link" href="${pricingHref}" data-tip="${esc(I.pricing)}" aria-label="${esc(I.pricing)}">
+        <span class="sb-ic">${ICONS.calc}</span><span class="sb-label">${esc(I.pricing)}</span><span class="sb-arr" aria-hidden="true">→</span>
+      </a>
+      <a class="sb-item sb-link" href="${seedanceHref}" data-tip="${I.seedance}" aria-label="${I.seedance}">
+        <span class="sb-ic">${ICONS.bolt}</span><span class="sb-label">${I.seedance}</span><span class="sb-arr" aria-hidden="true">→</span>
+      </a>
+    </div>
+  </div>
+  <div class="sb-dock">
+    <div class="sb-langseg" role="group" aria-label="Language">
+      ${zh
+        ? `<span class="on" aria-current="true">中文</span><a href="${otherHref}" data-lang-switch lang="en">EN</a>`
+        : `<a href="${otherHref}" data-lang-switch lang="zh-CN">中文</a><span class="on" aria-current="true">EN</span>`}
+    </div>
+    <span class="sb-verify" data-tip="${esc(I.verify)}" aria-label="${esc(I.verify)}"><i aria-hidden="true"></i><span>${I.verify}</span></span>
+  </div>
+</aside>`;
+}
+
+function mobileTopHTML(lang, pre) {
+  const zh = lang === "zh";
+  const sites = window.SITES || [];
+  const home = pre + (zh ? "index.html" : "en/index.html");
+  const otherHref = zh ? pre + "en/index.html" : pre + "index.html";
+  return `<div class="m-top">
+  <a class="brand-logo" href="${home}" aria-label="aividcost home">${LOGO_SVG}<span class="brand-wordmark">aivid<span class="brand-accent">cost</span></span></a>
+  <span class="sp"></span>
+  <button type="button" class="m-icbtn" data-cmdk aria-label="${zh ? "打开搜索面板" : "Open command palette"}">${ICON_SEARCH}</button>
+  <a class="m-lang" href="${otherHref}" data-lang-switch>${zh ? "EN" : "中文"}</a>
+</div>`;
+}
+
+function mobileControlsHTML(lang) {
+  const zh = lang === "zh";
+  const sites = window.SITES || [];
+  const offerN = sites.filter(s => s.of).length;
+  const cats = catItems(lang);
+  const chips = cats.map((c, i) =>
+    `<button type="button" class="m-chip${i === 0 ? " on" : ""}" data-f="cat" data-v="${c.v}" aria-pressed="${i === 0}">${esc(c.label)}<span>${c.count}</span></button>`
+  ).join("");
+  return `<div class="m-ctrl">
+  <div class="m-cats chips" role="tablist" aria-label="${zh ? "分类" : "Categories"}"><span class="pill" aria-hidden="true"></span>${chips}</div>
+  <div class="m-filters">
+    <div class="seg m-seg" role="group" aria-label="${zh ? "地区" : "Region"}">
+      <button type="button" data-f="rg" data-v="all" class="on">${zh ? "全部" : "All"}</button>
+      <button type="button" data-f="rg" data-v="cn">${zh ? "国内" : "China"}</button>
+      <button type="button" data-f="rg" data-v="intl">${zh ? "海外" : "Global"}</button>
+    </div>
+    <label class="switch m-switch"><input type="checkbox" data-f="gift"><span class="sw"></span><span class="sl">${ICON_GIFT}${zh ? "官网新人额度" : "Signup credits"}<span class="dim"> (${offerN})</span></span></label>
+    <span class="sp"></span>
+    <div class="seg view-seg m-view" role="group" aria-label="${zh ? "视图" : "View"}">
+      <button type="button" data-view="list" class="on" aria-pressed="true">${zh ? "列表" : "List"}</button>
+      <button type="button" data-view="table" aria-pressed="false">${zh ? "表格" : "Table"}</button>
+    </div>
+  </div>
+</div>`;
+}
+
+module.exports = { sidebarHTML, mobileTopHTML, mobileControlsHTML, catItems, LOGO_SVG, ICONS, ICON_GIFT };

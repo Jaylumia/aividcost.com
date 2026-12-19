@@ -161,7 +161,9 @@ module.exports = function makeCard(cfg) {
       : "";
     var microsHtml = micros ? '<div class="micros">' + micros + "</div>" : "";
 
-    var luHtml = s.lu ? '<div class="upd" data-update-date="' + esc(luDate) + '"><span class="dot"></span><time>' + esc(luDate.slice(5)) + "</time><span>" + esc(luTxt) + "</span></div>" : "";
+    var luHtml = s.lu
+      ? '<span class="upd" data-update-date="' + esc(luDate) + '" title="' + esc(luDate.slice(5) + " " + luTxt) + '"><span class="dot" aria-hidden="true"></span><span class="sr">' + esc(luDate.slice(5)) + " " + esc(luTxt) + "</span></span>"
+      : "";
 
     var slug = DETAIL[s.n] && DETAIL[s.n].slug;
     var detailHref = slug
@@ -197,10 +199,12 @@ module.exports = function makeCard(cfg) {
     ].filter(Boolean).join(" ");
 
     return '<article ' + attrs + ">" +
-      '<div class="c-top"><a class="ico-link" href="' + esc(detailHref) + '" tabindex="-1" aria-hidden="true">' + ico + '</a><div class="c-ttl"><div class="nm"><a class="nmlink" href="' + esc(detailHref) + '"><span class="nmt">' + esc(nm) + '</span></a></div><div class="og">' + esc(org) + '</div></div><div class="pr-lg' + (priceMute ? " mute" : "") + '">' + esc(label) + "</div></div>" +
-      ofHtml + microsHtml +
-      '<div class="c-foot">' + luHtml + '<div class="c-act">' + cta + "</div></div>" +
-      "</article>";
+      '<div class="c-top">' +
+      '<div class="c-id"><a class="ico-link" href="' + esc(detailHref) + '" tabindex="-1" aria-hidden="true">' + ico + '</a><div class="c-ttl"><div class="nm"><a class="nmlink" href="' + esc(detailHref) + '"><span class="nmt">' + esc(nm) + '</span></a>' + luHtml + '</div><div class="og">' + esc(org) + "</div></div></div>" +
+      '<div class="c-perk">' + ofHtml + microsHtml + "</div>" +
+      '<div class="pr-lg' + (priceMute ? " mute" : "") + '">' + esc(label) + "</div>" +
+      '<div class="c-act">' + cta + "</div>" +
+      "</div></article>";
   }
   return cardHTML;
 };

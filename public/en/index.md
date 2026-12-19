@@ -9,15 +9,11 @@ AI video tools · Per-second pricing
 
 # AI Video Tools, Priced per Second.
 
-Creation-side AI video tools from China and the West. Every card lists per-second pricing and official signup credits; hover for full plan pricing and blunt watch-outs.
+**72** tools · Per-second verified · hover for full pricing and watch-outs
 
-72 toolsPer-second verifiedUpdated Dec 2026
-
-3-min Anime · 180s · at 2.5× retries
-
-- **MAGI-2** $0.07/s → $33.6（Lowest） https://aividcost.com/en/pricing.html
-- **Kling API** $0.09–0.18/s → $40.3–80.6（+$6.7） https://aividcost.com/en/pricing.html
-- **Seedance 2.6 Flash** $0.18/s → $80.6（+$47.0） https://aividcost.com/en/seedance/2-6.html
+- **MAGI-2** $0.07/s × 450s → $33.6（Lowest） https://aividcost.com/en/pricing.html
+- **Kling API** $0.09–0.18/s × 450s → $40.3–80.6（+$6.7） https://aividcost.com/en/pricing.html
+- **Seedance 2.6 Flash** $0.18/s × 450s → $80.6（+$47.0） https://aividcost.com/en/seedance/2-6.html
 
 7-day updates
 
@@ -25,9 +21,9 @@ Creation-side AI video tools from China and the West. Every card lists per-secon
 - 12-16 · **Muse** Muse Video 2 and Muse Image 2 launched
 - 12-14 · **Kling AI** Kling 4.5 Preview released
 
-## Video Generation Models (25)
+## Video Generation Models（25 tools）
 
-Foundation engines that generate footage; they do not assemble a drama
+_Foundation engines that generate footage; they do not assemble a drama_
 
 ### Runway — Runway AI · $15/mo
 - Site Perk: Free tier: 125 credits once
@@ -229,9 +225,9 @@ Foundation engines that generate footage; they do not assemble a drama
 
 [Explore Video Generation Models →](https://aividcost.com/en/category/models.html)
 
-## All-in-one AI Drama Platforms (22)
+## All-in-one AI Drama Platforms（22 tools）
 
-End-to-end workspaces from script to finished episode
+_End-to-end workspaces from script to finished episode_
 
 ### LTX Studio — Lightricks · $35/mo
 - Site Perk: 800 credits once (personal use)
@@ -371,9 +367,9 @@ End-to-end workspaces from script to finished episode
 
 [Explore All-in-one AI Drama Platforms →](https://aividcost.com/en/category/all-in-one.html)
 
-## Industrial Pipelines (6)
+## Industrial Pipelines（6 tools）
 
-Batch production pipelines priced by throughput
+_Batch production pipelines priced by throughput_
 
 ### 纳米漫剧流水线 — 360 Group · Enterprise custom
 - Strength: Industrial batch production, 30–60 min per episode, large template library
@@ -410,9 +406,9 @@ Batch production pipelines priced by throughput
 
 [Explore Industrial Pipelines →](https://aividcost.com/en/category/pipeline.html)
 
-## Lightweight One-click (8)
+## Lightweight One-click（8 tools）
 
-Low-barrier tools for a first finished clip
+_Low-barrier tools for a first finished clip_
 
 ### CapCut — ByteDance · $19.99/mo
 - Site Perk: Free tier + 200 sign-up credits
@@ -467,9 +463,9 @@ Low-barrier tools for a first finished clip
 
 [Explore Lightweight One-click →](https://aividcost.com/en/category/lightweight.html)
 
-## Single-step Tools (11)
+## Single-step Tools（11 tools）
 
-Tools that cover a single step of the chain
+_Tools that cover a single step of the chain_
 
 ### Synthesia — Synthesia · From $29/mo
 - Site Perk: Basic: ~10 free minutes/mo (watermarked)
@@ -557,9 +553,11 @@ No tools match these filters. Clear a filter and try again.
 
 ## Featured deep dives
 
-[Jimeng (Dreamina)](https://aividcost.com/en/tools/jimeng/) [Kling AI](https://aividcost.com/en/tools/kling-ai/) [Zhipu Qingying](https://aividcost.com/en/tools/zhipu-qingying/) [Tongyi Wanxiang](https://aividcost.com/en/tools/tongyi-wanxiang/) [Vidu](https://aividcost.com/en/tools/vidu/) [PixVerse](https://aividcost.com/en/tools/pixverse/) [SkyReels](https://aividcost.com/en/tools/skyreels/) [Hailuo AI](https://aividcost.com/en/tools/hailuo-ai/) [Runway](https://aividcost.com/en/tools/runway/) [HeyGen](https://aividcost.com/en/tools/heygen/) [ElevenLabs](https://aividcost.com/en/tools/elevenlabs/) [Higgsfield](https://aividcost.com/en/tools/higgsfield/)
+_12 in-depth reviews: capability, pricing and who each is not for_
 
 ## FAQ
+
+_Four things to ask before picking a tool_
 
 #### Which AI video generator should I start with?
 
@@ -575,18 +573,16 @@ Seedance 2.5 produces multi-shot scenes with dialogue in one pass; Kling 4.5 Pre
 
 #### What does the link status mean?
 
-Verified: the official URL was reachable from our test network; the check date is stamped in each card's hover panel. Unchecked: overseas sites our network could not reach; the URL comes from official sources. Pending: the product exists but its domain is unconfirmed, so no link is given.
-
-**Not an endorsement.** Listing is not a recommendation. Pricing, caps and policies change frequently; verify on official sites. Industry data indicates that about 98.7% of AI micro-dramas in China do not break even within six months. Tools address throughput, not editorial or distribution judgement.
+Verified: the official URL was reachable from our test network; the check date is stamped in each row's hover panel. Unchecked: overseas sites our network could not reach; the URL comes from official sources. Pending: the product exists but its domain is unconfirmed, so no link is given.
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
-- **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.
+- **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on rows and pricing tables.
 - **No fake codes**: No invented discount codes or fake countdowns. Every signup perk points to the destination's own official page.
 
-**Affiliate disclosure (FTC):**Some outbound links on this site are affiliate links. If you sign up or purchase through them we may earn a commission, at no extra cost to you. It does not affect listing order, verification or the Watch out notes.
+**Affiliate disclosure (FTC):** Some outbound links on this site are affiliate links. If you sign up or purchase through them we may earn a commission, at no extra cost to you. It does not affect listing order, verification or the Watch out notes.
 
-Prices checked 2026-12-19 · Links checked 2026-12-18 · FX baseline 1 USD = 6.7 CNY · Listing is not an endorsement.
+Prices checked 2026-12-19 · Links checked 2026-12-18 · FX baseline 1 USD = 6.7 CNY · Listing is not an endorsement. Industry data indicates that about 98.7% of AI micro-dramas in China do not break even within six months. Tools address throughput, not editorial or distribution judgement.
+
+Contact: [hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com) · [Pricing](https://aividcost.com/en/pricing.html) · [llms.txt](https://aividcost.com/llms.txt)
 
 [About](https://aividcost.com/en/about.html) [Privacy](https://aividcost.com/en/privacy.html) [Disclaimer](https://aividcost.com/en/disclaimer.html) [Contact](https://aividcost.com/en/contact.html) [Submit](https://aividcost.com/en/submit.html) [Partnership](https://aividcost.com/en/media-kit.html)
-
-Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com)

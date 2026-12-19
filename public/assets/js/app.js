@@ -8,6 +8,7 @@
   "use strict";
   var d = document;
   var root = d.documentElement;
+  try { root.classList.add("js-on"); } catch (e) {}
   var lang = (root.getAttribute("lang") || "zh").toLowerCase().indexOf("zh") === 0 ? "zh" : "en";
   var $ = function (s, c) { return (c || d).querySelector(s); };
   var $$ = function (s, c) { return Array.prototype.slice.call((c || d).querySelectorAll(s)); };
@@ -30,7 +31,7 @@
   function isRecent(s) { var v = utcDaysAgo(s); return v >= 0 && v <= 7; }
   function isExpired(s) { var v = utcDaysAgo(s); return !isNaN(v) && v > 0; }
 
-  /* ---------- 2.5 弹性滑动指示器（场景 Tabs / 分类 Tabs，零依赖） ---------- */
+  /* ---------- 2.5 弹性滑动指示器（场景 Tabs / 移动端分类条 横向；侧边栏分类 垂直） ---------- */
   function movePill(track, btn) {
     if (!track) return;
     var pill = track.querySelector(".pill");
@@ -52,11 +53,30 @@
       track.classList.add("js-pill");
     }
   }
+  function moveSbPill() {
+    var nav = $("[data-sb-nav]");
+    if (!nav) return;
+    var pill = nav.querySelector(".sb-pill");
+    var on = nav.querySelector(".sb-item.on");
+    if (!pill || !on) return;
+    var first = !nav.classList.contains("has-pill");
+    if (first) pill.style.transition = "none";
+    pill.style.height = on.offsetHeight + "px";
+    pill.style.width = on.offsetWidth + "px";
+    pill.style.left = on.offsetLeft + "px";
+    pill.style.transform = "translateY(" + on.offsetTop + "px)";
+    if (first) {
+      void pill.offsetWidth;
+      pill.style.transition = "";
+      nav.classList.add("has-pill");
+    }
+  }
   function refreshPills() {
     var ct = $("#heroCalc .calc-tabs");
     if (ct) movePill(ct);
-    var ch = $("#filterbar .fb-row.chips");
-    if (ch) movePill(ch);
+    var mc = $(".m-cats");
+    if (mc) movePill(mc);
+    moveSbPill();
   }
   addEventListener("resize", refreshPills, { passive: true });
   addEventListener("load", refreshPills);
@@ -98,8 +118,8 @@
     });
   }
 
-  /* ---------- 4. 首页筛选（纯 DOM 显隐，不重绘卡片） ---------- */
-  var state = { cat: "all", rg: "all", gift: false, ok: false, q: "", view: "grid" };
+  /* ---------- 4. 首页筛选（纯 DOM 显隐，不重绘列表行；侧边栏 + 移动端控件共享同一状态） ---------- */
+  var state = { cat: "model", rg: "all", gift: false, ok: false, q: "", view: "list" };
   function rowShown(el) {
     if (state.cat !== "all" && el.getAttribute("data-c") !== state.cat) return false;
     if (state.rg !== "all" && el.getAttribute("data-rg") !== state.rg) return false;
@@ -112,24 +132,30 @@
     try { return new URL(u, location.href).hostname.replace(/^www\./i, ""); } catch (e) { return String(u || "").replace(/^https?:\/\//, "").replace(/^www\./, "").replace(/\/.*$/, ""); }
   }
   var ARROW_SM = '<svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>';
-  /* 表格比价视图：由已渲染卡片惰性生成，零重复数据源 */
+  /* 表格比价视图：由已渲染列表行惰性生成，零重复数据源 */
   function ensureTableView() {
-    if ($("#tableView")) return;
+    var box = d.getElementById("tableView");
+    if (box && box.getAttribute("data-ready") === "1") return;
     var sec = $("#sections");
     if (!sec) return;
-    var zh = lang === "zh";
-    var box = d.createElement("div");
-    box.id = "tableView";
-    box.className = "tblview";
-    box.hidden = true;
-    box.innerHTML = '<div class="tbl-wrap"><table class="cmp"><thead><tr>' +
-      '<th>' + (zh ? "工具" : "Tool") + '</th>' +
-      '<th>' + (zh ? "核心规格 / 标签" : "Specs / tags") + '</th>' +
-      '<th class="num">' + (zh ? "单秒 / 月费" : "Rate / month") + '</th>' +
-      '<th>' + (zh ? "官网新人额度" : "Signup perk") + '</th>' +
-      '<th>' + (zh ? "避坑要点" : "Watch out") + '</th>' +
-      '<th></th></tr></thead><tbody></tbody></table></div>';
+    if (!box) {
+      box = d.createElement("div");
+      box.id = "tableView";
+      box.className = "tblview";
+      box.hidden = true;
+      box.innerHTML = '<div class="tbl-wrap"><table class="cmp"><thead><tr>' +
+        '<th>' + (lang === "zh" ? "工具" : "Tool") + '</th>' +
+        '<th>' + (lang === "zh" ? "核心规格 / 标签" : "Specs / tags") + '</th>' +
+        '<th class="num">' + (lang === "zh" ? "单秒 / 月费" : "Rate / month") + '</th>' +
+        '<th>' + (lang === "zh" ? "官网新人额度" : "Signup perk") + '</th>' +
+        '<th>' + (lang === "zh" ? "避坑要点" : "Watch out") + '</th>' +
+        '<th></th></tr></thead><tbody></tbody></table></div>';
+      sec.parentNode.insertBefore(box, sec.nextSibling);
+    }
+    box.setAttribute("data-ready", "1");
     var tb = box.querySelector("tbody");
+    if (!tb) return;
+    tb.innerHTML = "";
     $$("#sections .card").forEach(function (c) {
       var ico = c.querySelector(".ico");
       var nm = c.querySelector(".nmt");
@@ -141,35 +167,35 @@
       var spec = c.getAttribute("data-spec") || "";
       var cta = c.querySelector(".btn-cta");
       var ext = cta && cta.tagName === "A" ? cta.getAttribute("href") : "";
+      var domEl = cta ? cta.querySelector(".dom") : null;
+      var dom = domEl ? domEl.textContent : hostOf(ext);
       var tr = d.createElement("tr");
       ["data-c", "data-rg", "data-ok", "data-of", "data-q"].forEach(function (k) { tr.setAttribute(k, c.getAttribute(k) || ""); });
       tr.innerHTML =
         '<td class="cmp-tool"><div class="cmp-toolin"><span class="cmp-ico">' + (ico ? ico.outerHTML : "") + '</span><span class="cmp-id"><b>' + esc(nm ? nm.textContent : "") + '</b><span>' + esc(og ? og.textContent : "") + '</span></span></div></td>' +
         '<td class="cmp-spec">' + esc(spec) + '</td>' +
         '<td class="num cmp-price">' + esc(pr ? pr.textContent : "") + '</td>' +
-        '<td class="cmp-perk">' + (of ? esc(of.textContent) : '<span class="dim">' + (zh ? "无公开福利" : "No public perk") + '</span>') + '</td>' +
+        '<td class="cmp-perk">' + (of ? esc(of.textContent) : '<span class="dim">' + (lang === "zh" ? "无公开福利" : "No public perk") + '</span>') + '</td>' +
         '<td class="cmp-bt' + (bt ? "" : " dim") + '">' + esc(note) + '</td>' +
-        '<td class="cmp-act">' + (ext ? '<a class="cmp-go" href="' + esc(ext) + '" target="_blank" rel="noopener nofollow sponsored" data-track-out title="' + esc(ext) + '"><span class="dom">' + esc(hostOf(ext)) + '</span>' + ARROW_SM + '</a>' : "") + '</td>';
+        '<td class="cmp-act">' + (ext ? '<a class="cmp-go" href="' + esc(ext) + '" target="_blank" rel="noopener nofollow sponsored" data-track-out title="' + esc(ext) + '"><span class="dom">' + esc(dom) + '</span>' + ARROW_SM + '</a>' : "") + '</td>';
       tb.appendChild(tr);
     });
-    sec.parentNode.insertBefore(box, sec.nextSibling);
   }
   function setView(v) {
-    state.view = v === "table" ? "table" : "grid";
-    $$("#filterbar [data-view]").forEach(function (x) {
+    state.view = v === "table" ? "table" : "list";
+    $$("[data-view]").forEach(function (x) {
       var on = x.getAttribute("data-view") === state.view;
       x.classList.toggle("on", on);
       x.setAttribute("aria-pressed", on ? "true" : "false");
     });
     if (state.view === "table") ensureTableView();
-    var sec = $("#sections"), tbl = $("#tableView");
+    var sec = $("#sections"), tbl = $("#tableView"), lh = $("#listHead");
     if (sec) sec.hidden = state.view === "table";
     if (tbl) tbl.hidden = state.view !== "table";
+    if (lh) lh.hidden = state.view !== "list";
     applyFilters();
   }
-  var bar = $("#filterbar");
   function applyFilters() {
-    if (!bar) return;
     var cards = $$("#sections .card");
     cards.forEach(function (c) { c.classList.toggle("is-hidden", !rowShown(c)); });
     var total = 0;
@@ -182,7 +208,7 @@
     });
     if (state.view === "table") {
       ensureTableView();
-      var tbl = $("#tableView");
+      var tbl = d.getElementById("tableView");
       var visRows = 0;
       if (tbl) $$("tbody tr", tbl).forEach(function (r) { var on = rowShown(r); r.hidden = !on; if (on) visRows++; });
       total = visRows;
@@ -190,42 +216,66 @@
     var empty = $("#empty");
     if (empty) empty.style.display = total ? "none" : "block";
   }
-  function setSwitch(on) {
-    state.gift = !!on;
-    var sw = bar && bar.querySelector('input[data-f="gift"]');
-    if (sw) sw.checked = !!on;
+  function syncFilterUI() {
+    $$('[data-f="cat"]').forEach(function (b) {
+      var on = b.getAttribute("data-v") === state.cat;
+      b.classList.toggle("on", on);
+      b.setAttribute("aria-pressed", on ? "true" : "false");
+    });
+    $$('[data-f="rg"]').forEach(function (b) { b.classList.toggle("on", b.getAttribute("data-v") === state.rg); });
+    $$('input[data-f="gift"]').forEach(function (i) { i.checked = !!state.gift; });
+    $$('[data-f="ok"]').forEach(function (b) { b.classList.toggle("on", !!state.ok); });
+    moveSbPill();
+    var mc = $(".m-cats");
+    if (mc) { var on = mc.querySelector('.m-chip[data-v="' + state.cat + '"]'); if (on) movePill(mc, on); }
   }
+  function setSwitch(on) { state.gift = !!on; syncFilterUI(); }
   function bindFilters() {
-    if (!bar) return;
-    bar.addEventListener("click", function (e) {
+    d.addEventListener("click", function (e) {
       var vb = e.target.closest ? e.target.closest("[data-view]") : null;
       if (vb) { setView(vb.getAttribute("data-view")); return; }
       var t = e.target.closest ? e.target.closest("[data-f]") : null;
-      if (!t) return;
+      if (!t || t.tagName === "INPUT" || t.tagName === "LABEL") return;
       var kind = t.getAttribute("data-f");
       if (kind === "cat") {
-        state.cat = t.getAttribute("data-v");
-        $$('[data-f="cat"]', bar).forEach(function (x) { x.classList.toggle("on", x === t); });
-        movePill(t.parentElement, t);
+        var v = t.getAttribute("data-v");
+        if (state.cat === v) { moveSbPill(); return; }
+        state.cat = v;
+        syncFilterUI();
         applyFilters();
+        if (window.scrollY > 80) {
+          var reduce = false;
+          try { reduce = matchMedia("(prefers-reduced-motion: reduce)").matches; } catch (err) {}
+          window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" });
+        }
       } else if (kind === "rg") {
         state.rg = t.getAttribute("data-v");
-        $$('[data-f="rg"]', bar).forEach(function (x) { x.classList.toggle("on", x === t); });
+        syncFilterUI();
         applyFilters();
       } else if (kind === "ok") {
         state.ok = !state.ok;
-        t.classList.toggle("on", state.ok);
+        syncFilterUI();
         applyFilters();
       }
     });
-    var sw = bar.querySelector('input[data-f="gift"]');
-    if (sw) sw.addEventListener("change", function () { state.gift = sw.checked; applyFilters(); });
-    // URL 参数：?q= 与 ?gift=1
+    d.addEventListener("change", function (e) {
+      var t = e.target;
+      if (t && t.matches && t.matches('input[data-f="gift"]')) {
+        state.gift = !!t.checked;
+        syncFilterUI();
+        applyFilters();
+      }
+    });
+    var nav = $("[data-sb-nav]");
+    if (nav && window.ResizeObserver) {
+      try { new ResizeObserver(function () { moveSbPill(); }).observe(nav); } catch (err) {}
+    }
+    // URL 参数：?q= 与 ?gift=1 时切到"全部工具"；否则默认激活第一项"视频生成模型"
     try {
       var sp = new URLSearchParams(location.search);
       var q = sp.get("q");
-      if (q) { state.q = q.trim().toLowerCase(); }
-      if (sp.get("gift") === "1") setSwitch(true);
+      if (q) { state.q = q.trim().toLowerCase(); state.cat = "all"; }
+      if (sp.get("gift") === "1") { state.gift = true; state.cat = "all"; }
     } catch (e) { /* noop */ }
   }
 
@@ -258,15 +308,13 @@
   function heroText() {
     if (lang === "zh") {
       return {
-        title: "3 秒场景算账", live: "实时测算", retry: "抽卡倍率", link: "打开 3 分钟测算器 →",
-        foot: "口径：时长 × 单秒价 × 倍率，按区间下限排序", low: "最低", pricing: "pricing.html",
-        meta: function (sc) { return (sc.tab ? sc.tab.zh : sc.zh) + " · " + sc.sec + " 秒 · 按 " + heroCalc.mult.toFixed(1) + "× 倍率估算"; }
+        title: "3 秒场景算账", retry: "抽卡倍率", more: "完整测算器 →", pricing: "pricing.html",
+        low: "最低", su: " 秒"
       };
     }
     return {
-      title: "Instant Scene Cost", live: "Live estimate", retry: "Retry multiplier", link: "Open the 3-minute calculator →",
-      foot: "Estimate: duration × per-second rate × multiplier; ranked by low end", low: "Lowest", pricing: "pricing.html",
-      meta: function (sc) { return (sc.tab ? sc.tab.en : sc.en) + " · " + sc.sec + "s · at " + heroCalc.mult.toFixed(1) + "× retries"; }
+      title: "Instant Scene Cost", retry: "Retry multiplier", more: "Full calculator →", pricing: "pricing.html",
+      low: "Lowest", su: "s"
     };
   }
   function curSeg() {
@@ -280,7 +328,7 @@
     if (!SC.length) { box.innerHTML = ""; return false; }
     box.innerHTML =
       '<div class="calc-inner">' +
-      '<div class="calc-head"><span class="ch-t">' + esc(T.title) + '</span><span class="ch-r"><span class="ch-live">' + esc(T.live) + "</span>" + curSeg() + "</span></div>" +
+      '<div class="calc-top">' +
       '<div class="calc-tabs" role="tablist" aria-label="' + esc(T.title) + '">' +
       SC.map(function (s, i) {
         return '<button type="button" class="calc-tab' + (i === heroCalc.idx ? " on" : "") + '" role="tab" aria-selected="' + (i === heroCalc.idx) + '" data-scene-idx="' + i + '">' + esc(s.tab ? s.tab[lang] : s[lang]) + "</button>";
@@ -289,9 +337,11 @@
       '<div class="calc-ctrl"><label for="retryRange">' + esc(T.retry) + '</label>' +
       '<input id="retryRange" type="range" min="1" max="5" step="0.5" value="' + heroCalc.mult + '" aria-label="' + esc(T.retry) + '">' +
       "<output>" + heroCalc.mult.toFixed(1) + "×</output></div>" +
-      '<div class="calc-meta" data-calc-meta></div>' +
+      curSeg() +
+      '<a class="calc-more" href="' + T.pricing + '">' + esc(T.more) + "</a>" +
+      "</div>" +
       '<div class="calc-results" data-calc-results></div>' +
-      '<div class="calc-foot"><span>' + esc(T.foot) + '</span><a href="' + T.pricing + '">' + esc(T.link) + "</a></div></div>";
+      "</div>";
     return true;
   }
   function updateHeroCalc(box) {
@@ -303,8 +353,7 @@
     var base = rows.length ? rows[0].min : 0;
     var top = rows.slice(0, 3);
     var res = box.querySelector("[data-calc-results]");
-    var meta = box.querySelector("[data-calc-meta]");
-    if (meta) meta.textContent = T.meta(sc);
+    var secEff = Math.round(sc.sec * heroCalc.mult * 10) / 10;
     if (res) {
       res.innerHTML = top.map(function (r, i) {
         var nm = typeof r.it.n === "string" ? r.it.n : (r.it.n[lang] || r.it.n.zh);
@@ -312,9 +361,9 @@
         var delta = i === 0 ? T.low : "+" + fmtMoney(r.min - base);
         return '<a class="cr' + (i === 0 ? " top" : "") + '" href="' + esc(r.it.href) + '">' +
           '<span class="cr-n">' + esc(nm) + "</span>" +
-          '<span class="cr-t">' + total + "</span>" +
-          '<span class="cr-p">' + esc(fmtRate(r.it.ps || [0, 0])) + "</span>" +
           '<span class="cr-d ' + (i === 0 ? "low" : "up") + '">' + esc(delta) + "</span>" +
+          '<span class="cr-t">' + total + "</span>" +
+          '<span class="cr-p">' + esc(fmtRate(r.it.ps || [0, 0])) + " × " + secEff + T.su + "</span>" +
           "</a>";
       }).join("");
     }
@@ -475,8 +524,13 @@
     return out;
   }
   function runGiftAction() {
-    if (bar) { setSwitch(true); applyFilters(); closeCmdk(); var f = $("#sections"); if (f && f.scrollIntoView) f.scrollIntoView({ block: "start" }); }
-    else location.href = lang === "zh" ? "/?gift=1" : "/en/?gift=1";
+    if (!$("[data-f]")) { location.href = lang === "zh" ? "/?gift=1" : "/en/?gift=1"; return; }
+    state.gift = true;
+    state.cat = "all";
+    syncFilterUI();
+    applyFilters();
+    closeCmdk();
+    window.scrollTo({ top: 0, behavior: "smooth" });
   }
   function renderCmdk(q) {
     if (!cmdk.el) return;
@@ -643,17 +697,17 @@
       if (tip.contains(t)) { clearTimeout(closeT); clearTimeout(openT); return; }
       var c = t.closest ? t.closest(".card") : null;
       if (!c) return;
-      var head = t.closest ? t.closest(".c-top") : null;
+      var head = t.closest ? t.closest(".c-id") : null;
       if (!head) return;
       clearTimeout(closeT);
       if (cur === c && tip.classList.contains("on")) return;
       if (cur && cur !== c) { tip.classList.remove("on"); cur = null; }
       clearTimeout(openT);
-      openT = setTimeout(function () { show(c, head); }, 240);
+      openT = setTimeout(function () { show(c, head); }, 220);
     });
     d.addEventListener("pointerout", function (e) {
       var t = e.target;
-      var head = t.closest ? t.closest(".c-top") : null;
+      var head = t.closest ? t.closest(".c-id") : null;
       if (!head) return;
       var to = e.relatedTarget;
       if (!to) { clearTimeout(openT); hideSoon(); return; }
@@ -689,6 +743,64 @@
     } catch (e) { /* noop */ }
   }
 
+  /* ---------- 8.5 侧边栏折叠（图标窄栏，248px <-> 64px）+ 折叠态深色微提示 ---------- */
+  function bindSidebar() {
+    var shell = $("#shell");
+    if (!shell) return;
+    var tip = $("#sbTip");
+    var KEY = "avc-sb-collapsed";
+    var openT = null, closeT = null;
+    function apply(on, persist) {
+      shell.classList.toggle("collapsed", !!on);
+      var btn = $("[data-sb-toggle]");
+      if (btn) {
+        btn.setAttribute("aria-expanded", on ? "false" : "true");
+        btn.setAttribute("data-tip", on ? (lang === "zh" ? "展开侧边栏 [" : "Expand sidebar [") : (lang === "zh" ? "折叠侧边栏 [" : "Collapse sidebar ["));
+      }
+      if (persist) { try { localStorage.setItem(KEY, on ? "1" : "0"); } catch (e) {} }
+      if (tip) tip.classList.remove("on");
+      setTimeout(moveSbPill, 260);
+    }
+    try { if (localStorage.getItem(KEY) === "1") apply(true, false); } catch (e) {}
+    d.addEventListener("click", function (e) {
+      var t = e.target.closest ? e.target.closest("[data-sb-toggle]") : null;
+      if (t) { apply(!shell.classList.contains("collapsed"), true); return; }
+    });
+    d.addEventListener("keydown", function (e) {
+      if (e.key !== "[" || e.metaKey || e.ctrlKey || e.altKey) return;
+      var el = e.target;
+      if (el && (/^(INPUT|TEXTAREA|SELECT)$/.test(el.tagName) || el.isContentEditable)) return;
+      e.preventDefault();
+      apply(!shell.classList.contains("collapsed"), true);
+    });
+    if (tip) {
+      d.addEventListener("pointerover", function (e) {
+        if (e.pointerType && e.pointerType !== "mouse") return;
+        if (!shell.classList.contains("collapsed")) return;
+        var t = e.target.closest ? e.target.closest("[data-tip]") : null;
+        if (!t || !t.closest(".sb")) return;
+        clearTimeout(openT); clearTimeout(closeT);
+        openT = setTimeout(function () {
+          var r = t.getBoundingClientRect();
+          tip.textContent = t.getAttribute("data-tip") || "";
+          tip.classList.add("on");
+          var w = tip.offsetWidth, h = tip.offsetHeight;
+          var x = Math.min(innerWidth - w - 8, r.right + 10);
+          var y = Math.max(8, Math.min(innerHeight - h - 8, r.top + (r.height - h) / 2));
+          tip.style.left = Math.max(8, x) + "px";
+          tip.style.top = y + "px";
+        }, 70);
+      });
+      d.addEventListener("pointerout", function (e) {
+        var t = e.target.closest ? e.target.closest("[data-tip]") : null;
+        if (!t) return;
+        clearTimeout(openT);
+        closeT = setTimeout(function () { tip.classList.remove("on"); }, 60);
+      });
+      addEventListener("scroll", function () { tip.classList.remove("on"); }, { passive: true });
+    }
+  }
+
   /* ---------- boot ---------- */
   function boot() {
     applyExpiry();
@@ -699,7 +811,9 @@
     bindCmdk();
     bindHoverCard();
     bindGeoBanner();
-    if (bar) applyFilters();
+    bindSidebar();
+    syncFilterUI();
+    applyFilters();
     refreshPills();
   }
   if (d.readyState === "loading") d.addEventListener("DOMContentLoaded", boot);
