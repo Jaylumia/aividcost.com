@@ -2,6 +2,7 @@
   "name": "ai-video-dir",
   "main": "src/worker.js",
   "compatibility_date": "2026-12-01",
+  "workers_dev": false,
   "assets": {
     "directory": "./public",
     "binding": "ASSETS",

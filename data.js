@@ -16,7 +16,7 @@ window.SITES = [
   { c: "model", n: "智谱清影", o: "智谱 AI", u: "chatglm.cn", k: "零成本入门，基础生成免费", d: "基础视频生成能力免费开放，适合零成本试用。能力属基础档，不适合作为主生产线。", t: ["免费", "基础生成"] },
   { c: "model", n: "PixVerse", o: "爱诗科技", u: "pixverse.ai", k: "社媒特效模板、多画幅与批量脚本", d: "以模板特效见长，提供 Canvas 节点画布与 CLI，适合工程化批量脚本。", t: ["V6", "CLI", "节点画布"] },
   { c: "model", n: "SkyReels", o: "昆仑万维", u: "skyreels.ai", k: "多引擎聚合，音画同出与短剧出海", d: "音画同出，集成 Veo 3.1、Sora 2、可灵、Seedance 等多家引擎。曾开源国内首个面向 AI 短剧的视频模型。", t: ["V4", "音画同出", "出海"] },
-  { c: "model", n: "火山引擎方舟", o: "字节跳动", u: "volcengine.com", k: "企业级 API，Seedance / Seedream 批量调用", d: "Seedance / Seedream 的 API 出口。批量调用或接入自有系统时使用此入口。新版 Seedance（业内预期 2.6）于 12-16 在 FORCE 大会亮相。", t: ["API", "Seedance 2.6 预告", "企业"] },
+  { c: "model", n: "火山引擎方舟", o: "字节跳动", u: "volcengine.com", k: "企业级 API，Seedance 2.6 / Seedream 批量调用", d: "Seedance / Seedream 的 API 出口。Seedance 2.6 与 2.6 Flash 已于 2026-12-16 发布、12-18 上线 API：旗舰版 720p ¥1.5/秒、1080p ¥3.7/秒、4K ¥6.0/秒；Flash 720p ¥0.6/秒、1080p ¥1.2/秒。", t: ["API", "Seedance 2.6", "企业"] },
   { c: "model", n: "百度蒸汽机 MuseSteamer", o: "百度", u: "", k: "多人对话与中文语音还原", d: "多人对话音视频一体化生成，中文语音细节还原度高，支持数十种运镜语言。", t: ["多人对话", "中文语料", "待核验"], ck: 1 },
   { c: "model", n: "讯飞绘镜", o: "科大讯飞", u: "", k: "PPT 转视频与知识类配音", d: "偏向科普与教学场景：支持 PPT 一键成片、配音与图表，适合知识类视频，不面向剧情创作。", t: ["PPT 成片", "科普", "待核验"], ck: 1 },
 

@@ -1,0 +1,230 @@
+// aividcost.com 8 字段 SEO 体检（零依赖，Node 18+）
+// 用法：node scripts/seo-audit.mjs
+// 检查：Title、Meta description、Canonical、Hreflang（按双语配对校验）、og:image 文件存在性、
+//       H1 数量、正文字数、站内死链、锚文本“蚕食”冲突（同一锚文本指向多个 URL）、sitemap 漏链/多余项。
+
+import fs from "node:fs";
+import path from "node:path";
+
+const DOMAIN = "https://aividcost.com";
+const ROOT_CANDIDATES = ["public", "dist", "."];
+const SITE_ROOT =
+  ROOT_CANDIDATES.find((dir) => fs.existsSync(path.join(dir, "index.html"))) || ".";
+
+const IGNORE_DIRS = new Set(["node_modules", ".git", "functions", "scripts", "src"]);
+const GENERIC_ANCHORS = new Set([
+  "详情", "查看", "查看详情", "立即查看", "官网", "访问官网", "价格", "比价",
+  "首页", "返回首页", "中文", "english", "en", "zh", "read more", "details",
+  "pricing", "compare", "official", "official site", "home", "learn more", "view"
+]);
+
+function walkHtml(dir, list = []) {
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    if (IGNORE_DIRS.has(entry.name)) continue;
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) walkHtml(full, list);
+    else if (entry.isFile() && entry.name.endsWith(".html")) list.push(full);
+  }
+  return list;
+}
+
+function fileToUrl(filePath) {
+  let rel = path.relative(SITE_ROOT, filePath).replace(/\\/g, "/");
+  if (rel === "index.html") return `${DOMAIN}/`;
+  if (rel.endsWith("/index.html")) return `${DOMAIN}/${rel.slice(0, -10)}`;
+  return `${DOMAIN}/${rel}`;
+}
+
+function counterpartUrl(expectedUrl) {
+  const rest = expectedUrl.slice(DOMAIN.length);
+  if (rest === "/") return `${DOMAIN}/en/`;
+  if (rest.startsWith("/en/")) return DOMAIN + rest.slice(3);
+  return DOMAIN + "/en" + rest;
+}
+
+function resolveInternalPath(href, currentFile) {
+  const clean = href.split("#")[0].split("?")[0].trim();
+  if (!clean || clean.startsWith("mailto:") || clean.startsWith("tel:") || clean.startsWith("javascript:")) {
+    return null;
+  }
+  if (/^https?:\/\//i.test(clean)) {
+    if (!clean.startsWith(DOMAIN)) return null;
+    return clean.slice(DOMAIN.length) || "/";
+  }
+  const currentRelDir = path.dirname(path.relative(SITE_ROOT, currentFile)).replace(/\\/g, "/");
+  const baseDir = currentRelDir === "." ? "/" : `/${currentRelDir}/`;
+  const resolved = path.posix.resolve(baseDir, clean);
+  return clean.endsWith("/") && !resolved.endsWith("/") ? `${resolved}/` : resolved;
+}
+
+function localPathExists(urlPath) {
+  const trimmed = urlPath.replace(/^\/+/, "");
+  if (!trimmed) return fs.existsSync(path.join(SITE_ROOT, "index.html"));
+  const direct = path.join(SITE_ROOT, trimmed);
+  if (fs.existsSync(direct) && fs.statSync(direct).isFile()) return true;
+  if (fs.existsSync(path.join(direct, "index.html"))) return true;
+  if (fs.existsSync(`${direct}.html`)) return true;
+  return false;
+}
+
+function stripTags(html) {
+  return html
+    .replace(/<script[\s\S]*?<\/script>/gi, " ")
+    .replace(/<style[\s\S]*?<\/style>/gi, " ")
+    .replace(/<[^>]+>/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function extractAttr(tag, attr) {
+  // 用同一个引号字符作定界，避免 content="Runway's ..." 里的撇号提前截断
+  const m = tag.match(new RegExp(`${attr}\\s*=\\s*(["'])([\\s\\S]*?)\\1`, "i"));
+  return m ? m[2].trim() : "";
+}
+
+const htmlFiles = walkHtml(SITE_ROOT).sort();
+const sitemapPath = path.join(SITE_ROOT, "sitemap.xml");
+const sitemapUrls = new Set();
+
+if (fs.existsSync(sitemapPath)) {
+  const xml = fs.readFileSync(sitemapPath, "utf8");
+  for (const m of xml.matchAll(/<loc>\s*([^<]+?)\s*<\/loc>/gi)) {
+    sitemapUrls.add(m[1].trim());
+  }
+}
+
+// 第一遍：收集全部页面 URL，用于判断某页是否存在双语镜像
+const allPageUrls = new Set(htmlFiles.map((f) => fileToUrl(f)));
+
+const fixes = [];
+const pageSummaries = [];
+const anchorMap = { zh: new Map(), en: new Map() };
+
+for (const file of htmlFiles) {
+  const html = fs.readFileSync(file, "utf8");
+  const expectedUrl = fileToUrl(file);
+  const lang = /\/en\//.test(expectedUrl) || expectedUrl.endsWith("/en/") ? "en" : "zh";
+
+  const title = (html.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1] || "").trim();
+  const metaDescTag = html.match(/<meta[^>]*name=["']description["'][^>]*>/i)?.[0] || "";
+  const metaDesc = extractAttr(metaDescTag, "content");
+  const canonicalTag = html.match(/<link[^>]*rel=["']canonical["'][^>]*>/i)?.[0] || "";
+  const canonical = extractAttr(canonicalTag, "href");
+  const ogImgTag = html.match(/<meta[^>]*property=["']og:image["'][^>]*>/i)?.[0] || "";
+  const ogImg = extractAttr(ogImgTag, "content");
+
+  const hreflangs = [...html.matchAll(/<link[^>]*rel=["']alternate["'][^>]*>/gi)].map((m) => ({
+    lang: extractAttr(m[0], "hreflang"),
+    href: extractAttr(m[0], "href")
+  }));
+
+  // 链接与标题只看可见 HTML，避免把内联脚本里的模板字符串当成真实链接
+  const visible = html.replace(/<script[\s\S]*?<\/script>/gi, " ").replace(/<style[\s\S]*?<\/style>/gi, " ");
+  const h1List = [...visible.matchAll(/<h1[^>]*>([\s\S]*?)<\/h1>/gi)].map((m) => stripTags(m[1]));
+  const h2List = [...visible.matchAll(/<h2[^>]*>([\s\S]*?)<\/h2>/gi)].map((m) => stripTags(m[1]));
+  const bodyText = stripTags(html.match(/<body[\s\S]*<\/body>/i)?.[0] || html);
+  const textLen = lang === "en" ? bodyText.split(/\s+/).filter(Boolean).length : bodyText.replace(/\s+/g, "").length;
+
+  const pageFixes = [];
+  const titleMax = lang === "en" ? 95 : 75;
+  if (!title || title.length < 15 || title.length > titleMax) pageFixes.push(`Title 异常(${title.length}字)`);
+  if (!metaDesc || metaDesc.length < 40) pageFixes.push(`Meta description 过短/缺失(${metaDesc.length}字)`);
+  if (canonical !== expectedUrl) pageFixes.push(`Canonical 不匹配: 实际="${canonical}" 预期="${expectedUrl}"`);
+  if (h1List.length !== 1) pageFixes.push(`H1 数量应为 1，实际为 ${h1List.length}`);
+  if (textLen < 120) pageFixes.push(`正文过薄(${textLen}${lang === "en" ? " words" : " 字"})`);
+
+  // Hreflang：自身语言的 hreflang 必须指向自己；若存在双语镜像，则两种语言都必须声明；x-default 必须存在
+  const hlMap = new Map(hreflangs.map((h) => [h.lang, h.href]));
+  const selfKey = lang === "en" ? "en" : "zh-CN";
+  const pairExists = allPageUrls.has(counterpartUrl(expectedUrl));
+  if (hlMap.get(selfKey) !== expectedUrl) {
+    pageFixes.push(`hreflang ${selfKey} 未指向本页: ${hlMap.get(selfKey) || "缺失"}`);
+  }
+  if (!hlMap.get("x-default")) pageFixes.push("缺少 hreflang x-default");
+  if (pairExists) {
+    const otherKey = lang === "en" ? "zh-CN" : "en";
+    if (hlMap.get(otherKey) !== counterpartUrl(expectedUrl)) {
+      pageFixes.push(`hreflang ${otherKey} 未指向配对页: ${hlMap.get(otherKey) || "缺失"}`);
+    }
+  }
+  for (const hl of hreflangs) {
+    if (!hl.href.startsWith(DOMAIN)) pageFixes.push(`hreflang 非正式绝对路径: ${hl.href}`);
+  }
+
+  if (!ogImg || !ogImg.startsWith(DOMAIN)) {
+    pageFixes.push(`og:image 缺失或非绝对路径: ${ogImg}`);
+  } else if (!localPathExists(ogImg.slice(DOMAIN.length))) {
+    pageFixes.push(`og:image 本地文件不存在: ${ogImg}`);
+  }
+
+  if (/yourdomain\.com|example\.com|\.pages\.dev|\.workers\.dev/i.test(html)) {
+    pageFixes.push("页面包含占位域名或预览域名残留");
+  }
+
+  let internalCount = 0;
+  for (const m of visible.matchAll(/<a\b([^>]*)>([\s\S]*?)<\/a>/gi)) {
+    const href = extractAttr(m[1], "href");
+    const internalPath = resolveInternalPath(href, file);
+    if (!internalPath) continue;
+    internalCount++;
+
+    if (!localPathExists(internalPath)) {
+      pageFixes.push(`站内死链: ${href} -> ${internalPath}`);
+    }
+
+    const anchorText = stripTags(m[2]).toLowerCase();
+    if (anchorText.length >= 4 && !GENERIC_ANCHORS.has(anchorText)) {
+      const normalizedTarget = internalPath.endsWith("/index.html")
+        ? internalPath.slice(0, -10)
+        : internalPath.endsWith("index.html") && !internalPath.includes("/", 1)
+          ? "/"
+          : internalPath;
+      if (!anchorMap[lang].has(anchorText)) anchorMap[lang].set(anchorText, new Set());
+      anchorMap[lang].get(anchorText).add(normalizedTarget);
+    }
+  }
+
+  const inSitemap = sitemapUrls.has(expectedUrl);
+  if (!inSitemap) pageFixes.push("未收录进 sitemap.xml");
+
+  for (const f of pageFixes) fixes.push(`[FIX] ${expectedUrl} -> ${f}`);
+
+  pageSummaries.push(
+    `${pageFixes.length === 0 ? "PASS" : "FIX "} | ${expectedUrl} | T:${title.length} | H1:${h1List.length} H2:${h2List.length} | Len:${textLen} | InLinks:${internalCount} | Sitemap:${inSitemap ? "Y" : "N"}`
+  );
+}
+
+// 1. Sitemap 指向不存在页面
+for (const sUrl of sitemapUrls) {
+  if (!allPageUrls.has(sUrl)) fixes.push(`[FIX] sitemap.xml 包含不存在的本地页面: ${sUrl}`);
+}
+
+// 2. 必备页面（Seedance 2.6 / 3.0 双语）
+const requiredUrls = [
+  `${DOMAIN}/seedance/`,
+  `${DOMAIN}/seedance/2-6.html`,
+  `${DOMAIN}/seedance/3-0.html`,
+  `${DOMAIN}/en/seedance/`,
+  `${DOMAIN}/en/seedance/2-6.html`,
+  `${DOMAIN}/en/seedance/3-0.html`
+];
+for (const reqUrl of requiredUrls) {
+  if (!allPageUrls.has(reqUrl)) fixes.push(`[FIX] 缺少目标页面: ${reqUrl}`);
+}
+
+// 3. 锚文本蚕食冲突（同一语言下，同一锚文本指向多个不同目标）
+for (const lang of ["zh", "en"]) {
+  for (const [anchor, targets] of anchorMap[lang].entries()) {
+    if (targets.size > 1) {
+      fixes.push(`[FIX] 锚文本蚕食(${lang}): "${anchor}" 同时指向了 ${[...targets].join(" 和 ")}`);
+    }
+  }
+}
+
+console.log(`\n=== aividcost.com 8字段压缩体检报告 (根目录: ${SITE_ROOT}, 共 ${htmlFiles.length} 页) ===\n`);
+console.log(pageSummaries.join("\n"));
+console.log(`\n=== 诊断汇总: ${fixes.length === 0 ? "ALL PASS (0 FIX)" : `${fixes.length} 项待修复`} ===\n`);
+if (fixes.length > 0) {
+  console.log(fixes.join("\n"));
+  process.exit(1);
+}

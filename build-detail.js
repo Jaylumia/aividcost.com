@@ -101,7 +101,7 @@ function buildPage(s, d, lang) {
   const depth = isZh ? 2 : 3;
   const pre = "../".repeat(depth);
   const otherPre = isZh ? pre + "en/tools/" + slug + "/" : pre + "tools/" + slug + "/";
-  const zhPath = `tools/${slug}/index.html`, enPath = `en/tools/${slug}/index.html`;
+  const zhPath = `tools/${slug}/`, enPath = `en/tools/${slug}/`;
   const canonical = `${DOM}/${isZh ? zhPath : enPath}`;
   const ogImg = `${DOM}/assets/og/default-${lang}.png`;
 
@@ -128,7 +128,7 @@ function buildPage(s, d, lang) {
     : `${name}: pricing, free tier and who it is (not) for - Juzhao Directory`;
   const desc = isZh
     ? `${name}（${ORG}）：${tagline} 查看定价、免费额度、适用场景与同类对比。`
-    : `${name} (${ORG}): ${tagline} Pricing, free credits, best fit and alternatives.`;
+    : `${name} (${ORG}): ${tagline} Compare per-second pricing, free credits, best fit and alternatives.`;
 
   const ld = {
     "@context": "https://schema.org",

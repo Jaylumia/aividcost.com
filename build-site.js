@@ -121,13 +121,16 @@ const UI = {
     banner: "It looks like your browser is in Chinese. Switch to 中文?", bannerBtn: "切换到中文", bannerNo: "Dismiss" }
 };
 
+const pageUrlPath = (p) => (p === "index.html" ? "" : p.endsWith("/index.html") ? p.slice(0, -10) : p);
+const absUrl = (p) => `${DOM}/${pageUrlPath(p)}`;
+
 function headMeta(p) {
-  const url = DOM + "/" + p.path;
+  const url = absUrl(p.path);
   let hreflang = "";
   if (p.alt) {
-    if (p.alt.zh) hreflang += `<link rel="alternate" hreflang="zh-CN" href="${DOM}/${p.alt.zh}">\n`;
-    if (p.alt.en) hreflang += `<link rel="alternate" hreflang="en" href="${DOM}/${p.alt.en}">\n`;
-    hreflang += `<link rel="alternate" hreflang="x-default" href="${DOM}/${p.alt.en || p.alt.zh}">\n`;
+    if (p.alt.zh) hreflang += `<link rel="alternate" hreflang="zh-CN" href="${absUrl(p.alt.zh)}">\n`;
+    if (p.alt.en) hreflang += `<link rel="alternate" hreflang="en" href="${absUrl(p.alt.en)}">\n`;
+    hreflang += `<link rel="alternate" hreflang="x-default" href="${absUrl(p.alt.en || p.alt.zh)}">\n`;
   }
   return `<title>${esc(p.title)}</title>
 <meta name="description" content="${esc(p.desc)}">
@@ -169,7 +172,7 @@ ${headMeta(p)}
 </head>
 <body>
 <header class="hd"><div class="wrap hd-in">
-  <a class="brand" href="${pre}index.html"><i>${p.lang === "zh" ? "剧" : "J"}</i>${ui.brand}</a>
+  <a class="brand" href="${pre}${p.lang === "zh" ? "index.html" : "en/index.html"}"><i>${p.lang === "zh" ? "剧" : "J"}</i>${ui.brand}</a>
   <span class="sp"></span>
   <nav class="nav">${nav}</nav>
   <a class="lng" href="${otherHref}" data-lang-switch>${ui.other}</a>
@@ -179,7 +182,7 @@ ${body}
 <footer class="ft">
   <p>${ui.foot}</p>
   <div class="fl">${fl}</div>
-  <p>${p.lang === "zh" ? "价格核对 2026-12-18 · 链接巡检 2026-12-18 · 汇率基准 1 USD = 6.7 CNY · 收录不等于推荐。" : "Prices checked 2026-12-18 · Links checked 2026-12-18 · FX baseline 1 USD = 6.7 CNY · Listing is not an endorsement."}</p>
+  <p>${p.lang === "zh" ? "价格核对 2026-12-19 · 链接巡检 2026-12-18 · 汇率基准 1 USD = 6.7 CNY · 收录不等于推荐。" : "Prices checked 2026-12-19 · Links checked 2026-12-18 · FX baseline 1 USD = 6.7 CNY · Listing is not an endorsement."}</p>
 </footer>
 </main>
 <div id="geobanner" hidden></div>
@@ -268,6 +271,9 @@ CATS.forEach(c => {
 });
 
 /* ---------------- seedance cluster ---------------- */
+function sLink(lang, pre, file) {
+  return pre + (lang === "zh" ? "seedance/" + file : "en/seedance/" + file);
+}
 function seedanceHub(lang, pre) {
   const T = PAGES.seedance[lang];
   const isZh = lang === "zh";
@@ -276,74 +282,128 @@ function seedanceHub(lang, pre) {
 <header class="hero">
   <h1>${isZh ? "Seedance 是什么？" : "What is Seedance?"}</h1>
   <p class="lead">${esc(T.hero)}</p>
-  <div class="meta"><span class="tag ac">${isZh ? "字节跳动 Seed" : "ByteDance Seed"}</span><span class="tag">${isZh ? "最新 2.5 · 2.6 预告" : "Latest 2.5 · 2.6 teased"}</span><span class="tag">${isZh ? "核对 2026-12-18" : "Checked 2026-12-18"}</span></div>
+  <div class="meta"><span class="tag ac">${isZh ? "字节跳动 Seed" : "ByteDance Seed"}</span><span class="tag">${isZh ? "最新 2.6 · 3.0 预告" : "Latest 2.6 · 3.0 announced"}</span><span class="tag">${isZh ? "核对 2026-12-19" : "Checked 2026-12-19"}</span></div>
 </header>
+<section><div class="note"><b>${isZh ? "当前版本：" : "Current version:"}</b> ${isZh ? "Seedance 2.6 已于 2026-12-16 发布、12-18 上线 API（旗舰版与 Flash 两档）。3.0 仍处于开发中，官方口径为 2027 年初。" : "Seedance 2.6 was released on Dec 16, 2026 and its API went live on Dec 18 (flagship and Flash). 3.0 is still in development, officially expected in early 2027."} <a href="${sLink(lang, pre, "2-6.html")}"><b>${isZh ? "查看 Seedance 2.6 →" : "Seedance 2.6 details →"}</b></a> · <a href="${sLink(lang, pre, "3-0.html")}">${isZh ? "查看 Seedance 3.0 进展 →" : "Seedance 3.0 status →"}</a></div></section>
 <section><h2>${isZh ? "版本演进" : "Version history"}</h2>
-<table><thead><tr><th>${isZh ? "版本" : "Version"}</th><th>${isZh ? "时间" : "Date"}</th><th>${isZh ? "要点" : "What changed"}</th></tr></thead><tbody>
+<div style="overflow-x:auto"><table><thead><tr><th>${isZh ? "版本" : "Version"}</th><th>${isZh ? "时间" : "Date"}</th><th>${isZh ? "要点" : "What changed"}</th></tr></thead><tbody>
 ${T.versions.map(v => `<tr><td><b>${esc(v[0])}</b></td><td class="num">${esc(v[1])}</td><td>${esc(v[2])}</td></tr>`).join("")}
-</tbody></table></section>
+</tbody></table></div></section>
 <section><h2>${isZh ? "价格：每秒多少钱" : "Price: cost per second"}</h2><p>${esc(T.price)}</p>
-<div class="cta"><a class="btn" href="${pre}${isZh ? "seedance/2-5.html" : "en/seedance/2-5.html"}">${isZh ? "查看 Seedance 2.5 →" : "Seedance 2.5 details →"}</a><a class="btn ghost" href="${pre}${isZh ? "pricing.html" : "en/pricing.html"}">${isZh ? "完整价格对照 →" : "Full pricing table →"}</a></div></section>
+<div class="cta"><a class="btn" href="${sLink(lang, pre, "2-6.html")}">${isZh ? "查看 Seedance 2.6 →" : "Seedance 2.6 details →"}</a><a class="btn ghost" href="${pre}${isZh ? "pricing.html" : "en/pricing.html"}">${isZh ? "完整价格对照 →" : "Full pricing table →"}</a></div></section>
 <section><h2>${isZh ? "在哪里用" : "Where to use it"}</h2>
-<table><thead><tr><th>${isZh ? "入口" : "Entry"}</th><th>${isZh ? "说明" : "Notes"}</th></tr></thead><tbody>
+<div style="overflow-x:auto"><table><thead><tr><th>${isZh ? "入口" : "Entry"}</th><th>${isZh ? "说明" : "Notes"}</th></tr></thead><tbody>
 ${T.where.map(w => `<tr><td><b>${esc(w[0])}</b></td><td>${esc(w[1])}</td></tr>`).join("")}
-</tbody></table></section>
+</tbody></table></div></section>
 <section><h2>${isZh ? "同价位替代" : "Same-budget alternatives"}</h2><p>${esc(T.alt)}</p>
-<div class="rel"><a href="${pre}${isZh ? "tools/kling-ai/" : "en/tools/kling-ai/"}">Kling 4.5 Preview</a><a href="${pre}${isZh ? "tools/runway/" : "en/tools/runway/"}">Runway</a><a href="${pre}${isZh ? "tools/jimeng/" : "en/tools/jimeng/"}">${isZh ? "即梦" : "Jimeng"}</a><a href="${pre}${isZh ? "seedance/2-0.html" : "en/seedance/2-0.html"}">Seedance 2.0</a></div></section>
+<div class="rel"><a href="${pre}${isZh ? "tools/kling-ai/" : "en/tools/kling-ai/"}">Kling 4.5 Preview</a><a href="${pre}${isZh ? "tools/runway/" : "en/tools/runway/"}">Runway</a><a href="${pre}${isZh ? "tools/jimeng/" : "en/tools/jimeng/"}">${isZh ? "即梦" : "Jimeng"}</a><a href="${sLink(lang, pre, "2-0.html")}">Seedance 2.0</a></div></section>
+<section><h2>FAQ</h2><div class="faq">${T.faq.map(q => `<details><summary>${esc(q[0])}</summary><p>${esc(q[1])}</p></details>`).join("")}</div></section>`;
+}
+function seedance26(lang, pre) {
+  const T = PAGES.seedance[lang].s26;
+  const isZh = lang === "zh";
+  return `
+<nav class="crumb"><a href="${pre}${isZh ? "index.html" : "en/index.html"}">${isZh ? "首页" : "Home"}</a> / <a href="${sLink(lang, pre, "index.html")}">Seedance</a> / <span>2.6</span></nav>
+<header class="hero"><h1>${esc(T.h1)}</h1>
+<p class="lead">${esc(T.lead)}</p>
+<div class="meta">${T.badges.map((b, i) => `<span class="tag${i === 0 ? " ok" : i === 3 ? "" : " ac"}">${esc(b)}</span>`).join("")}</div></header>
+<section><h2>${isZh ? "核心参数与价格对照" : "Specs and pricing at a glance"}</h2>
+<div style="overflow-x:auto"><table><thead><tr>${T.tableHead.map((h, i) => `<th${i ? ' class="num"' : ""}>${esc(h)}</th>`).join("")}</tr></thead><tbody>
+${T.rows.map(r => `<tr><td><b>${esc(r[0])}</b></td><td>${esc(r[1])}</td><td>${esc(r[2])}</td></tr>`).join("")}
+</tbody></table></div>
+<div class="note">${isZh ? "价格来源：火山引擎方舟 / BytePlus ModelArk 公开刊例，核对于 2026-12-19。实际扣费以官方结算页为准。" : "Prices: Volcengine Ark and BytePlus ModelArk public list prices, checked 2026-12-19. Actual billing follows the official checkout."}</div></section>
+<section><h2>${isZh ? "相对 2.5 的主要变化" : "What changed from 2.5"}</h2>
+<ul style="margin:8px 0;padding-left:18px;color:var(--tx-2);line-height:1.85">${T.changes.map(c => `<li>${esc(c)}</li>`).join("")}</ul></section>
+<section><h2>${isZh ? "一集 3 分钟要多少钱" : "What a 3-minute episode costs"}</h2><p>${esc(T.episode)}</p>
+<div class="note"><b>${isZh ? "工作流建议：" : "Workflow tips:"}</b> ${T.tips.map(esc).join(isZh ? " " : " ")}</div>
+<div class="cta"><a class="btn" href="${pre}${isZh ? "pricing.html" : "en/pricing.html"}">${isZh ? "完整价格对照与测算 →" : "Full pricing table and calculator →"}</a><a class="btn ghost" href="${sLink(lang, pre, "2-5.html")}">${isZh ? "对比 Seedance 2.5" : "Compare Seedance 2.5"}</a></div></section>
+<section><h2>FAQ</h2><div class="faq">${T.faq.map(q => `<details${1 ? " open" : ""}><summary>${esc(q[0])}</summary><p>${esc(q[1])}</p></details>`).join("")}</div></section>
+<section><div class="rel"><a href="${sLink(lang, pre, "index.html")}">← ${isZh ? "Seedance 总览" : "Seedance hub"}</a><a href="${sLink(lang, pre, "2-5.html")}">Seedance 2.5</a><a href="${sLink(lang, pre, "3-0.html")}">Seedance 3.0</a><a href="${pre}${isZh ? "pricing.html" : "en/pricing.html"}">${isZh ? "价格对照" : "Pricing"}</a></div></section>`;
+}
+function seedance30(lang, pre) {
+  const T = PAGES.seedance[lang].s30;
+  const isZh = lang === "zh";
+  return `
+<nav class="crumb"><a href="${pre}${isZh ? "index.html" : "en/index.html"}">${isZh ? "首页" : "Home"}</a> / <a href="${sLink(lang, pre, "index.html")}">Seedance</a> / <span>3.0</span></nav>
+<header class="hero"><h1>${esc(T.h1)}</h1>
+<p class="lead">${esc(T.lead)}</p>
+<div class="meta">${T.badges.map((b, i) => `<span class="tag${i === 0 ? " warn" : i === 3 ? "" : " ac"}">${esc(b)}</span>`).join("")}</div></header>
+<section><h2>${isZh ? "已确认与未公布" : "Confirmed vs not published"}</h2>
+<div style="overflow-x:auto"><table><thead><tr><th style="width:26%">${esc(T.factsHead[0])}</th><th>${esc(T.factsHead[1])}</th></tr></thead><tbody>
+${T.facts.map(r => `<tr><td><b>${esc(r[0])}</b></td><td>${esc(r[1])}</td></tr>`).join("")}
+</tbody></table></div></section>
+<section><h2>${isZh ? "现在想用 Seedance，怎么选" : "Need Seedance now? What to use instead"}</h2>
+<p>${isZh ? "Seedance 3.0 发布前，可用版本为 Seedance 2.6 与 2.6 Flash（2026-12-16 发布，12-18 上线 API）。现在积累的提示词、参考图与工作流在 3.0 发布后仍可复用，不必为等待新版本停工。" : "Until Seedance 3.0 ships, the available versions are Seedance 2.6 and 2.6 Flash (released Dec 16, 2026; API live Dec 18). Prompts, reference images and workflows built now carry over when 3.0 arrives, so there is no reason to stop production while waiting."}</p>
+<div class="rel"><a href="${sLink(lang, pre, "2-6.html")}">${isZh ? "Seedance 2.6（最新版本）→" : "Seedance 2.6 (latest version) →"}</a><a href="${pre}${isZh ? "pricing.html" : "en/pricing.html"}">${isZh ? "单秒成本与 3 分钟测算 →" : "Per-second costs and 3-minute budget →"}</a><a href="${sLink(lang, pre, "index.html")}">${isZh ? "Seedance 版本总览 →" : "Seedance version history →"}</a></div></section>
 <section><h2>FAQ</h2><div class="faq">${T.faq.map(q => `<details><summary>${esc(q[0])}</summary><p>${esc(q[1])}</p></details>`).join("")}</div></section>`;
 }
 function seedanceVersion(lang, pre, ver) {
   const isZh = lang === "zh";
   const T = PAGES.seedance[lang];
   if (ver === "2-5") {
-    const ep = isZh ? "按 ¥3.74/秒算，3 分钟（180 秒）约 ¥673；按 2.5 次重试约 ¥1,683。作为对比：HappyWan ¥216、MAGI-2 ¥90。" : "At ¥3.74/sec a 3-minute (180s) episode costs about ¥673; with 2.5x retries about ¥1,683. For comparison: HappyWan ¥216, MAGI-2 ¥90.";
+    const ep = isZh ? "按 ¥3.74/秒算，3 分钟（180 秒）约 ¥673；按 2.5 次重试约 ¥1,683。作为对比：Seedance 2.6 旗舰版 1080p ¥3.7/秒（3 分钟约 ¥666），2.6 Flash 1080p ¥1.2/秒（约 ¥216），HappyWan ¥216、MAGI-2 ¥90。" : "At ¥3.74/sec a 3-minute (180s) episode costs about ¥673; with 2.5x retries about ¥1,683. For comparison: Seedance 2.6 flagship 1080p is ¥3.7/sec (~¥666 per 3 minutes), 2.6 Flash 1080p is ¥1.2/sec (~¥216), HappyWan ¥216 and MAGI-2 ¥90.";
     return `
-<nav class="crumb"><a href="${pre}${isZh ? "index.html" : "en/index.html"}">${isZh ? "首页" : "Home"}</a> / <a href="${pre}${isZh ? "seedance/index.html" : "en/seedance/index.html"}">Seedance</a> / <span>2.5</span></nav>
-<header class="hero"><h1>${isZh ? "Seedance 2.5 是什么？价格、入口与 2.0 对比" : "Seedance 2.5: what it is, price, access and 2.0 comparison"}</h1>
-<p class="lead">${isZh ? "Seedance 2.5 是字节跳动 Seed 的视频生成模型，2026 年 7 月上线，单次最长 30 秒，支持多镜头叙事与原生音画同步。是当下 Seedance 系列的主力版本。" : "Seedance 2.5 is ByteDance Seed's video-generation model, released in July 2026 with up to 30 seconds per generation, multi-shot storytelling and native synchronized audio. It is the current mainstream Seedance version."}</p>
-<div class="meta"><span class="tag ok">${isZh ? "在运行" : "Available"}</span><span class="tag">${isZh ? "30 秒直出" : "30s output"}</span><span class="tag">${isZh ? "按 token 计费" : "Token-billed"}</span></div></header>
+<nav class="crumb"><a href="${pre}${isZh ? "index.html" : "en/index.html"}">${isZh ? "首页" : "Home"}</a> / <a href="${sLink(lang, pre, "index.html")}">Seedance</a> / <span>2.5</span></nav>
+<header class="hero"><div class="note" style="margin-top:0"><b>${isZh ? "2.6 已发布：" : "2.6 is out:"}</b> ${isZh ? "2026-12-16 发布旗舰版与 2.6 Flash，取消 480p，旗舰版支持原生 4K；国内刊例价与 2.5 持平。" : "Released Dec 16, 2026 with a flagship and 2.6 Flash; 480p is dropped and the flagship adds native 4K; China list prices match 2.5."} <a href="${sLink(lang, pre, "2-6.html")}"><b>${isZh ? "查看 Seedance 2.6 →" : "See Seedance 2.6 →"}</b></a></div>
+<h1>${isZh ? "Seedance 2.5 是什么？价格、入口与 2.0 对比" : "Seedance 2.5: what it is, price, access and 2.0 comparison"}</h1>
+<p class="lead">${isZh ? "Seedance 2.5 是字节跳动 Seed 的视频生成模型，2026 年 7 月上线，单次最长 30 秒，支持多镜头叙事与原生音画同步。2.6 发布前它是 Seedance 系列的主力版本。" : "Seedance 2.5 is ByteDance Seed's video-generation model, released in July 2026 with up to 30 seconds per generation, multi-shot storytelling and native synchronized audio. It was the mainstream Seedance version until 2.6 arrived."}</p>
+<div class="meta"><span class="tag ok">${isZh ? "在运行" : "Available"}</span><span class="tag">${isZh ? "30 秒直出" : "30s output"}</span><span class="tag">${isZh ? "按 token 计费" : "Token-billed"}</span><span class="tag">${isZh ? "上一代版本" : "Previous version"}</span></div></header>
 <section><h2>${isZh ? "关键参数" : "Key facts"}</h2>
-<table><tr><td>${isZh ? "厂商" : "Vendor"}</td><td><b>${isZh ? "字节跳动 Seed" : "ByteDance Seed"}</b></td></tr>
+<div style="overflow-x:auto"><table><tr><td>${isZh ? "厂商" : "Vendor"}</td><td><b>${isZh ? "字节跳动 Seed" : "ByteDance Seed"}</b></td></tr>
 <tr><td>${isZh ? "单次时长" : "Clip length"}</td><td>30 ${isZh ? "秒" : "seconds"}</td></tr>
-<tr><td>${isZh ? "输入" : "Inputs"}</td><td>${isZh ? "文本、图片、参考素材" : "Text, image, reference material"}</td></tr>
+<tr><td>${isZh ? "输入" : "Inputs"}</td><td>${isZh ? "文本、图片、参考素材（最多 50 个）" : "Text, image, up to 50 references"}</td></tr>
 <tr><td>${isZh ? "音画" : "Audio"}</td><td>${isZh ? "原生音画同步，支持对白" : "Native synchronized audio, dialogue supported"}</td></tr>
 <tr><td>${isZh ? "价格" : "Price"}</td><td>${isZh ? "按 token 计费，约 ¥3.74/秒（30 秒约 ¥37.4）" : "Token-billed, ~¥3.74/sec (about ¥37 for 30s)"}</td></tr>
-<tr><td>${isZh ? "可用入口" : "Where"}</td><td>${isZh ? "即梦、火山引擎方舟、LibTV" : "Jimeng, Volcengine Ark, LibTV"}</td></tr></table></section>
+<tr><td>${isZh ? "可用入口" : "Where"}</td><td>${isZh ? "即梦、火山引擎方舟、LibTV" : "Jimeng, Volcengine Ark, LibTV"}</td></tr></table></div></section>
 <section><h2>${isZh ? "一集 3 分钟要多少钱" : "What a 3-minute episode costs"}</h2><p>${esc(ep)}</p></section>
 <section><h2>${isZh ? "适合 / 不适合" : "Best for / not for"}</h2>
-<p><b>${isZh ? "适合：" : "Best for:"}</b>${isZh ? "多镜头叙事、带对白剧情短片、先做分镜预演再生成。" : "multi-shot storytelling, short scenes with dialogue, previz before final renders."}<br><b>${isZh ? "不适合：" : "Not for:"}</b>${isZh ? "长单镜动作戏（改选 Kling 4.5 Preview）；预算极紧的批量铺量（HappyWan ¥1.2/秒、MAGI-2 ¥0.5/秒更省）。" : "long single-take action (use Kling 4.5 Preview); the tightest budgets (HappyWan ¥1.2/sec or MAGI-2 ¥0.5/sec cost less)."}</p></section>
+<p><b>${isZh ? "适合：" : "Best for:"}</b>${isZh ? "多镜头叙事、带对白剧情短片、先做分镜预演再生成。" : "multi-shot storytelling, short scenes with dialogue, previz before final renders."}<br><b>${isZh ? "不适合：" : "Not for:"}</b>${isZh ? "原生 4K 与视频编辑（改选 Seedance 2.6 旗舰版）；长单镜动作戏（改选 Kling 4.5 Preview）；预算极紧的批量铺量（HappyWan ¥1.2/秒、MAGI-2 ¥0.5/秒更省）。" : "native 4K and video editing (use Seedance 2.6 flagship); long single-take action (use Kling 4.5 Preview); the tightest budgets (HappyWan ¥1.2/sec or MAGI-2 ¥0.5/sec cost less)."}</p></section>
 <section><h2>${isZh ? "与 2.0 的主要差别" : "Main differences vs 2.0"}</h2>
-<table><thead><tr><th></th><th>2.0</th><th>2.5</th></tr></thead><tbody>
-<tr><td>${isZh ? "发布时间" : "Release"}</td><td>2026-02-12</td><td>2026-07</td></tr>
-<tr><td>${isZh ? "单次时长" : "Clip length"}</td><td>15 ${isZh ? "秒" : "s"}</td><td>30 ${isZh ? "秒" : "s"}</td></tr>
-<tr><td>${isZh ? "一致性 / 口型" : "Consistency / lip-sync"}</td><td>${isZh ? "多镜头 + 音频" : "multi-shot + audio"}</td><td>${isZh ? "加强，更稳" : "improved and steadier"}</td></tr></tbody></table></section>
+<div style="overflow-x:auto"><table><thead><tr><th></th><th>2.0</th><th>2.5</th><th>2.6</th></tr></thead><tbody>
+<tr><td>${isZh ? "发布时间" : "Release"}</td><td>2026-02-12</td><td>2026-07</td><td>2026-12-16</td></tr>
+<tr><td>${isZh ? "单次时长" : "Clip length"}</td><td>15 ${isZh ? "秒" : "s"}</td><td>30 ${isZh ? "秒" : "s"}</td><td>4–30 ${isZh ? "秒" : "s"}</td></tr>
+<tr><td>${isZh ? "参考素材" : "References"}</td><td>${isZh ? "9 图 + 3 视频 + 3 音频" : "9 img + 3 vid + 3 aud"}</td><td>${isZh ? "最多 50 个" : "up to 50"}</td><td>${isZh ? "最多 50（Flash 20）" : "up to 50 (Flash 20)"}</td></tr>
+<tr><td>${isZh ? "480p" : "480p"}</td><td>${isZh ? "支持" : "Yes"}</td><td>${isZh ? "支持" : "Yes"}</td><td>${isZh ? "取消" : "Removed"}</td></tr></tbody></table></div></section>
 <section><h2>FAQ</h2><div class="faq">${T.faq.slice(0, 3).map(q => `<details><summary>${esc(q[0])}</summary><p>${esc(q[1])}</p></details>`).join("")}</div></section>
-<section><div class="rel"><a href="${pre}${isZh ? "seedance/index.html" : "en/seedance/index.html"}">← ${isZh ? "Seedance 总览" : "Seedance hub"}</a><a href="${pre}${isZh ? "seedance/2-0.html" : "en/seedance/2-0.html"}">Seedance 2.0</a><a href="${pre}${isZh ? "pricing.html" : "en/pricing.html"}">${isZh ? "价格对照" : "Pricing"}</a></div></section>`;
+<section><div class="rel"><a href="${sLink(lang, pre, "index.html")}">← ${isZh ? "Seedance 总览" : "Seedance hub"}</a><a href="${sLink(lang, pre, "2-6.html")}">Seedance 2.6</a><a href="${sLink(lang, pre, "2-0.html")}">Seedance 2.0</a><a href="${pre}${isZh ? "pricing.html" : "en/pricing.html"}">${isZh ? "价格对照" : "Pricing"}</a></div></section>`;
   }
   // legacy 2-0
   return `
-<nav class="crumb"><a href="${pre}${isZh ? "index.html" : "en/index.html"}">${isZh ? "首页" : "Home"}</a> / <a href="${pre}${isZh ? "seedance/index.html" : "en/seedance/index.html"}">Seedance</a> / <span>2.0</span></nav>
-<header class="hero"><div class="note" style="margin-top:0"><b>${isZh ? "注意：" : "Note:"}</b> ${isZh ? "2.5 已发布（单次 30 秒），当前主推版本。" : "2.5 is out (30s per generation) and is the current version."} <a href="${pre}${isZh ? "seedance/2-5.html" : "en/seedance/2-5.html"}"><b>${isZh ? "查看 2.5 对比 →" : "See 2.5 comparison →"}</b></a></div>
+<nav class="crumb"><a href="${pre}${isZh ? "index.html" : "en/index.html"}">${isZh ? "首页" : "Home"}</a> / <a href="${sLink(lang, pre, "index.html")}">Seedance</a> / <span>2.0</span></nav>
+<header class="hero"><div class="note" style="margin-top:0"><b>${isZh ? "注意：" : "Note:"}</b> ${isZh ? "2.6 已发布（12-16 发布、12-18 上线 API），当前最新版本。" : "2.6 is out (released Dec 16, API live Dec 18) and is the current version."} <a href="${sLink(lang, pre, "2-6.html")}"><b>${isZh ? "查看 Seedance 2.6 →" : "See Seedance 2.6 →"}</b></a></div>
 <h1>Seedance 2.0${isZh ? "：已进入维护期的旧版本" : ": the previous version, kept for reference"}</h1>
 <p class="lead">${isZh ? "2026 年 2 月 12 日发布，统一多模态音视频架构，单次生成 15 秒带原生音频的多镜头视频，最多 9 张图片、3 段视频和 3 段音频作为参考。" : "Released Feb 12, 2026 with a unified multimodal audio-video architecture: 15s multi-shot clips with native audio, up to 9 images, 3 videos and 3 audio references."}</p></header>
-<section><h2>${isZh ? "保留此页的原因" : "Why this page is retained"}</h2><p>${isZh ? "仍有用户查询 Seedance 2.0 的参数与历史价格。本页保留原始信息以便对照版本差异；新项目建议使用 2.5。" : "Users still look up Seedance 2.0 specifications and earlier pricing. Original information is kept here for version comparison; new projects should use 2.5."}</p></section>
-<section><div class="rel"><a href="${pre}${isZh ? "seedance/2-5.html" : "en/seedance/2-5.html"}">→ Seedance 2.5</a><a href="${pre}${isZh ? "seedance/index.html" : "en/seedance/index.html"}">${isZh ? "Seedance 总览" : "Seedance hub"}</a></div></section>`;
+<section><h2>${isZh ? "保留此页的原因" : "Why this page is retained"}</h2><p>${isZh ? "仍有用户查询 Seedance 2.0 的参数与历史价格。本页保留原始信息以便对照版本差异；新项目建议使用 2.6。" : "Users still look up Seedance 2.0 specifications and earlier pricing. Original information is kept here for version comparison; new projects should use 2.6."}</p></section>
+<section><div class="rel"><a href="${sLink(lang, pre, "2-6.html")}">→ Seedance 2.6</a><a href="${sLink(lang, pre, "2-5.html")}">Seedance 2.5</a><a href="${sLink(lang, pre, "index.html")}">${isZh ? "Seedance 总览" : "Seedance hub"}</a></div></section>`;
 }
 [["zh", "seedance/index.html", 1], ["en", "en/seedance/index.html", 2]].forEach(([lang, pth, depth]) => {
   const pre = "../".repeat(depth);
   build({ lang, path: pth, og: "seedance", alt: { zh: "seedance/index.html", en: "en/seedance/index.html" },
-    title: lang === "zh" ? "Seedance 是什么？版本、价格与入口（2026）｜剧造导航" : "Seedance: versions, pricing and where to use it (2026) | Juzhao Directory",
-    desc: lang === "zh" ? "Seedance 是字节跳动 Seed 的视频模型：1.0→2.0→2.5，单次 30 秒，约 ¥3.74/秒，含可用入口与同价位替代。" : "Seedance by ByteDance Seed: 1.0 to 2.5, 30s clips, ~¥3.74/sec, where to access it and same-budget alternatives.",
+    title: lang === "zh" ? "Seedance 是什么？2.6 / 3.0 版本、价格与入口（2026）｜剧造导航" : "Seedance: 2.6, 3.0 and version pricing (2026) | Juzhao Directory",
+    desc: lang === "zh" ? "Seedance 是字节跳动 Seed 的视频模型：1.0→2.0→2.5→2.6，3.0 预计 2027 年初。2.6 旗舰版 720p ¥1.5/秒、1080p ¥3.7/秒、4K ¥6.0/秒；Flash ¥0.6/¥1.2，含入口与替代。" : "Seedance by ByteDance Seed: 1.0 to 2.6, with 3.0 expected in early 2027. 2.6 flagship ¥1.5–6.0/sec, Flash ¥0.6–1.2/sec; access routes and alternatives.",
     jsonld: [{ "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": PAGES.seedance[lang].faq.map(f => ({ "@type": "Question", "name": f[0], "acceptedAnswer": { "@type": "Answer", "text": f[1] } })) }],
     body: () => seedanceHub(lang, pre) });
+  build({ lang, path: pth.replace("index.html", "2-6.html"), og: "seedance", alt: { zh: "seedance/2-6.html", en: "en/seedance/2-6.html" },
+    title: lang === "zh" ? "Seedance 2.6 价格与参数：旗舰版 ¥1.5–6.0/秒，Flash ¥0.6/1.2｜剧造导航" : "Seedance 2.6 pricing and specs: ¥1.5–6.0/sec flagship, Flash ¥0.6–1.2 | Juzhao Directory",
+    desc: lang === "zh" ? "Seedance 2.6 于 2026-12-16 发布、12-18 上线 API：旗舰版 720p ¥1.5/秒、1080p ¥3.7/秒、4K ¥6.0/秒；2.6 Flash 720p ¥0.6/秒、1080p ¥1.2/秒。4–30 秒带原生音频，取消 480p。" : "Seedance 2.6 (Dec 16, 2026; API Dec 18): flagship 720p ¥1.5/s, 1080p ¥3.7/s, 4K ¥6.0/s; 2.6 Flash ¥0.6/s, ¥1.2/s. 4–30s with native audio, 480p removed.",
+    jsonld: [
+      { "@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Seedance 2.6", "applicationCategory": "MultimediaApplication", "operatingSystem": "Web", "description": PAGES.seedance[lang].s26.lead },
+      { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": PAGES.seedance[lang].s26.faq.map(f => ({ "@type": "Question", "name": f[0], "acceptedAnswer": { "@type": "Answer", "text": f[1] } })) }
+    ],
+    body: () => seedance26(lang, pre) });
+  build({ lang, path: pth.replace("index.html", "3-0.html"), og: "seedance", alt: { zh: "seedance/3-0.html", en: "en/seedance/3-0.html" },
+    title: lang === "zh" ? "Seedance 3.0 什么时候发布？已确认信息与传闻核对｜剧造导航" : "Seedance 3.0 release date: confirmed facts and rumours | Juzhao Directory",
+    desc: lang === "zh" ? "Seedance 3.0 尚未发布。2026-12-16 发布的是 Seedance 2.6 与 2.6 Flash；官方称 3.0 仍在开发中，或于 2027 年春节前后推出，规格与定价未公布。" : "Seedance 3.0 is not out yet. The Dec 16, 2026 launch was Seedance 2.6 and 2.6 Flash; the official line is 3.0 is still in development, expected around early 2027, with no specs or pricing.",
+    jsonld: [{ "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": PAGES.seedance[lang].s30.faq.map(f => ({ "@type": "Question", "name": f[0], "acceptedAnswer": { "@type": "Answer", "text": f[1] } })) }],
+    body: () => seedance30(lang, pre) });
   build({ lang, path: pth.replace("index.html", "2-5.html"), og: "seedance", alt: { zh: "seedance/2-5.html", en: "en/seedance/2-5.html" },
-    title: lang === "zh" ? "Seedance 2.5 是什么？价格（¥3.74/秒）与 2.0 对比｜剧造导航" : "Seedance 2.5: price (~¥3.74/sec) and 2.0 comparison | Juzhao Directory",
-    desc: lang === "zh" ? "Seedance 2.5：30 秒直出、多镜头、原生音画同步，按 token 计费约 ¥3.74/秒。3 分钟成本约 ¥673，附可用入口与替代。" : "Seedance 2.5: 30s output, multi-shot, native audio, ~¥3.74/sec token-billed. A 3-min episode costs ~¥673; access routes and alternatives.",
+    title: lang === "zh" ? "Seedance 2.5 是什么？价格（¥3.74/秒）与 2.0、2.6 对比｜剧造导航" : "Seedance 2.5: price (~¥3.74/sec), 2.0 and 2.6 comparison | Juzhao Directory",
+    desc: lang === "zh" ? "Seedance 2.5：30 秒直出、多镜头、原生音画同步，按 token 计费约 ¥3.74/秒。3 分钟成本约 ¥673；附与 2.6、2.0 的差别与替代。" : "Seedance 2.5: 30s output, multi-shot, native audio, ~¥3.74/sec token-billed. A 3-min episode costs ~¥673; differences vs 2.6 and 2.0, plus alternatives.",
     jsonld: [{ "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": PAGES.seedance[lang].faq.slice(0, 3).map(f => ({ "@type": "Question", "name": f[0], "acceptedAnswer": { "@type": "Answer", "text": f[1] } })) }],
     body: () => seedanceVersion(lang, pre, "2-5") });
   build({ lang, path: pth.replace("index.html", "2-0.html"), og: "seedance", alt: { zh: "seedance/2-0.html", en: "en/seedance/2-0.html" },
     title: lang === "zh" ? "Seedance 2.0 参数与版本说明（旧版）｜剧造导航" : "Seedance 2.0 specs and version note (previous) | Juzhao Directory",
-    desc: lang === "zh" ? "Seedance 2.0（2026-02-12）参数：15 秒、多镜头音画同步、最多 9 图 3 视频 3 音频参考。旧版本页面，最新版本见 2.5。" : "Seedance 2.0 (Feb 12, 2026): 15s, multi-shot with audio, up to 9 images / 3 videos / 3 audios. Previous-version page; see 2.5.",
+    desc: lang === "zh" ? "Seedance 2.0（2026-02-12）参数：15 秒、多镜头音画同步、最多 9 图 3 视频 3 音频参考。旧版本页面，最新版本见 2.6。" : "Seedance 2.0 (Feb 12, 2026): 15s, multi-shot with audio, up to 9 images / 3 videos / 3 audios. Previous-version page; see 2.6 for the latest.",
     body: () => seedanceVersion(lang, pre, "2-0") });
 });
 
@@ -378,25 +438,38 @@ ${w.steps.map(st => `<tr><td>${esc(st[0])}</td><td>${esc(st[1])}</td><td class="
 
 /* ---------------- legal / submit ---------------- */
 const LEGAL = [
-  ["about.html", "about", "关于我们", "About", "我们收录什么、怎么核验", "What we list and how we verify"],
-  ["privacy.html", "privacy", "隐私政策", "Privacy Policy", "数据、Cookie、localStorage 与统计说明", "Data, cookies, localStorage and analytics"],
-  ["disclaimer.html", "disclaimer", "免责声明与推广披露", "Disclaimer & Affiliate Disclosure", "返佣披露、价格误差与版权说明", "Affiliate disclosure, pricing accuracy, content rights"],
-  ["contact.html", "contact", "联系我们", "Contact", "纠错、合作与隐私请求", "Corrections, partnerships, privacy requests"]
+  ["about.html", "about", "关于我们", "About", "我们收录什么、怎么核验", "What we list and how we verify",
+    "关于剧造导航：收录范围、三态核验标准与编辑原则｜剧造导航",
+    "剧造导航只收录 AI 视频创作端工具（不含发行平台），共 70 个站点、5 大分类；说明收录范围、三态链接核验标准与价格核对方式。",
+    "About Juzhao Directory: what we list and how we verify links | Juzhao Directory",
+    "Juzhao Directory lists 70 creation-side AI video tools across five layers, with three link verification states and dated price checks."],
+  ["privacy.html", "privacy", "隐私政策", "Privacy Policy", "数据、Cookie、localStorage 与统计说明", "Data, cookies, localStorage and analytics",
+    "隐私政策：数据收集、Cookie 与本地存储说明｜剧造导航",
+    "剧造导航为静态信息站，不收集个人信息；仅用浏览器 localStorage 保存主题与语言偏好，并以 geo_hint Cookie 提供语言提示。",
+    "Privacy policy: data, cookies and local storage | Juzhao Directory",
+    "How Juzhao Directory handles data: no accounts, no personal-data collection, local preferences and a geo_hint cookie for language hints."],
+  ["disclaimer.html", "disclaimer", "免责声明与推广披露", "Disclaimer & Affiliate Disclosure", "返佣披露、价格误差与版权说明", "Affiliate disclosure, pricing accuracy, content rights",
+    "免责声明与联盟推广披露：价格误差与版权说明｜剧造导航",
+    "部分外链为联盟返佣链接并标注 sponsored；价格按公开信息与基准汇率 6.7 换算，仅供选型参考，商用授权以各平台官网条款为准。",
+    "Disclaimer and affiliate disclosure: pricing accuracy and rights | Juzhao Directory",
+    "Some outbound links are affiliate links and labelled sponsored. Prices use a 6.7 CNY baseline for comparison only; verify rights on official sites."],
+  ["contact.html", "contact", "联系我们", "Contact", "纠错、合作与隐私请求", "Corrections, partnerships, privacy requests",
+    "联系我们：纠错、工具提交与商务合作｜剧造导航",
+    "发现死链、价格变动，或希望提交工具、洽谈合作，可发邮件至 hello@aividcost.com；请注明页面 URL 与具体问题，工作日回复。",
+    "Contact: corrections, tool submissions and partnerships | Juzhao Directory",
+    "Report a dead link or price change, submit a tool, or discuss partnership: email hello@aividcost.com with the page URL. We reply on business days."]
 ];
-LEGAL.forEach(([file, key, zhT, enT, zhD, enD]) => {
+LEGAL.forEach(([file, key, zhT, enT, zhD, enD, zhTitle, zhDesc, enTitle, enDesc]) => {
   const zhBody = PAGES.legal[key].zh;
   const zh = `<nav class="crumb"><a href="index.html">首页</a> / <span>${esc(zhT)}</span></nav>
 <header class="hero"><h1>${esc(zhT)}</h1><p class="lead">${esc(zhD)}</p></header>
 <section>${zhBody.map(p => `<p>${p === "hello@aividcost.com" ? "<a href='mailto:hello@aividcost.com'>hello@aividcost.com</a>" : esc(p)}</p>`).join("")}</section>`;
   build({ lang: "zh", path: file, og: "default", pre: "", alt: { zh: file, en: "en/" + file },
-    title: `${zhT}｜剧造导航`, desc: zhD, body: () => zh });
+    title: zhTitle, desc: zhDesc, body: () => zh });
 
   const enBody = PAGES.legal[key].en;
-  const en = `<nav class="crumb"><a href="../en/index.html">Home</a> / <span>${esc(enT)}</span></nav>
-<header class="hero"><h1>${esc(enT)}</h1><p class="lead">${esc(enD)}</p></header>
-<section><p>${enBody[0]}</p></section>`;
   build({ lang: "en", path: "en/" + file, og: "default", alt: { zh: file, en: "en/" + file },
-    title: `${enT} | Juzhao Directory`, desc: enD,
+    title: enTitle, desc: enDesc,
     body: () => `<nav class="crumb"><a href="../en/index.html">Home</a> / <span>${esc(enT)}</span></nav>
 <header class="hero"><h1>${esc(enT)}</h1><p class="lead">${esc(enD)}</p></header>
 <section>${enBody.map(p => `<p>${p}</p>`).join("")}</section>` });
@@ -411,7 +484,7 @@ LEGAL.forEach(([file, key, zhT, enT, zhD, enD]) => {
 <section>${T.map(p => `<p>${esc(p)}</p>`).join("")}</section>
 <section><div class="rel"><a href="mailto:hello@aividcost.com">hello@aividcost.com</a><a href="${pre}${lang === "zh" ? "media-kit.html" : "en/media-kit.html"}">${lang === "zh" ? "商务合作与赞助刊例 →" : "Sponsorship & media kit →"}</a></div></section>`;
   build({ lang, path: pth, og: "default", alt: { zh: "submit.html", en: "en/submit.html" },
-    title: lang === "zh" ? "提交工具与认领收录｜剧造导航" : "Submit a tool or claim a listing | Juzhao Directory",
+    title: lang === "zh" ? "提交工具与认领收录：免费排队与加急核验｜剧造导航" : "Submit a tool or claim a listing: free queue and fast-track | Juzhao Directory",
     desc: lang === "zh" ? "免费收录排队审阅；加急核验 $29（约 ¥199，48 小时内上线）；已收录平台可免费认领纠错。" : "Free listing in queue; expedited review $29 within 48h; claim an existing listing for free.",
     body: () => body });
 });
@@ -489,7 +562,7 @@ ${pk.map(r => `      <tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td class="num">
 </section>`;
 
   build({ lang, path: pth, og: "default", alt: { zh: "media-kit.html", en: "en/media-kit.html" },
-    title: isZh ? "商务合作与赞助刊例｜剧造导航" : "Sponsorship & media kit | Juzhao Directory",
+    title: isZh ? "商务合作与赞助刊例：首页聚焦位与专题合作｜剧造导航" : "Sponsorship and media kit: spotlight and topic slots | Juzhao Directory",
     desc: isZh
       ? "面向 AI 视频与漫剧创作端选型人群的赞助方案：加急收录 $29、首页聚焦 $79、分类页首位 $199/月、价格页推荐位 $299/月。所有付费位标注 Sponsored。"
       : "Sponsorship for a creation-side AI video directory: fast-track listing $29, 7-day homepage spotlight $79, category top slot $199/mo, pricing-page slot $299/mo. Every paid slot is labelled Sponsored.",
@@ -504,7 +577,7 @@ function enHome() {
     return `<section><h2>${esc(EN.cats[c.id].name)} <span style="font-size:12px;color:var(--tx-3);font-weight:400">(${list.length})</span></h2>
     <p>${esc(EN.cats[c.id].note)}</p>
     <div class="grid">${list.map(s => cardHTML(s, "en", "../")).join("")}</div>
-    <div class="rel"><a href="${R}en/category/${CAT_SLUG[c.id]}.html">Explore category →</a></div></section>`;
+    <div class="rel"><a href="${R}en/category/${CAT_SLUG[c.id]}.html">Explore ${esc(EN.cats[c.id].name)} →</a></div></section>`;
   }).join("");
   const faq = [
     ["Which AI video generator should I start with?", "For a first free clip try Jimeng (sign-up credits), Hailuo AI or Zhipu Qingying. If you will pay, Kling AI starts at ¥58/mo, Runway at $15/mo."],
@@ -541,7 +614,8 @@ build({ lang: "en", path: "en/index.html", og: "home", alt: { zh: "index.html", 
 
 /* ---------------- English pricing ---------------- */
 const EP_NUM = [
-  ["0.6", "1.2"], ["0.66", null], ["0.644", null], ["1.9296", null], ["3.86", null], ["6.428", null]
+  ["0.6", "1.2"], ["0.66", null], ["0.644", null], ["1.9296", null], ["3.86", null], ["6.428", null],
+  ["3.7", null], ["1.2", null]
 ];
 
 function enPricing() {
@@ -603,7 +677,7 @@ ${T.episode.map((r, i) => {
 }
 build({ lang: "en", path: "en/pricing.html", og: "pricing", alt: { zh: "pricing.html", en: "en/pricing.html" },
   title: "AI Video Pricing 2026: Per-Second Cost of Kling, Runway, Veo, Seedance | Juzhao Directory",
-  desc: "Per-second pricing for 20+ AI video models and subscriptions: Kling, Runway, Veo 3.1, Seedance 2.5, HappyWan, MAGI-2, ElevenLabs and more. 3-minute episode budget included.",
+  desc: "Per-second pricing for 20+ AI video models: Seedance 2.6 (¥1.5–6.0/s; Flash ¥0.6–1.2), Kling, Runway, Veo 3.1, HappyWan, MAGI-2, plus 3-minute episode budgets.",
   body: () => enPricing() });
 
 /* ---------------- vs / alternatives (EN) ---------------- */
@@ -640,18 +714,18 @@ function addSm(zh, en, mod) {
   if (en) urls.push(en);
   urls.forEach(u => {
     const alts = [];
-    if (zh) alts.push(`    <xhtml:link rel="alternate" hreflang="zh-CN" href="${DOM}/${zh}"/>`);
-    if (en) alts.push(`    <xhtml:link rel="alternate" hreflang="en" href="${DOM}/${en}"/>`);
-    alts.push(`    <xhtml:link rel="alternate" hreflang="x-default" href="${DOM}/${en || zh}"/>`);
-    sm.push(`  <url>\n    <loc>${DOM}/${u}</loc>\n    <lastmod>${mod}</lastmod>\n${alts.join("\n")}\n  </url>`);
+    if (zh) alts.push(`    <xhtml:link rel="alternate" hreflang="zh-CN" href="${absUrl(zh)}"/>`);
+    if (en) alts.push(`    <xhtml:link rel="alternate" hreflang="en" href="${absUrl(en)}"/>`);
+    alts.push(`    <xhtml:link rel="alternate" hreflang="x-default" href="${absUrl(en || zh)}"/>`);
+    sm.push(`  <url>\n    <loc>${absUrl(u)}</loc>\n    <lastmod>${mod}</lastmod>\n${alts.join("\n")}\n  </url>`);
   });
 }
 // existing + new pairs
-addSm("index.html", "en/index.html", "2026-12-18");
-addSm("pricing.html", "en/pricing.html", "2026-12-18");
+addSm("index.html", "en/index.html", "2026-12-19");
+addSm("pricing.html", "en/pricing.html", "2026-12-19");
 DETAILS.forEach(n => addSm(`tools/${DETAIL[n].slug}/index.html`, `en/tools/${DETAIL[n].slug}/index.html`, "2026-12-18"));
 CATS.forEach(c => addSm(`category/${CAT_SLUG[c.id]}.html`, `en/category/${CAT_SLUG[c.id]}.html`, "2026-12-18"));
-["index.html", "2-5.html", "2-0.html"].forEach(f => addSm("seedance/" + f, "en/seedance/" + f, "2026-12-18"));
+["index.html", "2-6.html", "3-0.html", "2-5.html", "2-0.html"].forEach(f => addSm("seedance/" + f, "en/seedance/" + f, "2026-12-19"));
 PAGES.workflows.zh.forEach(w => addSm("workflows/" + w.id + ".html", "en/workflows/" + w.id + ".html", "2026-12-18"));
 ["about.html", "privacy.html", "disclaimer.html", "contact.html", "submit.html", "media-kit.html"].forEach(f => addSm(f, "en/" + f, "2026-12-18"));
 addSm(null, "en/vs/seedance-vs-kling.html", "2026-12-18");
