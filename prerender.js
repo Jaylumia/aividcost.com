@@ -30,26 +30,24 @@ const unkN = SITES.filter(s => s.v === "unchecked").length;
 const noN = SITES.filter(s => !s.u).length;
 const offerN = SITES.filter(s => s.of).length;
 
-const sub =
-  `收录国内 <b>${cnN}</b> 个、海外 <b>${intlN}</b> 个创作端平台，不含发行与分账平台。` +
-  `链接状态分三类：<b>${okN}</b> 个已实测可访问，${unkN} 个海外站点因本机网络不可达标注为「未检测」，` +
-  `${noN} 个官方域名尚未确认、不提供跳转。悬停卡片可看定价与避坑。`;
+const sub = `只收创作端工具：国内与海外，按五类分层，不含发行与分账。每张卡片写清单秒价、官网新人额度，以及一句避坑。`;
 
+// 首屏只保留 3 项干净指标（不暴露未核验数量）
 const stats =
-  `<div class="st"><b>${SITES.length}</b><span>收录站点</span></div>` +
-  `<div class="st"><b>${cnN}</b><span>国内</span></div>` +
-  `<div class="st"><b>${intlN}</b><span>海外</span></div>` +
-  `<div class="st"><b>${okN}</b><span>链接已核验</span></div>`;
+  `<div class="st"><b>${SITES.length}</b><span>工具</span></div>` +
+  `<div class="st"><b>按秒</b><span>单价核验</span></div>` +
+  `<div class="st"><b>2026-12</b><span>最近更新</span></div>`;
 
 const chips =
   `<button type="button" class="chip on" data-f="cat" data-v="all">全部类型<span>${SITES.length}</span></button>` +
   CATS.map(c => `<button type="button" class="chip" data-f="cat" data-v="${c.id}">${esc(c.name)}<span>${count(c.id)}</span></button>`).join("");
 
-/* 首屏「3 秒场景算账」静态默认态（场景 0、倍率 1.0；与 app.js 渲染结构一致，JS 接管后原地更新） */
+/* 首屏「3 秒场景算账」静态默认态（场景 0、默认 2.5×、CNY；与 app.js 渲染结构一致，JS 接管后原地更新） */
 function fmt(v) { return "¥" + Math.round(v).toLocaleString("en-US"); }
+function rate(ps) { return ps[1] > ps[0] ? "¥" + ps[0] + "–" + ps[1] + "/秒" : "¥" + ps[0] + "/秒"; }
 function calcHTML() {
   if (!SCENES.length) return "";
-  const sc = SCENES[0], mult = 1;
+  const sc = SCENES[0], mult = 2.5;
   const tabs = SCENES.map((s, i) =>
     `<button type="button" class="calc-tab${i === 0 ? " on" : ""}" role="tab" aria-selected="${i === 0}" data-scene-idx="${i}">${esc(s.tab ? s.tab.zh : s.zh)}</button>`).join("");
   const rows = sc.items.map(it => ({ it, min: it.ps[0] * sc.sec * mult, max: it.ps[1] * sc.sec * mult }))
@@ -59,23 +57,22 @@ function calcHTML() {
     const nm = typeof r.it.n === "string" ? r.it.n : r.it.n.zh;
     const total = r.max > r.min ? fmt(r.min) + "–" + fmt(r.max).replace("¥", "") : fmt(r.min);
     const delta = i === 0 ? "最低" : "+" + fmt(r.min - base);
-    return `<a class="cr${i === 0 ? " top" : ""}" href="${esc(r.it.href)}"><span class="cr-n">${esc(nm)}</span><span class="cr-t">${total}</span><span class="cr-p">${esc(r.it.price.zh)}</span><span class="cr-d${i === 0 ? "" : " up"}">${delta}</span></a>`;
+    return `<a class="cr${i === 0 ? " top" : ""}" href="${esc(r.it.href)}"><span class="cr-n">${esc(nm)}</span><span class="cr-t">${total}</span><span class="cr-p">${rate(r.it.ps)}</span><span class="cr-d${i === 0 ? " low" : " up"}">${delta}</span></a>`;
   }).join("");
-  return `<div class="calc-head"><span class="ch-t">3 秒场景算账</span><span class="ch-live">实时测算</span></div>` +
+  return `<div class="calc-head"><span class="ch-t">3 秒场景算账</span><span class="ch-r"><span class="ch-live">实时测算</span><span class="cur-seg" role="group" aria-label="货币"><button type="button" class="on" data-cur="CNY">CNY ¥</button><button type="button" data-cur="USD">USD $</button></span></span></div>` +
     `<div class="calc-tabs" role="tablist" aria-label="3 秒场景算账">${tabs}</div>` +
-    `<div class="calc-ctrl"><label for="retryRange">抽卡倍率</label><input id="retryRange" type="range" min="1" max="5" step="0.5" value="1" aria-label="抽卡倍率"><output>1.0×</output></div>` +
-    `<div class="calc-meta">${esc(sc.tab ? sc.tab.zh : sc.zh)} · ${sc.sec} 秒 · 按 1.0× 倍率估算</div>` +
-    `<div class="calc-results">${rowsHtml}</div>` +
+    `<div class="calc-ctrl"><label for="retryRange">抽卡倍率</label><input id="retryRange" type="range" min="1" max="5" step="0.5" value="2.5" aria-label="抽卡倍率"><output>2.5×</output></div>` +
+    `<div class="calc-meta" data-calc-meta>${esc(sc.tab ? sc.tab.zh : sc.zh)} · ${sc.sec} 秒 · 按 2.5× 倍率估算</div>` +
+    `<div class="calc-results" data-calc-results>${rowsHtml}</div>` +
     `<div class="calc-foot"><span>口径：时长 × 单秒价 × 倍率，按区间下限排序</span><a href="pricing.html">打开 3 分钟测算器 →</a></div>`;
 }
 
-/* 7 日雷达（静态出最近 3 条；前端按 UTC 日差隐藏超期条目，全部超期时显示 fallback） */
-const recent = SITES.filter(s => s.lu).sort((a, b) => b.lu.date.localeCompare(a.lu.date)).slice(0, 3);
+/* 7 日雷达：紧凑单行条，按事件去重（Seedance 2.6 / Muse Video 2 / Kling 4.5 Preview 各一条） */
+const recent = (window.pickUpdates ? window.pickUpdates(3) : SITES.filter(s => s.lu).slice(0, 3));
 const radarHtml =
   `<div class="radar-wrap" data-radar>
-  <div class="radar-hd" data-radar-hd>7 日更新 · 模型与调价雷达</div>
-  <div class="radar-grid" data-radar-list>${recent.map(s =>
-    `<div class="rd-card" data-upd="${s.lu.date}"><div class="rc-top"><span class="dot"></span><time>${s.lu.date.slice(5)}</time></div><div class="rc-name">${esc(s.n)}</div><div class="rc-tx">${esc(s.lu.zh)}</div></div>`).join("")}</div>
+  <div class="radar radar-row" data-radar-list><span class="rl"><span class="rd-dot"></span>7 日更新</span>${recent.map(s =>
+    `<div class="rd-item" data-upd="${s.lu.date}"><span class="rd-dot"></span><time>${s.lu.date.slice(5)}</time><b class="rd-nm">${esc(s.n)}</b><span class="rd-tx">${esc(s.lu.zh)}</span></div>`).join("")}</div>
   <div class="radar" data-radar-fallback hidden><span class="rl">最新核验单秒成本</span><span class="rd-item"><span class="rd-tx">MAGI-2 ¥0.5/秒（1080p）</span></span><span class="rd-item"><span class="rd-tx">Seedance 2.6 Flash ¥0.6/秒（720p）</span></span><span class="rd-item"><span class="rd-tx">可灵 API ¥0.6–1.2/秒</span></span></div>
 </div>`;
 
@@ -108,7 +105,7 @@ html = wrap("CHIPS", chips);
 html = wrap("SECTIONS", `<div id="sections">${sections}</div>`);
 
 // 文案里的数量与数据同步
-html = html.replace(/(<p class="eyebrow">)[\s\S]*?(<\/p>)/, `$1AI 视频创作工具索引 · ${SITES.length} 站点 · 单秒成本$2`);
+html = html.replace(/(<p class="eyebrow">)[\s\S]*?(<\/p>)/, `$1AI 视频创作工具索引$2`);
 html = html.replace(/(<span class="ct">搜索 )\d+( 个平台…<\/span>)/, `$1${SITES.length}$2`);
 html = html.replace(/(id="giftN">)[^<]*(<\/span>)/, `$1 (${offerN})$2`);
 html = html.replace(/<title>[^<]*<\/title>/, `<title>AI 视频创作平台导航｜${SITES.length} 个 AI 短剧 / 漫剧制作工具（国内 + 海外）- aividcost</title>`);

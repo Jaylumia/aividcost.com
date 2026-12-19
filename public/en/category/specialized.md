@@ -9,68 +9,77 @@ checked: 2026-12-19
 
 Tools that cover a single step of the chain. **11** tools in this layer.
 
-### RunningHub — Haima Cloud · —
-- Site Perk: Sign-up compute credits
-- Tags: ComfyUI
-- Strength: largest ComfyUI node and model library
-- Watch out: Node workflows have the steepest learning curve
-- Links: [Details](https://aividcost.com/en/pricing.html) · [Free Credits ↗](https://runninghub.cn)
-
-### LiblibAI — Liblib · —
-- Site Perk: Free model downloads
-- Tags: LoRA
-- Strength: model and asset community, LoRA and character art
-- Watch out: Model and asset library, not a video maker
-- Links: [Details](https://aividcost.com/en/pricing.html) · [Free Credits ↗](https://liblib.art)
-
-### 蝉镜 — Chanmama · —
-- Strength: digital human cloning and live streaming
-- Links: [Details](https://aividcost.com/en/pricing.html)
-
-### 有言 AI — Xmov (Mofa AI) · —
-- Strength: 3D avatar presenters for corporate video
-- Links: [Details](https://aividcost.com/en/pricing.html)
-
-### 摄图 AI — 699pic · —
-- Strength: covers, posters and commercial-safe assets
-- Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://699pic.com)
-
-### Synthesia — Synthesia · —
-- Site Perk: Basic: ~10 free minutes/mo (watermarked)
-- Strength: corporate training avatars, 140+ languages, SCORM export
+### Synthesia — Synthesia · From $29/mo
+- Free Credits: Basic: ~10 free minutes/mo (watermarked)
+- Strength: Corporate training avatars, 140+ languages, SCORM export
 - Watch out: Avatars still feel AI; best for presenter-style video
+- Pricing: From $29/mo. Full plan list on the vendor site.
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Free Credits ↗](https://synthesia.io)
 
 ### HeyGen — HeyGen · $29/mo
-- Site Perk: 3 watermarked videos per month
-- Strength: lip-sync translation in 175+ languages, 4K export from Pro
+- Free Credits: 3 watermarked videos per month
+- Strength: Lip-sync translation in 175+ languages, 4K export from Pro
 - Watch out: Lip-sync dubbing uses 6–10 credits/min; volume needs Pro
 - Pricing: Creator $29 (600 credits) · Pro $49 (1,000) · Business $149 (1,500; extra seats $20)
 - Free tier: Free: 3 watermarked videos/mo
 - Links: [Details](https://aividcost.com/en/tools/heygen/) · [Free Credits ↗](https://heygen.com)
 
-### D-ID — D-ID · —
-- Site Perk: Trial credits available
-- Tags: API / talking head
-- Strength: lightweight talking-head API
+### D-ID — D-ID · Usage-based
+- Free Credits: Trial credits available
+- Tags: API / Talking head
+- Strength: Lightweight talking-head API
 - Watch out: Talking-head only; narrow feature set
+- Pricing: Usage-based. Full plan list on the vendor site.
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Free Credits ↗](https://d-id.com)
 
 ### ElevenLabs — ElevenLabs · $22/mo
-- Site Perk: 10,000 credits per month
-- Strength: voice quality and cloning benchmark
+- Free Credits: 10,000 credits per month
+- Strength: Voice quality and cloning benchmark
 - Watch out: Dubbing bills per output language; multilingual multiplies usage
 - Pricing: Starter $6 (30k) · Creator $22 (121k) · Pro $99 (600k) · Scale $299 (1.8M) · Business $990 (6M) credits
 - Free tier: Free: 10,000 credits/mo
 - Links: [Details](https://aividcost.com/en/tools/elevenlabs/) · [Free Credits ↗](https://elevenlabs.io)
 
-### Descript — Descript · —
-- Strength: text-based editing, voice cloning and long-form
+### Descript — Descript · From $16/mo
+- Strength: Text-based editing, voice cloning and long-form
+- Pricing: From $16/mo. Full plan list on the vendor site.
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://descript.com)
 
-### Domo AI — Domo AI · —
-- Strength: footage restyling into animation
+### Domo AI — Domo AI · Credit-based
+- Strength: Footage restyling into animation
+- Pricing: Credit-based. Full plan list on the vendor site.
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://domoai.app)
+
+### RunningHub — Haima Cloud · Compute-based
+- Free Credits: Sign-up compute credits
+- Tags: ComfyUI
+- Strength: Largest ComfyUI node and model library
+- Watch out: Node workflows have the steepest learning curve
+- Pricing: Compute-based. Full plan list on the vendor site.
+- Links: [Details](https://aividcost.com/en/pricing.html) · [Free Credits ↗](https://runninghub.cn)
+
+### LiblibAI — Liblib · Free + Pro
+- Free Credits: Free model downloads
+- Tags: LoRA
+- Strength: Model and asset community, LoRA and character art
+- Watch out: Model and asset library, not a video maker
+- Pricing: Free + Pro. Full plan list on the vendor site.
+- Links: [Details](https://aividcost.com/en/pricing.html) · [Free Credits ↗](https://liblib.art)
+
+### 蝉镜 — Chanmama · Plan-based
+- Strength: Digital human cloning and live streaming
+- Pricing: Plan-based. Full plan list on the vendor site.
+- Links: [Details](https://aividcost.com/en/pricing.html)
+
+### 有言 AI — Xmov (Mofa AI) · Plan-based
+- Strength: 3D avatar presenters for corporate video
+- Pricing: Plan-based. Full plan list on the vendor site.
+- Links: [Details](https://aividcost.com/en/pricing.html)
+
+### 摄图 AI — 699pic · Membership
+- Strength: Covers, posters and commercial-safe assets
+- Pricing: Membership. Full plan list on the vendor site.
+- Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://699pic.com)
 
 ## Keep reading
 

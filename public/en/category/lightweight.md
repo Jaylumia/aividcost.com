@@ -9,42 +9,50 @@ checked: 2026-12-19
 
 Low-barrier tools for a first finished clip. **8** tools in this layer.
 
-### 白日梦 — Indie team · —
-- Site Perk: 500 Dream coins once on sign-up
-- Strength: novel-to-video for 6-minute clips, low-cost entry
-- Watch out: Budget-friendly entry; limited pro controls
-- Links: [Details](https://aividcost.com/en/pricing.html) · [Free Credits ↗](https://aibrm.com)
-
-### 来画 — Laihua Tech · —
-- Strength: template animation and avatars across formats
-- Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://laihua.com)
-
-### 知漫剧 — Indie team · —
-- Strength: static comics to motion drama in one click
-- Links: [Details](https://aividcost.com/en/pricing.html)
-
-### 灵绘 AI — China indie team · —
-- Strength: comic-drama workbench for individual creators
-- Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://linghuiai.net)
-
-### 悠悠漫 — China indie team · —
-- Strength: low-barrier comic-drama drafts
-- Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://youyouman.com)
-
-### 快出片 — Kuaige AI · —
-- Strength: one-click script-to-video for first-timers
-- Links: [Details](https://aividcost.com/en/pricing.html)
-
-### CapCut — ByteDance · —
-- Site Perk: Free tier + 200 sign-up credits
-- Strength: editing plus AI generation, TikTok-native workflow
+### CapCut — ByteDance · $19.99/mo
+- Free Credits: Free tier + 200 sign-up credits
+- Strength: Editing plus AI generation, TikTok-native workflow
 - Watch out: Templates limit deep customisation; check data compliance
+- Pricing: $19.99/mo. Full plan list on the vendor site.
 - Recent update: 12-18 Seedance 2.6 entry added
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Free Credits ↗](https://capcut.com)
 
-### Captions — Captions · —
-- Strength: mobile talking-head, auto captions, eye contact, 30+ language dubbing
+### Captions — Captions · Subscription
+- Strength: Mobile talking-head, auto captions, eye contact, 30+ language dubbing
+- Pricing: Subscription. Full plan list on the vendor site.
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://captions.ai)
+
+### 白日梦 — Indie team · ~$4.3/mo
+- Free Credits: 500 Dream coins once on sign-up
+- Strength: Novel-to-video for 6-minute clips, low-cost entry
+- Watch out: Budget-friendly entry; limited pro controls
+- Pricing: ~$4.3/mo. Full plan list on the vendor site.
+- Links: [Details](https://aividcost.com/en/pricing.html) · [Free Credits ↗](https://aibrm.com)
+
+### 来画 — Laihua Tech · Free tier
+- Strength: Template animation and avatars across formats
+- Pricing: Free tier. Full plan list on the vendor site.
+- Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://laihua.com)
+
+### 知漫剧 — Indie team · Free tier
+- Strength: Static comics to motion drama in one click
+- Pricing: Free tier. Full plan list on the vendor site.
+- Links: [Details](https://aividcost.com/en/pricing.html)
+
+### 灵绘 AI — China indie team · Check site
+- Strength: Comic-drama workbench for individual creators
+- Pricing: Check site. Full plan list on the vendor site.
+- Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://linghuiai.net)
+
+### 悠悠漫 — China indie team · Check site
+- Strength: Low-barrier comic-drama drafts
+- Pricing: Check site. Full plan list on the vendor site.
+- Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://youyouman.com)
+
+### 快出片 — Kuaige AI · Free + IAP
+- Strength: One-click script-to-video for first-timers
+- Pricing: Free + IAP. Full plan list on the vendor site.
+- Links: [Details](https://aividcost.com/en/pricing.html)
 
 ## Keep reading
 

@@ -199,7 +199,10 @@ function renderCard(n) {
   const lines = [];
   lines.push(`### ${name}${org ? " — " + org : ""}${price ? " · " + price : ""}`);
   const of = textOf(find(n, x => hasCls(x, "of")));
-  if (of) lines.push(`- ${zh ? "官网新人" : "Site Perk"}: ${of.replace(/^(官网新人|Site Perk)\s*/, "")}`);
+  if (of) {
+    const ofTxt = of.replace(/^\*\*(官网新人|Free Credits|Site Perk)\s*[:：]?\s*\*\*\s*/, "").replace(/^(官网新人|Free Credits|Site Perk)\s*[:：]?\s*/, "");
+    lines.push(`- ${zh ? "官网新人" : "Free Credits"}: ${ofTxt}`);
+  }
   const micros = findAllCls(n, "micro").map(x => textOf(x)).filter(Boolean);
   if (micros.length) lines.push(`- ${zh ? "能力标签" : "Tags"}: ${micros.join(" / ")}`);
   const k = d["data-k"] || "";
@@ -270,6 +273,10 @@ function renderSpecial(n) {
     return `- ${time} · **${nm}**: ${tx}`;
   }
   if (hasCls(n, "rd-item")) {
+    const time = textOf(find(n, x => x.tag === "time"));
+    const nm = textOf(find(n, x => hasCls(x, "rd-nm")));
+    const tx = textOf(find(n, x => hasCls(x, "rd-tx")));
+    if (nm || time) return `- ${time ? time + " · " : ""}${nm ? "**" + nm + "** " : ""}${tx}`.trim();
     return `- ${textOf(n)}`;
   }
   return null;

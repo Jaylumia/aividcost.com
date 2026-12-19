@@ -29,6 +29,14 @@ const cnN = SITES.filter(s => (s.rg || "cn") === "cn").length;
 const intlN = SITES.filter(s => s.rg === "intl").length;
 const cardHTML = makeCard({ PRICE, EN, DETAIL });
 
+// 英文页：面向全球、支持英文界面与国际支付的工具排第一排，其余海外站次之，仅国内版最后；组内保持原顺序
+const EN_GLOBAL_FIRST = ["Runway", "可灵 AI", "海螺 AI", "即梦", "Vidu", "Luma Dream Machine", "Pika", "Google Veo 3.1 / Flow", "Muse", "Higgsfield", "Krea", "LTX Studio", "Kavel AI", "CapCut"];
+function orderEn(list) {
+  const rank = s => { const i = EN_GLOBAL_FIRST.indexOf(s.n); return i >= 0 ? i : (s.rg === "intl" ? 1000 : 2000); };
+  return list.map((s, i) => ({ s, i })).sort((a, b) => rank(a.s) - rank(b.s) || a.i - b.i).map(x => x.s);
+}
+
+
 const pageUrlPath = (p) => (p === "index.html" ? "" : p.endsWith("/index.html") ? p.slice(0, -10) : p);
 const absUrl = (p) => `${DOM}/${pageUrlPath(p)}`;
 
@@ -125,7 +133,7 @@ function shell(p, body, pre) {
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 ${headMeta(p)}
-<link rel="stylesheet" href="/assets/css/ds.css?v=1">
+<link rel="stylesheet" href="/assets/css/ds.css?v=2">
 </head>
 <body>
 ${topbar(p.lang, pre, p.active || "", otherHref, SITES.length)}
@@ -134,6 +142,7 @@ ${body}
 ${p.noFooter ? "" : footBlock(p.lang, pre)}
 </main>
 <div id="geobanner" class="geo-banner" hidden data-lang="${p.lang}" data-msg="${esc(geo.msg)}" data-btn="${esc(geo.btn)}" data-no="${esc(geo.no)}"></div>
+<div class="tip" id="tip" role="tooltip"></div>
 <script src="${pre}data.js" defer></script>
 <script src="${pre}assets/js/search-index.js" defer></script>
 <script src="${pre}assets/js/app.js" defer></script>
@@ -149,6 +158,7 @@ function build(p) { write(p.path, shell(p, p.body(p.pre || "../".repeat(p.path.s
 /* ---------------- category pages ---------------- */
 CATS.forEach(c => {
   const list = SITES.filter(s => s.c === c.id);
+  const listEn = orderEn(list);
   const slug = CAT_SLUG[c.id];
   const zh = {
     lang: "zh", path: `category/${slug}.html`, og: "default", ogtype: "website",
@@ -167,12 +177,12 @@ CATS.forEach(c => {
     lang: "en", path: `en/category/${slug}.html`, og: "default", ogtype: "website",
     alt: { zh: `category/${slug}.html`, en: `en/category/${slug}.html` },
     title: `${EN.cats[c.id].name}: ${list.length} ${c.id === "model" ? "video generation models" : "AI video creation platforms"} compared`,
-    desc: `${EN.cats[c.id].name} — ${list.length} tools including ${list.slice(0, 5).map(s => (EN.tools[s.n] || {}).n || s.n).join(", ")}. Pricing, strengths and who each is not for.`,
-    jsonld: [{ "@context": "https://schema.org", "@type": "CollectionPage", "name": EN.cats[c.id].name, "url": DOM + `/en/category/${slug}.html`, "inLanguage": "en", "mainEntity": { "@type": "ItemList", "numberOfItems": list.length, "itemListElement": list.map((s, i) => ({ "@type": "ListItem", "position": i + 1, "name": (EN.tools[s.n] || {}).n || s.n })) } }],
+    desc: `${EN.cats[c.id].name} — ${listEn.length} tools including ${listEn.slice(0, 5).map(s => (EN.tools[s.n] || {}).n || s.n).join(", ")}. Pricing, strengths and who each is not for.`,
+    jsonld: [{ "@context": "https://schema.org", "@type": "CollectionPage", "name": EN.cats[c.id].name, "url": DOM + `/en/category/${slug}.html`, "inLanguage": "en", "mainEntity": { "@type": "ItemList", "numberOfItems": list.length, "itemListElement": listEn.map((s, i) => ({ "@type": "ListItem", "position": i + 1, "name": (EN.tools[s.n] || {}).n || s.n })) } }],
     body: pre => `
 <nav class="crumb"><a href="${pre}en/index.html">Home</a> / <span>${esc(EN.cats[c.id].name)}</span></nav>
-<header class="hero"><h1>${esc(EN.cats[c.id].name)}</h1><p class="lead">${esc(EN.cats[c.id].note)}. <b>${list.length}</b> tools in this layer.</p></header>
-<section class="sec"><div class="grid">${list.map(s => cardHTML(s, "en", pre)).join("")}</div></section>
+<header class="hero"><h1>${esc(EN.cats[c.id].name)}</h1><p class="lead">${esc(EN.cats[c.id].note)}. <b>${listEn.length}</b> tools in this layer.</p></header>
+<section class="sec"><div class="grid">${listEn.map(s => cardHTML(s, "en", pre)).join("")}</div></section>
 <section><h2>Keep reading</h2><div class="rel"><a href="${pre}en/index.html">All ${SITES.length} tools →</a><a href="${pre}en/pricing.html">Pricing comparison →</a><a href="${pre}en/seedance/index.html">Seedance hub →</a><a href="${pre}en/workflows/free-stack.html">Workflow stacks →</a></div></section>`
   };
   build(en);
@@ -478,13 +488,38 @@ ${pk.map(r => `      <tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td class="num">
 });
 
 /* ---------------- English home ---------------- */
+
+/* ---------- 英文页排序与算账静态输出 ---------- */
+function enCalcHTML() {
+  const SC = window.SCENES || [];
+  if (!SC.length) return "";
+  const RATE = 6.7, sc = SC[0], mult = 2.5;
+  const money = v => { const u = v / RATE; return "$" + (u >= 100 ? Math.round(u).toLocaleString("en-US") : (Math.round(u * 10) / 10).toFixed(1)); };
+  const rate = ps => { const n = v => String(Math.round(v * 100) / 100); const a = n(ps[0] / RATE), b = n(ps[1] / RATE); return ps[1] > ps[0] ? "$" + a + "–" + b + "/s" : "$" + a + "/s"; };
+  const tabs = SC.map((s, i) => `<button type="button" class="calc-tab${i === 0 ? " on" : ""}" role="tab" aria-selected="${i === 0}" data-scene-idx="${i}">${esc(s.tab ? s.tab.en : s.en)}</button>`).join("");
+  const rows = sc.items.map(it => ({ it, min: it.ps[0] * sc.sec * mult, max: it.ps[1] * sc.sec * mult })).sort((a, b) => a.min - b.min).slice(0, 3);
+  const base = rows.length ? rows[0].min : 0;
+  const rowsHtml = rows.map((r, i) => {
+    const nm = typeof r.it.n === "string" ? r.it.n : (r.it.n.en || r.it.n.zh);
+    const total = r.max > r.min ? money(r.min) + "–" + money(r.max).replace("$", "") : money(r.min);
+    const delta = i === 0 ? "Lowest" : "+" + money(r.min - base);
+    return `<a class="cr${i === 0 ? " top" : ""}" href="${esc(r.it.href)}"><span class="cr-n">${esc(nm)}</span><span class="cr-t">${total}</span><span class="cr-p">${rate(r.it.ps)}</span><span class="cr-d${i === 0 ? " low" : " up"}">${delta}</span></a>`;
+  }).join("");
+  return `<div class="calc-head"><span class="ch-t">Instant Scene Cost</span><span class="ch-r"><span class="ch-live">Live estimate</span><span class="cur-seg" role="group" aria-label="Currency"><button type="button" data-cur="CNY">CNY ¥</button><button type="button" class="on" data-cur="USD">USD $</button></span></span></div>` +
+    `<div class="calc-tabs" role="tablist" aria-label="Instant Scene Cost">${tabs}</div>` +
+    `<div class="calc-ctrl"><label for="retryRange">Retry multiplier</label><input id="retryRange" type="range" min="1" max="5" step="0.5" value="2.5" aria-label="Retry multiplier"><output>2.5×</output></div>` +
+    `<div class="calc-meta" data-calc-meta>${esc(sc.tab ? sc.tab.en : sc.en)} · ${sc.sec}s · at 2.5× retries</div>` +
+    `<div class="calc-results" data-calc-results>${rowsHtml}</div>` +
+    `<div class="calc-foot"><span>Estimate: duration × per-second rate × multiplier; ranked by low end</span><a href="pricing.html">Open the 3-minute calculator →</a></div>`;
+}
+
 function enHome() {
   const R = "../";
   const total = SITES.length;
   const okN = SITES.filter(s => s.u && s.v !== "unchecked").length;
   const offerN = SITES.filter(s => s.of).length;
   const groups = CATS.map(c => {
-    const list = SITES.filter(s => s.c === c.id);
+    const list = orderEn(SITES.filter(s => s.c === c.id));
     return `<section class="cgroup" data-sec="${c.id}"><h2>${esc(EN.cats[c.id].name)} <span>(${list.length})</span></h2>
     <p>${esc(EN.cats[c.id].note)}</p>
     <div class="grid">${list.map(s => cardHTML(s, "en", R)).join("")}</div>
@@ -494,28 +529,27 @@ function enHome() {
     ["Which AI video generator should I start with?", "For a first free clip try Jimeng (sign-up credits), Hailuo AI or Zhipu Qingying. If you will pay, Kling AI starts at ¥58/mo, Runway at $15/mo."],
     ["How much does AI video cost per second?", "From about ¥0.5/sec (MAGI-2) and ¥1.2/sec (HappyWan) to ~¥6.43/sec (Veo 3.1 with audio). See the pricing page for a full table."],
     ["Is Seedance better than Kling?", "Seedance 2.5 produces multi-shot scenes with dialogue in one pass; Kling 4.5 Preview is stronger on long continuous takes and costs far less per second via API."],
-    ["What do the link badges mean?", "Verified: tested and reachable. Unchecked: overseas sites our test network could not reach; URL from official sources. Pending: the product exists but its domain is unconfirmed, so no link is provided."]
+    ["What does the link status mean?", "Verified: the official URL was reachable from our test network; the check date is stamped in each card's hover panel. Unchecked: overseas sites our network could not reach; the URL comes from official sources. Pending: the product exists but its domain is unconfirmed, so no link is given."]
   ];
-  const recent = SITES.filter(s => s.lu).sort((a, b) => b.lu.date.localeCompare(a.lu.date)).slice(0, 3);
-  const radarCards = recent.map(s => `<div class="rd-card" data-upd="${s.lu.date}"><div class="rc-top"><span class="dot"></span><time>${s.lu.date.slice(5)}</time></div><div class="rc-name">${esc((EN.tools[s.n] || {}).n || s.n)}</div><div class="rc-tx">${esc(s.lu.en)}</div></div>`).join("");
+  const recent = window.pickUpdates ? window.pickUpdates(3) : SITES.filter(s => s.lu).sort((a, b) => b.lu.date.localeCompare(a.lu.date)).slice(0, 3);
+  const cap = t => String(t || "").replace(/^[a-z]/, c => c.toUpperCase());
+  const radarItems = recent.map(s => `<div class="rd-item" data-upd="${s.lu.date}"><span class="rd-dot"></span><time>${s.lu.date.slice(5)}</time><b class="rd-nm">${esc((EN.tools[s.n] || {}).n || s.n)}</b><span class="rd-tx">${esc(cap(s.lu.en))}</span></div>`).join("");
   return `<section class="hero hero-grid">
   <div class="hero-copy">
-    <p class="eyebrow">AI VIDEO CREATION TOOLS · ${total} SITES · ${okN} VERIFIED LINKS</p>
-    <h1>AI Video Creation Tools Directory<br>China &amp; Global, Priced per Second</h1>
-    <p id="sub">A manually checked index of <b>${total}</b> creation-side AI video tools — <b>${cnN}</b> Chinese and <b>${intlN}</b> global — across five layers. No distribution platforms. Per-second pricing, official signup perks and one blunt caveat per card. <b>${okN}</b> links verified reachable.</p>
+    <p class="eyebrow">AI video tools · Per-second pricing</p>
+    <h1>AI Video Tools,<br>Priced per Second.</h1>
+    <p id="sub">Creation-side AI video tools from China and the West. Per-second pricing, official signup credits and one blunt caveat on every card.</p>
     <div class="hero-stats">
       <div class="st"><b>${total}</b><span>Tools</span></div>
-      <div class="st"><b>${cnN}</b><span>China</span></div>
-      <div class="st"><b>${intlN}</b><span>Global</span></div>
-      <div class="st"><b>${okN}</b><span>Links verified</span></div>
+      <div class="st"><b>Per-second</b><span>Verified</span></div>
+      <div class="st"><b>Dec 2026</b><span>Updated</span></div>
     </div>
   </div>
-  <div class="calc-hero" id="heroCalc" data-hero-calc aria-label="Instant scene cost"></div>
+  <div class="calc-hero" id="heroCalc" data-hero-calc aria-label="Instant scene cost">${enCalcHTML()}</div>
 </section>
 
 <div class="radar-wrap" data-radar>
-  <div class="radar-hd" data-radar-hd>7-day updates · model &amp; price radar</div>
-  <div class="radar-grid" data-radar-list>${radarCards}</div>
+  <div class="radar radar-row" data-radar-list><span class="rl"><span class="rd-dot"></span>7-day updates</span>${radarItems}</div>
   <div class="radar" data-radar-fallback hidden><span class="rl">Verified per-second lows</span><span class="rd-item"><span class="rd-tx">MAGI-2 ¥0.5/s (1080p)</span></span><span class="rd-item"><span class="rd-tx">Seedance 2.6 Flash ¥0.6/s (720p)</span></span><span class="rd-item"><span class="rd-tx">Kling API ¥0.6–1.2/s</span></span></div>
 </div>
 
@@ -552,7 +586,7 @@ build({ lang: "en", path: "en/index.html", og: "home", alt: { zh: "index.html", 
       { "@type": "Question", "name": "Which AI video generator should I start with?", "acceptedAnswer": { "@type": "Answer", "text": "For a first free clip try Jimeng (sign-up credits), Hailuo AI or Zhipu Qingying. If you will pay, Kling AI starts at ¥58/mo, Runway at $15/mo." } },
       { "@type": "Question", "name": "How much does AI video cost per second?", "acceptedAnswer": { "@type": "Answer", "text": "From about ¥0.5/sec (MAGI-2) and ¥1.2/sec (HappyWan) to ~¥6.43/sec (Veo 3.1 with audio). See the pricing page for a full table." } },
       { "@type": "Question", "name": "Is Seedance better than Kling?", "acceptedAnswer": { "@type": "Answer", "text": "Seedance 2.5 produces multi-shot scenes with dialogue in one pass; Kling 4.5 Preview is stronger on long continuous takes and costs far less per second via API." } },
-      { "@type": "Question", "name": "What do the link badges mean?", "acceptedAnswer": { "@type": "Answer", "text": "Verified: tested and reachable. Unchecked: overseas sites our test network could not reach; URL from official sources. Pending: the product exists but its domain is unconfirmed, so no link is provided." } }
+      { "@type": "Question", "name": "What does the link status mean?", "acceptedAnswer": { "@type": "Answer", "text": "Verified: the official URL was reachable from our test network; the check date is stamped in each card's hover panel. Unchecked: overseas sites our network could not reach; the URL comes from official sources. Pending: the product exists but its domain is unconfirmed, so no link is given." } }
     ] }],
   body: () => enHome() });
 
@@ -611,10 +645,10 @@ ${T.episode.map((r, i) => {
 <tr><td>ElevenLabs</td><td class="num">$22/mo (121k credits)</td><td>10,000 credits/mo</td></tr>
 <tr><td>HeyGen</td><td class="num">$29/mo</td><td>3 watermarked videos/mo</td></tr>
 <tr><td>CapCut</td><td class="num">$19.99/mo</td><td>1,200 AI credits; Ultra $79/mo (8,645)</td></tr>
-<tr><td>Kling AI</td><td class="num">¥58/mo (660 credits)</td><td>daily credits</td></tr>
+<tr><td>Kling AI</td><td class="num">~$8.7/mo (¥58, 660 credits)</td><td>daily credits</td></tr>
 <tr><td>Synthesia</td><td class="num">$29/mo (yearly $18)</td><td>Basic: 500 credits/mo, watermarked</td></tr>
 <tr><td>Descript</td><td class="num">$16/mo</td><td>10 media hours; Creator $24 (30 h)</td></tr>
-<tr><td>Jimeng</td><td class="num">¥69/mo (725 credits)</td><td>Standard ¥199 (2,210) · Advanced ¥998 (12,320)</td></tr>
+<tr><td>Jimeng</td><td class="num">~$10.3/mo (¥69, 725 credits)</td><td>Standard ¥199 (2,210) · Advanced ¥998 (12,320)</td></tr>
 <tr><td>Muse (Meta)</td><td class="num">$0 / 20 / 100</td><td>Free tier, limits unpublished; API $0.08/sec</td></tr>
 </tbody></table></section>
 <section><div class="rel"><a href="${R}en/tools/kling-ai/">Kling AI detail →</a><a href="${R}en/tools/runway/">Runway detail →</a><a href="${R}en/seedance/index.html">Seedance hub →</a></div></section>`;

@@ -55,10 +55,10 @@ Episode length Retry multiplier Change either control and the two cost columns b
 | ElevenLabs | $22/mo (121k credits) | 10,000 credits/mo |
 | HeyGen | $29/mo | 3 watermarked videos/mo |
 | CapCut | $19.99/mo | 1,200 AI credits; Ultra $79/mo (8,645) |
-| Kling AI | ¥58/mo (660 credits) | daily credits |
+| Kling AI | ~$8.7/mo (¥58, 660 credits) | daily credits |
 | Synthesia | $29/mo (yearly $18) | Basic: 500 credits/mo, watermarked |
 | Descript | $16/mo | 10 media hours; Creator $24 (30 h) |
-| Jimeng | ¥69/mo (725 credits) | Standard ¥199 (2,210) · Advanced ¥998 (12,320) |
+| Jimeng | ~$10.3/mo (¥69, 725 credits) | Standard ¥199 (2,210) · Advanced ¥998 (12,320) |
 | Muse (Meta) | $0 / 20 / 100 | Free tier, limits unpublished; API $0.08/sec |
 
 [Kling AI detail →](https://aividcost.com/en/tools/kling-ai/) [Runway detail →](https://aividcost.com/en/tools/runway/) [Seedance hub →](https://aividcost.com/en/seedance/index.html)

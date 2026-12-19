@@ -9,103 +9,125 @@ checked: 2026-12-19
 
 End-to-end workspaces from script to finished episode. **22** tools in this layer.
 
-### 小云雀 AI — ByteDance / CapCut team · —
-- Site Perk: Daily check-in credits
-- Strength: long scripts to episodes, character sheets and smart previz
-- Watch out: ¥39 first month, then ¥79/mo; limited customisation
-- Links: [Details](https://aividcost.com/en/pricing.html)
-
-### 火山剧创 — ByteDance / Volcengine · —
-- Strength: enterprise multi-agent short-drama workflow
-- Links: [Details](https://aividcost.com/en/pricing.html)
-
-### 纳逗 Pro — iQiyi · —
-- Strength: film-grade storyboarding and VFX division of labour
-- Links: [Details](https://aividcost.com/en/pricing.html)
-
-### Seko — SenseTime · —
-- Site Perk: Free tier: daily credits (30 shots)
-- Tags: SekoIDX
-- Strength: cross-episode consistency (SekoIDX) and multi-speaker lip-sync
-- Watch out: Weak on long scripts; higher tiers cost more
-- Links: [Details](https://aividcost.com/en/pricing.html) · [Free Credits ↗](https://seko.sensetime.com)
-
-### 天工短剧工作台 — Kunlun Tech · —
-- Strength: multi-agent pipeline and asset extraction, built for overseas teams
-- Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://skyproduction.cn)
-
-### 万镜一刻 — Alibaba Cloud · —
-- Tags: API
-- Strength: Alibaba Cloud API and enterprise kit
-- Links: [Details](https://aividcost.com/en/pricing.html)
-
-### LibTV — LiblibAI · —
-- Strength: node canvas with 720° scene control
-- Links: [Details](https://aividcost.com/en/pricing.html)
-
-### 跳跃视界 — Indie team · —
-- Strength: per-episode production, style transfer for export, job board
-- Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://tiaoyue.com)
-
-### 有戏 AI — Fengping AI · —
-- Strength: content testing and feedback loop for short dramas
-- Links: [Details](https://aividcost.com/en/pricing.html)
-
-### 巨日禄 AI — Zhihui Xingchen · —
-- Strength: production-line comic drama from a long-running platform
-- Links: [Details](https://aividcost.com/en/pricing.html)
-
-### Aniv AI — Indie team · —
-- Strength: script-to-assembly workflow, beginner-friendly
-- Links: [Details](https://aividcost.com/en/pricing.html)
-
-### 泡漫 — Zhangyue · —
-- Strength: Zhangyue web-novel IP adaptation
-- Links: [Details](https://aividcost.com/en/pricing.html)
-
-### 博乐一键 AI 短剧 — Bona Film · —
-- Strength: photoreal humans with multi-protagonist consistency
-- Links: [Details](https://aividcost.com/en/pricing.html)
-
-### 漫剧工场 — Indie team · —
-- Strength: marketplace linking script owners and studios
-- Links: [Details](https://aividcost.com/en/pricing.html)
-
-### BeefTV — BeefTV (open source) · —
-- Tags: MCP/CLI
-- Strength: open-source local-first Agent canvas with MCP/CLI
-- Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://beeftv.app)
-
-### 奇叙TV — Chengdu Yanjing Heyi · —
-- Strength: world-model camera capture and branching drama
-- Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://qixu.tv)
-
-### StoryForge — Independent · —
-- Strength: offline desktop suite for novels and comic drama
-- Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://baogengtu.cn)
-
-### LTX Studio — Lightricks · —
-- Site Perk: 800 credits once (personal use)
+### LTX Studio — Lightricks · $35/mo
+- Free Credits: 800 credits once (personal use)
 - Tags: LTX-2.3
-- Strength: storyboard-to-timeline narrative pipeline
+- Strength: Storyboard-to-timeline narrative pipeline
 - Watch out: Steep learning curve; no commercial licence on Lite
+- Pricing: $35/mo. Full plan list on the vendor site.
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Free Credits ↗](https://ltx.studio)
 
-### Morphic — Morphic · —
-- Strength: agent-orchestrated parallel generation on a live canvas
+### Morphic — Morphic · Subscription
+- Strength: Agent-orchestrated parallel generation on a live canvas
+- Pricing: Subscription. Full plan list on the vendor site.
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://morphic.today)
 
-### Soup.video — Soup · —
+### Soup.video — Soup · Pay per run
 - Strength: AI director planning shots and pacing, pay per use
+- Pricing: Pay per run. Full plan list on the vendor site.
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://soup.video)
 
-### Sky Studio — Sky Studio · —
-- Strength: character four-views and chat storyboarding, credits never expire
+### Sky Studio — Sky Studio · Pay per run
+- Strength: Character four-views and chat storyboarding, credits never expire
+- Pricing: Pay per run. Full plan list on the vendor site.
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://skystudioai.com)
 
-### HypeStudio — Supercent (KR) · —
-- Strength: one-sentence full drama generation (closed beta)
+### HypeStudio — Supercent (KR) · Closed beta
+- Strength: One-sentence full drama generation (closed beta)
+- Pricing: Closed beta. Full plan list on the vendor site.
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://hypestudio.ai)
+
+### 小云雀 AI — ByteDance / CapCut team · ~$5.8 first mo
+- Free Credits: Daily check-in credits
+- Strength: Long scripts to episodes, character sheets and smart previz
+- Watch out: ¥39 first month, then ¥79/mo; limited customisation
+- Pricing: ~$5.8 first mo. Full plan list on the vendor site.
+- Links: [Details](https://aividcost.com/en/pricing.html)
+
+### 火山剧创 — ByteDance / Volcengine · Enterprise
+- Strength: Enterprise multi-agent short-drama workflow
+- Pricing: Enterprise. Full plan list on the vendor site.
+- Links: [Details](https://aividcost.com/en/pricing.html)
+
+### 纳逗 Pro — iQiyi · Per project
+- Strength: Film-grade storyboarding and VFX division of labour
+- Pricing: Per project. Full plan list on the vendor site.
+- Links: [Details](https://aividcost.com/en/pricing.html)
+
+### Seko — SenseTime · ~$86/yr
+- Free Credits: Free tier: daily credits (30 shots)
+- Tags: SekoIDX
+- Strength: Cross-episode consistency (SekoIDX) and multi-speaker lip-sync
+- Watch out: Weak on long scripts; higher tiers cost more
+- Pricing: ~$86/yr. Full plan list on the vendor site.
+- Links: [Details](https://aividcost.com/en/pricing.html) · [Free Credits ↗](https://seko.sensetime.com)
+
+### 天工短剧工作台 — Kunlun Tech · Credit-based
+- Strength: Multi-agent pipeline and asset extraction, built for overseas teams
+- Pricing: Credit-based. Full plan list on the vendor site.
+- Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://skyproduction.cn)
+
+### 万镜一刻 — Alibaba Cloud · Usage-based
+- Tags: API
+- Strength: Alibaba Cloud API and enterprise kit
+- Pricing: Usage-based. Full plan list on the vendor site.
+- Links: [Details](https://aividcost.com/en/pricing.html)
+
+### LibTV — LiblibAI · Credit-based
+- Strength: Node canvas with 720° scene control
+- Pricing: Credit-based. Full plan list on the vendor site.
+- Links: [Details](https://aividcost.com/en/pricing.html)
+
+### 跳跃视界 — Indie team · Credit-based
+- Strength: Per-episode production, style transfer for export, job board
+- Pricing: Credit-based. Full plan list on the vendor site.
+- Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://tiaoyue.com)
+
+### 有戏 AI — Fengping AI · Custom quote
+- Strength: Content testing and feedback loop for short dramas
+- Pricing: Custom quote. Full plan list on the vendor site.
+- Links: [Details](https://aividcost.com/en/pricing.html)
+
+### 巨日禄 AI — Zhihui Xingchen · Credit-based
+- Strength: Production-line comic drama from a long-running platform
+- Pricing: Credit-based. Full plan list on the vendor site.
+- Links: [Details](https://aividcost.com/en/pricing.html)
+
+### Aniv AI — Indie team · Free tier
+- Strength: Script-to-assembly workflow, beginner-friendly
+- Pricing: Free tier. Full plan list on the vendor site.
+- Links: [Details](https://aividcost.com/en/pricing.html)
+
+### 泡漫 — Zhangyue · Credit-based
+- Strength: Zhangyue web-novel IP adaptation
+- Pricing: Credit-based. Full plan list on the vendor site.
+- Links: [Details](https://aividcost.com/en/pricing.html)
+
+### 博乐一键 AI 短剧 — Bona Film · Custom quote
+- Strength: Photoreal humans with multi-protagonist consistency
+- Pricing: Custom quote. Full plan list on the vendor site.
+- Links: [Details](https://aividcost.com/en/pricing.html)
+
+### 漫剧工场 — Indie team · Open beta
+- Strength: Marketplace linking script owners and studios
+- Pricing: Open beta. Full plan list on the vendor site.
+- Links: [Details](https://aividcost.com/en/pricing.html)
+
+### BeefTV — BeefTV (open source) · Open weights
+- Tags: MCP/CLI
+- Strength: Open-source local-first Agent canvas with MCP/CLI
+- Pricing: Open weights. Full plan list on the vendor site.
+- Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://beeftv.app)
+
+### 奇叙TV — Chengdu Yanjing Heyi · Credit-based
+- Strength: World-model camera capture and branching drama
+- Pricing: Credit-based. Full plan list on the vendor site.
+- Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://qixu.tv)
+
+### StoryForge — Independent · Free
+- Strength: Offline desktop suite for novels and comic drama
+- Pricing: Free. Full plan list on the vendor site.
+- Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://baogengtu.cn)
 
 ## Keep reading
 

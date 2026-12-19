@@ -24,32 +24,34 @@ One or two people paying subscriptions for reliable output: Kling for hero shots
 
 ## Tools in this stack
 
-### 小云雀 AI — ByteDance / CapCut team · —
-- Site Perk: Daily check-in credits
-- Strength: long scripts to episodes, character sheets and smart previz
+### 小云雀 AI — ByteDance / CapCut team · ~$5.8 first mo
+- Free Credits: Daily check-in credits
+- Strength: Long scripts to episodes, character sheets and smart previz
 - Watch out: ¥39 first month, then ¥79/mo; limited customisation
+- Pricing: ~$5.8 first mo. Full plan list on the vendor site.
 - Links: [Details](https://aividcost.com/en/pricing.html)
 
-### 白日梦 — Indie team · —
-- Site Perk: 500 Dream coins once on sign-up
-- Strength: novel-to-video for 6-minute clips, low-cost entry
+### 白日梦 — Indie team · ~$4.3/mo
+- Free Credits: 500 Dream coins once on sign-up
+- Strength: Novel-to-video for 6-minute clips, low-cost entry
 - Watch out: Budget-friendly entry; limited pro controls
+- Pricing: ~$4.3/mo. Full plan list on the vendor site.
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Free Credits ↗](https://aibrm.com)
 
-### 可灵 AI — Kuaishou · From ¥58/mo
-- Site Perk: Daily credits for non-members
+### 可灵 AI — Kuaishou · From ~$8.7/mo
+- Free Credits: Daily credits for non-members
 - Tags: Kling 4.5 Preview
-- Strength: large motion, stable long takes and native 4K realism
+- Strength: Large motion, stable long takes and native 4K realism
 - Watch out: Peak-hour queues; high-quality modes burn credits fast
 - Pricing: Gold ¥58 · Platinum ¥234 · Diamond ¥586 · Black Diamond ¥4,049 per month
 - Free tier: Daily credits for non-members
 - Recent update: 12-14 Kling 4.5 Preview released
 - Links: [Details](https://aividcost.com/en/tools/kling-ai/) · [Free Credits ↗](https://klingai.com)
 
-### 海螺 AI — MiniMax · From ¥105/mo
-- Site Perk: Daily free quota + starter credit pack
+### 海螺 AI — MiniMax · From ~$15.7/mo
+- Free Credits: Daily free quota + starter credit pack
 - Tags: H3
-- Strength: high-motion action and native stereo audio
+- Strength: High-motion action and native stereo audio
 - Watch out: Audio is a relative weak spot; dub separately
 - Pricing: Basic ¥105/mo (¥55 promo, 1,000 shells) · Standard ¥385/mo (¥196 promo, 4,500) · Master ¥799/mo (¥463 promo, 10,000)
 - Free tier: Daily free quota; sign-up gift pack

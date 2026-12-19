@@ -134,9 +134,24 @@
     } catch (e) { /* noop */ }
   }
 
-  /* ---------- 5. 首屏「3 秒场景活算账」 ---------- */
-  var heroCalc = { idx: 0, mult: 1 };
-  function fmtMoney(v) { return "¥" + Math.round(v).toLocaleString("en-US"); }
+  /* ---------- 5. 首屏「3 秒场景活算账」：默认 2.5×，USD / CNY 切换（EN 默认 USD，ZH 默认 CNY） ---------- */
+  var RATE = 6.7;
+  var heroCalc = { idx: 0, mult: 2.5, cur: lang === "zh" ? "CNY" : "USD" };
+  function fmtMoney(v) {
+    if (heroCalc.cur === "USD") {
+      var u = v / RATE;
+      return "$" + (u >= 100 ? Math.round(u).toLocaleString("en-US") : (Math.round(u * 10) / 10).toFixed(1));
+    }
+    return "¥" + Math.round(v).toLocaleString("en-US");
+  }
+  function fmtRate(ps) {
+    var a = ps[0], b = ps[1];
+    if (heroCalc.cur === "USD") {
+      var n = function (x) { return String(Math.round((x / RATE) * 100) / 100); };
+      return b > a ? "$" + n(a) + "–" + n(b) + "/s" : "$" + n(a) + "/s";
+    }
+    return b > a ? "¥" + a + "–" + b + "/秒" : "¥" + a + "/秒";
+  }
   function sceneItems(sc) {
     var rows = (sc.items || []).map(function (it) {
       var ps = it.ps || [0, 0];
@@ -146,17 +161,30 @@
     return rows;
   }
   function heroText() {
-    return lang === "zh"
-      ? { title: "3 秒场景算账", live: "实时测算", retry: "抽卡倍率", link: "打开 3 分钟测算器 →", foot: "口径：时长 × 单秒价 × 倍率，按区间下限排序", low: "最低", pricing: "pricing.html" }
-      : { title: "Instant scene cost", live: "Live estimate", retry: "Retry multiplier", link: "Open the 3-minute calculator →", foot: "Estimate: duration × per-second rate × multiplier; ranked by low end", low: "Lowest", pricing: "pricing.html" };
+    if (lang === "zh") {
+      return {
+        title: "3 秒场景算账", live: "实时测算", retry: "抽卡倍率", link: "打开 3 分钟测算器 →",
+        foot: "口径：时长 × 单秒价 × 倍率，按区间下限排序", low: "最低", pricing: "pricing.html",
+        meta: function (sc) { return (sc.tab ? sc.tab.zh : sc.zh) + " · " + sc.sec + " 秒 · 按 " + heroCalc.mult.toFixed(1) + "× 倍率估算"; }
+      };
+    }
+    return {
+      title: "Instant Scene Cost", live: "Live estimate", retry: "Retry multiplier", link: "Open the 3-minute calculator →",
+      foot: "Estimate: duration × per-second rate × multiplier; ranked by low end", low: "Lowest", pricing: "pricing.html",
+      meta: function (sc) { return (sc.tab ? sc.tab.en : sc.en) + " · " + sc.sec + "s · at " + heroCalc.mult.toFixed(1) + "× retries"; }
+    };
+  }
+  function curSeg() {
+    return '<span class="cur-seg" role="group" aria-label="Currency">' +
+      '<button type="button" data-cur="CNY"' + (heroCalc.cur === "CNY" ? ' class="on"' : "") + '>CNY ¥</button>' +
+      '<button type="button" data-cur="USD"' + (heroCalc.cur === "USD" ? ' class="on"' : "") + '>USD $</button></span>';
   }
   function buildHeroSkeleton(box) {
     var T = heroText();
     var SC = window.SCENES || [];
     if (!SC.length) { box.innerHTML = ""; return false; }
-    var sc = SC[heroCalc.idx];
     box.innerHTML =
-      '<div class="calc-head"><span class="ch-t">' + esc(T.title) + '</span><span class="ch-live">' + esc(T.live) + '</span></div>' +
+      '<div class="calc-head"><span class="ch-t">' + esc(T.title) + '</span><span class="ch-r"><span class="ch-live">' + esc(T.live) + "</span>" + curSeg() + "</span></div>" +
       '<div class="calc-tabs" role="tablist" aria-label="' + esc(T.title) + '">' +
       SC.map(function (s, i) {
         return '<button type="button" class="calc-tab' + (i === heroCalc.idx ? " on" : "") + '" role="tab" aria-selected="' + (i === heroCalc.idx) + '" data-scene-idx="' + i + '">' + esc(s.tab ? s.tab[lang] : s[lang]) + "</button>";
@@ -180,21 +208,17 @@
     var top = rows.slice(0, 3);
     var res = box.querySelector("[data-calc-results]");
     var meta = box.querySelector("[data-calc-meta]");
-    if (meta) {
-      meta.textContent = lang === "zh"
-        ? (sc.tab ? sc.tab.zh : sc.zh) + " · " + sc.sec + " 秒 · 按 " + heroCalc.mult.toFixed(1) + "× 倍率估算"
-        : (sc.tab ? sc.tab.en : sc.en) + " · " + sc.sec + "s · at " + heroCalc.mult.toFixed(1) + "× retries";
-    }
+    if (meta) meta.textContent = T.meta(sc);
     if (res) {
       res.innerHTML = top.map(function (r, i) {
         var nm = typeof r.it.n === "string" ? r.it.n : (r.it.n[lang] || r.it.n.zh);
-        var total = r.max > r.min ? fmtMoney(r.min) + "–" + fmtMoney(r.max).replace("¥", "") : fmtMoney(r.min);
+        var total = r.max > r.min ? fmtMoney(r.min) + "–" + fmtMoney(r.max).replace(/^[¥$]/, "") : fmtMoney(r.min);
         var delta = i === 0 ? T.low : "+" + fmtMoney(r.min - base);
         return '<a class="cr' + (i === 0 ? " top" : "") + '" href="' + esc(r.it.href) + '">' +
-          '<span class="cr-n">' + esc(nm) + '</span>' +
+          '<span class="cr-n">' + esc(nm) + "</span>" +
           '<span class="cr-t">' + total + "</span>" +
-          '<span class="cr-p">' + esc(r.it.price[lang] || r.it.price.zh) + "</span>" +
-          '<span class="cr-d' + (i === 0 ? "" : " up") + '">' + esc(delta) + "</span>" +
+          '<span class="cr-p">' + esc(fmtRate(r.it.ps || [0, 0])) + "</span>" +
+          '<span class="cr-d ' + (i === 0 ? "low" : "up") + '">' + esc(delta) + "</span>" +
           "</a>";
       }).join("");
     }
@@ -202,10 +226,10 @@
     if (out) out.textContent = heroCalc.mult.toFixed(1) + "×";
     var range = box.querySelector('input[type="range"]');
     if (range) {
-      var pct = ((heroCalc.mult - 1) / 4) * 100;
-      range.style.setProperty("--pct", pct + "%");
       range.value = heroCalc.mult;
+      range.style.setProperty("--pct", ((heroCalc.mult - 1) / 4) * 100 + "%");
     }
+    $$("[data-cur]", box).forEach(function (b) { b.classList.toggle("on", b.getAttribute("data-cur") === heroCalc.cur); });
   }
   function mountHeroCalc() {
     var box = $("[data-hero-calc]");
@@ -214,6 +238,12 @@
     if (!buildHeroSkeleton(box)) return;
     updateHeroCalc(box);
     box.addEventListener("click", function (e) {
+      var cur = e.target.closest ? e.target.closest("[data-cur]") : null;
+      if (cur) {
+        heroCalc.cur = cur.getAttribute("data-cur") === "USD" ? "USD" : "CNY";
+        updateHeroCalc(box);
+        return;
+      }
       var b = e.target.closest ? e.target.closest("[data-scene-idx]") : null;
       if (!b) return;
       heroCalc.idx = +b.getAttribute("data-scene-idx");
@@ -390,13 +420,14 @@
   }
   function ensureCmdk() {
     if (cmdk.el) return;
+    var nSites = ((getSearchData().sites || []).length) || 72;
     var el = d.createElement("div");
     el.className = "cmdk-backdrop";
     el.hidden = true;
     el.innerHTML =
       '<div class="cmdk-box" role="dialog" aria-modal="true" aria-label="' + (lang === "zh" ? "命令面板" : "Command palette") + '">' +
       '<div class="cmdk-head"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.6"/><path d="M10.4 10.4L14 14"/></svg>' +
-      '<input class="cmdk-input" type="text" autocomplete="off" spellcheck="false" aria-controls="cmdkList" placeholder="' + (lang === "zh" ? "搜索 71 个平台、页面或操作…" : "Search 71 tools, pages or actions…") + '">' +
+      '<input class="cmdk-input" type="text" autocomplete="off" spellcheck="false" aria-controls="cmdkList" placeholder="' + (lang === "zh" ? "搜索 " + nSites + " 个平台、页面或操作…" : "Search " + nSites + " tools, pages or actions…") + '">' +
       '<span class="cmdk-kbd">' + (isMac() ? "⌘K" : "Ctrl K") + "</span></div>" +
       '<div class="cmdk-list" id="cmdkList" role="listbox"></div>' +
       '<div class="cmdk-foot"><span><kbd>↑↓</kbd>' + (lang === "zh" ? "选择" : "Navigate") + '</span><span><kbd>↵</kbd>' + (lang === "zh" ? "打开" : "Open") + '</span><span><kbd>Esc</kbd>' + (lang === "zh" ? "关闭" : "Close") + "</span></div></div>";
@@ -454,14 +485,19 @@
     var tip = $("#tip");
     if (!tip) return;
     var timer = null;
-    var LAB = lang === "zh" ? { k: "擅长", p: "定价", b: "避坑", f: "免费额度" } : { k: "Strength", p: "Pricing", b: "Watch out", f: "Free tier" };
+    var LAB = lang === "zh"
+      ? { k: "擅长", p: "定价", b: "避坑", f: "免费额度", v: "已核验", vfail: "待核验：官方域名未确认", un: "未检测：海外站点，域名取自官方来源" }
+      : { k: "Strength", p: "Pricing", b: "Watch out", f: "Free tier", v: "Verified", vfail: "Pending: official domain unconfirmed", un: "Unchecked: not reachable from our network; URL from official sources" };
     function fill(c) {
       var ds = c.dataset;
-      var html = '<div class="tn">' + esc(ds.n) + '</div><div class="to">' + esc(ds.o || "") + "</div>";
+      var html = '<div class="tn">' + esc(ds.nl || ds.n) + '</div><div class="to">' + esc(ds.o || "") + "</div>";
       if (ds.k) html += '<span class="tl">' + LAB.k + '</span><div class="tp">' + esc(ds.k) + "</div>";
       if (ds.bt) html += '<div class="tf warn"><b>' + LAB.b + "：</b>" + esc(ds.bt) + "</div>";
       html += '<span class="tl">' + LAB.p + '</span><div class="tp">' + (ds.p || (lang === "zh" ? "未公开报价，需商务询价" : "No public price list")) + "</div>";
       if (ds.f) html += '<div class="tf"><b>' + LAB.f + "：</b>" + esc(ds.f) + "</div>";
+      var vs = ds.vs || "";
+      var vtxt = vs === "verified" ? LAB.v + (ds.vd ? " · " + ds.vd : "") : (vs === "unchecked" ? LAB.un : LAB.vfail);
+      html += '<div class="tf vstate ' + (vs === "verified" ? "ok" : "other") + '"><span class="vs-dot"></span>' + esc(vtxt) + "</div>";
       tip.innerHTML = html;
     }
     function place(c) {

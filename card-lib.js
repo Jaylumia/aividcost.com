@@ -1,49 +1,129 @@
 /**
- * 统一 4 层决策卡渲染：prerender.js（中文首页）与 build-site.js（分类页 / 英文首页 / 英文分类页）共用。
- * 结构：L1 身份+价格 / L2 官网福利胶囊+能力微标 / L3 一句话避坑（缺省回退"擅长"）/ L4 7日动态+双按钮。
- * 规范：docs/notboring-ui-spec.md
+ * 统一决策卡渲染：prerender.js（中文首页）与 build-site.js（分类页 / 英文首页 / 英文分类页）共用。
+ * 结构：L1 图标 + 名称 + 价格 / L2 官网福利行 + 能力微标 / L3 避坑（缺省回退"擅长"）/ 底部自适应区（7 日动态 + 双按钮）。
+ * 视觉规范：docs/notboring-ui-spec.md（2026-12-19 降噪版：无 Verified 徽章、无框福利行、暗色玻璃主按钮）
  */
+const fs = require("fs");
+const path = require("path");
+
 function esc(s) {
   return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 }
 var PRICEY = /\d\s*(元|美元)\s*[\/／]\s*(月|年|秒)|^[¥$]/;
 var CJK = /[\u3400-\u9fff]/;
+var RATE = 6.7;
+
+/* 自托管 favicon 索引：public/assets/icons/<域名归一>.(ico|png|svg|gif|webp)，运行时零外部请求 */
+var ICON_DIR = path.join(__dirname, "public", "assets", "icons");
+var ICON_MAP = {};
+try {
+  if (fs.existsSync(ICON_DIR)) {
+    fs.readdirSync(ICON_DIR).forEach(function (f) {
+      var m = /^(.+)\.(ico|png|svg|gif|webp)$/i.exec(f);
+      if (m && !ICON_MAP[m[1]]) ICON_MAP[m[1]] = f;
+    });
+  }
+} catch (e) { /* ignore */ }
+function iconBase(u) {
+  return String(u || "").toLowerCase().replace(/^https?:\/\//, "").replace(/^www\./, "").replace(/\/.*$/, "").replace(/[^a-z0-9]+/g, "_");
+}
+
+/* 首字母徽章的主题微渐变色相：按分类定基准，按名称做小范围偏移 */
+var CAT_HUE = { model: 215, onestop: 158, industrial: 262, light: 180, single: 38 };
+function hueOf(s) {
+  var base = CAT_HUE[s.c] != null ? CAT_HUE[s.c] : 215, h = 0, str = String(s.n || "");
+  for (var i = 0; i < str.length; i++) h = (h * 31 + str.charCodeAt(i)) % 37;
+  return (base + h - 18 + 360) % 360;
+}
+
+/* 英文句首大写（修复 open weights 这类小写开头） */
+function sent(t) {
+  t = String(t == null ? "" : t);
+  return /^[a-z]/.test(t) ? t.charAt(0).toUpperCase() + t.slice(1) : t;
+}
+
+/* 人民币主价 → 英文折算标价（1 USD = 6.7 CNY）；已是 $ / € 的保留 */
+var EN_DESC = {
+  "免费": "Free", "免费起": "Free tier", "免费+内购": "Free + IAP", "免费+会员": "Free + Pro", "开源免费": "Open weights",
+  "按积分": "Credit-based", "按量": "Usage-based", "按次计费": "Pay per run", "按算力": "Compute-based", "按套餐": "Plan-based",
+  "按会员": "Membership", "按项目": "Per project", "订阅制": "Subscription", "未公开": "Check site", "企业订阅": "Enterprise",
+  "企业定制": "Enterprise custom", "商务定制": "Custom quote", "公测中": "Open beta", "封闭测试": "Closed beta"
+};
+function yenToUsd(src) {
+  return src.replace(/¥\s*([\d.]+)/g, function (_, num) {
+    var v = parseFloat(num) / RATE;
+    if (!isFinite(v)) return "~$" + num;
+    var out = v >= 1 ? String(Math.round(v * 10) / 10) : v >= 0.1 ? String(Math.round(v * 100) / 100) : String(Math.round(v * 1000) / 1000);
+    out = out.replace(/\.0$/, "");
+    return "~$" + out;
+  });
+}
+function enPrice(src) {
+  src = String(src == null ? "" : src).trim();
+  if (!src || src === "—" || src === "-") return "Check site";
+  if (EN_DESC[src]) return EN_DESC[src];
+  if (!/[¥$€£]/.test(src)) return (!CJK.test(src) && /^[A-Za-z]/.test(src)) ? src : "Check site";
+  var out = /¥/.test(src) ? yenToUsd(src) : src;
+  out = out.replace(/\s*首月\s*$/, " first mo");
+  var suffixFrom = /起\s*$/.test(out);
+  if (suffixFrom) out = out.replace(/\s*起\s*$/, "");
+  out = out.replace(/\/\s*月/g, "/mo").replace(/\/\s*年/g, "/yr").replace(/\/\s*秒/g, "/s").replace(/\/sec\b/g, "/s");
+  if (suffixFrom) out = "from " + out;
+  return out.replace(/^api\s+from\s+/i, "API from ").replace(/^from\s+/i, "From ");
+}
 
 module.exports = function makeCard(cfg) {
   var PRICE = cfg.PRICE || {};
   var EN = cfg.EN || {};
   var DETAIL = cfg.DETAIL || {};
+  var CHECKED = cfg.checked || "2026-12-19";
 
   function cardHTML(s, lang, pre) {
     var isZh = lang === "zh";
     var en = (EN.tools && EN.tools[s.n]) || {};
     var nm = isZh ? s.n : (en.n || s.n);
     var org = isZh ? s.o : ((EN.orgs || {})[s.o] || s.o);
-    var strength = isZh ? (s.k || "") : ((EN.skill || {})[s.n] || "");
-    var bt = s.bt ? (isZh ? s.bt.zh : s.bt.en) : "";
-    var ofTxt = s.of ? (isZh ? s.of.zh : s.of.en) : "";
-    var luTxt = s.lu ? (isZh ? s.lu.zh : s.lu.en) : "";
+    var strength = isZh ? (s.k || "") : sent((EN.skill || {})[s.n] || "");
+    var bt = s.bt ? (isZh ? s.bt.zh : sent(s.bt.en)) : "";
+    var ofTxt = s.of ? (isZh ? s.of.zh : sent(s.of.en)) : "";
+    var luTxt = s.lu ? (isZh ? s.lu.zh : sent(s.lu.en)) : "";
     var luDate = s.lu ? s.lu.date : "";
-    var pr = isZh ? PRICE[s.n] : (EN.price && EN.price[s.n]);
-    var prTxt = pr && pr.s ? pr.s : (isZh ? "未公开" : "—");
-    var initial = nm.replace(/[A-Za-z0-9\s].*$/, "").slice(0, 1) || nm.slice(0, 1).toUpperCase();
+
+    var zpr = PRICE[s.n] || null;
+    var epr = (EN.price && EN.price[s.n]) || null;
+    var zhLabel = zpr && zpr.s && zpr.s !== "—" ? zpr.s : "查看官网";
+    var enLabel = enPrice((epr && epr.s) || (zpr && zpr.s));
+    var label = isZh ? zhLabel : enLabel;
+    var numeric = /[0-9]/.test(label);
+    var freeish = /free|开源|免费/i.test(label);
+    var priceMute = !numeric && !freeish;
+
+    var initial = CJK.test(nm) ? (nm.replace(/[^\u3400-\u9fff]/g, "").slice(0, 1) || nm.slice(0, 1)) : nm.trim().slice(0, 1).toUpperCase();
+    var hue = hueOf(s);
+    var iconFile = ICON_MAP[iconBase(s.u)];
+    var ico = iconFile
+      ? '<span class="ico" style="--h:' + hue + '"><img src="/assets/icons/' + iconFile + '" alt="" width="18" height="18" loading="lazy" decoding="async" onerror="this.remove();this.parentNode.classList.add(\'ico-fb\')"><b class="ico-b">' + esc(initial) + "</b></span>"
+      : '<span class="ico ico-fb" style="--h:' + hue + '"><b class="ico-b">' + esc(initial) + "</b></span>";
+
     var hasOf = !!s.of;
     var ok = !!s.u && s.v !== "unchecked";
-    var badge = s.v === "unchecked"
-      ? '<span class="cu">' + (isZh ? "未检测" : "Unchecked") + "</span>"
-      : (s.u ? '<span class="cb">' + (isZh ? "已核验" : "Verified") + "</span>" : '<span class="cu">' + (isZh ? "待核验" : "Pending") + "</span>");
+    var vState = s.v === "unchecked" ? "unchecked" : (s.u ? "verified" : "pending");
 
     var micros = (s.t || []).filter(function (t) {
-      if (pr && t === pr.s) return false;
+      if (zpr && t === zpr.s) return false;
       if (PRICEY.test(t) || /^[¥$€]/.test(t)) return false;
       if (!isZh && CJK.test(t)) return false;
       return true;
-    }).slice(0, 2).map(function (t) { return '<span class="micro">' + esc(t) + "</span>"; }).join("");
+    }).slice(0, 2).map(function (t) { return '<span class="micro">' + esc(isZh ? t : sent(t)) + "</span>"; }).join("");
 
-    var ofHtml = hasOf ? '<span class="of" data-exp="' + esc(s.of.expiresAt || "") + '"><i>' + (isZh ? "官网新人" : "Site Perk") + "</i><span>" + esc(ofTxt) + "</span></span>" : "";
+    var ofHtml = hasOf
+      ? '<div class="of" data-exp="' + esc(s.of.expiresAt || "") + '"><svg class="of-ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.2 5.6h11.6v2.2H2.2zM3.4 7.8h9.2v4.4a.9.9 0 0 1-.9.9H4.3a.9.9 0 0 1-.9-.9zM8 5.6v7.5M8 5.6C6.5 5.6 5.1 5 5.1 3.8S6.6 2.1 8 3.9c1.4-1.8 2.9-1.3 2.9-.1S9.5 5.6 8 5.6z"/></svg><b>' + (isZh ? "官网新人：" : "Free Credits:") + "</b><span>" + esc(ofTxt) + "</span></div>"
+      : "";
+    var microsHtml = micros ? '<div class="micros">' + micros + "</div>" : "";
+
     var l3 = bt
-      ? '<p class="bt"><i>' + (isZh ? "避坑" : "Watch out") + "</i><span>" + esc(bt) + "</span></p>"
-      : '<p class="bt sk"><i>' + (isZh ? "擅长" : "Strength") + "</i><span>" + esc(strength) + "</span></p>";
+      ? '<p class="bt"><i aria-hidden="true">⚠</i><span><b>' + (isZh ? "避坑 · " : "Watch out · ") + "</b>" + esc(bt) + "</span></p>"
+      : '<p class="bt sk"><i aria-hidden="true">✦</i><span><b>' + (isZh ? "擅长 · " : "Strength · ") + "</b>" + esc(strength) + "</span></p>";
     var luHtml = s.lu ? '<div class="upd" data-update-date="' + esc(luDate) + '"><span class="dot"></span><time>' + esc(luDate.slice(5)) + "</time><span>" + esc(luTxt) + "</span></div>" : "";
 
     var slug = DETAIL[s.n] && DETAIL[s.n].slug;
@@ -60,25 +140,31 @@ module.exports = function makeCard(cfg) {
       cta = '<span class="btn btn-cta is-off" aria-disabled="true">' + (isZh ? "待核验" : "Pending") + "</span>";
     }
 
+    var tipP = isZh
+      ? (zpr && zpr.p ? zpr.p : "")
+      : (epr && epr.p ? epr.p : label + ". Full plan list on the vendor site.");
+    var tipF = isZh ? (zpr && zpr.f ? zpr.f : "") : (epr && epr.f ? sent(epr.f) : "");
+
     var q = (isZh
       ? [s.n, s.o, s.d || "", s.k || "", bt, ofTxt, luTxt, (s.t || []).join(" ")].join(" ")
       : [en.n || s.n, s.n, org, en.t || "", strength, bt, ofTxt, luTxt, (s.t || []).join(" ")].join(" ")).toLowerCase();
 
     var attrs = [
       'class="card mt-' + s.c + (hasOf ? " has-of" : "") + '"',
-      'data-n="' + esc(s.n) + '"', 'data-o="' + esc(org) + '"',
+      'data-n="' + esc(s.n) + '"', 'data-nl="' + esc(nm) + '"', 'data-o="' + esc(org) + '"',
       'data-k="' + esc(strength) + '"', bt ? 'data-bt="' + esc(bt) + '"' : "",
-      'data-p="' + esc(pr && pr.p ? pr.p : "") + '"', 'data-f="' + esc(pr && pr.f ? pr.f : "") + '"',
+      'data-p="' + esc(tipP) + '"', 'data-f="' + esc(tipF) + '"',
+      'data-vs="' + vState + '"', 'data-vd="' + CHECKED + '"',
       'data-c="' + s.c + '"', 'data-rg="' + (s.rg || "cn") + '"', 'data-ok="' + (ok ? 1 : 0) + '"',
       'data-of="' + (hasOf ? 1 : 0) + '"', 'data-exp="' + esc(s.of && s.of.expiresAt ? s.of.expiresAt : "") + '"',
       'data-q="' + esc(q) + '"'
     ].filter(Boolean).join(" ");
 
     return '<article ' + attrs + ">" +
-      '<div class="c-top"><div class="ico">' + esc(initial) + '</div><div class="c-ttl"><div class="nm"><span class="nmt">' + esc(nm) + "</span>" + badge + '</div><div class="og">' + esc(org) + '</div></div><div class="pr-lg">' + esc(prTxt) + "</div></div>" +
-      '<div class="c-l2">' + ofHtml + micros + "</div>" +
-      l3 + luHtml +
-      '<div class="c-act"><a class="btn ghost" href="' + esc(detailHref) + '">' + (isZh ? "算细账" : "Details") + "</a>" + cta + "</div>" +
+      '<div class="c-top">' + ico + '<div class="c-ttl"><div class="nm"><span class="nmt">' + esc(nm) + '</span></div><div class="og">' + esc(org) + '</div></div><div class="pr-lg' + (priceMute ? " mute" : "") + '">' + esc(label) + "</div></div>" +
+      ofHtml + microsHtml +
+      l3 +
+      '<div class="c-foot">' + luHtml + '<div class="c-act"><a class="btn ghost" href="' + esc(detailHref) + '">' + (isZh ? "算细账" : "Details") + "</a>" + cta + "</div></div>" +
       "</article>";
   }
   return cardHTML;

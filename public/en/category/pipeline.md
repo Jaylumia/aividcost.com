@@ -9,28 +9,34 @@ checked: 2026-12-19
 
 Batch production pipelines priced by throughput. **6** tools in this layer.
 
-### 纳米漫剧流水线 — 360 Group · —
-- Strength: industrial batch production, 30–60 min per episode, large template library
+### 纳米漫剧流水线 — 360 Group · Enterprise custom
+- Strength: Industrial batch production, 30–60 min per episode, large template library
+- Pricing: Enterprise custom. Full plan list on the vendor site.
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://namistory.com)
 
-### WorkRally 我可接力 — Tencent Video · —
+### WorkRally 我可接力 — Tencent Video · Enterprise custom
 - Strength: Tencent Video auto shot routing and copyright vault
+- Pricing: Enterprise custom. Full plan list on the vendor site.
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://workrally.qq.com)
 
-### 万兴剧厂 — Wondershare (300624.SZ) · —
+### 万兴剧厂 — Wondershare (300624.SZ) · Custom quote
 - Strength: Filmora finishing loop, balance of quality and throughput
+- Pricing: Custom quote. Full plan list on the vendor site.
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://reelmate.cn)
 
-### 橙星梦工厂 — Funshion · —
-- Strength: eight agents, script library and one-click distribution
+### 橙星梦工厂 — Funshion · Enterprise custom
+- Strength: Eight agents, script library and one-click distribution
+- Pricing: Enterprise custom. Full plan list on the vendor site.
 - Links: [Details](https://aividcost.com/en/pricing.html) · [Visit site ↗](https://mgc.funshion.com)
 
-### AI 漫工坊 — Daka Data · —
-- Strength: full chain with fewer imports and exports
+### AI 漫工坊 — Daka Data · Custom quote
+- Strength: Full chain with fewer imports and exports
+- Pricing: Custom quote. Full plan list on the vendor site.
 - Links: [Details](https://aividcost.com/en/pricing.html)
 
-### AniShort — OctoEight Digital · —
-- Strength: node-based dual-track pipeline, team seats, frame-level review
+### AniShort — OctoEight Digital · From ~$11.6/mo
+- Strength: Node-based dual-track pipeline, team seats, frame-level review
+- Pricing: From ~$11.6/mo. Full plan list on the vendor site.
 - Links: [Details](https://aividcost.com/en/pricing.html)
 
 ## Keep reading
