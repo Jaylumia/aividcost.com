@@ -41,7 +41,7 @@ SkyReels 属于「视频生成模型」一类，适合：专业团队、画质�
 
 ## 同类对比
 
-[即梦](https://aividcost.com/tools/jimeng/) [可灵 AI](https://aividcost.com/tools/kling-ai/) [智谱清影](https://aividcost.com/tools/zhipu-qingying/) [通义万相](https://aividcost.com/tools/tongyi-wanxiang/) [Vidu](https://aividcost.com/tools/vidu/) [PixVerse](https://aividcost.com/tools/pixverse/) [海螺 AI](https://aividcost.com/tools/hailuo-ai/) [Runway](https://aividcost.com/tools/runway/) [Higgsfield](https://aividcost.com/tools/higgsfield/) [全部视频生成模型 →](https://aividcost.com/category/models.html)
+[即梦](https://aividcost.com/tools/jimeng/) [可灵 AI](https://aividcost.com/tools/kling-ai/) [智谱清影](https://aividcost.com/tools/zhipu-qingying/) [通义万相](https://aividcost.com/tools/tongyi-wanxiang/) [Vidu](https://aividcost.com/tools/vidu/) [PixVerse](https://aividcost.com/tools/pixverse/) [海螺 AI](https://aividcost.com/tools/hailuo-ai/) [Runway](https://aividcost.com/tools/runway/) [Higgsfield](https://aividcost.com/tools/higgsfield/) [WaveSpeedAI](https://aividcost.com/tools/wavespeed-ai/) [OpenArt](https://aividcost.com/tools/openart/) [getimg.ai](https://aividcost.com/tools/getimg-ai/) [全部视频生成模型 →](https://aividcost.com/category/models.html)
 
 ## 常见问题
 

@@ -16,7 +16,7 @@ End-to-end workspaces from script to finished episode. **22** tools in this laye
 - Watch out: Steep learning curve; no commercial licence on Lite
 - Pricing: $35/mo. Full plan list on the vendor site.
 - Free tier: Free：800 积分，仅个人使用
-- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [ltx.studio](https://ltx.studio)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [ltx.io](https://ltx.io)
 
 ### Morphic — Morphic · Subscription
 - Strength: Agent-orchestrated parallel generation on a live canvas
@@ -24,22 +24,22 @@ End-to-end workspaces from script to finished episode. **22** tools in this laye
 - Free tier: 有试用
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [morphic.today](https://morphic.today)
 
-### Soup.video — Soup · Pay per run
+### Soup.video — Soup · Pay per use
 - Strength: AI director planning shots and pacing, pay per use
-- Pricing: Pay per run. Full plan list on the vendor site.
-- Free tier: 充值即用，积分不过期
+- Pricing: No subscription; 1 credit = $0.01, top up from $5; video from ✦2/s (PixVerse V6 from ✦3/s, MiniMax H3 from ✦8/s)
+- Free tier: Pay as you go; credits never expire
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [soup.video](https://soup.video)
 
-### Sky Studio — Sky Studio · Pay per run
+### Sky Studio — Sky Studio · Credit packs from $5
 - Strength: Character four-views and chat storyboarding, credits never expire
-- Pricing: Pay per run. Full plan list on the vendor site.
-- Free tier: 按量付费无订阅
+- Pricing: One-time packs, no subscription, credits never expire: 500 credits $5 · 1,000 $10 · 2,200 $20 · 5,750 $50 · 12,000 $100
+- Free tier: No subscription; credits never expire
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [skystudioai.com](https://skystudioai.com)
 
-### HypeStudio — Supercent (KR) · Closed beta
+### HypeStudio — Supercent (KR) · Check site
 - Strength: One-sentence full drama generation (closed beta)
-- Pricing: Closed beta. Full plan list on the vendor site.
-- Free tier: 需申请测试资格
+- Pricing: Subscription + credits; the official site exposed no price figures in the 2026-12-19 snapshot (manual check pending)
+- Free tier: Check the site / in-app checkout
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [hypestudio.ai](https://hypestudio.ai)
 
 ### 小云雀 AI — ByteDance / CapCut team · ~$5.8 first mo
@@ -134,10 +134,10 @@ End-to-end workspaces from script to finished episode. **22** tools in this laye
 - Free tier: 无需注册，本地工作区
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [beeftv.app](https://beeftv.app)
 
-### 奇叙TV — Chengdu Yanjing Heyi · Credit-based
+### 奇叙TV — Chengdu Yanjing Heyi · From ~$0.027/s
 - Strength: World-model camera capture and branching drama
-- Pricing: Credit-based. Full plan list on the vendor site.
-- Free tier: 平台积分计费说明公开
+- Pricing: ¥1 = 10 credits, minimum top-up ¥9.9, credits never expire, no membership. HappyWan from ¥0.18/s (720P ~¥0.35, 1080P ~¥0.7); MAGI-2 1080P from ¥0.27/s; Seedance 2.5 from ¥0.28/s (480P)
+- Free tier: No membership; minimum top-up ¥9.9 (99 credits)
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [qixu.tv](https://qixu.tv)
 
 ### StoryForge — Independent · Free
@@ -148,7 +148,7 @@ End-to-end workspaces from script to finished episode. **22** tools in this laye
 
 ## Keep reading
 
-[All 72 tools →](https://aividcost.com/en/index.html) [Pricing comparison →](https://aividcost.com/en/pricing.html) [Seedance hub →](https://aividcost.com/en/seedance/index.html) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack.html)
+[All 76 tools →](https://aividcost.com/en/index.html) [Pricing comparison →](https://aividcost.com/en/pricing.html) [Seedance hub →](https://aividcost.com/en/seedance/index.html) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack.html)
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.

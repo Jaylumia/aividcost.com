@@ -20,7 +20,7 @@ window.SPONSORS = {
   en: {
     top: {
       label: "Featured",
-      text: "Pollo AI: multi-model studio, from €13/mo",
+      text: "Pollo AI: multi-model studio, from $15/mo",
       cta: "Explore",
       href: "https://pollo.ai",
       external: true,

@@ -557,7 +557,7 @@
   }
   function ensureCmdk() {
     if (cmdk.el) return;
-    var nSites = ((getSearchData().sites || []).length) || 72;
+    var nSites = ((getSearchData().sites || []).length) || 76;
     var el = d.createElement("div");
     el.className = "cmdk-backdrop";
     el.hidden = true;

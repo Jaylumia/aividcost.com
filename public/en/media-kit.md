@@ -9,7 +9,7 @@ checked: 2026-12-19
 
 aividcost lists **creation-side** AI video and short-drama tools only — no distribution portals, no link listings. Visitors come here to compare per-second costs, check free quotas and find alternatives, typically immediately before subscribing.
 
-**Site scale：**72 creation tools (China 48 / global 24), bilingual EN + ZH, 44 links verified reachable. Links checked 2026-12-18, pricing checked 2026-12-18. The site is newly launched with traffic starting from zero, so these are launch rates. CPS / revenue-share pilots are welcome.
+**Site scale：**76 creation tools (China 48 / global 28), bilingual EN + ZH, 48 links verified reachable. Links checked 2026-12-18, pricing checked 2026-12-18. The site is newly launched with traffic starting from zero, so these are launch rates. CPS / revenue-share pilots are welcome.
 
 ## Packages
 

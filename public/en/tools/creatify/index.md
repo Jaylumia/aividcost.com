@@ -1,0 +1,68 @@
+---
+title: "Creatify: pricing, free tier and who it is (not) for - aividcost"
+canonical: https://aividcost.com/en/tools/creatify/
+lang: en
+checked: 2026-12-19
+---
+
+# What is Creatify?
+
+Turns product URLs into UGC talking-head ads: a 15s ad uses ~5 credits; Free 10 credits/mo, Starter $15/mo.
+
+Lightweight One-click · Creatify · Price From $15/mo · Verified · Checked 2026-12-18
+
+- **Pricing**: From $15/mo
+- **Free tier**: 10 credits/mo
+- **Best for**: E-commerce performance ads and bulk talking-head creative
+- **Not for**: Narrative short dramas or comic-drama production
+
+## Creatify in detail
+
+creatify.ai. Free tier: 10 credits/mo. Plans: Starter $15/mo, Pro $55/mo, Ultra $95/mo, Business from $195/mo. A 15s ad uses about 5 credits. Built for e-commerce URL-to-UGC talking-head ads, not for narrative comic drama.
+
+Creatify sits in the "Lightweight One-click" layer: E-commerce performance ads and bulk talking-head creative. If your need is "Narrative short dramas or comic-drama production", it is not the right fit.
+
+## Key specs
+
+- **Vendor**: **Creatify**
+- **Layer**: Lightweight One-click
+- **Strength**: turns product URLs into UGC talking-head ads
+- **Models / capability**: E-commerce URL to UGC talking-head ads
+- **Length / cap**: Typical 15s ad uses ~5 credits
+- **Consistency / control**: Product link to talking-head video · UGC templates · multilingual voiceover
+- **Pricing**: Free 10 credits/mo · Starter $15/mo · Pro $55/mo · Ultra $95/mo · Business from $195/mo; a 15s ad uses ~5 credits; annual sale can bring Starter to $10 and Pro to $27 per month
+- **Free tier**: 10 credits/mo
+- **Best for**: E-commerce performance ads and bulk talking-head creative
+- **Not for**: Narrative short dramas or comic-drama production
+- **Official site**: creatify.ai
+- **Last checked**: 2026-12-18
+
+[Visit official site ↗](https://creatify.ai) [Compare per-second cost →](https://aividcost.com/en/pricing.html)
+
+## Same category
+
+[All Lightweight One-click →](https://aividcost.com/en/category/lightweight.html)
+
+## FAQ
+
+#### How much does Creatify cost?
+
+Free 10 credits/mo · Starter $15/mo · Pro $55/mo · Ultra $95/mo · Business from $195/mo; a 15s ad uses ~5 credits; annual sale can bring Starter to $10 and Pro to $27 per month. Free tier: 10 credits/mo.
+
+#### What is Creatify best for?
+
+Best for: E-commerce performance ads and bulk talking-head creative. Not for: Narrative short dramas or comic-drama production.
+
+#### What is the official site for Creatify?
+
+creatify.ai. Link tested reachable.
+
+- **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
+- **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.
+- **No fake codes**: No invented discount codes or fake countdowns. Every signup perk points to the destination's own official page.
+
+**Affiliate disclosure (FTC):**Some outbound links on this site are affiliate links. If you sign up or purchase through them we may earn a commission, at no extra cost to you. It does not affect listing order, verification or the Watch out notes.
+
+Compiled from official announcements, public reporting and third-party reviews; last checked 2026-12-18. Prices change — verify on the official site. Listing is not endorsement. [Privacy](https://aividcost.com/en/privacy.html) · [Disclaimer](https://aividcost.com/en/disclaimer.html)
+
+Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com) · [Pricing](https://aividcost.com/en/pricing.html)

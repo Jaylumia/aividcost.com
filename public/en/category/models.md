@@ -1,5 +1,5 @@
 ---
-title: "Video Generation Models: 25 video generation models compared"
+title: "Video Generation Models: 28 video generation models compared"
 canonical: https://aividcost.com/en/category/models.html
 lang: en
 checked: 2026-12-19
@@ -7,14 +7,14 @@ checked: 2026-12-19
 
 # Video Generation Models
 
-Foundation engines that generate footage; they do not assemble a drama. **25** tools in this layer.
+Foundation engines that generate footage; they do not assemble a drama. **28** tools in this layer.
 
 ### Runway — Runway AI · $15/mo
 - Site Perk: Free tier: 125 credits once
 - Tags: Gen-4.5 / Aleph 2.0 / Free tier
 - Strength: Cinematic quality, Aleph frame-level editing, performance capture and many models on one bill
-- Watch out: Credits burn fast; Standard covers only ~25s of Gen-4.5
-- Pricing: Standard $15 (625 credits) · Pro $35 (2,250) · Max $95 (9,500); yearly $12 / $28 / $76. Also hosts Seedance 2.5, Kling 4.0, HappyWan, Nano Banana Pro
+- Watch out: Credits burn fast; Standard ($15/mo, 625 credits) covers ~52s of Gen-4.5 (12 credits/s) or ~104s of Gen-4 Turbo
+- Pricing: Standard $15/mo (625 credits ≈ 52s of Gen-4.5 or 104s of Gen-4 Turbo; annual $12) · Pro $35/mo (2,250; annual $28) · Max $95/mo (9,500; annual $76); Seedance 2.6 (128 credits/4s), Kling 4.5 Preview (123 credits/5s), HappyWan and more
 - Free tier: Free: 125 credits once, never expire
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/runway/) · [runwayml.com](https://runwayml.com)
 
@@ -28,13 +28,13 @@ Foundation engines that generate footage; they do not assemble a drama. **25** t
 - Recent update: 12-14 Kling 4.5 Preview released
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/kling-ai/) · [klingai.com](https://klingai.com)
 
-### 海螺 AI — MiniMax · From ~$15.7/mo
+### 海螺 AI — MiniMax · From $9.99/mo
 - Site Perk: Daily free quota + starter credit pack
 - Tags: H3 / Free tier
 - Strength: High-motion action and native stereo audio
 - Watch out: Audio is a relative weak spot; dub separately
-- Pricing: Basic ¥105/mo (¥55 promo, 1,000 shells) · Standard ¥385/mo (¥196 promo, 4,500) · Master ¥799/mo (¥463 promo, 10,000)
-- Free tier: Daily free quota; sign-up gift pack
+- Pricing: Global: Standard $9.99 · Pro $34.99 · Master $79.99 · Ultra $124.99 · Max $199.99 per month (China app bills in shells from ¥105/mo)
+- Free tier: Daily free quota; starter credit pack
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/hailuo-ai/) · [hailuoai.com](https://hailuoai.com)
 
 ### 即梦 — ByteDance · From ~$10.3/mo
@@ -56,11 +56,11 @@ Foundation engines that generate footage; they do not assemble a drama. **25** t
 - Free tier: Free trial credits
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/vidu/) · [vidu.cn](https://vidu.cn)
 
-### Luma Dream Machine — Luma AI · $30/mo
+### Luma Dream Machine — Luma AI · From $30/mo
 - Tags: Ray 3.2
 - Strength: Up to 16 keyframes in image-to-video, 16-bit colour, strong atmosphere
-- Pricing: $30/mo. Full plan list on the vendor site.
-- Free tier: 定价页未列出免费档
+- Pricing: Plus $30/mo (10,000 credits) · Pro $90/mo (40,000) · Ultra $300/mo (150,000); Ray 3.2 5s 720p ≈ $0.30 / 1080p ≈ $1.20; HDR 2x / HDR+EXR 3x
+- Free tier: No free tier listed on the pricing page
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [lumalabs.ai](https://lumalabs.ai)
 
 ### Pika — Pika Labs · From $10/mo
@@ -68,8 +68,8 @@ Foundation engines that generate footage; they do not assemble a drama. **25** t
 - Tags: Pikaffects / Free tier
 - Strength: Social effect templates, fast turnaround and low cost per clip
 - Watch out: No commercial licence on Free/Starter; 30s clip cap
-- Pricing: From $10/mo. Full plan list on the vendor site.
-- Free tier: Free：全部模型、无水印，但不含商用授权
+- Pricing: Starter $10/mo (600 credits; annual $8) · Creator $35/mo (2,600; annual $28) · Fancy $95/mo (8,550; annual $76); Seedance 2.5, HappyWan, Kling Image 4.0
+- Free tier: Free: all models, no watermark, no commercial licence
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [pika.art](https://pika.art)
 
 ### Google Veo 3.1 / Flow — Google · $19.99/mo
@@ -101,8 +101,8 @@ Foundation engines that generate footage; they do not assemble a drama. **25** t
 - Tags: Free tier
 - Strength: 64+ models side by side, LoRA training to lock a character
 - Watch out: All video models need Pro ($42/mo)
-- Pricing: From $9/mo. Full plan list on the vendor site.
-- Free tier: Free：每日 100 计算单元
+- Pricing: Basic $9/mo (5,000 units; annual $5.25) · Pro $42/mo (20,000; annual $21) · Max $140/mo (60,000; annual $42) · Business $200/mo (80,000; annual $96); Seedance 2.6, Kling 4.5 Preview and MiniMax H3 included
+- Free tier: Free: 100 units/day
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [krea.ai](https://krea.ai)
 
 ### Kavel AI — Kavel · From $8.33/mo
@@ -114,25 +114,52 @@ Foundation engines that generate footage; they do not assemble a drama. **25** t
 - Free tier: 20 sign-in credits + daily check-in (up to ~100/week); free engine without an account (watermarked)
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [kavel.ai](https://www.kavel.ai)
 
+### WaveSpeedAI — WaveSpeedAI · From $0.045/s
+- Site Perk: Free tools without sign-up
+- Tags: Wan 3.0 / Seedance 2.6 / Free tier
+- Strength: Per-second API billing across Wan 3.0, MAGI-2 and Seedance 2.6, no subscription
+- Watch out: API/developer-oriented; no full timeline editing
+- Pricing: Per-second API: Wan 3.0 $0.045/s · MAGI-2 $0.08/s · Seedance 2.6 Flash $0.144/s · Seedance 2.6 $0.342/s
+- Free tier: Free tools without sign-up
+- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/wavespeed-ai/) · [wavespeed.ai](https://wavespeed.ai)
+
+### OpenArt — OpenArt · From $14/mo
+- Site Perk: Free trial available
+- Tags: Free tier
+- Strength: Image and video generation on one subscription with a free trial
+- Watch out: Starter excludes commercial rights (Plus or above needed); unused credits expire each cycle
+- Pricing: Starter $14/mo (4,000 credits; annual-billed ≈ $13) · Plus $34/mo (12,000; ≈ $26) · Pro $56/mo (24,000; ≈ $36) · Wonder $240/mo (106,000; ≈ $151); commercial rights from Plus
+- Free tier: Free trial available
+- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/openart/) · [openart.ai](https://openart.ai)
+
+### getimg.ai — getimg.ai · From $15/mo
+- Site Perk: Free trial credits
+- Tags: Veo 3.1 / Free tier
+- Strength: A full video model roster (Veo 3.1 / Kling / Seedance / Wan / H3) on one plan
+- Watch out: Entry covers only selected models; the full roster starts at Core $35/mo
+- Pricing: Entry $15/mo (8,000 credits; selected models) · Core $35/mo (19,000; all models) · Plus $79/mo (42,500) · Ultra $199/mo (107,500); Veo 3.1, Kling, Seedance, Wan, MiniMax H3
+- Free tier: Free trial credits
+- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/getimg-ai/) · [getimg.ai](https://getimg.ai)
+
 ### Adobe Firefly Video — Adobe · Credit-based
 - Strength: Licensed-data training for commercial safety, runs inside Premiere
 - Pricing: Credit-based. Full plan list on the vendor site.
 - Free tier: 每月赠送生成积分
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [firefly.adobe.com](https://firefly.adobe.com)
 
-### Magnific（Freepik） — Freepik · From €16/mo
+### Magnific（Freepik） — Freepik · From $20/mo
 - Strength: Widest model roster, 250M licensed assets and Spaces node canvas
-- Pricing: From €16/mo. Full plan list on the vendor site.
-- Free tier: 积分有效期 1 年，不清零
+- Pricing: Premium $20/mo · Premium+ $45/mo · Pro $110/mo
+- Free tier: Credits valid for 1 year, no monthly reset
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [magnific.ai](https://magnific.ai)
 
-### Pollo AI — Pollo · From €13/mo
+### Pollo AI — Pollo · From $15/mo
 - Site Perk: Free credits available
 - Tags: Free tier
 - Strength: One-stop multi-model aggregator with flexible plans
-- Watch out: Aggregator pricing runs above direct; promos fluctuate
-- Pricing: From €13/mo. Full plan list on the vendor site.
-- Free tier: 有免费额度
+- Watch out: Aggregator pricing runs above direct and promos fluctuate; subscription credits do not roll over
+- Pricing: Lite $15/mo (annual $12, 400 credits) · Pro $29/mo (800) · Ultra $129/mo (5,000); Seedance 2.6 and Kling 4.5 Preview live; subscription credits do not roll over. EU checkout shows €13 / €25 / €116 billed annually
+- Free tier: Free: 20 credits
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [pollo.ai](https://pollo.ai)
 
 ### 通义万相 — Alibaba · API from ~$0.045/s
@@ -212,7 +239,7 @@ Foundation engines that generate footage; they do not assemble a drama. **25** t
 
 ## Keep reading
 
-[All 72 tools →](https://aividcost.com/en/index.html) [Pricing comparison →](https://aividcost.com/en/pricing.html) [Seedance hub →](https://aividcost.com/en/seedance/index.html) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack.html)
+[All 76 tools →](https://aividcost.com/en/index.html) [Pricing comparison →](https://aividcost.com/en/pricing.html) [Seedance hub →](https://aividcost.com/en/seedance/index.html) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack.html)
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.

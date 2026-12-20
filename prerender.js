@@ -1,5 +1,5 @@
 /**
- * 预渲染（中文首页）：把侧边栏、移动端控件、全部 72 条列表行、7 日更新条、横向算账条写进 index.html 静态源码，
+ * 预渲染（中文首页）：把侧边栏、移动端控件、全部 76 条列表行、7 日更新条、横向算账条写进 index.html 静态源码，
  * 让不执行 JS 的爬虫也能读到完整内容；JS 只做显示/隐藏与交互增强。
  * 用法：node prerender.js（改完 data.js / 价格后重跑；随后跑 build-detail.js、build-site.js、scripts/build-md.mjs）
  */

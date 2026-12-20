@@ -1,6 +1,6 @@
 /**
  * 双语详情页：node build-detail.js
- * 输出 tools/<slug>/index.html（zh）与 en/tools/<slug>/index.html（en），共 24 页。
+ * 输出 tools/<slug>/index.html（zh）与 en/tools/<slug>/index.html（en），共 32 页。
  * 数据：data.js + detail-data.js + content-en.js（EN.detail / EN.price / EN.tools）。
  */
 const fs = require("fs");

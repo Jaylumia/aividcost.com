@@ -1,6 +1,6 @@
 {
  "name": "aividcost pricing index",
- "description": "Machine-readable index of 72 AI video creation tools (China 48 / global 24): pricing, official signup offers, strengths, caveats and link verification status.",
+ "description": "Machine-readable index of 76 AI video creation tools (China 48 / global 28): pricing, official signup offers, strengths, caveats and link verification status.",
  "url": "https://aividcost.com/api/pricing.json",
  "site": "https://aividcost.com/",
  "license": "Free to use with attribution to https://aividcost.com",
@@ -14,12 +14,12 @@
   "to": "CNY",
   "rate": 6.7
  },
- "count": 72,
+ "count": 76,
  "counts": {
   "cn": 48,
-  "intl": 24,
-  "verifiedLinks": 44,
-  "officialOffers": 25
+  "intl": 28,
+  "verifiedLinks": 48,
+  "officialOffers": 29
  },
  "notes": [
   "Prices are checked against each vendor's public pages; checkedAt is the check date. FX baseline 1 USD = 6.7 CNY.",
@@ -170,9 +170,9 @@
      "free": "每日免费额度；新人注册有积分礼包"
     },
     "en": {
-     "from": "From ¥105/mo",
-     "plans": "Basic ¥105/mo (¥55 promo, 1,000 shells) · Standard ¥385/mo (¥196 promo, 4,500) · Master ¥799/mo (¥463 promo, 10,000)",
-     "free": "Daily free quota; sign-up gift pack"
+     "from": "From $9.99/mo",
+     "plans": "Global: Standard $9.99 · Pro $34.99 · Master $79.99 · Ultra $124.99 · Max $199.99 per month (China app bills in shells from ¥105/mo)",
+     "free": "Daily free quota; starter credit pack"
     }
    },
    "latestUpdate": null,
@@ -1176,11 +1176,15 @@
    "officialOffer": null,
    "pricing": {
     "zh": {
-     "from": "按积分",
-     "plans": "购买积分按用量扣费，无需订阅会员",
-     "free": "平台积分计费说明公开"
+     "from": "¥0.18/秒起",
+     "plans": "1 元 = 10 积分，最少充 9.9 元，积分不过期，无会员订阅 · HappyWan ¥0.18/秒起（720P 约 ¥0.35 / 1080P 约 ¥0.7） · MAGI-2 1080P ¥0.27/秒起 · Seedance 2.5 ¥0.28/秒起（480P）",
+     "free": "无需会员订阅；最低充值 9.9 元（99 积分）"
     },
-    "en": null
+    "en": {
+     "from": "From ¥0.18/s",
+     "plans": "¥1 = 10 credits, minimum top-up ¥9.9, credits never expire, no membership. HappyWan from ¥0.18/s (720P ~¥0.35, 1080P ~¥0.7); MAGI-2 1080P from ¥0.27/s; Seedance 2.5 from ¥0.28/s (480P)",
+     "free": "No membership; minimum top-up ¥9.9 (99 credits)"
+    }
    },
    "latestUpdate": null,
    "detailPage": null,
@@ -1558,11 +1562,15 @@
    "officialOffer": null,
    "pricing": {
     "zh": {
-     "from": "未公开",
-     "plans": "未公开价目表",
-     "free": null
+     "from": "¥99/月起",
+     "plans": "Starter ¥99/月（约 100 张标准图 / 30 秒标准视频） · Plus ¥199/月（200 图 / 60 秒） · Pro ¥399/月（400 图 / 150 秒） · 5 张标准图 = 1 秒标准视频；额度不足可按积分充值",
+     "free": "无免费档；积分可另购"
     },
-    "en": null
+    "en": {
+     "from": "From ¥99/mo",
+     "plans": "Starter ¥99/mo (~100 standard images / 30s standard video) · Plus ¥199/mo (200 / 60s) · Pro ¥399/mo (400 / 150s); 5 standard images = 1s standard video",
+     "free": "No free tier; extra credits purchasable"
+    }
    },
    "latestUpdate": null,
    "detailPage": null,
@@ -1845,8 +1853,8 @@
     "en": "cinematic quality, Aleph frame-level editing, performance capture and many models on one bill"
    },
    "caveat": {
-    "zh": "积分消耗快，Standard 仅够约 25 秒 Gen-4.5",
-    "en": "Credits burn fast; Standard covers only ~25s of Gen-4.5"
+    "zh": "积分消耗快，Standard（$15/月，625 积分）约够 52 秒 Gen-4.5（12 积分/秒）或 104 秒 Gen-4 Turbo",
+    "en": "Credits burn fast; Standard ($15/mo, 625 credits) covers ~52s of Gen-4.5 (12 credits/s) or ~104s of Gen-4 Turbo"
    },
    "officialOffer": {
     "tier": "official-free",
@@ -1858,12 +1866,12 @@
    "pricing": {
     "zh": {
      "from": "$15/月",
-     "plans": "Standard $15（625 积分） · Pro $35（2,250） · Max $95（9,500） · 年付 $12 / $28 / $76 · 平台已含 Seedance 2.5、Kling 4.0、HappyWan、Nano Banana Pro",
+     "plans": "Standard $15（625 积分 ≈ 52 秒 Gen-4.5 或 104 秒 Gen-4 Turbo） · Pro $35（2,250） · Max $95（9,500） · 年付 $12 / $28 / $76 · 已接入 Seedance 2.6（128 积分/4s）、Kling 4.5 Preview（123 积分/5s）、HappyWan 等",
      "free": "Free：一次性 125 积分，永不过期"
     },
     "en": {
      "from": "$15/mo",
-     "plans": "Standard $15 (625 credits) · Pro $35 (2,250) · Max $95 (9,500); yearly $12 / $28 / $76. Also hosts Seedance 2.5, Kling 4.0, HappyWan, Nano Banana Pro",
+     "plans": "Standard $15/mo (625 credits ≈ 52s of Gen-4.5 or 104s of Gen-4 Turbo; annual $12) · Pro $35/mo (2,250; annual $28) · Max $95/mo (9,500; annual $76); Seedance 2.6 (128 credits/4s), Kling 4.5 Preview (123 credits/5s), HappyWan and more",
      "free": "Free: 125 credits once, never expire"
     }
    },
@@ -1981,10 +1989,14 @@
    "pricing": {
     "zh": {
      "from": "$30/月",
-     "plans": "Plus $30（10,000 积分） · Pro $90（40,000） · Ultra $300（150,000）；覆盖 Luma 与第三方模型",
+     "plans": "Plus $30/月（10,000 积分） · Pro $90/月（40,000） · Ultra $300/月（150,000）；Ray 3.2 5 秒 720p 约 $0.30 / 1080p 约 $1.20；HDR 2× / HDR+EXR 3×",
      "free": "定价页未列出免费档"
     },
-    "en": null
+    "en": {
+     "from": "From $30/mo",
+     "plans": "Plus $30/mo (10,000 credits) · Pro $90/mo (40,000) · Ultra $300/mo (150,000); Ray 3.2 5s 720p ≈ $0.30 / 1080p ≈ $1.20; HDR 2x / HDR+EXR 3x",
+     "free": "No free tier listed on the pricing page"
+    }
    },
    "latestUpdate": null,
    "detailPage": null,
@@ -2024,10 +2036,14 @@
    "pricing": {
     "zh": {
      "from": "$10/月起",
-     "plans": "Starter $10（600 积分） · Creator $35（2,600） · Fancy $95（8,550）；接入 Seedance 2.5、HappyWan 等",
+     "plans": "Starter $10（600 积分，年付 $8） · Creator $35（2,600，年付 $28） · Fancy $95（8,550，年付 $76）；接入 Seedance 2.5、HappyWan、Kling Image 4.0 等",
      "free": "Free：全部模型、无水印，但不含商用授权"
     },
-    "en": null
+    "en": {
+     "from": "From $10/mo",
+     "plans": "Starter $10/mo (600 credits; annual $8) · Creator $35/mo (2,600; annual $28) · Fancy $95/mo (8,550; annual $76); Seedance 2.5, HappyWan, Kling Image 4.0",
+     "free": "Free: all models, no watermark, no commercial licence"
+    }
    },
    "latestUpdate": null,
    "detailPage": null,
@@ -2139,10 +2155,14 @@
    "pricing": {
     "zh": {
      "from": "$9/月起",
-     "plans": "Basic $9（5,000 单元，年付 $5.25） · Pro $42（20,000，年付 $21） · Max $94（40,000，年付 $28）",
+     "plans": "Basic $9（5,000 单元，年付 $5.25） · Pro $42（20,000，年付 $21） · Max $140（60,000，年付 $42） · Business $200（80,000，年付 $96） · 已接入 Seedance 2.6 / Kling 4.5 Preview / MiniMax H3",
      "free": "Free：每日 100 计算单元"
     },
-    "en": null
+    "en": {
+     "from": "From $9/mo",
+     "plans": "Basic $9/mo (5,000 units; annual $5.25) · Pro $42/mo (20,000; annual $21) · Max $140/mo (60,000; annual $42) · Business $200/mo (80,000; annual $96); Seedance 2.6, Kling 4.5 Preview and MiniMax H3 included",
+     "free": "Free: 100 units/day"
+    }
    },
    "latestUpdate": null,
    "detailPage": null,
@@ -2172,11 +2192,15 @@
    "officialOffer": null,
    "pricing": {
     "zh": {
-     "from": "€16/月起",
-     "plans": "Premium €16（年付 €12，240K 积分/年） · Plus €36（年付 €27，600K） · Pro €88（年付 €66，1.5M）",
+     "from": "$20/月起",
+     "plans": "Premium $20/月 · Premium+ $45/月 · Pro $110/月",
      "free": "积分有效期 1 年，不清零"
     },
-    "en": null
+    "en": {
+     "from": "From $20/mo",
+     "plans": "Premium $20/mo · Premium+ $45/mo · Pro $110/mo",
+     "free": "Credits valid for 1 year, no monthly reset"
+    }
    },
    "latestUpdate": null,
    "detailPage": null,
@@ -2203,8 +2227,8 @@
     "en": "one-stop multi-model aggregator with flexible plans"
    },
    "caveat": {
-    "zh": "聚合平台单价高于直购，促销价波动大",
-    "en": "Aggregator pricing runs above direct; promos fluctuate"
+    "zh": "聚合平台单价高于直购，促销价波动大；订阅积分不结转",
+    "en": "Aggregator pricing runs above direct and promos fluctuate; subscription credits do not roll over"
    },
    "officialOffer": {
     "tier": "official-free",
@@ -2215,11 +2239,15 @@
    },
    "pricing": {
     "zh": {
-     "from": "€13/月起",
-     "plans": "Lite 约 €13/月（400 积分） · Pro 约 €25/月（800） · Ultra 约 €116/月（5,000）；常有折扣，以结算页为准",
-     "free": "有免费额度"
+     "from": "$15/月起",
+     "plans": "Lite $15/月（年付 $12，400 积分） · Pro $29/月（800） · Ultra $129/月（5,000）；已上线 Seedance 2.6 与 Kling 4.5 Preview，订阅积分不结转 · 欧洲区结算显示 €13 / €25 / €116（年付）",
+     "free": "Free：20 积分"
     },
-    "en": null
+    "en": {
+     "from": "From $15/mo",
+     "plans": "Lite $15/mo (annual $12, 400 credits) · Pro $29/mo (800) · Ultra $129/mo (5,000); Seedance 2.6 and Kling 4.5 Preview live; subscription credits do not roll over. EU checkout shows €13 / €25 / €116 billed annually",
+     "free": "Free: 20 credits"
+    }
    },
    "latestUpdate": null,
    "detailPage": null,
@@ -2273,6 +2301,148 @@
    "detailPageEn": null
   },
   {
+   "name": "WaveSpeedAI",
+   "nameEn": "WaveSpeedAI",
+   "org": "WaveSpeedAI",
+   "orgEn": "WaveSpeedAI",
+   "region": "intl",
+   "category": "model",
+   "categoryZh": "视频生成模型",
+   "categoryEn": "Video Generation Models",
+   "url": "https://wavespeed.ai",
+   "linkStatus": "verified",
+   "tags": [
+    "按秒 API",
+    "Wan 3.0",
+    "Seedance 2.6",
+    "0.045 美元/秒起"
+   ],
+   "strength": {
+    "zh": "按秒 API 计费的模型聚合层，Wan 3.0 $0.045/秒起",
+    "en": "per-second API billing across Wan 3.0, MAGI-2 and Seedance 2.6, no subscription"
+   },
+   "caveat": {
+    "zh": "偏 API 与开发者调用，无完整时间线剪辑",
+    "en": "API/developer-oriented; no full timeline editing"
+   },
+   "officialOffer": {
+    "tier": "official-free",
+    "zh": "免注册可用免费工具",
+    "en": "Free tools without sign-up",
+    "verifiedAt": "2026-12-19",
+    "expiresAt": null
+   },
+   "pricing": {
+    "zh": {
+     "from": "按秒 $0.045 起",
+     "plans": "Wan 3.0 $0.045/秒 · MAGI-2 $0.08/秒 · Seedance 2.6 Flash $0.144/秒 · Seedance 2.6 $0.342/秒",
+     "free": "免注册可用免费工具"
+    },
+    "en": {
+     "from": "From $0.045/s",
+     "plans": "Per-second API: Wan 3.0 $0.045/s · MAGI-2 $0.08/s · Seedance 2.6 Flash $0.144/s · Seedance 2.6 $0.342/s",
+     "free": "Free tools without sign-up"
+    }
+   },
+   "latestUpdate": null,
+   "detailPage": "https://aividcost.com/tools/wavespeed-ai/",
+   "detailPageEn": "https://aividcost.com/en/tools/wavespeed-ai/"
+  },
+  {
+   "name": "OpenArt",
+   "nameEn": "OpenArt",
+   "org": "OpenArt",
+   "orgEn": "OpenArt",
+   "region": "intl",
+   "category": "model",
+   "categoryZh": "视频生成模型",
+   "categoryEn": "Video Generation Models",
+   "url": "https://openart.ai",
+   "linkStatus": "verified",
+   "tags": [
+    "图像+视频",
+    "Free 试用",
+    "14 美元/月起"
+   ],
+   "strength": {
+    "zh": "图像与视频一体的创作平台，Free 试用 + 分级订阅",
+    "en": "image and video generation on one subscription with a free trial"
+   },
+   "caveat": {
+    "zh": "Starter 不含商用授权，商用与加购积分需 Plus 起；未用完积分周期结束清零",
+    "en": "Starter excludes commercial rights (Plus or above needed); unused credits expire each cycle"
+   },
+   "officialOffer": {
+    "tier": "official-free",
+    "zh": "Free 档可试用",
+    "en": "Free trial available",
+    "verifiedAt": "2026-12-19",
+    "expiresAt": null
+   },
+   "pricing": {
+    "zh": {
+     "from": "Starter $14/月起",
+     "plans": "Starter $14/月（4,000 积分，年付折合 $13） · Plus $34/月（12,000，年付 $26） · Pro $56/月（24,000，年付 $36） · Wonder $240/月（106,000，年付 $151）",
+     "free": "Free 档可试用；商用授权从 Plus 起"
+    },
+    "en": {
+     "from": "From $14/mo",
+     "plans": "Starter $14/mo (4,000 credits; annual-billed ≈ $13) · Plus $34/mo (12,000; ≈ $26) · Pro $56/mo (24,000; ≈ $36) · Wonder $240/mo (106,000; ≈ $151); commercial rights from Plus",
+     "free": "Free trial available"
+    }
+   },
+   "latestUpdate": null,
+   "detailPage": "https://aividcost.com/tools/openart/",
+   "detailPageEn": "https://aividcost.com/en/tools/openart/"
+  },
+  {
+   "name": "getimg.ai",
+   "nameEn": "getimg.ai",
+   "org": "getimg.ai",
+   "orgEn": "getimg.ai",
+   "region": "intl",
+   "category": "model",
+   "categoryZh": "视频生成模型",
+   "categoryEn": "Video Generation Models",
+   "url": "https://getimg.ai",
+   "linkStatus": "verified",
+   "tags": [
+    "Veo 3.1",
+    "全模型池",
+    "15 美元/月起"
+   ],
+   "strength": {
+    "zh": "图像起家的全模型视频工作台，支持 Veo 3.1 / Kling / Seedance / Wan / MiniMax H3",
+    "en": "a full video model roster (Veo 3.1 / Kling / Seedance / Wan / H3) on one plan"
+   },
+   "caveat": {
+    "zh": "Entry 仅含部分精选模型，全模型池从 Core $35/月 起",
+    "en": "Entry covers only selected models; the full roster starts at Core $35/mo"
+   },
+   "officialOffer": {
+    "tier": "official-free",
+    "zh": "免费试用额度",
+    "en": "Free trial credits",
+    "verifiedAt": "2026-12-19",
+    "expiresAt": null
+   },
+   "pricing": {
+    "zh": {
+     "from": "Entry $15/月起",
+     "plans": "Entry $15（8,000 积分） · Core $35（19,000 积分） · Plus $79（42,500） · Ultra $199（107,500） · Entry 仅精选模型；Core 起全模型（Veo 3.1 / Kling / Seedance / Wan / MiniMax H3）",
+     "free": "免费试用额度"
+    },
+    "en": {
+     "from": "From $15/mo",
+     "plans": "Entry $15/mo (8,000 credits; selected models) · Core $35/mo (19,000; all models) · Plus $79/mo (42,500) · Ultra $199/mo (107,500); Veo 3.1, Kling, Seedance, Wan, MiniMax H3",
+     "free": "Free trial credits"
+    }
+   },
+   "latestUpdate": null,
+   "detailPage": "https://aividcost.com/tools/getimg-ai/",
+   "detailPageEn": "https://aividcost.com/en/tools/getimg-ai/"
+  },
+  {
    "name": "LTX Studio",
    "nameEn": "LTX Studio",
    "org": "Lightricks",
@@ -2281,7 +2451,7 @@
    "category": "onestop",
    "categoryZh": "一站式 AI 剧 / 漫剧平台",
    "categoryEn": "All-in-one AI Drama Platforms",
-   "url": "https://ltx.studio",
+   "url": "https://ltx.io",
    "linkStatus": "verified",
    "tags": [
     "分镜流水线",
@@ -2374,10 +2544,14 @@
    "pricing": {
     "zh": {
      "from": "按次计费",
-     "plans": "不订阅，1 积分 = $0.01，充值 $5 起",
+     "plans": "不订阅，1 积分 = $0.01，充值 $5 起 · 视频 From ✦2/秒（PixVerse V6 From ✦3/秒、MiniMax H3 From ✦8/秒）",
      "free": "充值即用，积分不过期"
     },
-    "en": null
+    "en": {
+     "from": "Pay per use",
+     "plans": "No subscription; 1 credit = $0.01, top up from $5; video from ✦2/s (PixVerse V6 from ✦3/s, MiniMax H3 from ✦8/s)",
+     "free": "Pay as you go; credits never expire"
+    }
    },
    "latestUpdate": null,
    "detailPage": null,
@@ -2407,11 +2581,15 @@
    "officialOffer": null,
    "pricing": {
     "zh": {
-     "from": "按次计费",
-     "plans": "按量付费，积分不过期",
-     "free": "按量付费无订阅"
+     "from": "积分包 $5 起",
+     "plans": "一次性积分包，无订阅、积分不过期 · 500 积分 $5 · 1,000 积分 $10 · 2,200 积分 $20 · 5,750 积分 $50 · 12,000 积分 $100",
+     "free": "无订阅，按量付费；积分永不过期"
     },
-    "en": null
+    "en": {
+     "from": "Credit packs from $5",
+     "plans": "One-time packs, no subscription, credits never expire: 500 credits $5 · 1,000 $10 · 2,200 $20 · 5,750 $50 · 12,000 $100",
+     "free": "No subscription; credits never expire"
+    }
    },
    "latestUpdate": null,
    "detailPage": null,
@@ -2441,11 +2619,15 @@
    "officialOffer": null,
    "pricing": {
     "zh": {
-     "from": "封闭测试",
-     "plans": "封闭测试（CBT）阶段，未公开定价",
-     "free": "需申请测试资格"
+     "from": "待人工复核",
+     "plans": "订阅 + 积分；官网未公开价格页，2026-12-19 快照未抓到具体数字",
+     "free": "以官网 / 应用内结算为准"
     },
-    "en": null
+    "en": {
+     "from": "Check site",
+     "plans": "Subscription + credits; the official site exposed no price figures in the 2026-12-19 snapshot (manual check pending)",
+     "free": "Check the site / in-app checkout"
+    }
    },
    "latestUpdate": null,
    "detailPage": null,
@@ -2533,6 +2715,53 @@
    "detailPageEn": null
   },
   {
+   "name": "Creatify",
+   "nameEn": "Creatify",
+   "org": "Creatify",
+   "orgEn": "Creatify",
+   "region": "intl",
+   "category": "light",
+   "categoryZh": "轻量一键成片",
+   "categoryEn": "Lightweight One-click",
+   "url": "https://creatify.ai",
+   "linkStatus": "verified",
+   "tags": [
+    "电商口播",
+    "URL 转视频",
+    "15 美元/月起"
+   ],
+   "strength": {
+    "zh": "电商 URL 转 UGC 口播广告，15 秒广告约耗 5 积分",
+    "en": "turns product URLs into UGC talking-head ads"
+   },
+   "caveat": {
+    "zh": "聚焦电商 URL 转 UGC 口播广告，不适合剧情漫剧",
+    "en": "Built for e-commerce URL-to-UGC ads; not suited to narrative comic drama"
+   },
+   "officialOffer": {
+    "tier": "official-free",
+    "zh": "Free：每月 10 积分",
+    "en": "Free: 10 credits per month",
+    "verifiedAt": "2026-12-19",
+    "expiresAt": null
+   },
+   "pricing": {
+    "zh": {
+     "from": "Starter $15/月起",
+     "plans": "Free 10 积分/月 · Starter $15/月 · Pro $55/月 · Ultra $95/月 · Business $195/月起；15 秒广告约耗 5 积分 · 年付促销可低至 Starter $10 / Pro $27 每月",
+     "free": "Free：每月 10 积分"
+    },
+    "en": {
+     "from": "From $15/mo",
+     "plans": "Free 10 credits/mo · Starter $15/mo · Pro $55/mo · Ultra $95/mo · Business from $195/mo; a 15s ad uses ~5 credits; annual sale can bring Starter to $10 and Pro to $27 per month",
+     "free": "Free: 10 credits/mo"
+    }
+   },
+   "latestUpdate": null,
+   "detailPage": "https://aividcost.com/tools/creatify/",
+   "detailPageEn": "https://aividcost.com/en/tools/creatify/"
+  },
+  {
    "name": "Synthesia",
    "nameEn": "Synthesia",
    "org": "Synthesia",
@@ -2609,13 +2838,13 @@
    "pricing": {
     "zh": {
      "from": "$29/月",
-     "plans": "Creator $29（600 积分） · Pro $49（1,000 积分） · Business $149（1,500 积分，另加席位 $20）",
-     "free": "Free：每月 3 条带水印"
+     "plans": "Creator $29（600 积分） · Pro $49（1,000 积分；Seedance 2.5 / Veo 3.1 / 4K 导出） · Business $149（1,500 积分，另加席位 $20）；年付送 2 个月",
+     "free": "Free：每月 3 条带水印视频（单条 1 分钟）"
     },
     "en": {
      "from": "$29/mo",
-     "plans": "Creator $29 (600 credits) · Pro $49 (1,000) · Business $149 (1,500; extra seats $20)",
-     "free": "Free: 3 watermarked videos/mo"
+     "plans": "Creator $29 (600 credits) · Pro $49 (1,000; Seedance 2.5, Veo 3.1, 4K export) · Business $149 (1,500; extra seats $20); annual = 2 months free",
+     "free": "Free: 3 watermarked videos/mo (1 min each)"
     }
    },
    "latestUpdate": null,
@@ -2770,11 +2999,15 @@
    "officialOffer": null,
    "pricing": {
     "zh": {
-     "from": "按积分",
-     "plans": "订阅 + 积分，按转绘时长扣",
-     "free": "有免费额度"
+     "from": "$9/月起",
+     "plans": "Basic $9/月（年付，600 积分） · Standard $29/月（年付，2,200 积分） · 约 $0.013–0.015/积分；覆盖 DomoAI 2.6 / Seedance 2.6 / Kling 4.5 Preview / MiniMax H3",
+     "free": "快照未见明确免费档；积分可随时加购"
     },
-    "en": null
+    "en": {
+     "from": "From $9/mo",
+     "plans": "Basic $9/mo (annual, 600 credits) · Standard $29/mo (annual, 2,200 credits); about $0.013–0.015 per credit; DomoAI 2.6, Seedance 2.6, Kling 4.5 Preview, MiniMax H3",
+     "free": "No clear free tier in the snapshot; top-up credits available"
+    }
    },
    "latestUpdate": null,
    "detailPage": null,

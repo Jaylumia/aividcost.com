@@ -1,5 +1,5 @@
 /**
- * 12 个深度详情页的编辑字段。
+ * 16 个深度详情页的编辑字段。
  * 按品牌搜索量选取：国内为即梦、可灵、智谱清影、通义万相、Vidu、PixVerse、SkyReels、海螺；
  * 海外为 Runway、HeyGen、ElevenLabs、Higgsfield（全球流量头部）。
  * 其余 58 家仅保留首页卡片，不建独立页面。
@@ -112,5 +112,42 @@ window.DETAIL = {
     fit: "广告与短片、需要在一个账单内使用多家模型",
     notFor: "只关注单一模型最低价的用户",
     note: "higgsfield.ai。2026 年 12 月档位：Basic $9/月（120 积分，年付）、Plus $49/月或年付 $25（1,000 积分）、Ultra $129/月或年付 $45（3,000 积分）。2026 年 3 月全球 AI 视频生成站流量榜第一（2471 万/月）。口碑：Soul ID 锁人设与 Marketing Studio（1,500+ 广告模板）是主要卖点；Cinema Studio 4.0 等高端模型积分消耗较快。"
+  }
+,
+  "WaveSpeedAI": {
+    slug: "wavespeed-ai",
+    models: "Wan 3.0 / MAGI-2 / Seedance 2.6 / Seedance 2.6 Flash",
+    cap: "按模型而定（单次 4–30 秒）",
+    cons: "按秒 API 计费 · 一个密钥调用多家模型 · 免注册免费工具",
+    fit: "开发者与团队批量调用视频模型、按量付费、做产品集成",
+    notFor: "需要完整时间线剪辑与剧集管理的一站式团队",
+    note: "wavespeed.ai。按秒 API 计费：Wan 3.0 $0.045/秒、MAGI-2 $0.08/秒、Seedance 2.6 Flash $0.144/秒、Seedance 2.6 $0.342/秒，无需订阅；站内另有免注册免费工具可直接试用。"
+  },
+  "OpenArt": {
+    slug: "openart",
+    models: "多模型视频与图像生成",
+    cap: "按模型 / 积分",
+    cons: "图像 + 视频一体 · 多模型同平台 · 分档订阅",
+    fit: "个人创作者、图像与视频混合生产、想先用 Free 档试用的用户",
+    notFor: "只关注最低单秒 API 价格的开发者；停留在 Starter 档却需要商用授权的用户",
+    note: "openart.ai。Free 可试用；订阅 Starter $14/月、Plus $34/月、Pro $56/月、Wonder $240/月。注意：Starter 不含商用授权，商用与加购积分需 Plus 起；未用完积分周期结束清零。"
+  },
+  "getimg.ai": {
+    slug: "getimg-ai",
+    models: "Veo 3.1 / Kling / Seedance / Wan / MiniMax H3",
+    cap: "按模型 / 积分",
+    cons: "图像起家的全模型工作台 · 多模型同平台",
+    fit: "图像与视频混合工作流、需要多模型对比的用户",
+    notFor: "只想用 Entry 低价解锁全部模型的用户；需要剧本到成片时间线的团队",
+    note: "getimg.ai。订阅 Entry $15/月、Core $35/月、Plus $79/月、Ultra $199/月，支持 Veo 3.1、Kling、Seedance、Wan、MiniMax H3。注意：Entry 仅含部分精选模型，全模型池从 Core $35/月 起。"
+  },
+  "Creatify": {
+    slug: "creatify",
+    models: "电商 URL 转 UGC 口播广告",
+    cap: "常见 15 秒广告，约耗 5 积分",
+    cons: "商品链接转口播视频 · UGC 模板 · 多语种配音",
+    fit: "电商投放、效果广告批量口播素材",
+    notFor: "剧情短剧、漫剧等叙事内容",
+    note: "creatify.ai。Free 档每月 10 积分；订阅 Starter $15/月、Pro $55/月、Ultra $95/月、Business $195/月起。15 秒广告约耗 5 积分。聚焦电商 URL 转 UGC 口播广告，不适合剧情漫剧。"
   }
 };

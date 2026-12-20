@@ -1,6 +1,6 @@
 # aividcost — full Markdown bundle
 
-All 68 pages. Canonical HTML stays at the same paths without the .md suffix; send Accept: text/markdown to any page URL for its mirror.
+All 76 pages. Canonical HTML stays at the same paths without the .md suffix; send Accept: text/markdown to any page URL for its mirror.
 
 <!-- page: /about.html -->
 
@@ -15,7 +15,7 @@ checked: 2026-12-19
 
 我们收录什么、怎么核验
 
-aividcost 收录 AI 视频创作平台，共五类 72 家：视频生成模型、一站式 AI 剧 / 漫剧平台、工业级流水线、轻量成片、单点工具。发行与分账平台不予收录。
+aividcost 收录 AI 视频创作平台，共五类 76 家：视频生成模型、一站式 AI 剧 / 漫剧平台、工业级流水线、轻量成片、单点工具。发行与分账平台不予收录。
 
 仅收录可核验的信息：链接状态分三态（已核验 / 未检测 / 待核验），价格标注核对日期，每页写明「不适合谁」。不售卖排名，不接受付费修改评价。
 
@@ -150,11 +150,11 @@ checked: 2026-12-19
 - 免费额度: 无需注册，本地工作区
 - 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [beeftv.app](https://beeftv.app)
 
-### 奇叙TV — 成都衍境合一 · 按积分
+### 奇叙TV — 成都衍境合一 · ¥0.18/秒起
 - 能力标签: 世界模型 / 互动影游
 - 擅长: 世界模型录运镜与互动分支剧
-- 定价: 购买积分按用量扣费，无需订阅会员
-- 免费额度: 平台积分计费说明公开
+- 定价: 1 元 = 10 积分，最少充 9.9 元，积分不过期，无会员订阅 / HappyWan ¥0.18/秒起（720P 约 ¥0.35 / 1080P 约 ¥0.7） / MAGI-2 1080P ¥0.27/秒起 · Seedance 2.5 ¥0.28/秒起（480P）
+- 免费额度: 无需会员订阅；最低充值 9.9 元（99 积分）
 - 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [qixu.tv](https://qixu.tv)
 
 ### StoryForge — 独立工具 · 免费
@@ -171,7 +171,7 @@ checked: 2026-12-19
 - 避坑: 学习曲线较陡，Lite 档不含商用授权
 - 定价: Lite $15（8k 积分） · Standard $35（28k） / Pro $125（110k）；Standard 起含 Kling 3.0、Seedance 2.0、Nano Banana 2
 - 免费额度: Free：800 积分，仅个人使用
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [ltx.studio](https://ltx.studio)
+- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [ltx.io](https://ltx.io)
 
 ### Morphic — Morphic · 订阅制
 - 能力标签: Agent 编排 / 实时画布
@@ -183,27 +183,27 @@ checked: 2026-12-19
 ### Soup.video — Soup · 按次计费
 - 能力标签: AI 导演 / 按次付费
 - 擅长: AI 导演式规划分镜与节奏，按次付费
-- 定价: 不订阅，1 积分 = $0.01，充值 $5 起
+- 定价: 不订阅，1 积分 = $0.01，充值 $5 起 / 视频 From ✦2/秒（PixVerse V6 From ✦3/秒、MiniMax H3 From ✦8/秒）
 - 免费额度: 充值即用，积分不过期
 - 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [soup.video](https://soup.video)
 
-### Sky Studio — Sky Studio · 按次计费
+### Sky Studio — Sky Studio · 积分包 $5 起
 - 能力标签: 角色四视图 / 积分不过期
 - 擅长: 角色四视图与对话式分镜，积分不过期
-- 定价: 按量付费，积分不过期
-- 免费额度: 按量付费无订阅
+- 定价: 一次性积分包，无订阅、积分不过期 / 500 积分 $5 · 1,000 积分 $10 · 2,200 积分 $20 / 5,750 积分 $50 · 12,000 积分 $100
+- 免费额度: 无订阅，按量付费；积分永不过期
 - 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [skystudioai.com](https://skystudioai.com)
 
-### HypeStudio — Supercent（韩） · 封闭测试
-- 能力标签: 一句话成剧 / 英语市场
+### HypeStudio — Supercent（韩） · 待人工复核
+- 能力标签: 一句话成剧 / 封闭测试
 - 擅长: 一句话生成整部短剧（封闭测试）
-- 定价: 封闭测试（CBT）阶段，未公开定价
-- 免费额度: 需申请测试资格
+- 定价: 订阅 + 积分；官网未公开价格页，2026-12-19 快照未抓到具体数字
+- 免费额度: 以官网 / 应用内结算为准
 - 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [hypestudio.ai](https://hypestudio.ai)
 
 ## 相关阅读
 
-[全部 72 个平台 →](https://aividcost.com/index.html) [价格对照 →](https://aividcost.com/pricing.html) [Seedance 专题 →](https://aividcost.com/seedance/index.html) [三套工作流 →](https://aividcost.com/workflows/free-stack.html)
+[全部 76 个平台 →](https://aividcost.com/index.html) [价格对照 →](https://aividcost.com/pricing.html) [Seedance 专题 →](https://aividcost.com/seedance/index.html) [三套工作流 →](https://aividcost.com/workflows/free-stack.html)
 
 - **独立人工核验**: 价格与免费额度按官网公开页逐项核对，链接分「已核验 / 未检测 / 待核验」三态，不售卖排名。
 - **更新节奏**: Seedance 2.6 / 3.0 等版本变动 24 小时内更新；价格核对日期标注在每张卡片与价格页。
@@ -223,7 +223,7 @@ checked: 2026-12-19
 <!-- page: /category/lightweight.html -->
 
 ---
-title: "轻量一键成片：8 个平台收录与选型｜aividcost"
+title: "轻量一键成片：9 个平台收录与选型｜aividcost"
 canonical: https://aividcost.com/category/lightweight.html
 lang: zh-CN
 checked: 2026-12-19
@@ -231,7 +231,7 @@ checked: 2026-12-19
 
 # 轻量一键成片
 
-低门槛的快速成片工具。共 **8** 个平台，按收录顺序排列。
+低门槛的快速成片工具。共 **9** 个平台，按收录顺序排列。
 
 ### 白日梦 — 创业团队 · ¥29/月
 - 官网新人: 注册一次性送 500 梦币
@@ -256,10 +256,11 @@ checked: 2026-12-19
 - 免费额度: 免费档可用
 - 链接: [完整评测与算账](https://aividcost.com/pricing.html)
 
-### 灵绘 AI — 国内团队 · 未公开
+### 灵绘 AI — 国内团队 · ¥99/月起
 - 能力标签: 短漫剧 / 工作台
 - 擅长: 短漫剧工作台，适合自媒体
-- 定价: 未公开价目表
+- 定价: Starter ¥99/月（约 100 张标准图 / 30 秒标准视频） / Plus ¥199/月（200 图 / 60 秒） · Pro ¥399/月（400 图 / 150 秒） / 5 张标准图 = 1 秒标准视频；额度不足可按积分充值
+- 免费额度: 无免费档；积分可另购
 - 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [linghuiai.net](https://linghuiai.net)
 
 ### 悠悠漫 — 国内团队 · 未公开
@@ -292,9 +293,18 @@ checked: 2026-12-19
 - 免费额度: 有免费档
 - 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [captions.ai](https://captions.ai)
 
+### Creatify — Creatify · Starter $15/月起
+- 官网新人: Free：每月 10 积分
+- 能力标签: 电商口播 / URL 转视频 / 免费额度
+- 擅长: 电商 URL 转 UGC 口播广告，15 秒广告约耗 5 积分
+- 避坑: 聚焦电商 URL 转 UGC 口播广告，不适合剧情漫剧
+- 定价: Free 10 积分/月 · Starter $15/月 · Pro $55/月 / Ultra $95/月 · Business $195/月起；15 秒广告约耗 5 积分 / 年付促销可低至 Starter $10 / Pro $27 每月
+- 免费额度: Free：每月 10 积分
+- 链接: [完整评测与算账](https://aividcost.com/tools/creatify/) · [creatify.ai](https://creatify.ai)
+
 ## 相关阅读
 
-[全部 72 个平台 →](https://aividcost.com/index.html) [价格对照 →](https://aividcost.com/pricing.html) [Seedance 专题 →](https://aividcost.com/seedance/index.html) [三套工作流 →](https://aividcost.com/workflows/free-stack.html)
+[全部 76 个平台 →](https://aividcost.com/index.html) [价格对照 →](https://aividcost.com/pricing.html) [Seedance 专题 →](https://aividcost.com/seedance/index.html) [三套工作流 →](https://aividcost.com/workflows/free-stack.html)
 
 - **独立人工核验**: 价格与免费额度按官网公开页逐项核对，链接分「已核验 / 未检测 / 待核验」三态，不售卖排名。
 - **更新节奏**: Seedance 2.6 / 3.0 等版本变动 24 小时内更新；价格核对日期标注在每张卡片与价格页。
@@ -314,7 +324,7 @@ checked: 2026-12-19
 <!-- page: /category/models.html -->
 
 ---
-title: "视频生成模型：25 个平台收录与选型｜aividcost"
+title: "视频生成模型：28 个平台收录与选型｜aividcost"
 canonical: https://aividcost.com/category/models.html
 lang: zh-CN
 checked: 2026-12-19
@@ -322,7 +332,7 @@ checked: 2026-12-19
 
 # 视频生成模型
 
-底层生成引擎，输出画面，不含剧集组装能力。共 **25** 个平台，按收录顺序排列。
+底层生成引擎，输出画面，不含剧集组装能力。共 **28** 个平台，按收录顺序排列。
 
 ### 即梦 — 字节跳动 · ¥69/月起
 - 官网新人: 注册赠送积分（720P 带水印）
@@ -445,8 +455,8 @@ checked: 2026-12-19
 - 官网新人: 免费档一次性 125 积分
 - 能力标签: Gen-4.5 / Aleph 2.0 / 免费额度
 - 擅长: 电影感画质、Aleph 帧级编辑与表演迁移，多模型同账单
-- 避坑: 积分消耗快，Standard 仅够约 25 秒 Gen-4.5
-- 定价: Standard $15（625 积分） · Pro $35（2,250） / Max $95（9,500） · 年付 $12 / $28 / $76 / 平台已含 Seedance 2.5、Kling 4.0、HappyWan、Nano Banana Pro
+- 避坑: 积分消耗快，Standard（$15/月，625 积分）约够 52 秒 Gen-4.5（12 积分/秒）或 104 秒 Gen-4 Turbo
+- 定价: Standard $15（625 积分 ≈ 52 秒 Gen-4.5 或 104 秒 Gen-4 Turbo） · Pro $35（2,250） / Max $95（9,500） · 年付 $12 / $28 / $76 / 已接入 Seedance 2.6（128 积分/4s）、Kling 4.5 Preview（123 积分/5s）、HappyWan 等
 - 免费额度: Free：一次性 125 积分，永不过期
 - 链接: [完整评测与算账](https://aividcost.com/tools/runway/) · [runwayml.com](https://runwayml.com)
 
@@ -470,7 +480,7 @@ checked: 2026-12-19
 ### Luma Dream Machine — Luma AI · $30/月
 - 能力标签: Ray 3.2 / 关键帧
 - 擅长: 图生视频最多 16 个关键帧、16 位色彩，氛围感强
-- 定价: Plus $30（10,000 积分） · Pro $90（40,000） / Ultra $300（150,000）；覆盖 Luma 与第三方模型
+- 定价: Plus $30/月（10,000 积分） · Pro $90/月（40,000） / Ultra $300/月（150,000）；Ray 3.2 5 秒 720p 约 $0.30 / 1080p 约 $1.20；HDR 2× / HDR+EXR 3×
 - 免费额度: 定价页未列出免费档
 - 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [lumalabs.ai](https://lumalabs.ai)
 
@@ -479,7 +489,7 @@ checked: 2026-12-19
 - 能力标签: Pikaffects / 特效 / 免费额度
 - 擅长: 社媒特效模板与快节奏出片，单条成本低
 - 避坑: 免费与 Starter 档不支持商用，单条上限 30 秒
-- 定价: Starter $10（600 积分） · Creator $35（2,600） / Fancy $95（8,550）；接入 Seedance 2.5、HappyWan 等
+- 定价: Starter $10（600 积分，年付 $8） · Creator $35（2,600，年付 $28） / Fancy $95（8,550，年付 $76）；接入 Seedance 2.5、HappyWan、Kling Image 4.0 等
 - 免费额度: Free：全部模型、无水印，但不含商用授权
 - 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [pika.art](https://pika.art)
 
@@ -502,24 +512,24 @@ checked: 2026-12-19
 - 能力标签: 实时生成 / 多模型 / 免费额度
 - 擅长: 64+ 模型实时对比，可训练 LoRA 锁定角色
 - 避坑: 全量视频模型需 Pro 档（$42/月）
-- 定价: Basic $9（5,000 单元，年付 $5.25） · Pro $42（20,000，年付 $21） / Max $94（40,000，年付 $28）
+- 定价: Basic $9（5,000 单元，年付 $5.25） · Pro $42（20,000，年付 $21） / Max $140（60,000，年付 $42） · Business $200（80,000，年付 $96） / 已接入 Seedance 2.6 / Kling 4.5 Preview / MiniMax H3
 - 免费额度: Free：每日 100 计算单元
 - 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [krea.ai](https://krea.ai)
 
-### Magnific（Freepik） — Freepik · €16/月起
+### Magnific（Freepik） — Freepik · $20/月起
 - 能力标签: 模型最全 / 节点画布
 - 擅长: 模型覆盖最广，2.5 亿版权素材与 Spaces 节点画布
-- 定价: Premium €16（年付 €12，240K 积分/年） · Plus €36（年付 €27，600K） / Pro €88（年付 €66，1.5M）
+- 定价: Premium $20/月 · Premium+ $45/月 · Pro $110/月
 - 免费额度: 积分有效期 1 年，不清零
 - 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [magnific.ai](https://magnific.ai)
 
-### Pollo AI — Pollo · €13/月起
+### Pollo AI — Pollo · $15/月起
 - 官网新人: 提供免费额度
 - 能力标签: 聚合站 / 短视频 / 免费额度
 - 擅长: 多模型一站式聚合，套餐档位灵活
-- 避坑: 聚合平台单价高于直购，促销价波动大
-- 定价: Lite 约 €13/月（400 积分） · Pro 约 €25/月（800） / Ultra 约 €116/月（5,000）；常有折扣，以结算页为准
-- 免费额度: 有免费额度
+- 避坑: 聚合平台单价高于直购，促销价波动大；订阅积分不结转
+- 定价: Lite $15/月（年付 $12，400 积分） · Pro $29/月（800） / Ultra $129/月（5,000）；已上线 Seedance 2.6 与 Kling 4.5 Preview，订阅积分不结转 / 欧洲区结算显示 €13 / €25 / €116（年付）
+- 免费额度: Free：20 积分
 - 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [pollo.ai](https://pollo.ai)
 
 ### Kavel AI — Kavel · $8.33/月起
@@ -531,9 +541,36 @@ checked: 2026-12-19
 - 免费额度: 免费：20 注册积分 + 每日签到（约 100/周）；免登录可用免费引擎（带水印）
 - 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [kavel.ai](https://www.kavel.ai)
 
+### WaveSpeedAI — WaveSpeedAI · 按秒 $0.045 起
+- 官网新人: 免注册可用免费工具
+- 能力标签: 按秒 API / Wan 3.0 / 免费额度
+- 擅长: 按秒 API 计费的模型聚合层，Wan 3.0 $0.045/秒起
+- 避坑: 偏 API 与开发者调用，无完整时间线剪辑
+- 定价: Wan 3.0 $0.045/秒 · MAGI-2 $0.08/秒 / Seedance 2.6 Flash $0.144/秒 · Seedance 2.6 $0.342/秒
+- 免费额度: 免注册可用免费工具
+- 链接: [完整评测与算账](https://aividcost.com/tools/wavespeed-ai/) · [wavespeed.ai](https://wavespeed.ai)
+
+### OpenArt — OpenArt · Starter $14/月起
+- 官网新人: Free 档可试用
+- 能力标签: 图像+视频 / Free 试用 / 免费额度
+- 擅长: 图像与视频一体的创作平台，Free 试用 + 分级订阅
+- 避坑: Starter 不含商用授权，商用与加购积分需 Plus 起；未用完积分周期结束清零
+- 定价: Starter $14/月（4,000 积分，年付折合 $13） · Plus $34/月（12,000，年付 $26） / Pro $56/月（24,000，年付 $36） · Wonder $240/月（106,000，年付 $151）
+- 免费额度: Free 档可试用；商用授权从 Plus 起
+- 链接: [完整评测与算账](https://aividcost.com/tools/openart/) · [openart.ai](https://openart.ai)
+
+### getimg.ai — getimg.ai · Entry $15/月起
+- 官网新人: 免费试用额度
+- 能力标签: Veo 3.1 / 全模型池 / 免费额度
+- 擅长: 图像起家的全模型视频工作台，支持 Veo 3.1 / Kling / Seedance / Wan / MiniMax H3
+- 避坑: Entry 仅含部分精选模型，全模型池从 Core $35/月 起
+- 定价: Entry $15（8,000 积分） · Core $35（19,000 积分） · Plus $79（42,500） · Ultra $199（107,500） / Entry 仅精选模型；Core 起全模型（Veo 3.1 / Kling / Seedance / Wan / MiniMax H3）
+- 免费额度: 免费试用额度
+- 链接: [完整评测与算账](https://aividcost.com/tools/getimg-ai/) · [getimg.ai](https://getimg.ai)
+
 ## 相关阅读
 
-[全部 72 个平台 →](https://aividcost.com/index.html) [价格对照 →](https://aividcost.com/pricing.html) [Seedance 专题 →](https://aividcost.com/seedance/index.html) [三套工作流 →](https://aividcost.com/workflows/free-stack.html)
+[全部 76 个平台 →](https://aividcost.com/index.html) [价格对照 →](https://aividcost.com/pricing.html) [Seedance 专题 →](https://aividcost.com/seedance/index.html) [三套工作流 →](https://aividcost.com/workflows/free-stack.html)
 
 - **独立人工核验**: 价格与免费额度按官网公开页逐项核对，链接分「已核验 / 未检测 / 待核验」三态，不售卖排名。
 - **更新节奏**: Seedance 2.6 / 3.0 等版本变动 24 小时内更新；价格核对日期标注在每张卡片与价格页。
@@ -604,7 +641,7 @@ checked: 2026-12-19
 
 ## 相关阅读
 
-[全部 72 个平台 →](https://aividcost.com/index.html) [价格对照 →](https://aividcost.com/pricing.html) [Seedance 专题 →](https://aividcost.com/seedance/index.html) [三套工作流 →](https://aividcost.com/workflows/free-stack.html)
+[全部 76 个平台 →](https://aividcost.com/index.html) [价格对照 →](https://aividcost.com/pricing.html) [Seedance 专题 →](https://aividcost.com/seedance/index.html) [三套工作流 →](https://aividcost.com/workflows/free-stack.html)
 
 - **独立人工核验**: 价格与免费额度按官网公开页逐项核对，链接分「已核验 / 未检测 / 待核验」三态，不售卖排名。
 - **更新节奏**: Seedance 2.6 / 3.0 等版本变动 24 小时内更新；价格核对日期标注在每张卡片与价格页。
@@ -686,8 +723,8 @@ checked: 2026-12-19
 - 能力标签: 数字人 / 翻译配音 / 免费额度
 - 擅长: 175+ 语言口型翻译与数字人口播，Pro 档支持 4K
 - 避坑: 口型翻译每分钟扣 6–10 积分，量大需 Pro 档
-- 定价: Creator $29（600 积分） · Pro $49（1,000 积分） / Business $149（1,500 积分，另加席位 $20）
-- 免费额度: Free：每月 3 条带水印
+- 定价: Creator $29（600 积分） · Pro $49（1,000 积分；Seedance 2.5 / Veo 3.1 / 4K 导出） / Business $149（1,500 积分，另加席位 $20）；年付送 2 个月
+- 免费额度: Free：每月 3 条带水印视频（单条 1 分钟）
 - 链接: [完整评测与算账](https://aividcost.com/tools/heygen/) · [heygen.com](https://heygen.com)
 
 ### D-ID — D-ID · 按量
@@ -715,16 +752,16 @@ checked: 2026-12-19
 - 免费额度: Free：60 分钟媒体时长/月
 - 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [descript.com](https://descript.com)
 
-### Domo AI — Domo AI · 按积分
+### Domo AI — Domo AI · $9/月起
 - 能力标签: 视频转绘 / 真人转动漫
 - 擅长: 实拍整段转绘为动画，真人转动漫
-- 定价: 订阅 + 积分，按转绘时长扣
-- 免费额度: 有免费额度
+- 定价: Basic $9/月（年付，600 积分） · Standard $29/月（年付，2,200 积分） / 约 $0.013–0.015/积分；覆盖 DomoAI 2.6 / Seedance 2.6 / Kling 4.5 Preview / MiniMax H3
+- 免费额度: 快照未见明确免费档；积分可随时加购
 - 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [domoai.app](https://domoai.app)
 
 ## 相关阅读
 
-[全部 72 个平台 →](https://aividcost.com/index.html) [价格对照 →](https://aividcost.com/pricing.html) [Seedance 专题 →](https://aividcost.com/seedance/index.html) [三套工作流 →](https://aividcost.com/workflows/free-stack.html)
+[全部 76 个平台 →](https://aividcost.com/index.html) [价格对照 →](https://aividcost.com/pricing.html) [Seedance 专题 →](https://aividcost.com/seedance/index.html) [三套工作流 →](https://aividcost.com/workflows/free-stack.html)
 
 - **独立人工核验**: 价格与免费额度按官网公开页逐项核对，链接分「已核验 / 未检测 / 待核验」三态，不售卖排名。
 - **更新节奏**: Seedance 2.6 / 3.0 等版本变动 24 小时内更新；价格核对日期标注在每张卡片与价格页。
@@ -822,7 +859,7 @@ checked: 2026-12-19
 
 What we list and how we verify
 
-aividcost lists AI video creation platforms — 72 tools across five layers: video models, all-in-one drama platforms, industrial pipelines, lightweight generators, and single-step tools. Distribution and revenue-share platforms are deliberately excluded.
+aividcost lists AI video creation platforms — 76 tools across five layers: video models, all-in-one drama platforms, industrial pipelines, lightweight generators, and single-step tools. Distribution and revenue-share platforms are deliberately excluded.
 
 We only claim what we can check: three-state links (verified / unchecked / pending), prices stamped with a check date, and an explicit not-for line on every page. We never sell ranking.
 
@@ -904,7 +941,7 @@ End-to-end workspaces from script to finished episode. **22** tools in this laye
 - Watch out: Steep learning curve; no commercial licence on Lite
 - Pricing: $35/mo. Full plan list on the vendor site.
 - Free tier: Free：800 积分，仅个人使用
-- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [ltx.studio](https://ltx.studio)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [ltx.io](https://ltx.io)
 
 ### Morphic — Morphic · Subscription
 - Strength: Agent-orchestrated parallel generation on a live canvas
@@ -912,22 +949,22 @@ End-to-end workspaces from script to finished episode. **22** tools in this laye
 - Free tier: 有试用
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [morphic.today](https://morphic.today)
 
-### Soup.video — Soup · Pay per run
+### Soup.video — Soup · Pay per use
 - Strength: AI director planning shots and pacing, pay per use
-- Pricing: Pay per run. Full plan list on the vendor site.
-- Free tier: 充值即用，积分不过期
+- Pricing: No subscription; 1 credit = $0.01, top up from $5; video from ✦2/s (PixVerse V6 from ✦3/s, MiniMax H3 from ✦8/s)
+- Free tier: Pay as you go; credits never expire
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [soup.video](https://soup.video)
 
-### Sky Studio — Sky Studio · Pay per run
+### Sky Studio — Sky Studio · Credit packs from $5
 - Strength: Character four-views and chat storyboarding, credits never expire
-- Pricing: Pay per run. Full plan list on the vendor site.
-- Free tier: 按量付费无订阅
+- Pricing: One-time packs, no subscription, credits never expire: 500 credits $5 · 1,000 $10 · 2,200 $20 · 5,750 $50 · 12,000 $100
+- Free tier: No subscription; credits never expire
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [skystudioai.com](https://skystudioai.com)
 
-### HypeStudio — Supercent (KR) · Closed beta
+### HypeStudio — Supercent (KR) · Check site
 - Strength: One-sentence full drama generation (closed beta)
-- Pricing: Closed beta. Full plan list on the vendor site.
-- Free tier: 需申请测试资格
+- Pricing: Subscription + credits; the official site exposed no price figures in the 2026-12-19 snapshot (manual check pending)
+- Free tier: Check the site / in-app checkout
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [hypestudio.ai](https://hypestudio.ai)
 
 ### 小云雀 AI — ByteDance / CapCut team · ~$5.8 first mo
@@ -1022,10 +1059,10 @@ End-to-end workspaces from script to finished episode. **22** tools in this laye
 - Free tier: 无需注册，本地工作区
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [beeftv.app](https://beeftv.app)
 
-### 奇叙TV — Chengdu Yanjing Heyi · Credit-based
+### 奇叙TV — Chengdu Yanjing Heyi · From ~$0.027/s
 - Strength: World-model camera capture and branching drama
-- Pricing: Credit-based. Full plan list on the vendor site.
-- Free tier: 平台积分计费说明公开
+- Pricing: ¥1 = 10 credits, minimum top-up ¥9.9, credits never expire, no membership. HappyWan from ¥0.18/s (720P ~¥0.35, 1080P ~¥0.7); MAGI-2 1080P from ¥0.27/s; Seedance 2.5 from ¥0.28/s (480P)
+- Free tier: No membership; minimum top-up ¥9.9 (99 credits)
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [qixu.tv](https://qixu.tv)
 
 ### StoryForge — Independent · Free
@@ -1036,7 +1073,7 @@ End-to-end workspaces from script to finished episode. **22** tools in this laye
 
 ## Keep reading
 
-[All 72 tools →](https://aividcost.com/en/index.html) [Pricing comparison →](https://aividcost.com/en/pricing.html) [Seedance hub →](https://aividcost.com/en/seedance/index.html) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack.html)
+[All 76 tools →](https://aividcost.com/en/index.html) [Pricing comparison →](https://aividcost.com/en/pricing.html) [Seedance hub →](https://aividcost.com/en/seedance/index.html) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack.html)
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.
@@ -1056,7 +1093,7 @@ Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividco
 <!-- page: /en/category/lightweight.html -->
 
 ---
-title: "Lightweight One-click: 8 AI video creation platforms compared"
+title: "Lightweight One-click: 9 AI video creation platforms compared"
 canonical: https://aividcost.com/en/category/lightweight.html
 lang: en
 checked: 2026-12-19
@@ -1064,7 +1101,7 @@ checked: 2026-12-19
 
 # Lightweight One-click
 
-Low-barrier tools for a first finished clip. **8** tools in this layer.
+Low-barrier tools for a first finished clip. **9** tools in this layer.
 
 ### CapCut — ByteDance · $19.99/mo
 - Site Perk: Free tier + 200 sign-up credits
@@ -1075,6 +1112,15 @@ Low-barrier tools for a first finished clip. **8** tools in this layer.
 - Free tier: Free：基础剪辑与模板，注册送 200 积分
 - Recent update: 12-18 Seedance 2.6 entry added
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [capcut.com](https://capcut.com)
+
+### Creatify — Creatify · From $15/mo
+- Site Perk: Free: 10 credits per month
+- Tags: Free tier
+- Strength: Turns product URLs into UGC talking-head ads
+- Watch out: Built for e-commerce URL-to-UGC ads; not suited to narrative comic drama
+- Pricing: Free 10 credits/mo · Starter $15/mo · Pro $55/mo · Ultra $95/mo · Business from $195/mo; a 15s ad uses ~5 credits; annual sale can bring Starter to $10 and Pro to $27 per month
+- Free tier: Free: 10 credits/mo
+- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/creatify/) · [creatify.ai](https://creatify.ai)
 
 ### Captions — Captions · Subscription
 - Strength: Mobile talking-head, auto captions, eye contact, 30+ language dubbing
@@ -1103,9 +1149,10 @@ Low-barrier tools for a first finished clip. **8** tools in this layer.
 - Free tier: 免费档可用
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html)
 
-### 灵绘 AI — China indie team · Check site
+### 灵绘 AI — China indie team · From ~$14.8/mo
 - Strength: Comic-drama workbench for individual creators
-- Pricing: Check site. Full plan list on the vendor site.
+- Pricing: Starter ¥99/mo (~100 standard images / 30s standard video) · Plus ¥199/mo (200 / 60s) · Pro ¥399/mo (400 / 150s); 5 standard images = 1s standard video
+- Free tier: No free tier; extra credits purchasable
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [linghuiai.net](https://linghuiai.net)
 
 ### 悠悠漫 — China indie team · Check site
@@ -1121,7 +1168,7 @@ Low-barrier tools for a first finished clip. **8** tools in this layer.
 
 ## Keep reading
 
-[All 72 tools →](https://aividcost.com/en/index.html) [Pricing comparison →](https://aividcost.com/en/pricing.html) [Seedance hub →](https://aividcost.com/en/seedance/index.html) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack.html)
+[All 76 tools →](https://aividcost.com/en/index.html) [Pricing comparison →](https://aividcost.com/en/pricing.html) [Seedance hub →](https://aividcost.com/en/seedance/index.html) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack.html)
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.
@@ -1141,7 +1188,7 @@ Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividco
 <!-- page: /en/category/models.html -->
 
 ---
-title: "Video Generation Models: 25 video generation models compared"
+title: "Video Generation Models: 28 video generation models compared"
 canonical: https://aividcost.com/en/category/models.html
 lang: en
 checked: 2026-12-19
@@ -1149,14 +1196,14 @@ checked: 2026-12-19
 
 # Video Generation Models
 
-Foundation engines that generate footage; they do not assemble a drama. **25** tools in this layer.
+Foundation engines that generate footage; they do not assemble a drama. **28** tools in this layer.
 
 ### Runway — Runway AI · $15/mo
 - Site Perk: Free tier: 125 credits once
 - Tags: Gen-4.5 / Aleph 2.0 / Free tier
 - Strength: Cinematic quality, Aleph frame-level editing, performance capture and many models on one bill
-- Watch out: Credits burn fast; Standard covers only ~25s of Gen-4.5
-- Pricing: Standard $15 (625 credits) · Pro $35 (2,250) · Max $95 (9,500); yearly $12 / $28 / $76. Also hosts Seedance 2.5, Kling 4.0, HappyWan, Nano Banana Pro
+- Watch out: Credits burn fast; Standard ($15/mo, 625 credits) covers ~52s of Gen-4.5 (12 credits/s) or ~104s of Gen-4 Turbo
+- Pricing: Standard $15/mo (625 credits ≈ 52s of Gen-4.5 or 104s of Gen-4 Turbo; annual $12) · Pro $35/mo (2,250; annual $28) · Max $95/mo (9,500; annual $76); Seedance 2.6 (128 credits/4s), Kling 4.5 Preview (123 credits/5s), HappyWan and more
 - Free tier: Free: 125 credits once, never expire
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/runway/) · [runwayml.com](https://runwayml.com)
 
@@ -1170,13 +1217,13 @@ Foundation engines that generate footage; they do not assemble a drama. **25** t
 - Recent update: 12-14 Kling 4.5 Preview released
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/kling-ai/) · [klingai.com](https://klingai.com)
 
-### 海螺 AI — MiniMax · From ~$15.7/mo
+### 海螺 AI — MiniMax · From $9.99/mo
 - Site Perk: Daily free quota + starter credit pack
 - Tags: H3 / Free tier
 - Strength: High-motion action and native stereo audio
 - Watch out: Audio is a relative weak spot; dub separately
-- Pricing: Basic ¥105/mo (¥55 promo, 1,000 shells) · Standard ¥385/mo (¥196 promo, 4,500) · Master ¥799/mo (¥463 promo, 10,000)
-- Free tier: Daily free quota; sign-up gift pack
+- Pricing: Global: Standard $9.99 · Pro $34.99 · Master $79.99 · Ultra $124.99 · Max $199.99 per month (China app bills in shells from ¥105/mo)
+- Free tier: Daily free quota; starter credit pack
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/hailuo-ai/) · [hailuoai.com](https://hailuoai.com)
 
 ### 即梦 — ByteDance · From ~$10.3/mo
@@ -1198,11 +1245,11 @@ Foundation engines that generate footage; they do not assemble a drama. **25** t
 - Free tier: Free trial credits
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/vidu/) · [vidu.cn](https://vidu.cn)
 
-### Luma Dream Machine — Luma AI · $30/mo
+### Luma Dream Machine — Luma AI · From $30/mo
 - Tags: Ray 3.2
 - Strength: Up to 16 keyframes in image-to-video, 16-bit colour, strong atmosphere
-- Pricing: $30/mo. Full plan list on the vendor site.
-- Free tier: 定价页未列出免费档
+- Pricing: Plus $30/mo (10,000 credits) · Pro $90/mo (40,000) · Ultra $300/mo (150,000); Ray 3.2 5s 720p ≈ $0.30 / 1080p ≈ $1.20; HDR 2x / HDR+EXR 3x
+- Free tier: No free tier listed on the pricing page
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [lumalabs.ai](https://lumalabs.ai)
 
 ### Pika — Pika Labs · From $10/mo
@@ -1210,8 +1257,8 @@ Foundation engines that generate footage; they do not assemble a drama. **25** t
 - Tags: Pikaffects / Free tier
 - Strength: Social effect templates, fast turnaround and low cost per clip
 - Watch out: No commercial licence on Free/Starter; 30s clip cap
-- Pricing: From $10/mo. Full plan list on the vendor site.
-- Free tier: Free：全部模型、无水印，但不含商用授权
+- Pricing: Starter $10/mo (600 credits; annual $8) · Creator $35/mo (2,600; annual $28) · Fancy $95/mo (8,550; annual $76); Seedance 2.5, HappyWan, Kling Image 4.0
+- Free tier: Free: all models, no watermark, no commercial licence
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [pika.art](https://pika.art)
 
 ### Google Veo 3.1 / Flow — Google · $19.99/mo
@@ -1243,8 +1290,8 @@ Foundation engines that generate footage; they do not assemble a drama. **25** t
 - Tags: Free tier
 - Strength: 64+ models side by side, LoRA training to lock a character
 - Watch out: All video models need Pro ($42/mo)
-- Pricing: From $9/mo. Full plan list on the vendor site.
-- Free tier: Free：每日 100 计算单元
+- Pricing: Basic $9/mo (5,000 units; annual $5.25) · Pro $42/mo (20,000; annual $21) · Max $140/mo (60,000; annual $42) · Business $200/mo (80,000; annual $96); Seedance 2.6, Kling 4.5 Preview and MiniMax H3 included
+- Free tier: Free: 100 units/day
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [krea.ai](https://krea.ai)
 
 ### Kavel AI — Kavel · From $8.33/mo
@@ -1256,25 +1303,52 @@ Foundation engines that generate footage; they do not assemble a drama. **25** t
 - Free tier: 20 sign-in credits + daily check-in (up to ~100/week); free engine without an account (watermarked)
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [kavel.ai](https://www.kavel.ai)
 
+### WaveSpeedAI — WaveSpeedAI · From $0.045/s
+- Site Perk: Free tools without sign-up
+- Tags: Wan 3.0 / Seedance 2.6 / Free tier
+- Strength: Per-second API billing across Wan 3.0, MAGI-2 and Seedance 2.6, no subscription
+- Watch out: API/developer-oriented; no full timeline editing
+- Pricing: Per-second API: Wan 3.0 $0.045/s · MAGI-2 $0.08/s · Seedance 2.6 Flash $0.144/s · Seedance 2.6 $0.342/s
+- Free tier: Free tools without sign-up
+- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/wavespeed-ai/) · [wavespeed.ai](https://wavespeed.ai)
+
+### OpenArt — OpenArt · From $14/mo
+- Site Perk: Free trial available
+- Tags: Free tier
+- Strength: Image and video generation on one subscription with a free trial
+- Watch out: Starter excludes commercial rights (Plus or above needed); unused credits expire each cycle
+- Pricing: Starter $14/mo (4,000 credits; annual-billed ≈ $13) · Plus $34/mo (12,000; ≈ $26) · Pro $56/mo (24,000; ≈ $36) · Wonder $240/mo (106,000; ≈ $151); commercial rights from Plus
+- Free tier: Free trial available
+- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/openart/) · [openart.ai](https://openart.ai)
+
+### getimg.ai — getimg.ai · From $15/mo
+- Site Perk: Free trial credits
+- Tags: Veo 3.1 / Free tier
+- Strength: A full video model roster (Veo 3.1 / Kling / Seedance / Wan / H3) on one plan
+- Watch out: Entry covers only selected models; the full roster starts at Core $35/mo
+- Pricing: Entry $15/mo (8,000 credits; selected models) · Core $35/mo (19,000; all models) · Plus $79/mo (42,500) · Ultra $199/mo (107,500); Veo 3.1, Kling, Seedance, Wan, MiniMax H3
+- Free tier: Free trial credits
+- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/getimg-ai/) · [getimg.ai](https://getimg.ai)
+
 ### Adobe Firefly Video — Adobe · Credit-based
 - Strength: Licensed-data training for commercial safety, runs inside Premiere
 - Pricing: Credit-based. Full plan list on the vendor site.
 - Free tier: 每月赠送生成积分
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [firefly.adobe.com](https://firefly.adobe.com)
 
-### Magnific（Freepik） — Freepik · From €16/mo
+### Magnific（Freepik） — Freepik · From $20/mo
 - Strength: Widest model roster, 250M licensed assets and Spaces node canvas
-- Pricing: From €16/mo. Full plan list on the vendor site.
-- Free tier: 积分有效期 1 年，不清零
+- Pricing: Premium $20/mo · Premium+ $45/mo · Pro $110/mo
+- Free tier: Credits valid for 1 year, no monthly reset
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [magnific.ai](https://magnific.ai)
 
-### Pollo AI — Pollo · From €13/mo
+### Pollo AI — Pollo · From $15/mo
 - Site Perk: Free credits available
 - Tags: Free tier
 - Strength: One-stop multi-model aggregator with flexible plans
-- Watch out: Aggregator pricing runs above direct; promos fluctuate
-- Pricing: From €13/mo. Full plan list on the vendor site.
-- Free tier: 有免费额度
+- Watch out: Aggregator pricing runs above direct and promos fluctuate; subscription credits do not roll over
+- Pricing: Lite $15/mo (annual $12, 400 credits) · Pro $29/mo (800) · Ultra $129/mo (5,000); Seedance 2.6 and Kling 4.5 Preview live; subscription credits do not roll over. EU checkout shows €13 / €25 / €116 billed annually
+- Free tier: Free: 20 credits
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [pollo.ai](https://pollo.ai)
 
 ### 通义万相 — Alibaba · API from ~$0.045/s
@@ -1354,7 +1428,7 @@ Foundation engines that generate footage; they do not assemble a drama. **25** t
 
 ## Keep reading
 
-[All 72 tools →](https://aividcost.com/en/index.html) [Pricing comparison →](https://aividcost.com/en/pricing.html) [Seedance hub →](https://aividcost.com/en/seedance/index.html) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack.html)
+[All 76 tools →](https://aividcost.com/en/index.html) [Pricing comparison →](https://aividcost.com/en/pricing.html) [Seedance hub →](https://aividcost.com/en/seedance/index.html) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack.html)
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.
@@ -1419,7 +1493,7 @@ Batch production pipelines priced by throughput. **6** tools in this layer.
 
 ## Keep reading
 
-[All 72 tools →](https://aividcost.com/en/index.html) [Pricing comparison →](https://aividcost.com/en/pricing.html) [Seedance hub →](https://aividcost.com/en/seedance/index.html) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack.html)
+[All 76 tools →](https://aividcost.com/en/index.html) [Pricing comparison →](https://aividcost.com/en/pricing.html) [Seedance hub →](https://aividcost.com/en/seedance/index.html) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack.html)
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.
@@ -1463,8 +1537,8 @@ Tools that cover a single step of the chain. **11** tools in this layer.
 - Tags: Free tier
 - Strength: Lip-sync translation in 175+ languages, 4K export from Pro
 - Watch out: Lip-sync dubbing uses 6–10 credits/min; volume needs Pro
-- Pricing: Creator $29 (600 credits) · Pro $49 (1,000) · Business $149 (1,500; extra seats $20)
-- Free tier: Free: 3 watermarked videos/mo
+- Pricing: Creator $29 (600 credits) · Pro $49 (1,000; Seedance 2.5, Veo 3.1, 4K export) · Business $149 (1,500; extra seats $20); annual = 2 months free
+- Free tier: Free: 3 watermarked videos/mo (1 min each)
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/heygen/) · [heygen.com](https://heygen.com)
 
 ### D-ID — D-ID · Usage-based
@@ -1491,10 +1565,10 @@ Tools that cover a single step of the chain. **11** tools in this layer.
 - Free tier: Free：60 分钟媒体时长/月
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [descript.com](https://descript.com)
 
-### Domo AI — Domo AI · Credit-based
+### Domo AI — Domo AI · From $9/mo
 - Strength: Footage restyling into animation
-- Pricing: Credit-based. Full plan list on the vendor site.
-- Free tier: 有免费额度
+- Pricing: Basic $9/mo (annual, 600 credits) · Standard $29/mo (annual, 2,200 credits); about $0.013–0.015 per credit; DomoAI 2.6, Seedance 2.6, Kling 4.5 Preview, MiniMax H3
+- Free tier: No clear free tier in the snapshot; top-up credits available
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [domoai.app](https://domoai.app)
 
 ### RunningHub — Haima Cloud · Compute-based
@@ -1534,7 +1608,7 @@ Tools that cover a single step of the chain. **11** tools in this layer.
 
 ## Keep reading
 
-[All 72 tools →](https://aividcost.com/en/index.html) [Pricing comparison →](https://aividcost.com/en/pricing.html) [Seedance hub →](https://aividcost.com/en/seedance/index.html) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack.html)
+[All 76 tools →](https://aividcost.com/en/index.html) [Pricing comparison →](https://aividcost.com/en/pricing.html) [Seedance hub →](https://aividcost.com/en/seedance/index.html) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack.html)
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.
@@ -1626,7 +1700,7 @@ Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividco
 <!-- page: /en/index.html -->
 
 ---
-title: "72 AI Video Creation Tools (Global and China): Pricing and Verification | aividcost"
+title: "76 AI Video Creation Tools (Global and China): Pricing and Verification | aividcost"
 canonical: https://aividcost.com/en/
 lang: en
 checked: 2026-12-19
@@ -1634,7 +1708,7 @@ checked: 2026-12-19
 
 # AI Video Tools, Priced per Second.
 
-**72** tools · Per-second verified · hover for full pricing and watch-outs
+**76** tools · Per-second verified · hover for full pricing and watch-outs
 
 - **MAGI-2** $0.07/s × 450s → $33.6（Lowest） https://aividcost.com/en/pricing.html
 - **Kling API** $0.09–0.18/s × 450s → $40.3–80.6（+$6.7） https://aividcost.com/en/pricing.html
@@ -1646,7 +1720,7 @@ checked: 2026-12-19
 - 12-16 · **Muse** Muse Video 2 and Muse Image 2 launched
 - 12-14 · **Kling AI** Kling 4.5 Preview released
 
-## Video Generation Models（25 tools）
+## Video Generation Models（28 tools）
 
 _Foundation engines that generate footage; they do not assemble a drama_
 
@@ -1654,8 +1728,8 @@ _Foundation engines that generate footage; they do not assemble a drama_
 - Site Perk: Free tier: 125 credits once
 - Tags: Gen-4.5 / Aleph 2.0 / Free tier
 - Strength: Cinematic quality, Aleph frame-level editing, performance capture and many models on one bill
-- Watch out: Credits burn fast; Standard covers only ~25s of Gen-4.5
-- Pricing: Standard $15 (625 credits) · Pro $35 (2,250) · Max $95 (9,500); yearly $12 / $28 / $76. Also hosts Seedance 2.5, Kling 4.0, HappyWan, Nano Banana Pro
+- Watch out: Credits burn fast; Standard ($15/mo, 625 credits) covers ~52s of Gen-4.5 (12 credits/s) or ~104s of Gen-4 Turbo
+- Pricing: Standard $15/mo (625 credits ≈ 52s of Gen-4.5 or 104s of Gen-4 Turbo; annual $12) · Pro $35/mo (2,250; annual $28) · Max $95/mo (9,500; annual $76); Seedance 2.6 (128 credits/4s), Kling 4.5 Preview (123 credits/5s), HappyWan and more
 - Free tier: Free: 125 credits once, never expire
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/runway/) · [runwayml.com](https://runwayml.com)
 
@@ -1669,13 +1743,13 @@ _Foundation engines that generate footage; they do not assemble a drama_
 - Recent update: 12-14 Kling 4.5 Preview released
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/kling-ai/) · [klingai.com](https://klingai.com)
 
-### 海螺 AI — MiniMax · From ~$15.7/mo
+### 海螺 AI — MiniMax · From $9.99/mo
 - Site Perk: Daily free quota + starter credit pack
 - Tags: H3 / Free tier
 - Strength: High-motion action and native stereo audio
 - Watch out: Audio is a relative weak spot; dub separately
-- Pricing: Basic ¥105/mo (¥55 promo, 1,000 shells) · Standard ¥385/mo (¥196 promo, 4,500) · Master ¥799/mo (¥463 promo, 10,000)
-- Free tier: Daily free quota; sign-up gift pack
+- Pricing: Global: Standard $9.99 · Pro $34.99 · Master $79.99 · Ultra $124.99 · Max $199.99 per month (China app bills in shells from ¥105/mo)
+- Free tier: Daily free quota; starter credit pack
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/hailuo-ai/) · [hailuoai.com](https://hailuoai.com)
 
 ### 即梦 — ByteDance · From ~$10.3/mo
@@ -1697,11 +1771,11 @@ _Foundation engines that generate footage; they do not assemble a drama_
 - Free tier: Free trial credits
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/vidu/) · [vidu.cn](https://vidu.cn)
 
-### Luma Dream Machine — Luma AI · $30/mo
+### Luma Dream Machine — Luma AI · From $30/mo
 - Tags: Ray 3.2
 - Strength: Up to 16 keyframes in image-to-video, 16-bit colour, strong atmosphere
-- Pricing: $30/mo. Full plan list on the vendor site.
-- Free tier: 定价页未列出免费档
+- Pricing: Plus $30/mo (10,000 credits) · Pro $90/mo (40,000) · Ultra $300/mo (150,000); Ray 3.2 5s 720p ≈ $0.30 / 1080p ≈ $1.20; HDR 2x / HDR+EXR 3x
+- Free tier: No free tier listed on the pricing page
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [lumalabs.ai](https://lumalabs.ai)
 
 ### Pika — Pika Labs · From $10/mo
@@ -1709,8 +1783,8 @@ _Foundation engines that generate footage; they do not assemble a drama_
 - Tags: Pikaffects / Free tier
 - Strength: Social effect templates, fast turnaround and low cost per clip
 - Watch out: No commercial licence on Free/Starter; 30s clip cap
-- Pricing: From $10/mo. Full plan list on the vendor site.
-- Free tier: Free：全部模型、无水印，但不含商用授权
+- Pricing: Starter $10/mo (600 credits; annual $8) · Creator $35/mo (2,600; annual $28) · Fancy $95/mo (8,550; annual $76); Seedance 2.5, HappyWan, Kling Image 4.0
+- Free tier: Free: all models, no watermark, no commercial licence
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [pika.art](https://pika.art)
 
 ### Google Veo 3.1 / Flow — Google · $19.99/mo
@@ -1742,8 +1816,8 @@ _Foundation engines that generate footage; they do not assemble a drama_
 - Tags: Free tier
 - Strength: 64+ models side by side, LoRA training to lock a character
 - Watch out: All video models need Pro ($42/mo)
-- Pricing: From $9/mo. Full plan list on the vendor site.
-- Free tier: Free：每日 100 计算单元
+- Pricing: Basic $9/mo (5,000 units; annual $5.25) · Pro $42/mo (20,000; annual $21) · Max $140/mo (60,000; annual $42) · Business $200/mo (80,000; annual $96); Seedance 2.6, Kling 4.5 Preview and MiniMax H3 included
+- Free tier: Free: 100 units/day
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [krea.ai](https://krea.ai)
 
 ### Kavel AI — Kavel · From $8.33/mo
@@ -1755,25 +1829,52 @@ _Foundation engines that generate footage; they do not assemble a drama_
 - Free tier: 20 sign-in credits + daily check-in (up to ~100/week); free engine without an account (watermarked)
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [kavel.ai](https://www.kavel.ai)
 
+### WaveSpeedAI — WaveSpeedAI · From $0.045/s
+- Site Perk: Free tools without sign-up
+- Tags: Wan 3.0 / Seedance 2.6 / Free tier
+- Strength: Per-second API billing across Wan 3.0, MAGI-2 and Seedance 2.6, no subscription
+- Watch out: API/developer-oriented; no full timeline editing
+- Pricing: Per-second API: Wan 3.0 $0.045/s · MAGI-2 $0.08/s · Seedance 2.6 Flash $0.144/s · Seedance 2.6 $0.342/s
+- Free tier: Free tools without sign-up
+- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/wavespeed-ai/) · [wavespeed.ai](https://wavespeed.ai)
+
+### OpenArt — OpenArt · From $14/mo
+- Site Perk: Free trial available
+- Tags: Free tier
+- Strength: Image and video generation on one subscription with a free trial
+- Watch out: Starter excludes commercial rights (Plus or above needed); unused credits expire each cycle
+- Pricing: Starter $14/mo (4,000 credits; annual-billed ≈ $13) · Plus $34/mo (12,000; ≈ $26) · Pro $56/mo (24,000; ≈ $36) · Wonder $240/mo (106,000; ≈ $151); commercial rights from Plus
+- Free tier: Free trial available
+- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/openart/) · [openart.ai](https://openart.ai)
+
+### getimg.ai — getimg.ai · From $15/mo
+- Site Perk: Free trial credits
+- Tags: Veo 3.1 / Free tier
+- Strength: A full video model roster (Veo 3.1 / Kling / Seedance / Wan / H3) on one plan
+- Watch out: Entry covers only selected models; the full roster starts at Core $35/mo
+- Pricing: Entry $15/mo (8,000 credits; selected models) · Core $35/mo (19,000; all models) · Plus $79/mo (42,500) · Ultra $199/mo (107,500); Veo 3.1, Kling, Seedance, Wan, MiniMax H3
+- Free tier: Free trial credits
+- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/getimg-ai/) · [getimg.ai](https://getimg.ai)
+
 ### Adobe Firefly Video — Adobe · Credit-based
 - Strength: Licensed-data training for commercial safety, runs inside Premiere
 - Pricing: Credit-based. Full plan list on the vendor site.
 - Free tier: 每月赠送生成积分
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [firefly.adobe.com](https://firefly.adobe.com)
 
-### Magnific（Freepik） — Freepik · From €16/mo
+### Magnific（Freepik） — Freepik · From $20/mo
 - Strength: Widest model roster, 250M licensed assets and Spaces node canvas
-- Pricing: From €16/mo. Full plan list on the vendor site.
-- Free tier: 积分有效期 1 年，不清零
+- Pricing: Premium $20/mo · Premium+ $45/mo · Pro $110/mo
+- Free tier: Credits valid for 1 year, no monthly reset
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [magnific.ai](https://magnific.ai)
 
-### Pollo AI — Pollo · From €13/mo
+### Pollo AI — Pollo · From $15/mo
 - Site Perk: Free credits available
 - Tags: Free tier
 - Strength: One-stop multi-model aggregator with flexible plans
-- Watch out: Aggregator pricing runs above direct; promos fluctuate
-- Pricing: From €13/mo. Full plan list on the vendor site.
-- Free tier: 有免费额度
+- Watch out: Aggregator pricing runs above direct and promos fluctuate; subscription credits do not roll over
+- Pricing: Lite $15/mo (annual $12, 400 credits) · Pro $29/mo (800) · Ultra $129/mo (5,000); Seedance 2.6 and Kling 4.5 Preview live; subscription credits do not roll over. EU checkout shows €13 / €25 / €116 billed annually
+- Free tier: Free: 20 credits
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [pollo.ai](https://pollo.ai)
 
 ### 通义万相 — Alibaba · API from ~$0.045/s
@@ -1864,7 +1965,7 @@ _End-to-end workspaces from script to finished episode_
 - Watch out: Steep learning curve; no commercial licence on Lite
 - Pricing: $35/mo. Full plan list on the vendor site.
 - Free tier: Free：800 积分，仅个人使用
-- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [ltx.studio](https://ltx.studio)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [ltx.io](https://ltx.io)
 
 ### Morphic — Morphic · Subscription
 - Strength: Agent-orchestrated parallel generation on a live canvas
@@ -1872,22 +1973,22 @@ _End-to-end workspaces from script to finished episode_
 - Free tier: 有试用
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [morphic.today](https://morphic.today)
 
-### Soup.video — Soup · Pay per run
+### Soup.video — Soup · Pay per use
 - Strength: AI director planning shots and pacing, pay per use
-- Pricing: Pay per run. Full plan list on the vendor site.
-- Free tier: 充值即用，积分不过期
+- Pricing: No subscription; 1 credit = $0.01, top up from $5; video from ✦2/s (PixVerse V6 from ✦3/s, MiniMax H3 from ✦8/s)
+- Free tier: Pay as you go; credits never expire
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [soup.video](https://soup.video)
 
-### Sky Studio — Sky Studio · Pay per run
+### Sky Studio — Sky Studio · Credit packs from $5
 - Strength: Character four-views and chat storyboarding, credits never expire
-- Pricing: Pay per run. Full plan list on the vendor site.
-- Free tier: 按量付费无订阅
+- Pricing: One-time packs, no subscription, credits never expire: 500 credits $5 · 1,000 $10 · 2,200 $20 · 5,750 $50 · 12,000 $100
+- Free tier: No subscription; credits never expire
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [skystudioai.com](https://skystudioai.com)
 
-### HypeStudio — Supercent (KR) · Closed beta
+### HypeStudio — Supercent (KR) · Check site
 - Strength: One-sentence full drama generation (closed beta)
-- Pricing: Closed beta. Full plan list on the vendor site.
-- Free tier: 需申请测试资格
+- Pricing: Subscription + credits; the official site exposed no price figures in the 2026-12-19 snapshot (manual check pending)
+- Free tier: Check the site / in-app checkout
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [hypestudio.ai](https://hypestudio.ai)
 
 ### 小云雀 AI — ByteDance / CapCut team · ~$5.8 first mo
@@ -1982,10 +2083,10 @@ _End-to-end workspaces from script to finished episode_
 - Free tier: 无需注册，本地工作区
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [beeftv.app](https://beeftv.app)
 
-### 奇叙TV — Chengdu Yanjing Heyi · Credit-based
+### 奇叙TV — Chengdu Yanjing Heyi · From ~$0.027/s
 - Strength: World-model camera capture and branching drama
-- Pricing: Credit-based. Full plan list on the vendor site.
-- Free tier: 平台积分计费说明公开
+- Pricing: ¥1 = 10 credits, minimum top-up ¥9.9, credits never expire, no membership. HappyWan from ¥0.18/s (720P ~¥0.35, 1080P ~¥0.7); MAGI-2 1080P from ¥0.27/s; Seedance 2.5 from ¥0.28/s (480P)
+- Free tier: No membership; minimum top-up ¥9.9 (99 credits)
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [qixu.tv](https://qixu.tv)
 
 ### StoryForge — Independent · Free
@@ -2035,7 +2136,7 @@ _Batch production pipelines priced by throughput_
 
 [Explore Industrial Pipelines →](https://aividcost.com/en/category/pipeline.html)
 
-## Lightweight One-click（8 tools）
+## Lightweight One-click（9 tools）
 
 _Low-barrier tools for a first finished clip_
 
@@ -2048,6 +2149,15 @@ _Low-barrier tools for a first finished clip_
 - Free tier: Free：基础剪辑与模板，注册送 200 积分
 - Recent update: 12-18 Seedance 2.6 entry added
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [capcut.com](https://capcut.com)
+
+### Creatify — Creatify · From $15/mo
+- Site Perk: Free: 10 credits per month
+- Tags: Free tier
+- Strength: Turns product URLs into UGC talking-head ads
+- Watch out: Built for e-commerce URL-to-UGC ads; not suited to narrative comic drama
+- Pricing: Free 10 credits/mo · Starter $15/mo · Pro $55/mo · Ultra $95/mo · Business from $195/mo; a 15s ad uses ~5 credits; annual sale can bring Starter to $10 and Pro to $27 per month
+- Free tier: Free: 10 credits/mo
+- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/creatify/) · [creatify.ai](https://creatify.ai)
 
 ### Captions — Captions · Subscription
 - Strength: Mobile talking-head, auto captions, eye contact, 30+ language dubbing
@@ -2076,9 +2186,10 @@ _Low-barrier tools for a first finished clip_
 - Free tier: 免费档可用
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html)
 
-### 灵绘 AI — China indie team · Check site
+### 灵绘 AI — China indie team · From ~$14.8/mo
 - Strength: Comic-drama workbench for individual creators
-- Pricing: Check site. Full plan list on the vendor site.
+- Pricing: Starter ¥99/mo (~100 standard images / 30s standard video) · Plus ¥199/mo (200 / 60s) · Pro ¥399/mo (400 / 150s); 5 standard images = 1s standard video
+- Free tier: No free tier; extra credits purchasable
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [linghuiai.net](https://linghuiai.net)
 
 ### 悠悠漫 — China indie team · Check site
@@ -2112,8 +2223,8 @@ _Tools that cover a single step of the chain_
 - Tags: Free tier
 - Strength: Lip-sync translation in 175+ languages, 4K export from Pro
 - Watch out: Lip-sync dubbing uses 6–10 credits/min; volume needs Pro
-- Pricing: Creator $29 (600 credits) · Pro $49 (1,000) · Business $149 (1,500; extra seats $20)
-- Free tier: Free: 3 watermarked videos/mo
+- Pricing: Creator $29 (600 credits) · Pro $49 (1,000; Seedance 2.5, Veo 3.1, 4K export) · Business $149 (1,500; extra seats $20); annual = 2 months free
+- Free tier: Free: 3 watermarked videos/mo (1 min each)
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/heygen/) · [heygen.com](https://heygen.com)
 
 ### D-ID — D-ID · Usage-based
@@ -2140,10 +2251,10 @@ _Tools that cover a single step of the chain_
 - Free tier: Free：60 分钟媒体时长/月
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [descript.com](https://descript.com)
 
-### Domo AI — Domo AI · Credit-based
+### Domo AI — Domo AI · From $9/mo
 - Strength: Footage restyling into animation
-- Pricing: Credit-based. Full plan list on the vendor site.
-- Free tier: 有免费额度
+- Pricing: Basic $9/mo (annual, 600 credits) · Standard $29/mo (annual, 2,200 credits); about $0.013–0.015 per credit; DomoAI 2.6, Seedance 2.6, Kling 4.5 Preview, MiniMax H3
+- Free tier: No clear free tier in the snapshot; top-up credits available
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [domoai.app](https://domoai.app)
 
 ### RunningHub — Haima Cloud · Compute-based
@@ -2187,7 +2298,7 @@ No tools match these filters. Clear a filter and try again.
 
 ## Featured deep dives
 
-_12 in-depth reviews: capability, pricing and who each is not for_
+_16 in-depth reviews: capability, pricing and who each is not for_
 
 ## FAQ
 
@@ -2195,15 +2306,15 @@ _Four things to ask before picking a tool_
 
 #### Which AI video generator should I start with?
 
-For a first free clip try Jimeng (sign-up credits), Hailuo AI or Zhipu Qingying. If you will pay, Kling AI starts at ¥58/mo, Runway at $15/mo.
+For a first free clip try Jimeng (sign-up credits), Hailuo AI or Zhipu Qingying. If you will pay, Kling AI Global starts at $10/mo and Runway at $15/mo.
 
 #### How much does AI video cost per second?
 
-From about ¥0.5/sec (MAGI-2) and ¥1.2/sec (HappyWan) to ~¥6.43/sec (Veo 3.1 with audio). See the pricing page for a full table.
+From about $0.07/sec (MAGI-2) and $0.09/sec (Kling API) to ~$0.96/sec (Veo 3.1 with audio); Seedance 2.6 flagship runs $0.22–$0.90/sec. See the pricing page for a full table.
 
 #### Is Seedance better than Kling?
 
-Seedance 2.5 produces multi-shot scenes with dialogue in one pass; Kling 4.5 Preview is stronger on long continuous takes and costs far less per second via API.
+Seedance 2.6 produces multi-shot scenes with dialogue in one pass; Kling 4.5 Preview is stronger on long continuous takes and costs far less per second via API.
 
 #### What does the link status mean?
 
@@ -2237,7 +2348,7 @@ checked: 2026-12-19
 
 aividcost lists **creation-side** AI video and short-drama tools only — no distribution portals, no link listings. Visitors come here to compare per-second costs, check free quotas and find alternatives, typically immediately before subscribing.
 
-**Site scale：**72 creation tools (China 48 / global 24), bilingual EN + ZH, 44 links verified reachable. Links checked 2026-12-18, pricing checked 2026-12-18. The site is newly launched with traffic starting from zero, so these are launch rates. CPS / revenue-share pilots are welcome.
+**Site scale：**76 creation tools (China 48 / global 28), bilingual EN + ZH, 48 links verified reachable. Links checked 2026-12-18, pricing checked 2026-12-18. The site is newly launched with traffic starting from zero, so these are launch rates. CPS / revenue-share pilots are welcome.
 
 ## Packages
 
@@ -2775,6 +2886,80 @@ Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividco
 
 ---
 
+<!-- page: /en/tools/creatify/index.html -->
+
+---
+title: "Creatify: pricing, free tier and who it is (not) for - aividcost"
+canonical: https://aividcost.com/en/tools/creatify/
+lang: en
+checked: 2026-12-19
+---
+
+# What is Creatify?
+
+Turns product URLs into UGC talking-head ads: a 15s ad uses ~5 credits; Free 10 credits/mo, Starter $15/mo.
+
+Lightweight One-click · Creatify · Price From $15/mo · Verified · Checked 2026-12-18
+
+- **Pricing**: From $15/mo
+- **Free tier**: 10 credits/mo
+- **Best for**: E-commerce performance ads and bulk talking-head creative
+- **Not for**: Narrative short dramas or comic-drama production
+
+## Creatify in detail
+
+creatify.ai. Free tier: 10 credits/mo. Plans: Starter $15/mo, Pro $55/mo, Ultra $95/mo, Business from $195/mo. A 15s ad uses about 5 credits. Built for e-commerce URL-to-UGC talking-head ads, not for narrative comic drama.
+
+Creatify sits in the "Lightweight One-click" layer: E-commerce performance ads and bulk talking-head creative. If your need is "Narrative short dramas or comic-drama production", it is not the right fit.
+
+## Key specs
+
+- **Vendor**: **Creatify**
+- **Layer**: Lightweight One-click
+- **Strength**: turns product URLs into UGC talking-head ads
+- **Models / capability**: E-commerce URL to UGC talking-head ads
+- **Length / cap**: Typical 15s ad uses ~5 credits
+- **Consistency / control**: Product link to talking-head video · UGC templates · multilingual voiceover
+- **Pricing**: Free 10 credits/mo · Starter $15/mo · Pro $55/mo · Ultra $95/mo · Business from $195/mo; a 15s ad uses ~5 credits; annual sale can bring Starter to $10 and Pro to $27 per month
+- **Free tier**: 10 credits/mo
+- **Best for**: E-commerce performance ads and bulk talking-head creative
+- **Not for**: Narrative short dramas or comic-drama production
+- **Official site**: creatify.ai
+- **Last checked**: 2026-12-18
+
+[Visit official site ↗](https://creatify.ai) [Compare per-second cost →](https://aividcost.com/en/pricing.html)
+
+## Same category
+
+[All Lightweight One-click →](https://aividcost.com/en/category/lightweight.html)
+
+## FAQ
+
+#### How much does Creatify cost?
+
+Free 10 credits/mo · Starter $15/mo · Pro $55/mo · Ultra $95/mo · Business from $195/mo; a 15s ad uses ~5 credits; annual sale can bring Starter to $10 and Pro to $27 per month. Free tier: 10 credits/mo.
+
+#### What is Creatify best for?
+
+Best for: E-commerce performance ads and bulk talking-head creative. Not for: Narrative short dramas or comic-drama production.
+
+#### What is the official site for Creatify?
+
+creatify.ai. Link tested reachable.
+
+- **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
+- **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.
+- **No fake codes**: No invented discount codes or fake countdowns. Every signup perk points to the destination's own official page.
+
+**Affiliate disclosure (FTC):**Some outbound links on this site are affiliate links. If you sign up or purchase through them we may earn a commission, at no extra cost to you. It does not affect listing order, verification or the Watch out notes.
+
+Compiled from official announcements, public reporting and third-party reviews; last checked 2026-12-18. Prices change — verify on the official site. Listing is not endorsement. [Privacy](https://aividcost.com/en/privacy.html) · [Disclaimer](https://aividcost.com/en/disclaimer.html)
+
+Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com) · [Pricing](https://aividcost.com/en/pricing.html)
+
+
+---
+
 <!-- page: /en/tools/elevenlabs/index.html -->
 
 ---
@@ -2849,6 +3034,80 @@ Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividco
 
 ---
 
+<!-- page: /en/tools/getimg-ai/index.html -->
+
+---
+title: "getimg.ai: pricing, free tier and who it is (not) for - aividcost"
+canonical: https://aividcost.com/en/tools/getimg-ai/
+lang: en
+checked: 2026-12-19
+---
+
+# What is getimg.ai?
+
+Image-first multi-model workbench covering Veo 3.1, Kling, Seedance, Wan and MiniMax H3; from $15/mo.
+
+Video Generation Models · getimg.ai · Price From $15/mo · Verified · Checked 2026-12-18
+
+- **Pricing**: From $15/mo
+- **Free tier**: Free trial credits
+- **Best for**: Mixed image-and-video workflows and users comparing several models
+- **Not for**: Buyers expecting Entry to unlock every model
+
+## getimg.ai in detail
+
+getimg.ai. Plans: Entry $15/mo, Core $35/mo, Plus $79/mo, Ultra $199/mo. Supports Veo 3.1, Kling, Seedance, Wan and MiniMax H3. Entry only includes selected models — the full roster starts at Core $35/mo.
+
+getimg.ai sits in the "Video Generation Models" layer: Mixed image-and-video workflows and users comparing several models. If your need is "Buyers expecting Entry to unlock every model", it is not the right fit.
+
+## Key specs
+
+- **Vendor**: **getimg.ai**
+- **Layer**: Video Generation Models
+- **Strength**: a full video model roster (Veo 3.1 / Kling / Seedance / Wan / H3) on one plan
+- **Models / capability**: Veo 3.1 / Kling / Seedance / Wan / MiniMax H3
+- **Length / cap**: By model / credits
+- **Consistency / control**: Image-first workbench covering a full video model roster
+- **Pricing**: Entry $15/mo (8,000 credits; selected models) · Core $35/mo (19,000; all models) · Plus $79/mo (42,500) · Ultra $199/mo (107,500); Veo 3.1, Kling, Seedance, Wan, MiniMax H3
+- **Free tier**: Free trial credits
+- **Best for**: Mixed image-and-video workflows and users comparing several models
+- **Not for**: Buyers expecting Entry to unlock every model; teams needing a script-to-episode timeline
+- **Official site**: getimg.ai
+- **Last checked**: 2026-12-18
+
+[Visit official site ↗](https://getimg.ai) [Compare per-second cost →](https://aividcost.com/en/pricing.html)
+
+## Same category
+
+[Jimeng (Dreamina)](https://aividcost.com/en/tools/jimeng/) [Kling AI](https://aividcost.com/en/tools/kling-ai/) [Zhipu Qingying](https://aividcost.com/en/tools/zhipu-qingying/) [Tongyi Wanxiang](https://aividcost.com/en/tools/tongyi-wanxiang/) [Vidu](https://aividcost.com/en/tools/vidu/) [PixVerse](https://aividcost.com/en/tools/pixverse/) [SkyReels](https://aividcost.com/en/tools/skyreels/) [Hailuo AI](https://aividcost.com/en/tools/hailuo-ai/) [Runway](https://aividcost.com/en/tools/runway/) [Higgsfield](https://aividcost.com/en/tools/higgsfield/) [WaveSpeedAI](https://aividcost.com/en/tools/wavespeed-ai/) [OpenArt](https://aividcost.com/en/tools/openart/) [All Video Generation Models →](https://aividcost.com/en/category/models.html)
+
+## FAQ
+
+#### How much does getimg.ai cost?
+
+Entry $15/mo (8,000 credits; selected models) · Core $35/mo (19,000; all models) · Plus $79/mo (42,500) · Ultra $199/mo (107,500); Veo 3.1, Kling, Seedance, Wan, MiniMax H3. Free tier: Free trial credits.
+
+#### What is getimg.ai best for?
+
+Best for: Mixed image-and-video workflows and users comparing several models. Not for: Buyers expecting Entry to unlock every model; teams needing a script-to-episode timeline.
+
+#### What is the official site for getimg.ai?
+
+getimg.ai. Link tested reachable.
+
+- **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
+- **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.
+- **No fake codes**: No invented discount codes or fake countdowns. Every signup perk points to the destination's own official page.
+
+**Affiliate disclosure (FTC):**Some outbound links on this site are affiliate links. If you sign up or purchase through them we may earn a commission, at no extra cost to you. It does not affect listing order, verification or the Watch out notes.
+
+Compiled from official announcements, public reporting and third-party reviews; last checked 2026-12-18. Prices change — verify on the official site. Listing is not endorsement. [Privacy](https://aividcost.com/en/privacy.html) · [Disclaimer](https://aividcost.com/en/disclaimer.html)
+
+Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com) · [Pricing](https://aividcost.com/en/pricing.html)
+
+
+---
+
 <!-- page: /en/tools/hailuo-ai/index.html -->
 
 ---
@@ -2860,18 +3119,18 @@ checked: 2026-12-19
 
 # What is Hailuo AI?
 
-MiniMax H3 with native stereo audio; change character, line or voice by chat; from ¥105/mo.
+MiniMax H3 with native stereo audio; change character, line or voice by chat; from $9.99/mo (global).
 
-Video Generation Models · MiniMax · Price From ¥105/mo · Verified · Checked 2026-12-18
+Video Generation Models · MiniMax · Price From $9.99/mo · Verified · Checked 2026-12-18
 
-- **Pricing**: From ¥105/mo
-- **Free tier**: Daily free quota; sign-up gift pack
+- **Pricing**: From $9.99/mo
+- **Free tier**: Daily free quota; starter credit pack
 - **Best for**: Dialogue
 - **Not for**: Projects needing a longer single take
 
 ## Hailuo AI in detail
 
-hailuoai.com. H3 launched Jul 31, 2026, open-sourced in August. Text, image, video and audio share one context; change character, background, line or voice in plain language. Membership is metered in shells: Basic ¥105/mo (promo ¥55, 1,000 shells), Standard ¥385/mo (promo ¥196, 4,500), Master ¥799/mo (promo ¥463, 10,000).
+hailuoai.com. H3 launched Jul 31, 2026, open-sourced in August. Text, image, video and audio share one context; change character, background, line or voice in plain language. Global plans (USD): Standard $9.99/mo, Pro $34.99, Master $79.99, Ultra $124.99, Max $199.99; the China app bills in shells (Basic ¥105/mo, promo ¥55, 1,000 shells; Standard ¥385; Master ¥799).
 
 Hailuo AI sits in the "Video Generation Models" layer: Dialogue, voice and lip-sync together; stylized mood pieces. If your need is "Projects needing a longer single take", it is not the right fit.
 
@@ -2883,8 +3142,8 @@ Hailuo AI sits in the "Video Generation Models" layer: Dialogue, voice and lip-s
 - **Models / capability**: MiniMax H3 (open-sourced)
 - **Length / cap**: 4–15s / 24fps
 - **Consistency / control**: 12 references · native dual-channel stereo · lip-sync
-- **Pricing**: Basic ¥105/mo (¥55 promo, 1,000 shells) · Standard ¥385/mo (¥196 promo, 4,500) · Master ¥799/mo (¥463 promo, 10,000)
-- **Free tier**: Daily free quota; sign-up gift pack
+- **Pricing**: Global: Standard $9.99 · Pro $34.99 · Master $79.99 · Ultra $124.99 · Max $199.99 per month (China app bills in shells from ¥105/mo)
+- **Free tier**: Daily free quota; starter credit pack
 - **Best for**: Dialogue, voice and lip-sync together; stylized mood pieces
 - **Not for**: Projects needing a longer single take
 - **Official site**: hailuoai.com
@@ -2894,13 +3153,13 @@ Hailuo AI sits in the "Video Generation Models" layer: Dialogue, voice and lip-s
 
 ## Same category
 
-[Jimeng (Dreamina)](https://aividcost.com/en/tools/jimeng/) [Kling AI](https://aividcost.com/en/tools/kling-ai/) [Zhipu Qingying](https://aividcost.com/en/tools/zhipu-qingying/) [Tongyi Wanxiang](https://aividcost.com/en/tools/tongyi-wanxiang/) [Vidu](https://aividcost.com/en/tools/vidu/) [PixVerse](https://aividcost.com/en/tools/pixverse/) [SkyReels](https://aividcost.com/en/tools/skyreels/) [Runway](https://aividcost.com/en/tools/runway/) [Higgsfield](https://aividcost.com/en/tools/higgsfield/) [All Video Generation Models →](https://aividcost.com/en/category/models.html)
+[Jimeng (Dreamina)](https://aividcost.com/en/tools/jimeng/) [Kling AI](https://aividcost.com/en/tools/kling-ai/) [Zhipu Qingying](https://aividcost.com/en/tools/zhipu-qingying/) [Tongyi Wanxiang](https://aividcost.com/en/tools/tongyi-wanxiang/) [Vidu](https://aividcost.com/en/tools/vidu/) [PixVerse](https://aividcost.com/en/tools/pixverse/) [SkyReels](https://aividcost.com/en/tools/skyreels/) [Runway](https://aividcost.com/en/tools/runway/) [Higgsfield](https://aividcost.com/en/tools/higgsfield/) [WaveSpeedAI](https://aividcost.com/en/tools/wavespeed-ai/) [OpenArt](https://aividcost.com/en/tools/openart/) [getimg.ai](https://aividcost.com/en/tools/getimg-ai/) [All Video Generation Models →](https://aividcost.com/en/category/models.html)
 
 ## FAQ
 
 #### How much does Hailuo AI cost?
 
-Basic ¥105/mo (¥55 promo, 1,000 shells) · Standard ¥385/mo (¥196 promo, 4,500) · Master ¥799/mo (¥463 promo, 10,000). Free tier: Daily free quota; sign-up gift pack.
+Global: Standard $9.99 · Pro $34.99 · Master $79.99 · Ultra $124.99 · Max $199.99 per month (China app bills in shells from ¥105/mo). Free tier: Daily free quota; starter credit pack.
 
 #### What is Hailuo AI best for?
 
@@ -2939,7 +3198,7 @@ Avatars and dubbing in 175+ languages; Pro adds Seedance 2.5 and 4K export.
 Single-step Tools · HeyGen · Price $29/mo · Unchecked · Checked 2026-12-18
 
 - **Pricing**: $29/mo
-- **Free tier**: 3 watermarked videos/mo
+- **Free tier**: 3 watermarked videos/mo (1 min each)
 - **Best for**: Talking heads
 - **Not for**: Storytelling or comic-drama production
 
@@ -2957,8 +3216,8 @@ HeyGen sits in the "Single-step Tools" layer: Talking heads, outbound marketing,
 - **Models / capability**: Avatars and talking-head video
 - **Length / cap**: Free: 3 watermarked videos/mo
 - **Consistency / control**: Multilingual voice dubbing · avatar cloning
-- **Pricing**: Creator $29 (600 credits) · Pro $49 (1,000) · Business $149 (1,500; extra seats $20)
-- **Free tier**: 3 watermarked videos/mo
+- **Pricing**: Creator $29 (600 credits) · Pro $49 (1,000; Seedance 2.5, Veo 3.1, 4K export) · Business $149 (1,500; extra seats $20); annual = 2 months free
+- **Free tier**: 3 watermarked videos/mo (1 min each)
 - **Best for**: Talking heads, outbound marketing, corporate training
 - **Not for**: Storytelling or comic-drama production
 - **Official site**: heygen.com
@@ -2974,7 +3233,7 @@ HeyGen sits in the "Single-step Tools" layer: Talking heads, outbound marketing,
 
 #### How much does HeyGen cost?
 
-Creator $29 (600 credits) · Pro $49 (1,000) · Business $149 (1,500; extra seats $20). Free tier: 3 watermarked videos/mo.
+Creator $29 (600 credits) · Pro $49 (1,000; Seedance 2.5, Veo 3.1, 4K export) · Business $149 (1,500; extra seats $20); annual = 2 months free. Free tier: 3 watermarked videos/mo (1 min each).
 
 #### What is HeyGen best for?
 
@@ -3042,7 +3301,7 @@ Higgsfield sits in the "Video Generation Models" layer: Ads and short films, tea
 
 ## Same category
 
-[Jimeng (Dreamina)](https://aividcost.com/en/tools/jimeng/) [Kling AI](https://aividcost.com/en/tools/kling-ai/) [Zhipu Qingying](https://aividcost.com/en/tools/zhipu-qingying/) [Tongyi Wanxiang](https://aividcost.com/en/tools/tongyi-wanxiang/) [Vidu](https://aividcost.com/en/tools/vidu/) [PixVerse](https://aividcost.com/en/tools/pixverse/) [SkyReels](https://aividcost.com/en/tools/skyreels/) [Hailuo AI](https://aividcost.com/en/tools/hailuo-ai/) [Runway](https://aividcost.com/en/tools/runway/) [All Video Generation Models →](https://aividcost.com/en/category/models.html)
+[Jimeng (Dreamina)](https://aividcost.com/en/tools/jimeng/) [Kling AI](https://aividcost.com/en/tools/kling-ai/) [Zhipu Qingying](https://aividcost.com/en/tools/zhipu-qingying/) [Tongyi Wanxiang](https://aividcost.com/en/tools/tongyi-wanxiang/) [Vidu](https://aividcost.com/en/tools/vidu/) [PixVerse](https://aividcost.com/en/tools/pixverse/) [SkyReels](https://aividcost.com/en/tools/skyreels/) [Hailuo AI](https://aividcost.com/en/tools/hailuo-ai/) [Runway](https://aividcost.com/en/tools/runway/) [WaveSpeedAI](https://aividcost.com/en/tools/wavespeed-ai/) [OpenArt](https://aividcost.com/en/tools/openart/) [getimg.ai](https://aividcost.com/en/tools/getimg-ai/) [All Video Generation Models →](https://aividcost.com/en/category/models.html)
 
 ## FAQ
 
@@ -3116,7 +3375,7 @@ Jimeng (Dreamina) sits in the "Video Generation Models" layer: Cinematic shorts,
 
 ## Same category
 
-[Kling AI](https://aividcost.com/en/tools/kling-ai/) [Zhipu Qingying](https://aividcost.com/en/tools/zhipu-qingying/) [Tongyi Wanxiang](https://aividcost.com/en/tools/tongyi-wanxiang/) [Vidu](https://aividcost.com/en/tools/vidu/) [PixVerse](https://aividcost.com/en/tools/pixverse/) [SkyReels](https://aividcost.com/en/tools/skyreels/) [Hailuo AI](https://aividcost.com/en/tools/hailuo-ai/) [Runway](https://aividcost.com/en/tools/runway/) [Higgsfield](https://aividcost.com/en/tools/higgsfield/) [All Video Generation Models →](https://aividcost.com/en/category/models.html)
+[Kling AI](https://aividcost.com/en/tools/kling-ai/) [Zhipu Qingying](https://aividcost.com/en/tools/zhipu-qingying/) [Tongyi Wanxiang](https://aividcost.com/en/tools/tongyi-wanxiang/) [Vidu](https://aividcost.com/en/tools/vidu/) [PixVerse](https://aividcost.com/en/tools/pixverse/) [SkyReels](https://aividcost.com/en/tools/skyreels/) [Hailuo AI](https://aividcost.com/en/tools/hailuo-ai/) [Runway](https://aividcost.com/en/tools/runway/) [Higgsfield](https://aividcost.com/en/tools/higgsfield/) [WaveSpeedAI](https://aividcost.com/en/tools/wavespeed-ai/) [OpenArt](https://aividcost.com/en/tools/openart/) [getimg.ai](https://aividcost.com/en/tools/getimg-ai/) [All Video Generation Models →](https://aividcost.com/en/category/models.html)
 
 ## FAQ
 
@@ -3190,7 +3449,7 @@ Kling AI sits in the "Video Generation Models" layer: Long takes, follow/orbit s
 
 ## Same category
 
-[Jimeng (Dreamina)](https://aividcost.com/en/tools/jimeng/) [Zhipu Qingying](https://aividcost.com/en/tools/zhipu-qingying/) [Tongyi Wanxiang](https://aividcost.com/en/tools/tongyi-wanxiang/) [Vidu](https://aividcost.com/en/tools/vidu/) [PixVerse](https://aividcost.com/en/tools/pixverse/) [SkyReels](https://aividcost.com/en/tools/skyreels/) [Hailuo AI](https://aividcost.com/en/tools/hailuo-ai/) [Runway](https://aividcost.com/en/tools/runway/) [Higgsfield](https://aividcost.com/en/tools/higgsfield/) [All Video Generation Models →](https://aividcost.com/en/category/models.html)
+[Jimeng (Dreamina)](https://aividcost.com/en/tools/jimeng/) [Zhipu Qingying](https://aividcost.com/en/tools/zhipu-qingying/) [Tongyi Wanxiang](https://aividcost.com/en/tools/tongyi-wanxiang/) [Vidu](https://aividcost.com/en/tools/vidu/) [PixVerse](https://aividcost.com/en/tools/pixverse/) [SkyReels](https://aividcost.com/en/tools/skyreels/) [Hailuo AI](https://aividcost.com/en/tools/hailuo-ai/) [Runway](https://aividcost.com/en/tools/runway/) [Higgsfield](https://aividcost.com/en/tools/higgsfield/) [WaveSpeedAI](https://aividcost.com/en/tools/wavespeed-ai/) [OpenArt](https://aividcost.com/en/tools/openart/) [getimg.ai](https://aividcost.com/en/tools/getimg-ai/) [All Video Generation Models →](https://aividcost.com/en/category/models.html)
 
 ## FAQ
 
@@ -3205,6 +3464,80 @@ Best for: Long takes, follow/orbit shots, action scenes, ads, multilingual dialo
 #### What is the official site for Kling AI?
 
 klingai.com. Link tested reachable.
+
+- **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
+- **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.
+- **No fake codes**: No invented discount codes or fake countdowns. Every signup perk points to the destination's own official page.
+
+**Affiliate disclosure (FTC):**Some outbound links on this site are affiliate links. If you sign up or purchase through them we may earn a commission, at no extra cost to you. It does not affect listing order, verification or the Watch out notes.
+
+Compiled from official announcements, public reporting and third-party reviews; last checked 2026-12-18. Prices change — verify on the official site. Listing is not endorsement. [Privacy](https://aividcost.com/en/privacy.html) · [Disclaimer](https://aividcost.com/en/disclaimer.html)
+
+Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com) · [Pricing](https://aividcost.com/en/pricing.html)
+
+
+---
+
+<!-- page: /en/tools/openart/index.html -->
+
+---
+title: "OpenArt: pricing, free tier and who it is (not) for - aividcost"
+canonical: https://aividcost.com/en/tools/openart/
+lang: en
+checked: 2026-12-19
+---
+
+# What is OpenArt?
+
+Image and video studio: Free trial plus Starter $14/mo, Plus $34/mo, Pro $56/mo and Wonder $240/mo.
+
+Video Generation Models · OpenArt · Price From $14/mo · Verified · Checked 2026-12-18
+
+- **Pricing**: From $14/mo
+- **Free tier**: Free trial available
+- **Best for**: Solo creators mixing image and video work
+- **Not for**: Developers optimising for the lowest per-second API price
+
+## OpenArt in detail
+
+openart.ai. Free trial available. Plans: Starter $14/mo, Plus $34/mo, Pro $56/mo, Wonder $240/mo. Starter excludes commercial rights — commercial use and credit top-ups start at Plus; unused credits reset to zero each cycle.
+
+OpenArt sits in the "Video Generation Models" layer: Solo creators mixing image and video work, and anyone who wants to try it on a free tier. If your need is "Developers optimising for the lowest per-second API price", it is not the right fit.
+
+## Key specs
+
+- **Vendor**: **OpenArt**
+- **Layer**: Video Generation Models
+- **Strength**: image and video generation on one subscription with a free trial
+- **Models / capability**: Multi-model video and image generation
+- **Length / cap**: By model / credits
+- **Consistency / control**: Image + video in one studio · several models on one plan · tiered subscriptions
+- **Pricing**: Starter $14/mo (4,000 credits; annual-billed ≈ $13) · Plus $34/mo (12,000; ≈ $26) · Pro $56/mo (24,000; ≈ $36) · Wonder $240/mo (106,000; ≈ $151); commercial rights from Plus
+- **Free tier**: Free trial available
+- **Best for**: Solo creators mixing image and video work, and anyone who wants to try it on a free tier
+- **Not for**: Developers optimising for the lowest per-second API price; commercial use on the Starter tier
+- **Official site**: openart.ai
+- **Last checked**: 2026-12-18
+
+[Visit official site ↗](https://openart.ai) [Compare per-second cost →](https://aividcost.com/en/pricing.html)
+
+## Same category
+
+[Jimeng (Dreamina)](https://aividcost.com/en/tools/jimeng/) [Kling AI](https://aividcost.com/en/tools/kling-ai/) [Zhipu Qingying](https://aividcost.com/en/tools/zhipu-qingying/) [Tongyi Wanxiang](https://aividcost.com/en/tools/tongyi-wanxiang/) [Vidu](https://aividcost.com/en/tools/vidu/) [PixVerse](https://aividcost.com/en/tools/pixverse/) [SkyReels](https://aividcost.com/en/tools/skyreels/) [Hailuo AI](https://aividcost.com/en/tools/hailuo-ai/) [Runway](https://aividcost.com/en/tools/runway/) [Higgsfield](https://aividcost.com/en/tools/higgsfield/) [WaveSpeedAI](https://aividcost.com/en/tools/wavespeed-ai/) [getimg.ai](https://aividcost.com/en/tools/getimg-ai/) [All Video Generation Models →](https://aividcost.com/en/category/models.html)
+
+## FAQ
+
+#### How much does OpenArt cost?
+
+Starter $14/mo (4,000 credits; annual-billed ≈ $13) · Plus $34/mo (12,000; ≈ $26) · Pro $56/mo (24,000; ≈ $36) · Wonder $240/mo (106,000; ≈ $151); commercial rights from Plus. Free tier: Free trial available.
+
+#### What is OpenArt best for?
+
+Best for: Solo creators mixing image and video work, and anyone who wants to try it on a free tier. Not for: Developers optimising for the lowest per-second API price; commercial use on the Starter tier.
+
+#### What is the official site for OpenArt?
+
+openart.ai. Link tested reachable.
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.
@@ -3264,7 +3597,7 @@ PixVerse sits in the "Video Generation Models" layer: Social effects, node workf
 
 ## Same category
 
-[Jimeng (Dreamina)](https://aividcost.com/en/tools/jimeng/) [Kling AI](https://aividcost.com/en/tools/kling-ai/) [Zhipu Qingying](https://aividcost.com/en/tools/zhipu-qingying/) [Tongyi Wanxiang](https://aividcost.com/en/tools/tongyi-wanxiang/) [Vidu](https://aividcost.com/en/tools/vidu/) [SkyReels](https://aividcost.com/en/tools/skyreels/) [Hailuo AI](https://aividcost.com/en/tools/hailuo-ai/) [Runway](https://aividcost.com/en/tools/runway/) [Higgsfield](https://aividcost.com/en/tools/higgsfield/) [All Video Generation Models →](https://aividcost.com/en/category/models.html)
+[Jimeng (Dreamina)](https://aividcost.com/en/tools/jimeng/) [Kling AI](https://aividcost.com/en/tools/kling-ai/) [Zhipu Qingying](https://aividcost.com/en/tools/zhipu-qingying/) [Tongyi Wanxiang](https://aividcost.com/en/tools/tongyi-wanxiang/) [Vidu](https://aividcost.com/en/tools/vidu/) [SkyReels](https://aividcost.com/en/tools/skyreels/) [Hailuo AI](https://aividcost.com/en/tools/hailuo-ai/) [Runway](https://aividcost.com/en/tools/runway/) [Higgsfield](https://aividcost.com/en/tools/higgsfield/) [WaveSpeedAI](https://aividcost.com/en/tools/wavespeed-ai/) [OpenArt](https://aividcost.com/en/tools/openart/) [getimg.ai](https://aividcost.com/en/tools/getimg-ai/) [All Video Generation Models →](https://aividcost.com/en/category/models.html)
 
 ## FAQ
 
@@ -3315,7 +3648,7 @@ Video Generation Models · Runway AI · Price $15/mo · Unchecked · Checked 202
 
 ## Runway in detail
 
-runwayml.com. Standard $15 (625 credits) / Pro $35 (2,250) / Max $95 (9,500); yearly $12 / $28 / $76. Gen-4.5 is 60 credits per 5s; Aleph 2.0 is 140 per 5s; Kling 4.0 1080p is 118 per 5s. The platform now also hosts Seedance 2.5, HappyWan and Nano Banana Pro, plus App Studio, Runway Ads and an MCP server. Community verdict: Gen-4.5's ceiling is widely praised and Aleph's frame-level edit is treated as the real moat; the recurring complaints are fast credit burn, peak-hour queues and slow support.
+runwayml.com. Standard $15 (625 credits) / Pro $35 (2,250) / Max $95 (9,500); yearly $12 / $28 / $76. Gen-4.5 is 60 credits per 5s (12 credits/s), so Standard's 625 credits cover ~52s of Gen-4.5 or ~104s of Gen-4 Turbo; Aleph 2.0 is 140 per 5s; Kling 4.0 1080p is 118 per 5s. The platform now also hosts Seedance 2.5, HappyWan and Nano Banana Pro, plus App Studio, Runway Ads and an MCP server. Community verdict: Gen-4.5's ceiling is widely praised and Aleph's frame-level edit is treated as the real moat; the recurring complaints are fast credit burn, peak-hour queues and slow support.
 
 Runway sits in the "Video Generation Models" layer: Editing control, cinematic generation, teams wanting many models on one bill. If your need is "Single-model users who are price sensitive", it is not the right fit.
 
@@ -3327,7 +3660,7 @@ Runway sits in the "Video Generation Models" layer: Editing control, cinematic g
 - **Models / capability**: Gen-4.5 / Aleph 2.0 / Act-Two
 - **Length / cap**: Standard: 625 credits/mo (~10 x 5s Gen-4.5 clips)
 - **Consistency / control**: Frame-level editing · performance capture · multi-model aggregation
-- **Pricing**: Standard $15 (625 credits) · Pro $35 (2,250) · Max $95 (9,500); yearly $12 / $28 / $76. Also hosts Seedance 2.5, Kling 4.0, HappyWan, Nano Banana Pro
+- **Pricing**: Standard $15/mo (625 credits ≈ 52s of Gen-4.5 or 104s of Gen-4 Turbo; annual $12) · Pro $35/mo (2,250; annual $28) · Max $95/mo (9,500; annual $76); Seedance 2.6 (128 credits/4s), Kling 4.5 Preview (123 credits/5s), HappyWan and more
 - **Free tier**: 125 credits once, never expire
 - **Best for**: Editing control, cinematic generation, teams wanting many models on one bill
 - **Not for**: Single-model users who are price sensitive
@@ -3338,13 +3671,13 @@ Runway sits in the "Video Generation Models" layer: Editing control, cinematic g
 
 ## Same category
 
-[Jimeng (Dreamina)](https://aividcost.com/en/tools/jimeng/) [Kling AI](https://aividcost.com/en/tools/kling-ai/) [Zhipu Qingying](https://aividcost.com/en/tools/zhipu-qingying/) [Tongyi Wanxiang](https://aividcost.com/en/tools/tongyi-wanxiang/) [Vidu](https://aividcost.com/en/tools/vidu/) [PixVerse](https://aividcost.com/en/tools/pixverse/) [SkyReels](https://aividcost.com/en/tools/skyreels/) [Hailuo AI](https://aividcost.com/en/tools/hailuo-ai/) [Higgsfield](https://aividcost.com/en/tools/higgsfield/) [All Video Generation Models →](https://aividcost.com/en/category/models.html)
+[Jimeng (Dreamina)](https://aividcost.com/en/tools/jimeng/) [Kling AI](https://aividcost.com/en/tools/kling-ai/) [Zhipu Qingying](https://aividcost.com/en/tools/zhipu-qingying/) [Tongyi Wanxiang](https://aividcost.com/en/tools/tongyi-wanxiang/) [Vidu](https://aividcost.com/en/tools/vidu/) [PixVerse](https://aividcost.com/en/tools/pixverse/) [SkyReels](https://aividcost.com/en/tools/skyreels/) [Hailuo AI](https://aividcost.com/en/tools/hailuo-ai/) [Higgsfield](https://aividcost.com/en/tools/higgsfield/) [WaveSpeedAI](https://aividcost.com/en/tools/wavespeed-ai/) [OpenArt](https://aividcost.com/en/tools/openart/) [getimg.ai](https://aividcost.com/en/tools/getimg-ai/) [All Video Generation Models →](https://aividcost.com/en/category/models.html)
 
 ## FAQ
 
 #### How much does Runway cost?
 
-Standard $15 (625 credits) · Pro $35 (2,250) · Max $95 (9,500); yearly $12 / $28 / $76. Also hosts Seedance 2.5, Kling 4.0, HappyWan, Nano Banana Pro. Free tier: 125 credits once, never expire.
+Standard $15/mo (625 credits ≈ 52s of Gen-4.5 or 104s of Gen-4 Turbo; annual $12) · Pro $35/mo (2,250; annual $28) · Max $95/mo (9,500; annual $76); Seedance 2.6 (128 credits/4s), Kling 4.5 Preview (123 credits/5s), HappyWan and more. Free tier: 125 credits once, never expire.
 
 #### What is Runway best for?
 
@@ -3412,7 +3745,7 @@ SkyReels sits in the "Video Generation Models" layer: Professional teams, qualit
 
 ## Same category
 
-[Jimeng (Dreamina)](https://aividcost.com/en/tools/jimeng/) [Kling AI](https://aividcost.com/en/tools/kling-ai/) [Zhipu Qingying](https://aividcost.com/en/tools/zhipu-qingying/) [Tongyi Wanxiang](https://aividcost.com/en/tools/tongyi-wanxiang/) [Vidu](https://aividcost.com/en/tools/vidu/) [PixVerse](https://aividcost.com/en/tools/pixverse/) [Hailuo AI](https://aividcost.com/en/tools/hailuo-ai/) [Runway](https://aividcost.com/en/tools/runway/) [Higgsfield](https://aividcost.com/en/tools/higgsfield/) [All Video Generation Models →](https://aividcost.com/en/category/models.html)
+[Jimeng (Dreamina)](https://aividcost.com/en/tools/jimeng/) [Kling AI](https://aividcost.com/en/tools/kling-ai/) [Zhipu Qingying](https://aividcost.com/en/tools/zhipu-qingying/) [Tongyi Wanxiang](https://aividcost.com/en/tools/tongyi-wanxiang/) [Vidu](https://aividcost.com/en/tools/vidu/) [PixVerse](https://aividcost.com/en/tools/pixverse/) [Hailuo AI](https://aividcost.com/en/tools/hailuo-ai/) [Runway](https://aividcost.com/en/tools/runway/) [Higgsfield](https://aividcost.com/en/tools/higgsfield/) [WaveSpeedAI](https://aividcost.com/en/tools/wavespeed-ai/) [OpenArt](https://aividcost.com/en/tools/openart/) [getimg.ai](https://aividcost.com/en/tools/getimg-ai/) [All Video Generation Models →](https://aividcost.com/en/category/models.html)
 
 ## FAQ
 
@@ -3486,7 +3819,7 @@ Tongyi Wanxiang sits in the "Video Generation Models" layer: E-commerce, enterpr
 
 ## Same category
 
-[Jimeng (Dreamina)](https://aividcost.com/en/tools/jimeng/) [Kling AI](https://aividcost.com/en/tools/kling-ai/) [Zhipu Qingying](https://aividcost.com/en/tools/zhipu-qingying/) [Vidu](https://aividcost.com/en/tools/vidu/) [PixVerse](https://aividcost.com/en/tools/pixverse/) [SkyReels](https://aividcost.com/en/tools/skyreels/) [Hailuo AI](https://aividcost.com/en/tools/hailuo-ai/) [Runway](https://aividcost.com/en/tools/runway/) [Higgsfield](https://aividcost.com/en/tools/higgsfield/) [All Video Generation Models →](https://aividcost.com/en/category/models.html)
+[Jimeng (Dreamina)](https://aividcost.com/en/tools/jimeng/) [Kling AI](https://aividcost.com/en/tools/kling-ai/) [Zhipu Qingying](https://aividcost.com/en/tools/zhipu-qingying/) [Vidu](https://aividcost.com/en/tools/vidu/) [PixVerse](https://aividcost.com/en/tools/pixverse/) [SkyReels](https://aividcost.com/en/tools/skyreels/) [Hailuo AI](https://aividcost.com/en/tools/hailuo-ai/) [Runway](https://aividcost.com/en/tools/runway/) [Higgsfield](https://aividcost.com/en/tools/higgsfield/) [WaveSpeedAI](https://aividcost.com/en/tools/wavespeed-ai/) [OpenArt](https://aividcost.com/en/tools/openart/) [getimg.ai](https://aividcost.com/en/tools/getimg-ai/) [All Video Generation Models →](https://aividcost.com/en/category/models.html)
 
 ## FAQ
 
@@ -3560,7 +3893,7 @@ Vidu sits in the "Video Generation Models" layer: Character acting, camera langu
 
 ## Same category
 
-[Jimeng (Dreamina)](https://aividcost.com/en/tools/jimeng/) [Kling AI](https://aividcost.com/en/tools/kling-ai/) [Zhipu Qingying](https://aividcost.com/en/tools/zhipu-qingying/) [Tongyi Wanxiang](https://aividcost.com/en/tools/tongyi-wanxiang/) [PixVerse](https://aividcost.com/en/tools/pixverse/) [SkyReels](https://aividcost.com/en/tools/skyreels/) [Hailuo AI](https://aividcost.com/en/tools/hailuo-ai/) [Runway](https://aividcost.com/en/tools/runway/) [Higgsfield](https://aividcost.com/en/tools/higgsfield/) [All Video Generation Models →](https://aividcost.com/en/category/models.html)
+[Jimeng (Dreamina)](https://aividcost.com/en/tools/jimeng/) [Kling AI](https://aividcost.com/en/tools/kling-ai/) [Zhipu Qingying](https://aividcost.com/en/tools/zhipu-qingying/) [Tongyi Wanxiang](https://aividcost.com/en/tools/tongyi-wanxiang/) [PixVerse](https://aividcost.com/en/tools/pixverse/) [SkyReels](https://aividcost.com/en/tools/skyreels/) [Hailuo AI](https://aividcost.com/en/tools/hailuo-ai/) [Runway](https://aividcost.com/en/tools/runway/) [Higgsfield](https://aividcost.com/en/tools/higgsfield/) [WaveSpeedAI](https://aividcost.com/en/tools/wavespeed-ai/) [OpenArt](https://aividcost.com/en/tools/openart/) [getimg.ai](https://aividcost.com/en/tools/getimg-ai/) [All Video Generation Models →](https://aividcost.com/en/category/models.html)
 
 ## FAQ
 
@@ -3575,6 +3908,80 @@ Best for: Character acting, camera language, anime-style content. Not for: Indus
 #### What is the official site for Vidu?
 
 vidu.cn. Link tested reachable.
+
+- **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
+- **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.
+- **No fake codes**: No invented discount codes or fake countdowns. Every signup perk points to the destination's own official page.
+
+**Affiliate disclosure (FTC):**Some outbound links on this site are affiliate links. If you sign up or purchase through them we may earn a commission, at no extra cost to you. It does not affect listing order, verification or the Watch out notes.
+
+Compiled from official announcements, public reporting and third-party reviews; last checked 2026-12-18. Prices change — verify on the official site. Listing is not endorsement. [Privacy](https://aividcost.com/en/privacy.html) · [Disclaimer](https://aividcost.com/en/disclaimer.html)
+
+Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com) · [Pricing](https://aividcost.com/en/pricing.html)
+
+
+---
+
+<!-- page: /en/tools/wavespeed-ai/index.html -->
+
+---
+title: "WaveSpeedAI: pricing, free tier and who it is (not) for - aividcost"
+canonical: https://aividcost.com/en/tools/wavespeed-ai/
+lang: en
+checked: 2026-12-19
+---
+
+# What is WaveSpeedAI?
+
+Per-second model API: Wan 3.0 $0.045/s, MAGI-2 $0.08/s, Seedance 2.6 Flash $0.144/s and Seedance 2.6 $0.342/s; free tools need no sign-up.
+
+Video Generation Models · WaveSpeedAI · Price From $0.045/s · Verified · Checked 2026-12-18
+
+- **Pricing**: From $0.045/s
+- **Free tier**: Free tools without sign-up
+- **Best for**: Developers and teams calling video models at volume or embedding them into products
+- **Not for**: Teams that want a full timeline editor and episode management
+
+## WaveSpeedAI in detail
+
+wavespeed.ai. Per-second API billing: Wan 3.0 $0.045/s, MAGI-2 $0.08/s, Seedance 2.6 Flash $0.144/s, Seedance 2.6 $0.342/s, with no subscription. Free browser tools work without an account.
+
+WaveSpeedAI sits in the "Video Generation Models" layer: Developers and teams calling video models at volume or embedding them into products. If your need is "Teams that want a full timeline editor and episode management", it is not the right fit.
+
+## Key specs
+
+- **Vendor**: **WaveSpeedAI**
+- **Layer**: Video Generation Models
+- **Strength**: per-second API billing across Wan 3.0, MAGI-2 and Seedance 2.6, no subscription
+- **Models / capability**: Wan 3.0 / MAGI-2 / Seedance 2.6 / Seedance 2.6 Flash
+- **Length / cap**: Model-dependent (4–30s per run)
+- **Consistency / control**: Per-second API billing · one key for several model families · free tools without sign-up
+- **Pricing**: Per-second API: Wan 3.0 $0.045/s · MAGI-2 $0.08/s · Seedance 2.6 Flash $0.144/s · Seedance 2.6 $0.342/s
+- **Free tier**: Free tools without sign-up
+- **Best for**: Developers and teams calling video models at volume or embedding them into products
+- **Not for**: Teams that want a full timeline editor and episode management
+- **Official site**: wavespeed.ai
+- **Last checked**: 2026-12-18
+
+[Visit official site ↗](https://wavespeed.ai) [Compare per-second cost →](https://aividcost.com/en/pricing.html)
+
+## Same category
+
+[Jimeng (Dreamina)](https://aividcost.com/en/tools/jimeng/) [Kling AI](https://aividcost.com/en/tools/kling-ai/) [Zhipu Qingying](https://aividcost.com/en/tools/zhipu-qingying/) [Tongyi Wanxiang](https://aividcost.com/en/tools/tongyi-wanxiang/) [Vidu](https://aividcost.com/en/tools/vidu/) [PixVerse](https://aividcost.com/en/tools/pixverse/) [SkyReels](https://aividcost.com/en/tools/skyreels/) [Hailuo AI](https://aividcost.com/en/tools/hailuo-ai/) [Runway](https://aividcost.com/en/tools/runway/) [Higgsfield](https://aividcost.com/en/tools/higgsfield/) [OpenArt](https://aividcost.com/en/tools/openart/) [getimg.ai](https://aividcost.com/en/tools/getimg-ai/) [All Video Generation Models →](https://aividcost.com/en/category/models.html)
+
+## FAQ
+
+#### How much does WaveSpeedAI cost?
+
+Per-second API: Wan 3.0 $0.045/s · MAGI-2 $0.08/s · Seedance 2.6 Flash $0.144/s · Seedance 2.6 $0.342/s. Free tier: Free tools without sign-up.
+
+#### What is WaveSpeedAI best for?
+
+Best for: Developers and teams calling video models at volume or embedding them into products. Not for: Teams that want a full timeline editor and episode management.
+
+#### What is the official site for WaveSpeedAI?
+
+wavespeed.ai. Link tested reachable.
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.
@@ -3634,7 +4041,7 @@ Zhipu Qingying sits in the "Video Generation Models" layer: Zero-cost trials, li
 
 ## Same category
 
-[Jimeng (Dreamina)](https://aividcost.com/en/tools/jimeng/) [Kling AI](https://aividcost.com/en/tools/kling-ai/) [Tongyi Wanxiang](https://aividcost.com/en/tools/tongyi-wanxiang/) [Vidu](https://aividcost.com/en/tools/vidu/) [PixVerse](https://aividcost.com/en/tools/pixverse/) [SkyReels](https://aividcost.com/en/tools/skyreels/) [Hailuo AI](https://aividcost.com/en/tools/hailuo-ai/) [Runway](https://aividcost.com/en/tools/runway/) [Higgsfield](https://aividcost.com/en/tools/higgsfield/) [All Video Generation Models →](https://aividcost.com/en/category/models.html)
+[Jimeng (Dreamina)](https://aividcost.com/en/tools/jimeng/) [Kling AI](https://aividcost.com/en/tools/kling-ai/) [Tongyi Wanxiang](https://aividcost.com/en/tools/tongyi-wanxiang/) [Vidu](https://aividcost.com/en/tools/vidu/) [PixVerse](https://aividcost.com/en/tools/pixverse/) [SkyReels](https://aividcost.com/en/tools/skyreels/) [Hailuo AI](https://aividcost.com/en/tools/hailuo-ai/) [Runway](https://aividcost.com/en/tools/runway/) [Higgsfield](https://aividcost.com/en/tools/higgsfield/) [WaveSpeedAI](https://aividcost.com/en/tools/wavespeed-ai/) [OpenArt](https://aividcost.com/en/tools/openart/) [getimg.ai](https://aividcost.com/en/tools/getimg-ai/) [All Video Generation Models →](https://aividcost.com/en/category/models.html)
 
 ## FAQ
 
@@ -3753,13 +4160,13 @@ First clip at $0 · ¥0 per episode (within free tiers) · First clip: 1–2 hou
 - Free tier: Free basic generation
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/zhipu-qingying/) · [chatglm.cn](https://chatglm.cn)
 
-### 海螺 AI — MiniMax · From ~$15.7/mo
+### 海螺 AI — MiniMax · From $9.99/mo
 - Site Perk: Daily free quota + starter credit pack
 - Tags: H3 / Free tier
 - Strength: High-motion action and native stereo audio
 - Watch out: Audio is a relative weak spot; dub separately
-- Pricing: Basic ¥105/mo (¥55 promo, 1,000 shells) · Standard ¥385/mo (¥196 promo, 4,500) · Master ¥799/mo (¥463 promo, 10,000)
-- Free tier: Daily free quota; sign-up gift pack
+- Pricing: Global: Standard $9.99 · Pro $34.99 · Master $79.99 · Ultra $124.99 · Max $199.99 per month (China app bills in shells from ¥105/mo)
+- Free tier: Daily free quota; starter credit pack
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/hailuo-ai/) · [hailuoai.com](https://hailuoai.com)
 
 ### ElevenLabs — ElevenLabs · $22/mo
@@ -3854,13 +4261,13 @@ One or two people paying subscriptions for reliable output: Kling for hero shots
 - Recent update: 12-14 Kling 4.5 Preview released
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/kling-ai/) · [klingai.com](https://klingai.com)
 
-### 海螺 AI — MiniMax · From ~$15.7/mo
+### 海螺 AI — MiniMax · From $9.99/mo
 - Site Perk: Daily free quota + starter credit pack
 - Tags: H3 / Free tier
 - Strength: High-motion action and native stereo audio
 - Watch out: Audio is a relative weak spot; dub separately
-- Pricing: Basic ¥105/mo (¥55 promo, 1,000 shells) · Standard ¥385/mo (¥196 promo, 4,500) · Master ¥799/mo (¥463 promo, 10,000)
-- Free tier: Daily free quota; sign-up gift pack
+- Pricing: Global: Standard $9.99 · Pro $34.99 · Master $79.99 · Ultra $124.99 · Max $199.99 per month (China app bills in shells from ¥105/mo)
+- Free tier: Daily free quota; starter credit pack
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/hailuo-ai/) · [hailuoai.com](https://hailuoai.com)
 
 [Zero-budget](https://aividcost.com/en/workflows/free-stack.html) [Indie budget](https://aividcost.com/en/workflows/indie-budget.html) [Studio pipeline](https://aividcost.com/en/workflows/studio-pipeline.html) [Pricing →](https://aividcost.com/en/pricing.html)
@@ -3955,7 +4362,7 @@ Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividco
 <!-- page: /index.html -->
 
 ---
-title: "AI 视频创作平台导航｜72 个 AI 短剧 / 漫剧制作工具（国内 + 海外）- aividcost"
+title: "AI 视频创作平台导航｜76 个 AI 短剧 / 漫剧制作工具（国内 + 海外）- aividcost"
 canonical: https://aividcost.com/
 lang: zh-CN
 checked: 2026-12-19
@@ -3963,7 +4370,7 @@ checked: 2026-12-19
 
 # 全网 AI 视频工具，按秒算清真实成本
 
-**72** 个工具 · 单秒价核验 · 悬停查看完整定价与避坑
+**76** 个工具 · 单秒价核验 · 悬停查看完整定价与避坑
 
 - **MAGI-2** ¥0.5/秒 × 450 秒 → ¥225（最低） https://aividcost.com/pricing.html
 - **可灵 API** ¥0.6–1.2/秒 × 450 秒 → ¥270–540（+¥45） https://aividcost.com/pricing.html
@@ -3975,7 +4382,7 @@ checked: 2026-12-19
 - 12-16 · **Muse** Muse Video 2 / Muse Image 2 发布
 - 12-14 · **可灵 AI** Kling 4.5 Preview 发布
 
-## 视频生成模型（25 个站点）
+## 视频生成模型（28 个站点）
 
 _底层生成引擎，输出画面，不含剧集组装能力_
 
@@ -4100,8 +4507,8 @@ _底层生成引擎，输出画面，不含剧集组装能力_
 - 官网新人: 免费档一次性 125 积分
 - 能力标签: Gen-4.5 / Aleph 2.0 / 免费额度
 - 擅长: 电影感画质、Aleph 帧级编辑与表演迁移，多模型同账单
-- 避坑: 积分消耗快，Standard 仅够约 25 秒 Gen-4.5
-- 定价: Standard $15（625 积分） · Pro $35（2,250） / Max $95（9,500） · 年付 $12 / $28 / $76 / 平台已含 Seedance 2.5、Kling 4.0、HappyWan、Nano Banana Pro
+- 避坑: 积分消耗快，Standard（$15/月，625 积分）约够 52 秒 Gen-4.5（12 积分/秒）或 104 秒 Gen-4 Turbo
+- 定价: Standard $15（625 积分 ≈ 52 秒 Gen-4.5 或 104 秒 Gen-4 Turbo） · Pro $35（2,250） / Max $95（9,500） · 年付 $12 / $28 / $76 / 已接入 Seedance 2.6（128 积分/4s）、Kling 4.5 Preview（123 积分/5s）、HappyWan 等
 - 免费额度: Free：一次性 125 积分，永不过期
 - 链接: [完整评测与算账](https://aividcost.com/tools/runway/) · [runwayml.com](https://runwayml.com)
 
@@ -4125,7 +4532,7 @@ _底层生成引擎，输出画面，不含剧集组装能力_
 ### Luma Dream Machine — Luma AI · $30/月
 - 能力标签: Ray 3.2 / 关键帧
 - 擅长: 图生视频最多 16 个关键帧、16 位色彩，氛围感强
-- 定价: Plus $30（10,000 积分） · Pro $90（40,000） / Ultra $300（150,000）；覆盖 Luma 与第三方模型
+- 定价: Plus $30/月（10,000 积分） · Pro $90/月（40,000） / Ultra $300/月（150,000）；Ray 3.2 5 秒 720p 约 $0.30 / 1080p 约 $1.20；HDR 2× / HDR+EXR 3×
 - 免费额度: 定价页未列出免费档
 - 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [lumalabs.ai](https://lumalabs.ai)
 
@@ -4134,7 +4541,7 @@ _底层生成引擎，输出画面，不含剧集组装能力_
 - 能力标签: Pikaffects / 特效 / 免费额度
 - 擅长: 社媒特效模板与快节奏出片，单条成本低
 - 避坑: 免费与 Starter 档不支持商用，单条上限 30 秒
-- 定价: Starter $10（600 积分） · Creator $35（2,600） / Fancy $95（8,550）；接入 Seedance 2.5、HappyWan 等
+- 定价: Starter $10（600 积分，年付 $8） · Creator $35（2,600，年付 $28） / Fancy $95（8,550，年付 $76）；接入 Seedance 2.5、HappyWan、Kling Image 4.0 等
 - 免费额度: Free：全部模型、无水印，但不含商用授权
 - 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [pika.art](https://pika.art)
 
@@ -4157,24 +4564,24 @@ _底层生成引擎，输出画面，不含剧集组装能力_
 - 能力标签: 实时生成 / 多模型 / 免费额度
 - 擅长: 64+ 模型实时对比，可训练 LoRA 锁定角色
 - 避坑: 全量视频模型需 Pro 档（$42/月）
-- 定价: Basic $9（5,000 单元，年付 $5.25） · Pro $42（20,000，年付 $21） / Max $94（40,000，年付 $28）
+- 定价: Basic $9（5,000 单元，年付 $5.25） · Pro $42（20,000，年付 $21） / Max $140（60,000，年付 $42） · Business $200（80,000，年付 $96） / 已接入 Seedance 2.6 / Kling 4.5 Preview / MiniMax H3
 - 免费额度: Free：每日 100 计算单元
 - 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [krea.ai](https://krea.ai)
 
-### Magnific（Freepik） — Freepik · €16/月起
+### Magnific（Freepik） — Freepik · $20/月起
 - 能力标签: 模型最全 / 节点画布
 - 擅长: 模型覆盖最广，2.5 亿版权素材与 Spaces 节点画布
-- 定价: Premium €16（年付 €12，240K 积分/年） · Plus €36（年付 €27，600K） / Pro €88（年付 €66，1.5M）
+- 定价: Premium $20/月 · Premium+ $45/月 · Pro $110/月
 - 免费额度: 积分有效期 1 年，不清零
 - 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [magnific.ai](https://magnific.ai)
 
-### Pollo AI — Pollo · €13/月起
+### Pollo AI — Pollo · $15/月起
 - 官网新人: 提供免费额度
 - 能力标签: 聚合站 / 短视频 / 免费额度
 - 擅长: 多模型一站式聚合，套餐档位灵活
-- 避坑: 聚合平台单价高于直购，促销价波动大
-- 定价: Lite 约 €13/月（400 积分） · Pro 约 €25/月（800） / Ultra 约 €116/月（5,000）；常有折扣，以结算页为准
-- 免费额度: 有免费额度
+- 避坑: 聚合平台单价高于直购，促销价波动大；订阅积分不结转
+- 定价: Lite $15/月（年付 $12，400 积分） · Pro $29/月（800） / Ultra $129/月（5,000）；已上线 Seedance 2.6 与 Kling 4.5 Preview，订阅积分不结转 / 欧洲区结算显示 €13 / €25 / €116（年付）
+- 免费额度: Free：20 积分
 - 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [pollo.ai](https://pollo.ai)
 
 ### Kavel AI — Kavel · $8.33/月起
@@ -4185,6 +4592,33 @@ _底层生成引擎，输出画面，不含剧集组装能力_
 - 定价: Starter $8.33/月（年付 $100，23,100 积分/年） / Creator $24/月（年付 $288；月付 $29.9，75,000 积分/年） / Pro $30/月（年付 $360；月付 $49.9，94,500 积分/年） / 一次性积分包 $19.90 起（2,800 积分，永不过期）
 - 免费额度: 免费：20 注册积分 + 每日签到（约 100/周）；免登录可用免费引擎（带水印）
 - 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [kavel.ai](https://www.kavel.ai)
+
+### WaveSpeedAI — WaveSpeedAI · 按秒 $0.045 起
+- 官网新人: 免注册可用免费工具
+- 能力标签: 按秒 API / Wan 3.0 / 免费额度
+- 擅长: 按秒 API 计费的模型聚合层，Wan 3.0 $0.045/秒起
+- 避坑: 偏 API 与开发者调用，无完整时间线剪辑
+- 定价: Wan 3.0 $0.045/秒 · MAGI-2 $0.08/秒 / Seedance 2.6 Flash $0.144/秒 · Seedance 2.6 $0.342/秒
+- 免费额度: 免注册可用免费工具
+- 链接: [完整评测与算账](https://aividcost.com/tools/wavespeed-ai/) · [wavespeed.ai](https://wavespeed.ai)
+
+### OpenArt — OpenArt · Starter $14/月起
+- 官网新人: Free 档可试用
+- 能力标签: 图像+视频 / Free 试用 / 免费额度
+- 擅长: 图像与视频一体的创作平台，Free 试用 + 分级订阅
+- 避坑: Starter 不含商用授权，商用与加购积分需 Plus 起；未用完积分周期结束清零
+- 定价: Starter $14/月（4,000 积分，年付折合 $13） · Plus $34/月（12,000，年付 $26） / Pro $56/月（24,000，年付 $36） · Wonder $240/月（106,000，年付 $151）
+- 免费额度: Free 档可试用；商用授权从 Plus 起
+- 链接: [完整评测与算账](https://aividcost.com/tools/openart/) · [openart.ai](https://openart.ai)
+
+### getimg.ai — getimg.ai · Entry $15/月起
+- 官网新人: 免费试用额度
+- 能力标签: Veo 3.1 / 全模型池 / 免费额度
+- 擅长: 图像起家的全模型视频工作台，支持 Veo 3.1 / Kling / Seedance / Wan / MiniMax H3
+- 避坑: Entry 仅含部分精选模型，全模型池从 Core $35/月 起
+- 定价: Entry $15（8,000 积分） · Core $35（19,000 积分） · Plus $79（42,500） · Ultra $199（107,500） / Entry 仅精选模型；Core 起全模型（Veo 3.1 / Kling / Seedance / Wan / MiniMax H3）
+- 免费额度: 免费试用额度
+- 链接: [完整评测与算账](https://aividcost.com/tools/getimg-ai/) · [getimg.ai](https://getimg.ai)
 
 ## 一站式 AI 剧 / 漫剧平台（22 个站点）
 
@@ -4293,11 +4727,11 @@ _从剧本到成片的完整工作台_
 - 免费额度: 无需注册，本地工作区
 - 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [beeftv.app](https://beeftv.app)
 
-### 奇叙TV — 成都衍境合一 · 按积分
+### 奇叙TV — 成都衍境合一 · ¥0.18/秒起
 - 能力标签: 世界模型 / 互动影游
 - 擅长: 世界模型录运镜与互动分支剧
-- 定价: 购买积分按用量扣费，无需订阅会员
-- 免费额度: 平台积分计费说明公开
+- 定价: 1 元 = 10 积分，最少充 9.9 元，积分不过期，无会员订阅 / HappyWan ¥0.18/秒起（720P 约 ¥0.35 / 1080P 约 ¥0.7） / MAGI-2 1080P ¥0.27/秒起 · Seedance 2.5 ¥0.28/秒起（480P）
+- 免费额度: 无需会员订阅；最低充值 9.9 元（99 积分）
 - 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [qixu.tv](https://qixu.tv)
 
 ### StoryForge — 独立工具 · 免费
@@ -4314,7 +4748,7 @@ _从剧本到成片的完整工作台_
 - 避坑: 学习曲线较陡，Lite 档不含商用授权
 - 定价: Lite $15（8k 积分） · Standard $35（28k） / Pro $125（110k）；Standard 起含 Kling 3.0、Seedance 2.0、Nano Banana 2
 - 免费额度: Free：800 积分，仅个人使用
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [ltx.studio](https://ltx.studio)
+- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [ltx.io](https://ltx.io)
 
 ### Morphic — Morphic · 订阅制
 - 能力标签: Agent 编排 / 实时画布
@@ -4326,22 +4760,22 @@ _从剧本到成片的完整工作台_
 ### Soup.video — Soup · 按次计费
 - 能力标签: AI 导演 / 按次付费
 - 擅长: AI 导演式规划分镜与节奏，按次付费
-- 定价: 不订阅，1 积分 = $0.01，充值 $5 起
+- 定价: 不订阅，1 积分 = $0.01，充值 $5 起 / 视频 From ✦2/秒（PixVerse V6 From ✦3/秒、MiniMax H3 From ✦8/秒）
 - 免费额度: 充值即用，积分不过期
 - 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [soup.video](https://soup.video)
 
-### Sky Studio — Sky Studio · 按次计费
+### Sky Studio — Sky Studio · 积分包 $5 起
 - 能力标签: 角色四视图 / 积分不过期
 - 擅长: 角色四视图与对话式分镜，积分不过期
-- 定价: 按量付费，积分不过期
-- 免费额度: 按量付费无订阅
+- 定价: 一次性积分包，无订阅、积分不过期 / 500 积分 $5 · 1,000 积分 $10 · 2,200 积分 $20 / 5,750 积分 $50 · 12,000 积分 $100
+- 免费额度: 无订阅，按量付费；积分永不过期
 - 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [skystudioai.com](https://skystudioai.com)
 
-### HypeStudio — Supercent（韩） · 封闭测试
-- 能力标签: 一句话成剧 / 英语市场
+### HypeStudio — Supercent（韩） · 待人工复核
+- 能力标签: 一句话成剧 / 封闭测试
 - 擅长: 一句话生成整部短剧（封闭测试）
-- 定价: 封闭测试（CBT）阶段，未公开定价
-- 免费额度: 需申请测试资格
+- 定价: 订阅 + 积分；官网未公开价格页，2026-12-19 快照未抓到具体数字
+- 免费额度: 以官网 / 应用内结算为准
 - 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [hypestudio.ai](https://hypestudio.ai)
 
 ## 工业级流水线（6 个站点）
@@ -4387,7 +4821,7 @@ _按产量计费的批量生产线_
 - 免费额度: 提供免费体验入口
 - 链接: [完整评测与算账](https://aividcost.com/pricing.html)
 
-## 轻量一键成片（8 个站点）
+## 轻量一键成片（9 个站点）
 
 _低门槛的快速成片工具_
 
@@ -4414,10 +4848,11 @@ _低门槛的快速成片工具_
 - 免费额度: 免费档可用
 - 链接: [完整评测与算账](https://aividcost.com/pricing.html)
 
-### 灵绘 AI — 国内团队 · 未公开
+### 灵绘 AI — 国内团队 · ¥99/月起
 - 能力标签: 短漫剧 / 工作台
 - 擅长: 短漫剧工作台，适合自媒体
-- 定价: 未公开价目表
+- 定价: Starter ¥99/月（约 100 张标准图 / 30 秒标准视频） / Plus ¥199/月（200 图 / 60 秒） · Pro ¥399/月（400 图 / 150 秒） / 5 张标准图 = 1 秒标准视频；额度不足可按积分充值
+- 免费额度: 无免费档；积分可另购
 - 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [linghuiai.net](https://linghuiai.net)
 
 ### 悠悠漫 — 国内团队 · 未公开
@@ -4449,6 +4884,15 @@ _低门槛的快速成片工具_
 - 定价: 订阅制，按功能档位
 - 免费额度: 有免费档
 - 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [captions.ai](https://captions.ai)
+
+### Creatify — Creatify · Starter $15/月起
+- 官网新人: Free：每月 10 积分
+- 能力标签: 电商口播 / URL 转视频 / 免费额度
+- 擅长: 电商 URL 转 UGC 口播广告，15 秒广告约耗 5 积分
+- 避坑: 聚焦电商 URL 转 UGC 口播广告，不适合剧情漫剧
+- 定价: Free 10 积分/月 · Starter $15/月 · Pro $55/月 / Ultra $95/月 · Business $195/月起；15 秒广告约耗 5 积分 / 年付促销可低至 Starter $10 / Pro $27 每月
+- 免费额度: Free：每月 10 积分
+- 链接: [完整评测与算账](https://aividcost.com/tools/creatify/) · [creatify.ai](https://creatify.ai)
 
 ## 单点补位工具（11 个站点）
 
@@ -4506,8 +4950,8 @@ _解决单一环节的补位工具_
 - 能力标签: 数字人 / 翻译配音 / 免费额度
 - 擅长: 175+ 语言口型翻译与数字人口播，Pro 档支持 4K
 - 避坑: 口型翻译每分钟扣 6–10 积分，量大需 Pro 档
-- 定价: Creator $29（600 积分） · Pro $49（1,000 积分） / Business $149（1,500 积分，另加席位 $20）
-- 免费额度: Free：每月 3 条带水印
+- 定价: Creator $29（600 积分） · Pro $49（1,000 积分；Seedance 2.5 / Veo 3.1 / 4K 导出） / Business $149（1,500 积分，另加席位 $20）；年付送 2 个月
+- 免费额度: Free：每月 3 条带水印视频（单条 1 分钟）
 - 链接: [完整评测与算账](https://aividcost.com/tools/heygen/) · [heygen.com](https://heygen.com)
 
 ### D-ID — D-ID · 按量
@@ -4535,11 +4979,11 @@ _解决单一环节的补位工具_
 - 免费额度: Free：60 分钟媒体时长/月
 - 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [descript.com](https://descript.com)
 
-### Domo AI — Domo AI · 按积分
+### Domo AI — Domo AI · $9/月起
 - 能力标签: 视频转绘 / 真人转动漫
 - 擅长: 实拍整段转绘为动画，真人转动漫
-- 定价: 订阅 + 积分，按转绘时长扣
-- 免费额度: 有免费额度
+- 定价: Basic $9/月（年付，600 积分） · Standard $29/月（年付，2,200 积分） / 约 $0.013–0.015/积分；覆盖 DomoAI 2.6 / Seedance 2.6 / Kling 4.5 Preview / MiniMax H3
+- 免费额度: 快照未见明确免费档；积分可随时加购
 - 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [domoai.app](https://domoai.app)
 
 没有匹配的站点。换个筛选条件或关键词试试。
@@ -4600,7 +5044,7 @@ checked: 2026-12-19
 
 aividcost仅收录 AI 视频与漫剧的**创作端**工具，不含发行平台，也不提供链接列表式导航。访问者主要在此比较单秒成本、查询免费额度并寻找替代方案，通常处于订阅决策前阶段。
 
-**站点规模：**72 个创作端工具（国内 48 / 海外 24），中英双语，44 个链接已实测可访问。链接巡检 2026-12-18，报价核对 2026-12-18。站点上线时间较短，流量自零起步，因此刊例按冷启动价执行，同时接受按注册转化的 CPS 分成测试。
+**站点规模：**76 个创作端工具（国内 48 / 海外 28），中英双语，48 个链接已实测可访问。链接巡检 2026-12-18，报价核对 2026-12-18。站点上线时间较短，流量自零起步，因此刊例按冷启动价执行，同时接受按注册转化的 CPS 分成测试。
 
 ## 合作方案
 
@@ -5183,6 +5627,80 @@ checked: 2026-12-19
 
 ---
 
+<!-- page: /tools/creatify/index.html -->
+
+---
+title: "Creatify 是什么？价格、免费额度与适用场景 - aividcost"
+canonical: https://aividcost.com/tools/creatify/
+lang: zh-CN
+checked: 2026-12-19
+---
+
+# Creatify 是什么？
+
+把商品链接转成 UGC 口播广告的一键成片工具，15 秒广告约耗 5 积分。订阅 Free 10 积分/月、Starter $15/月、Pro $55/月、Ultra $95/月、Business $195/月起。
+
+轻量一键成片 · Creatify · 定价 Starter $15/月起 · 已核验 · 最后核对 2026-12-18
+
+- **定价**: Starter $15/月起
+- **免费额度**: Free：每月 10 积分
+- **最适合**: 电商投放
+- **不适合**: 剧情短剧、漫剧等叙事内容
+
+## Creatify 详细介绍
+
+creatify.ai。Free 档每月 10 积分；订阅 Starter $15/月、Pro $55/月、Ultra $95/月、Business $195/月起。15 秒广告约耗 5 积分。聚焦电商 URL 转 UGC 口播广告，不适合剧情漫剧。
+
+Creatify 属于「轻量一键成片」一类，适合：电商投放、效果广告批量口播素材。若需求为「剧情短剧、漫剧等叙事内容」，则不适合。
+
+## 关键参数
+
+- **厂商**: **Creatify**
+- **定位**: 轻量一键成片
+- **擅长**: 电商 URL 转 UGC 口播广告，15 秒广告约耗 5 积分
+- **支持模型 / 能力**: 电商 URL 转 UGC 口播广告
+- **时长 / 上限**: 常见 15 秒广告，约耗 5 积分
+- **一致性 / 控制**: 商品链接转口播视频 · UGC 模板 · 多语种配音
+- **定价**: Free 10 积分/月 · Starter $15/月 · Pro $55/月 / Ultra $95/月 · Business $195/月起；15 秒广告约耗 5 积分 / 年付促销可低至 Starter $10 / Pro $27 每月
+- **免费额度**: Free：每月 10 积分
+- **适合谁**: 电商投放、效果广告批量口播素材
+- **不适合谁**: 剧情短剧、漫剧等叙事内容
+- **官网**: creatify.ai
+- **最后核对**: 2026-12-18
+
+[访问官网 ↗](https://creatify.ai) [看单价对照 →](https://aividcost.com/pricing.html)
+
+## 同类对比
+
+[全部轻量一键成片 →](https://aividcost.com/category/lightweight.html)
+
+## 常见问题
+
+#### Creatify 多少钱？
+
+Free 10 积分/月 · Starter $15/月 · Pro $55/月 Ultra $95/月 · Business $195/月起；15 秒广告约耗 5 积分 年付促销可低至 Starter $10 / Pro $27 每月。免费额度：Free：每月 10 积分。
+
+#### Creatify 适合做什么，不适合什么？
+
+适合：电商投放、效果广告批量口播素材。不适合：剧情短剧、漫剧等叙事内容。
+
+#### Creatify 官网是哪个？
+
+官网 creatify.ai。链接已实测可访问。
+
+- **独立人工核验**: 价格与免费额度按官网公开页逐项核对，链接分「已核验 / 未检测 / 待核验」三态，不售卖排名。
+- **更新节奏**: Seedance 2.6 / 3.0 等版本变动 24 小时内更新；价格核对日期标注在每张卡片与价格页。
+- **零折扣码**: 本站不放任何伪造折扣码或倒计时，所有新人福利均指向目标官网官方活动页。
+
+**联盟披露（FTC）：**本站部分外链为联盟推广链接。您通过链接注册或购买，我们可能获得佣金，不影响您的支付价格，也不影响收录顺序、核验结论与「避坑」内容。
+
+数据整理自官方发布、公开报道与第三方评测，最后核对 2026-12-18。报价与权益随时会变，以官网为准。收录不等于推荐。 [隐私政策](https://aividcost.com/privacy.html) · [免责声明](https://aividcost.com/disclaimer.html)
+
+联络：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com) · [模型与价格](https://aividcost.com/pricing.html)
+
+
+---
+
 <!-- page: /tools/elevenlabs/index.html -->
 
 ---
@@ -5257,6 +5775,80 @@ Starter $6（30k） · Creator $22（121k） · Pro $99（600k） Scale $299（1
 
 ---
 
+<!-- page: /tools/getimg-ai/index.html -->
+
+---
+title: "getimg.ai 是什么？价格、免费额度与适用场景 - aividcost"
+canonical: https://aividcost.com/tools/getimg-ai/
+lang: zh-CN
+checked: 2026-12-19
+---
+
+# getimg.ai 是什么？
+
+从图像生成扩展到视频的工作台，视频侧支持 Veo 3.1、Kling、Seedance、Wan 与 MiniMax H3。订阅 Entry $15/月、Core $35/月、Plus $79/月、Ultra $199/月。
+
+视频生成模型 · getimg.ai · 定价 Entry $15/月起 · 已核验 · 最后核对 2026-12-18
+
+- **定价**: Entry $15/月起
+- **免费额度**: 免费试用额度
+- **最适合**: 图像与视频混合工作流
+- **不适合**: 只想用 Entry 低价解锁全部模型的用户
+
+## getimg.ai 详细介绍
+
+getimg.ai。订阅 Entry $15/月、Core $35/月、Plus $79/月、Ultra $199/月，支持 Veo 3.1、Kling、Seedance、Wan、MiniMax H3。注意：Entry 仅含部分精选模型，全模型池从 Core $35/月 起。
+
+getimg.ai 属于「视频生成模型」一类，适合：图像与视频混合工作流、需要多模型对比的用户。若需求为「只想用 Entry 低价解锁全部模型的用户」，则不适合。
+
+## 关键参数
+
+- **厂商**: **getimg.ai**
+- **定位**: 视频生成模型
+- **擅长**: 图像起家的全模型视频工作台，支持 Veo 3.1 / Kling / Seedance / Wan / MiniMax H3
+- **支持模型 / 能力**: Veo 3.1 / Kling / Seedance / Wan / MiniMax H3
+- **时长 / 上限**: 按模型 / 积分
+- **一致性 / 控制**: 图像起家的全模型工作台 · 多模型同平台
+- **定价**: Entry $15（8,000 积分） · Core $35（19,000 积分） · Plus $79（42,500） · Ultra $199（107,500） / Entry 仅精选模型；Core 起全模型（Veo 3.1 / Kling / Seedance / Wan / MiniMax H3）
+- **免费额度**: 免费试用额度
+- **适合谁**: 图像与视频混合工作流、需要多模型对比的用户
+- **不适合谁**: 只想用 Entry 低价解锁全部模型的用户；需要剧本到成片时间线的团队
+- **官网**: getimg.ai
+- **最后核对**: 2026-12-18
+
+[访问官网 ↗](https://getimg.ai) [看单价对照 →](https://aividcost.com/pricing.html)
+
+## 同类对比
+
+[即梦](https://aividcost.com/tools/jimeng/) [可灵 AI](https://aividcost.com/tools/kling-ai/) [智谱清影](https://aividcost.com/tools/zhipu-qingying/) [通义万相](https://aividcost.com/tools/tongyi-wanxiang/) [Vidu](https://aividcost.com/tools/vidu/) [PixVerse](https://aividcost.com/tools/pixverse/) [SkyReels](https://aividcost.com/tools/skyreels/) [海螺 AI](https://aividcost.com/tools/hailuo-ai/) [Runway](https://aividcost.com/tools/runway/) [Higgsfield](https://aividcost.com/tools/higgsfield/) [WaveSpeedAI](https://aividcost.com/tools/wavespeed-ai/) [OpenArt](https://aividcost.com/tools/openart/) [全部视频生成模型 →](https://aividcost.com/category/models.html)
+
+## 常见问题
+
+#### getimg.ai 多少钱？
+
+Entry $15（8,000 积分） · Core $35（19,000 积分） · Plus $79（42,500） · Ultra $199（107,500） Entry 仅精选模型；Core 起全模型（Veo 3.1 / Kling / Seedance / Wan / MiniMax H3）。免费额度：免费试用额度。
+
+#### getimg.ai 适合做什么，不适合什么？
+
+适合：图像与视频混合工作流、需要多模型对比的用户。不适合：只想用 Entry 低价解锁全部模型的用户；需要剧本到成片时间线的团队。
+
+#### getimg.ai 官网是哪个？
+
+官网 getimg.ai。链接已实测可访问。
+
+- **独立人工核验**: 价格与免费额度按官网公开页逐项核对，链接分「已核验 / 未检测 / 待核验」三态，不售卖排名。
+- **更新节奏**: Seedance 2.6 / 3.0 等版本变动 24 小时内更新；价格核对日期标注在每张卡片与价格页。
+- **零折扣码**: 本站不放任何伪造折扣码或倒计时，所有新人福利均指向目标官网官方活动页。
+
+**联盟披露（FTC）：**本站部分外链为联盟推广链接。您通过链接注册或购买，我们可能获得佣金，不影响您的支付价格，也不影响收录顺序、核验结论与「避坑」内容。
+
+数据整理自官方发布、公开报道与第三方评测，最后核对 2026-12-18。报价与权益随时会变，以官网为准。收录不等于推荐。 [隐私政策](https://aividcost.com/privacy.html) · [免责声明](https://aividcost.com/disclaimer.html)
+
+联络：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com) · [模型与价格](https://aividcost.com/pricing.html)
+
+
+---
+
 <!-- page: /tools/hailuo-ai/index.html -->
 
 ---
@@ -5302,7 +5894,7 @@ hailuoai.com。H3 于 2026-07-31 发布、8 月开源。文本、图片、视频
 
 ## 同类对比
 
-[即梦](https://aividcost.com/tools/jimeng/) [可灵 AI](https://aividcost.com/tools/kling-ai/) [智谱清影](https://aividcost.com/tools/zhipu-qingying/) [通义万相](https://aividcost.com/tools/tongyi-wanxiang/) [Vidu](https://aividcost.com/tools/vidu/) [PixVerse](https://aividcost.com/tools/pixverse/) [SkyReels](https://aividcost.com/tools/skyreels/) [Runway](https://aividcost.com/tools/runway/) [Higgsfield](https://aividcost.com/tools/higgsfield/) [全部视频生成模型 →](https://aividcost.com/category/models.html)
+[即梦](https://aividcost.com/tools/jimeng/) [可灵 AI](https://aividcost.com/tools/kling-ai/) [智谱清影](https://aividcost.com/tools/zhipu-qingying/) [通义万相](https://aividcost.com/tools/tongyi-wanxiang/) [Vidu](https://aividcost.com/tools/vidu/) [PixVerse](https://aividcost.com/tools/pixverse/) [SkyReels](https://aividcost.com/tools/skyreels/) [Runway](https://aividcost.com/tools/runway/) [Higgsfield](https://aividcost.com/tools/higgsfield/) [WaveSpeedAI](https://aividcost.com/tools/wavespeed-ai/) [OpenArt](https://aividcost.com/tools/openart/) [getimg.ai](https://aividcost.com/tools/getimg-ai/) [全部视频生成模型 →](https://aividcost.com/category/models.html)
 
 ## 常见问题
 
@@ -5347,7 +5939,7 @@ checked: 2026-12-19
 单点补位工具 · HeyGen · 定价 $29/月 · 未检测 · 最后核对 2026-12-18
 
 - **定价**: $29/月
-- **免费额度**: Free：每月 3 条带水印
+- **免费额度**: Free：每月 3 条带水印视频（单条 1 分钟）
 - **最适合**: 口播
 - **不适合**: 剧情向、漫剧向创作
 
@@ -5365,8 +5957,8 @@ HeyGen 属于「单点补位工具」一类，适合：口播、出海投放、�
 - **支持模型 / 能力**: 数字人与口播
 - **时长 / 上限**: Free 每月 3 条带水印
 - **一致性 / 控制**: 多语言配音 · 形象克隆
-- **定价**: Creator $29（600 积分） · Pro $49（1,000 积分） / Business $149（1,500 积分，另加席位 $20）
-- **免费额度**: Free：每月 3 条带水印
+- **定价**: Creator $29（600 积分） · Pro $49（1,000 积分；Seedance 2.5 / Veo 3.1 / 4K 导出） / Business $149（1,500 积分，另加席位 $20）；年付送 2 个月
+- **免费额度**: Free：每月 3 条带水印视频（单条 1 分钟）
 - **适合谁**: 口播、出海投放、企业培训
 - **不适合谁**: 剧情向、漫剧向创作
 - **官网**: heygen.com
@@ -5382,7 +5974,7 @@ HeyGen 属于「单点补位工具」一类，适合：口播、出海投放、�
 
 #### HeyGen 多少钱？
 
-Creator $29（600 积分） · Pro $49（1,000 积分） Business $149（1,500 积分，另加席位 $20）。免费额度：Free：每月 3 条带水印。
+Creator $29（600 积分） · Pro $49（1,000 积分；Seedance 2.5 / Veo 3.1 / 4K 导出） Business $149（1,500 积分，另加席位 $20）；年付送 2 个月。免费额度：Free：每月 3 条带水印视频（单条 1 分钟）。
 
 #### HeyGen 适合做什么，不适合什么？
 
@@ -5450,7 +6042,7 @@ Higgsfield 属于「视频生成模型」一类，适合：广告与短片、需
 
 ## 同类对比
 
-[即梦](https://aividcost.com/tools/jimeng/) [可灵 AI](https://aividcost.com/tools/kling-ai/) [智谱清影](https://aividcost.com/tools/zhipu-qingying/) [通义万相](https://aividcost.com/tools/tongyi-wanxiang/) [Vidu](https://aividcost.com/tools/vidu/) [PixVerse](https://aividcost.com/tools/pixverse/) [SkyReels](https://aividcost.com/tools/skyreels/) [海螺 AI](https://aividcost.com/tools/hailuo-ai/) [Runway](https://aividcost.com/tools/runway/) [全部视频生成模型 →](https://aividcost.com/category/models.html)
+[即梦](https://aividcost.com/tools/jimeng/) [可灵 AI](https://aividcost.com/tools/kling-ai/) [智谱清影](https://aividcost.com/tools/zhipu-qingying/) [通义万相](https://aividcost.com/tools/tongyi-wanxiang/) [Vidu](https://aividcost.com/tools/vidu/) [PixVerse](https://aividcost.com/tools/pixverse/) [SkyReels](https://aividcost.com/tools/skyreels/) [海螺 AI](https://aividcost.com/tools/hailuo-ai/) [Runway](https://aividcost.com/tools/runway/) [WaveSpeedAI](https://aividcost.com/tools/wavespeed-ai/) [OpenArt](https://aividcost.com/tools/openart/) [getimg.ai](https://aividcost.com/tools/getimg-ai/) [全部视频生成模型 →](https://aividcost.com/category/models.html)
 
 ## 常见问题
 
@@ -5524,7 +6116,7 @@ jimeng.jianying.com。2026 年一季度月活 1352.5 万、下载量 558.9 万�
 
 ## 同类对比
 
-[可灵 AI](https://aividcost.com/tools/kling-ai/) [智谱清影](https://aividcost.com/tools/zhipu-qingying/) [通义万相](https://aividcost.com/tools/tongyi-wanxiang/) [Vidu](https://aividcost.com/tools/vidu/) [PixVerse](https://aividcost.com/tools/pixverse/) [SkyReels](https://aividcost.com/tools/skyreels/) [海螺 AI](https://aividcost.com/tools/hailuo-ai/) [Runway](https://aividcost.com/tools/runway/) [Higgsfield](https://aividcost.com/tools/higgsfield/) [全部视频生成模型 →](https://aividcost.com/category/models.html)
+[可灵 AI](https://aividcost.com/tools/kling-ai/) [智谱清影](https://aividcost.com/tools/zhipu-qingying/) [通义万相](https://aividcost.com/tools/tongyi-wanxiang/) [Vidu](https://aividcost.com/tools/vidu/) [PixVerse](https://aividcost.com/tools/pixverse/) [SkyReels](https://aividcost.com/tools/skyreels/) [海螺 AI](https://aividcost.com/tools/hailuo-ai/) [Runway](https://aividcost.com/tools/runway/) [Higgsfield](https://aividcost.com/tools/higgsfield/) [WaveSpeedAI](https://aividcost.com/tools/wavespeed-ai/) [OpenArt](https://aividcost.com/tools/openart/) [getimg.ai](https://aividcost.com/tools/getimg-ai/) [全部视频生成模型 →](https://aividcost.com/category/models.html)
 
 ## 常见问题
 
@@ -5598,7 +6190,7 @@ klingai.com。4.5 Preview 于 2026-12-14 发布：45 秒直出、数十种语言
 
 ## 同类对比
 
-[即梦](https://aividcost.com/tools/jimeng/) [智谱清影](https://aividcost.com/tools/zhipu-qingying/) [通义万相](https://aividcost.com/tools/tongyi-wanxiang/) [Vidu](https://aividcost.com/tools/vidu/) [PixVerse](https://aividcost.com/tools/pixverse/) [SkyReels](https://aividcost.com/tools/skyreels/) [海螺 AI](https://aividcost.com/tools/hailuo-ai/) [Runway](https://aividcost.com/tools/runway/) [Higgsfield](https://aividcost.com/tools/higgsfield/) [全部视频生成模型 →](https://aividcost.com/category/models.html)
+[即梦](https://aividcost.com/tools/jimeng/) [智谱清影](https://aividcost.com/tools/zhipu-qingying/) [通义万相](https://aividcost.com/tools/tongyi-wanxiang/) [Vidu](https://aividcost.com/tools/vidu/) [PixVerse](https://aividcost.com/tools/pixverse/) [SkyReels](https://aividcost.com/tools/skyreels/) [海螺 AI](https://aividcost.com/tools/hailuo-ai/) [Runway](https://aividcost.com/tools/runway/) [Higgsfield](https://aividcost.com/tools/higgsfield/) [WaveSpeedAI](https://aividcost.com/tools/wavespeed-ai/) [OpenArt](https://aividcost.com/tools/openart/) [getimg.ai](https://aividcost.com/tools/getimg-ai/) [全部视频生成模型 →](https://aividcost.com/category/models.html)
 
 ## 常见问题
 
@@ -5613,6 +6205,80 @@ klingai.com。4.5 Preview 于 2026-12-14 发布：45 秒直出、数十种语言
 #### 可灵 AI 官网是哪个？
 
 官网 klingai.com。链接已实测可访问。
+
+- **独立人工核验**: 价格与免费额度按官网公开页逐项核对，链接分「已核验 / 未检测 / 待核验」三态，不售卖排名。
+- **更新节奏**: Seedance 2.6 / 3.0 等版本变动 24 小时内更新；价格核对日期标注在每张卡片与价格页。
+- **零折扣码**: 本站不放任何伪造折扣码或倒计时，所有新人福利均指向目标官网官方活动页。
+
+**联盟披露（FTC）：**本站部分外链为联盟推广链接。您通过链接注册或购买，我们可能获得佣金，不影响您的支付价格，也不影响收录顺序、核验结论与「避坑」内容。
+
+数据整理自官方发布、公开报道与第三方评测，最后核对 2026-12-18。报价与权益随时会变，以官网为准。收录不等于推荐。 [隐私政策](https://aividcost.com/privacy.html) · [免责声明](https://aividcost.com/disclaimer.html)
+
+联络：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com) · [模型与价格](https://aividcost.com/pricing.html)
+
+
+---
+
+<!-- page: /tools/openart/index.html -->
+
+---
+title: "OpenArt 是什么？价格、免费额度与适用场景 - aividcost"
+canonical: https://aividcost.com/tools/openart/
+lang: zh-CN
+checked: 2026-12-19
+---
+
+# OpenArt 是什么？
+
+图像与视频一体的创作平台：Free 可试用，订阅 Starter $14/月、Plus $34/月、Pro $56/月、Wonder $240/月；商用授权从 Plus 档开始。
+
+视频生成模型 · OpenArt · 定价 Starter $14/月起 · 已核验 · 最后核对 2026-12-18
+
+- **定价**: Starter $14/月起
+- **免费额度**: Free 档可试用；商用授权从 Plus 起
+- **最适合**: 个人创作者
+- **不适合**: 只关注最低单秒 API 价格的开发者
+
+## OpenArt 详细介绍
+
+openart.ai。Free 可试用；订阅 Starter $14/月、Plus $34/月、Pro $56/月、Wonder $240/月。注意：Starter 不含商用授权，商用与加购积分需 Plus 起；未用完积分周期结束清零。
+
+OpenArt 属于「视频生成模型」一类，适合：个人创作者、图像与视频混合生产、想先用 Free 档试用的用户。若需求为「只关注最低单秒 API 价格的开发者」，则不适合。
+
+## 关键参数
+
+- **厂商**: **OpenArt**
+- **定位**: 视频生成模型
+- **擅长**: 图像与视频一体的创作平台，Free 试用 + 分级订阅
+- **支持模型 / 能力**: 多模型视频与图像生成
+- **时长 / 上限**: 按模型 / 积分
+- **一致性 / 控制**: 图像 + 视频一体 · 多模型同平台 · 分档订阅
+- **定价**: Starter $14/月（4,000 积分，年付折合 $13） · Plus $34/月（12,000，年付 $26） / Pro $56/月（24,000，年付 $36） · Wonder $240/月（106,000，年付 $151）
+- **免费额度**: Free 档可试用；商用授权从 Plus 起
+- **适合谁**: 个人创作者、图像与视频混合生产、想先用 Free 档试用的用户
+- **不适合谁**: 只关注最低单秒 API 价格的开发者；停留在 Starter 档却需要商用授权的用户
+- **官网**: openart.ai
+- **最后核对**: 2026-12-18
+
+[访问官网 ↗](https://openart.ai) [看单价对照 →](https://aividcost.com/pricing.html)
+
+## 同类对比
+
+[即梦](https://aividcost.com/tools/jimeng/) [可灵 AI](https://aividcost.com/tools/kling-ai/) [智谱清影](https://aividcost.com/tools/zhipu-qingying/) [通义万相](https://aividcost.com/tools/tongyi-wanxiang/) [Vidu](https://aividcost.com/tools/vidu/) [PixVerse](https://aividcost.com/tools/pixverse/) [SkyReels](https://aividcost.com/tools/skyreels/) [海螺 AI](https://aividcost.com/tools/hailuo-ai/) [Runway](https://aividcost.com/tools/runway/) [Higgsfield](https://aividcost.com/tools/higgsfield/) [WaveSpeedAI](https://aividcost.com/tools/wavespeed-ai/) [getimg.ai](https://aividcost.com/tools/getimg-ai/) [全部视频生成模型 →](https://aividcost.com/category/models.html)
+
+## 常见问题
+
+#### OpenArt 多少钱？
+
+Starter $14/月（4,000 积分，年付折合 $13） · Plus $34/月（12,000，年付 $26） Pro $56/月（24,000，年付 $36） · Wonder $240/月（106,000，年付 $151）。免费额度：Free 档可试用；商用授权从 Plus 起。
+
+#### OpenArt 适合做什么，不适合什么？
+
+适合：个人创作者、图像与视频混合生产、想先用 Free 档试用的用户。不适合：只关注最低单秒 API 价格的开发者；停留在 Starter 档却需要商用授权的用户。
+
+#### OpenArt 官网是哪个？
+
+官网 openart.ai。链接已实测可访问。
 
 - **独立人工核验**: 价格与免费额度按官网公开页逐项核对，链接分「已核验 / 未检测 / 待核验」三态，不售卖排名。
 - **更新节奏**: Seedance 2.6 / 3.0 等版本变动 24 小时内更新；价格核对日期标注在每张卡片与价格页。
@@ -5672,7 +6338,7 @@ PixVerse 属于「视频生成模型」一类，适合：社媒特效、节点�
 
 ## 同类对比
 
-[即梦](https://aividcost.com/tools/jimeng/) [可灵 AI](https://aividcost.com/tools/kling-ai/) [智谱清影](https://aividcost.com/tools/zhipu-qingying/) [通义万相](https://aividcost.com/tools/tongyi-wanxiang/) [Vidu](https://aividcost.com/tools/vidu/) [SkyReels](https://aividcost.com/tools/skyreels/) [海螺 AI](https://aividcost.com/tools/hailuo-ai/) [Runway](https://aividcost.com/tools/runway/) [Higgsfield](https://aividcost.com/tools/higgsfield/) [全部视频生成模型 →](https://aividcost.com/category/models.html)
+[即梦](https://aividcost.com/tools/jimeng/) [可灵 AI](https://aividcost.com/tools/kling-ai/) [智谱清影](https://aividcost.com/tools/zhipu-qingying/) [通义万相](https://aividcost.com/tools/tongyi-wanxiang/) [Vidu](https://aividcost.com/tools/vidu/) [SkyReels](https://aividcost.com/tools/skyreels/) [海螺 AI](https://aividcost.com/tools/hailuo-ai/) [Runway](https://aividcost.com/tools/runway/) [Higgsfield](https://aividcost.com/tools/higgsfield/) [WaveSpeedAI](https://aividcost.com/tools/wavespeed-ai/) [OpenArt](https://aividcost.com/tools/openart/) [getimg.ai](https://aividcost.com/tools/getimg-ai/) [全部视频生成模型 →](https://aividcost.com/category/models.html)
 
 ## 常见问题
 
@@ -5735,7 +6401,7 @@ Runway 属于「视频生成模型」一类，适合：剪辑控制、电影感�
 - **支持模型 / 能力**: Gen-4.5 / Aleph 2.0 / Act-Two
 - **时长 / 上限**: Standard 625 积分/月（约 10 条 5 秒 Gen-4.5）
 - **一致性 / 控制**: 帧级编辑 · 表演捕捉 · 多模型聚合
-- **定价**: Standard $15（625 积分） · Pro $35（2,250） / Max $95（9,500） · 年付 $12 / $28 / $76 / 平台已含 Seedance 2.5、Kling 4.0、HappyWan、Nano Banana Pro
+- **定价**: Standard $15（625 积分 ≈ 52 秒 Gen-4.5 或 104 秒 Gen-4 Turbo） · Pro $35（2,250） / Max $95（9,500） · 年付 $12 / $28 / $76 / 已接入 Seedance 2.6（128 积分/4s）、Kling 4.5 Preview（123 积分/5s）、HappyWan 等
 - **免费额度**: Free：一次性 125 积分，永不过期
 - **适合谁**: 剪辑控制、电影感生成、需要多模型统一账单的团队
 - **不适合谁**: 只用单一模型、对价格敏感的个人
@@ -5746,13 +6412,13 @@ Runway 属于「视频生成模型」一类，适合：剪辑控制、电影感�
 
 ## 同类对比
 
-[即梦](https://aividcost.com/tools/jimeng/) [可灵 AI](https://aividcost.com/tools/kling-ai/) [智谱清影](https://aividcost.com/tools/zhipu-qingying/) [通义万相](https://aividcost.com/tools/tongyi-wanxiang/) [Vidu](https://aividcost.com/tools/vidu/) [PixVerse](https://aividcost.com/tools/pixverse/) [SkyReels](https://aividcost.com/tools/skyreels/) [海螺 AI](https://aividcost.com/tools/hailuo-ai/) [Higgsfield](https://aividcost.com/tools/higgsfield/) [全部视频生成模型 →](https://aividcost.com/category/models.html)
+[即梦](https://aividcost.com/tools/jimeng/) [可灵 AI](https://aividcost.com/tools/kling-ai/) [智谱清影](https://aividcost.com/tools/zhipu-qingying/) [通义万相](https://aividcost.com/tools/tongyi-wanxiang/) [Vidu](https://aividcost.com/tools/vidu/) [PixVerse](https://aividcost.com/tools/pixverse/) [SkyReels](https://aividcost.com/tools/skyreels/) [海螺 AI](https://aividcost.com/tools/hailuo-ai/) [Higgsfield](https://aividcost.com/tools/higgsfield/) [WaveSpeedAI](https://aividcost.com/tools/wavespeed-ai/) [OpenArt](https://aividcost.com/tools/openart/) [getimg.ai](https://aividcost.com/tools/getimg-ai/) [全部视频生成模型 →](https://aividcost.com/category/models.html)
 
 ## 常见问题
 
 #### Runway 多少钱？
 
-Standard $15（625 积分） · Pro $35（2,250） Max $95（9,500） · 年付 $12 / $28 / $76 平台已含 Seedance 2.5、Kling 4.0、HappyWan、Nano Banana Pro。免费额度：Free：一次性 125 积分，永不过期。
+Standard $15（625 积分 ≈ 52 秒 Gen-4.5 或 104 秒 Gen-4 Turbo） · Pro $35（2,250） Max $95（9,500） · 年付 $12 / $28 / $76 已接入 Seedance 2.6（128 积分/4s）、Kling 4.5 Preview（123 积分/5s）、HappyWan 等。免费额度：Free：一次性 125 积分，永不过期。
 
 #### Runway 适合做什么，不适合什么？
 
@@ -5820,7 +6486,7 @@ SkyReels 属于「视频生成模型」一类，适合：专业团队、画质�
 
 ## 同类对比
 
-[即梦](https://aividcost.com/tools/jimeng/) [可灵 AI](https://aividcost.com/tools/kling-ai/) [智谱清影](https://aividcost.com/tools/zhipu-qingying/) [通义万相](https://aividcost.com/tools/tongyi-wanxiang/) [Vidu](https://aividcost.com/tools/vidu/) [PixVerse](https://aividcost.com/tools/pixverse/) [海螺 AI](https://aividcost.com/tools/hailuo-ai/) [Runway](https://aividcost.com/tools/runway/) [Higgsfield](https://aividcost.com/tools/higgsfield/) [全部视频生成模型 →](https://aividcost.com/category/models.html)
+[即梦](https://aividcost.com/tools/jimeng/) [可灵 AI](https://aividcost.com/tools/kling-ai/) [智谱清影](https://aividcost.com/tools/zhipu-qingying/) [通义万相](https://aividcost.com/tools/tongyi-wanxiang/) [Vidu](https://aividcost.com/tools/vidu/) [PixVerse](https://aividcost.com/tools/pixverse/) [海螺 AI](https://aividcost.com/tools/hailuo-ai/) [Runway](https://aividcost.com/tools/runway/) [Higgsfield](https://aividcost.com/tools/higgsfield/) [WaveSpeedAI](https://aividcost.com/tools/wavespeed-ai/) [OpenArt](https://aividcost.com/tools/openart/) [getimg.ai](https://aividcost.com/tools/getimg-ai/) [全部视频生成模型 →](https://aividcost.com/category/models.html)
 
 ## 常见问题
 
@@ -5894,7 +6560,7 @@ tongyi.aliyun.com。接口开放，支持私有化部署。HappyWan（2026-12-08
 
 ## 同类对比
 
-[即梦](https://aividcost.com/tools/jimeng/) [可灵 AI](https://aividcost.com/tools/kling-ai/) [智谱清影](https://aividcost.com/tools/zhipu-qingying/) [Vidu](https://aividcost.com/tools/vidu/) [PixVerse](https://aividcost.com/tools/pixverse/) [SkyReels](https://aividcost.com/tools/skyreels/) [海螺 AI](https://aividcost.com/tools/hailuo-ai/) [Runway](https://aividcost.com/tools/runway/) [Higgsfield](https://aividcost.com/tools/higgsfield/) [全部视频生成模型 →](https://aividcost.com/category/models.html)
+[即梦](https://aividcost.com/tools/jimeng/) [可灵 AI](https://aividcost.com/tools/kling-ai/) [智谱清影](https://aividcost.com/tools/zhipu-qingying/) [Vidu](https://aividcost.com/tools/vidu/) [PixVerse](https://aividcost.com/tools/pixverse/) [SkyReels](https://aividcost.com/tools/skyreels/) [海螺 AI](https://aividcost.com/tools/hailuo-ai/) [Runway](https://aividcost.com/tools/runway/) [Higgsfield](https://aividcost.com/tools/higgsfield/) [WaveSpeedAI](https://aividcost.com/tools/wavespeed-ai/) [OpenArt](https://aividcost.com/tools/openart/) [getimg.ai](https://aividcost.com/tools/getimg-ai/) [全部视频生成模型 →](https://aividcost.com/category/models.html)
 
 ## 常见问题
 
@@ -5968,7 +6634,7 @@ Vidu 属于「视频生成模型」一类，适合：人物演绎、镜头语言
 
 ## 同类对比
 
-[即梦](https://aividcost.com/tools/jimeng/) [可灵 AI](https://aividcost.com/tools/kling-ai/) [智谱清影](https://aividcost.com/tools/zhipu-qingying/) [通义万相](https://aividcost.com/tools/tongyi-wanxiang/) [PixVerse](https://aividcost.com/tools/pixverse/) [SkyReels](https://aividcost.com/tools/skyreels/) [海螺 AI](https://aividcost.com/tools/hailuo-ai/) [Runway](https://aividcost.com/tools/runway/) [Higgsfield](https://aividcost.com/tools/higgsfield/) [全部视频生成模型 →](https://aividcost.com/category/models.html)
+[即梦](https://aividcost.com/tools/jimeng/) [可灵 AI](https://aividcost.com/tools/kling-ai/) [智谱清影](https://aividcost.com/tools/zhipu-qingying/) [通义万相](https://aividcost.com/tools/tongyi-wanxiang/) [PixVerse](https://aividcost.com/tools/pixverse/) [SkyReels](https://aividcost.com/tools/skyreels/) [海螺 AI](https://aividcost.com/tools/hailuo-ai/) [Runway](https://aividcost.com/tools/runway/) [Higgsfield](https://aividcost.com/tools/higgsfield/) [WaveSpeedAI](https://aividcost.com/tools/wavespeed-ai/) [OpenArt](https://aividcost.com/tools/openart/) [getimg.ai](https://aividcost.com/tools/getimg-ai/) [全部视频生成模型 →](https://aividcost.com/category/models.html)
 
 ## 常见问题
 
@@ -5983,6 +6649,80 @@ Vidu 属于「视频生成模型」一类，适合：人物演绎、镜头语言
 #### Vidu 官网是哪个？
 
 官网 vidu.cn。链接已实测可访问。
+
+- **独立人工核验**: 价格与免费额度按官网公开页逐项核对，链接分「已核验 / 未检测 / 待核验」三态，不售卖排名。
+- **更新节奏**: Seedance 2.6 / 3.0 等版本变动 24 小时内更新；价格核对日期标注在每张卡片与价格页。
+- **零折扣码**: 本站不放任何伪造折扣码或倒计时，所有新人福利均指向目标官网官方活动页。
+
+**联盟披露（FTC）：**本站部分外链为联盟推广链接。您通过链接注册或购买，我们可能获得佣金，不影响您的支付价格，也不影响收录顺序、核验结论与「避坑」内容。
+
+数据整理自官方发布、公开报道与第三方评测，最后核对 2026-12-18。报价与权益随时会变，以官网为准。收录不等于推荐。 [隐私政策](https://aividcost.com/privacy.html) · [免责声明](https://aividcost.com/disclaimer.html)
+
+联络：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com) · [模型与价格](https://aividcost.com/pricing.html)
+
+
+---
+
+<!-- page: /tools/wavespeed-ai/index.html -->
+
+---
+title: "WaveSpeedAI 是什么？价格、免费额度与适用场景 - aividcost"
+canonical: https://aividcost.com/tools/wavespeed-ai/
+lang: zh-CN
+checked: 2026-12-19
+---
+
+# WaveSpeedAI 是什么？
+
+面向开发者的视频与图像模型 API 聚合：Wan 3.0 $0.045/秒、MAGI-2 $0.08/秒、Seedance 2.6 Flash $0.144/秒、Seedance 2.6 $0.342/秒，按秒计费、无需订阅；站内另有免费工具可直接试用。
+
+视频生成模型 · WaveSpeedAI · 定价 按秒 $0.045 起 · 已核验 · 最后核对 2026-12-18
+
+- **定价**: 按秒 $0.045 起
+- **免费额度**: 免注册可用免费工具
+- **最适合**: 开发者与团队批量调用视频模型
+- **不适合**: 需要完整时间线剪辑与剧集管理的一站式团队
+
+## WaveSpeedAI 详细介绍
+
+wavespeed.ai。按秒 API 计费：Wan 3.0 $0.045/秒、MAGI-2 $0.08/秒、Seedance 2.6 Flash $0.144/秒、Seedance 2.6 $0.342/秒，无需订阅；站内另有免注册免费工具可直接试用。
+
+WaveSpeedAI 属于「视频生成模型」一类，适合：开发者与团队批量调用视频模型、按量付费、做产品集成。若需求为「需要完整时间线剪辑与剧集管理的一站式团队」，则不适合。
+
+## 关键参数
+
+- **厂商**: **WaveSpeedAI**
+- **定位**: 视频生成模型
+- **擅长**: 按秒 API 计费的模型聚合层，Wan 3.0 $0.045/秒起
+- **支持模型 / 能力**: Wan 3.0 / MAGI-2 / Seedance 2.6 / Seedance 2.6 Flash
+- **时长 / 上限**: 按模型而定（单次 4–30 秒）
+- **一致性 / 控制**: 按秒 API 计费 · 一个密钥调用多家模型 · 免注册免费工具
+- **定价**: Wan 3.0 $0.045/秒 · MAGI-2 $0.08/秒 / Seedance 2.6 Flash $0.144/秒 · Seedance 2.6 $0.342/秒
+- **免费额度**: 免注册可用免费工具
+- **适合谁**: 开发者与团队批量调用视频模型、按量付费、做产品集成
+- **不适合谁**: 需要完整时间线剪辑与剧集管理的一站式团队
+- **官网**: wavespeed.ai
+- **最后核对**: 2026-12-18
+
+[访问官网 ↗](https://wavespeed.ai) [看单价对照 →](https://aividcost.com/pricing.html)
+
+## 同类对比
+
+[即梦](https://aividcost.com/tools/jimeng/) [可灵 AI](https://aividcost.com/tools/kling-ai/) [智谱清影](https://aividcost.com/tools/zhipu-qingying/) [通义万相](https://aividcost.com/tools/tongyi-wanxiang/) [Vidu](https://aividcost.com/tools/vidu/) [PixVerse](https://aividcost.com/tools/pixverse/) [SkyReels](https://aividcost.com/tools/skyreels/) [海螺 AI](https://aividcost.com/tools/hailuo-ai/) [Runway](https://aividcost.com/tools/runway/) [Higgsfield](https://aividcost.com/tools/higgsfield/) [OpenArt](https://aividcost.com/tools/openart/) [getimg.ai](https://aividcost.com/tools/getimg-ai/) [全部视频生成模型 →](https://aividcost.com/category/models.html)
+
+## 常见问题
+
+#### WaveSpeedAI 多少钱？
+
+Wan 3.0 $0.045/秒 · MAGI-2 $0.08/秒 Seedance 2.6 Flash $0.144/秒 · Seedance 2.6 $0.342/秒。免费额度：免注册可用免费工具。
+
+#### WaveSpeedAI 适合做什么，不适合什么？
+
+适合：开发者与团队批量调用视频模型、按量付费、做产品集成。不适合：需要完整时间线剪辑与剧集管理的一站式团队。
+
+#### WaveSpeedAI 官网是哪个？
+
+官网 wavespeed.ai。链接已实测可访问。
 
 - **独立人工核验**: 价格与免费额度按官网公开页逐项核对，链接分「已核验 / 未检测 / 待核验」三态，不售卖排名。
 - **更新节奏**: Seedance 2.6 / 3.0 等版本变动 24 小时内更新；价格核对日期标注在每张卡片与价格页。
@@ -6042,7 +6782,7 @@ chatglm.cn。基础视频生成功能免费开放，可作为零成本起点。�
 
 ## 同类对比
 
-[即梦](https://aividcost.com/tools/jimeng/) [可灵 AI](https://aividcost.com/tools/kling-ai/) [通义万相](https://aividcost.com/tools/tongyi-wanxiang/) [Vidu](https://aividcost.com/tools/vidu/) [PixVerse](https://aividcost.com/tools/pixverse/) [SkyReels](https://aividcost.com/tools/skyreels/) [海螺 AI](https://aividcost.com/tools/hailuo-ai/) [Runway](https://aividcost.com/tools/runway/) [Higgsfield](https://aividcost.com/tools/higgsfield/) [全部视频生成模型 →](https://aividcost.com/category/models.html)
+[即梦](https://aividcost.com/tools/jimeng/) [可灵 AI](https://aividcost.com/tools/kling-ai/) [通义万相](https://aividcost.com/tools/tongyi-wanxiang/) [Vidu](https://aividcost.com/tools/vidu/) [PixVerse](https://aividcost.com/tools/pixverse/) [SkyReels](https://aividcost.com/tools/skyreels/) [海螺 AI](https://aividcost.com/tools/hailuo-ai/) [Runway](https://aividcost.com/tools/runway/) [Higgsfield](https://aividcost.com/tools/higgsfield/) [WaveSpeedAI](https://aividcost.com/tools/wavespeed-ai/) [OpenArt](https://aividcost.com/tools/openart/) [getimg.ai](https://aividcost.com/tools/getimg-ai/) [全部视频生成模型 →](https://aividcost.com/category/models.html)
 
 ## 常见问题
 

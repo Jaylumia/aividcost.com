@@ -60,7 +60,7 @@ window.SITES = [
   { c: "single", n: "有言 AI", o: "魔珐科技", u: "", k: "3D 数字人口播与企业宣传", d: "3D 数字人口播，无需真人出镜、拍摄或复杂剪辑。不面向 2D 漫剧与剧情片。", t: ["3D 数字人", "企业宣传", "待核验"], ck: 1 },
   { c: "single", n: "摄图 AI", o: "摄图网", u: "699pic.com", k: "封面海报与可商用素材", d: "封面、海报与可商用设计素材，用于漫剧包装环节，提供可商用授权。", t: ["素材", "可商用", "封面"] },
 
-  { c: "model", rg: "intl", n: "Runway", o: "Runway AI", u: "runwayml.com", v: "unchecked", k: "电影感画质、Aleph 帧级编辑与表演迁移，多模型同账单", of: {"tier": "official-free", "zh": "免费档一次性 125 积分", "en": "Free tier: 125 credits once", "verifiedAt": "2026-12-19", "expiresAt": null}, bt: {"zh": "积分消耗快，Standard 仅够约 25 秒 Gen-4.5", "en": "Credits burn fast; Standard covers only ~25s of Gen-4.5"}, d: "海外综合能力较均衡的一档，强项在后期：Aleph 2.0 支持先预览单帧再整段渲染，Act-Two 可迁移实拍表演。平台已接入 Seedance 2.5、Kling 4.0、HappyWan 与 Nano Banana Pro。", t: ["Gen-4.5", "Aleph 2.0", "帧级编辑"] },
+  { c: "model", rg: "intl", n: "Runway", o: "Runway AI", u: "runwayml.com", v: "unchecked", k: "电影感画质、Aleph 帧级编辑与表演迁移，多模型同账单", of: {"tier": "official-free", "zh": "免费档一次性 125 积分", "en": "Free tier: 125 credits once", "verifiedAt": "2026-12-19", "expiresAt": null}, bt: {"zh": "积分消耗快，Standard（$15/月，625 积分）约够 52 秒 Gen-4.5（12 积分/秒）或 104 秒 Gen-4 Turbo", "en": "Credits burn fast; Standard ($15/mo, 625 credits) covers ~52s of Gen-4.5 (12 credits/s) or ~104s of Gen-4 Turbo"}, d: "海外综合能力较均衡的一档，强项在后期：Aleph 2.0 支持先预览单帧再整段渲染，Act-Two 可迁移实拍表演。平台已接入 Seedance 2.5、Kling 4.0、HappyWan 与 Nano Banana Pro。", t: ["Gen-4.5", "Aleph 2.0", "帧级编辑"] },
   { c: "model", rg: "intl", n: "Muse", o: "Meta", u: "muse.ai", v: "unchecked", k: "原生音画同步、4–30 秒单镜，多镜头自动拼接与对话式改片", of: {"tier": "official-free", "zh": "免费档可用（用量限额未公开）", "en": "Free tier available (limits unpublished)", "verifiedAt": "2026-12-19", "expiresAt": null}, lu: {"key": "muse-video-2", "date": "2026-12-16", "zh": "Muse Video 2 / Muse Image 2 发布", "en": "Muse Video 2 and Muse Image 2 launched"}, bt: {"zh": "消费端只出 720p / 24fps；API 输入视频同样按秒计费，重试成本翻倍", "en": "Consumer output is 720p / 24fps only; API bills input video per second too"}, d: "Meta 于 2026-12-16 为个人 AI 智能体 Muse 上线视频与图像生成。Muse Video 2 单条 4–30 秒、720p、原生同步音画，支持 20 图 + 5 视频 + 5 音频参考、尾帧续写与多轮自然语言改片；API 每秒 $0.08（≈¥0.54），Muse Image 2 每张 $0.01。", t: ["Muse Video 2", "原生音频", "30 秒"] },
   { c: "model", rg: "intl", n: "Google Veo 3.1 / Flow", o: "Google", u: "labs.google", v: "unchecked", k: "物理材质最真实、原生音画同步，Flow 按镜头编排", d: "画质与同帧口型的参照标准。最高 4K、最长约 2 分钟，Flow 为其导演式操作界面。按量计费，短镜头成本可控，批量生成费用较高。", t: ["Veo 3.1", "原生音频", "4K"] },
   { c: "model", rg: "intl", n: "Luma Dream Machine", o: "Luma AI", u: "lumalabs.ai", v: "unchecked", k: "图生视频最多 16 个关键帧、16 位色彩，氛围感强", d: "Ray 3.2 强在图生视频的氛围表现与关键帧控制，并聚合 Kling 4.0、Seedance 2.5、MiniMax H3 等第三方模型。Plus 30 美元/月起。", t: ["Ray 3.2", "关键帧", "氛围感"] },
@@ -69,15 +69,19 @@ window.SITES = [
   { c: "model", rg: "intl", n: "Higgsfield", o: "Higgsfield AI", u: "higgsfield.ai", v: "ok", k: "30+ 模型一账通，Soul ID 锁人设、Cinema Studio 控运镜", d: "30+ 模型的聚合器，强项是广告与短片：Soul ID 固定人设、Cinema Studio 4.0 控制运镜、Lipsync Studio 配音，统一按积分结算。", t: ["30+ 模型", "Soul ID", "15 美元/月起"] },
   { c: "model", rg: "intl", n: "Krea", o: "Krea AI", u: "krea.ai", v: "unchecked", k: "64+ 模型实时对比，可训练 LoRA 锁定角色", of: {"tier": "official-free", "zh": "每日 100 计算单元", "en": "100 compute units per day", "verifiedAt": "2026-12-19", "expiresAt": null}, bt: {"zh": "全量视频模型需 Pro 档（$42/月）", "en": "All video models need Pro ($42/mo)"}, d: "实时生成与多模型试验平台，覆盖 Seedance 2.5、Kling 4.0 与 Nano Banana 系列；Basic 9 美元/月起，年付 $5.25 起。", t: ["实时生成", "9 美元/月起", "多模型"] },
   { c: "model", rg: "intl", n: "Magnific（Freepik）", o: "Freepik", u: "magnific.ai", v: "ok", k: "模型覆盖最广，2.5 亿版权素材与 Spaces 节点画布", d: "模型覆盖 Seedance 2.5、Kling 4.0、Wan 3.0、HappyWan、MAGI-2、Veo 3.1、MiniMax H3 与 Nano Banana 3 等，另提供图库授权、节点画布 Spaces 与 API。", t: ["模型最全", "节点画布", "图库授权"] },
-  { c: "model", rg: "intl", n: "Pollo AI", o: "Pollo", u: "pollo.ai", v: "unchecked", k: "多模型一站式聚合，套餐档位灵活", of: {"tier": "official-free", "zh": "提供免费额度", "en": "Free credits available", "verifiedAt": "2026-12-19", "expiresAt": null}, bt: {"zh": "聚合平台单价高于直购，促销价波动大", "en": "Aggregator pricing runs above direct; promos fluctuate"}, d: "短视频场景下模型覆盖较全的聚合站，几乎集齐主流模型，适合不愿逐个订阅的用户。", t: ["聚合站", "短视频", "多模型"] },
+  { c: "model", rg: "intl", n: "Pollo AI", o: "Pollo", u: "pollo.ai", v: "unchecked", k: "多模型一站式聚合，套餐档位灵活", of: {"tier": "official-free", "zh": "提供免费额度", "en": "Free credits available", "verifiedAt": "2026-12-19", "expiresAt": null}, bt: {"zh": "聚合平台单价高于直购，促销价波动大；订阅积分不结转", "en": "Aggregator pricing runs above direct and promos fluctuate; subscription credits do not roll over"}, d: "短视频场景下模型覆盖较全的聚合站：Lite $15/月（年付 $12，400 积分）、Pro $29/月、Ultra $129/月，已上线 Seedance 2.6 与 Kling 4.5 Preview；Free 档 20 积分，订阅积分不结转。", t: ["聚合站", "短视频", "多模型"] },
   { c: "model", rg: "intl", n: "Kavel AI", o: "Kavel", u: "www.kavel.ai", v: "ok", k: "33 个图像与视频模型一账通，生成前先显示积分成本", of: {"tier": "official-free", "zh": "20 注册积分 + 每日签到（约 100/周）；免登录可用免费引擎", "en": "20 sign-in credits + daily check-in (~100/week); free engine without an account", "verifiedAt": "2026-12-19", "expiresAt": null}, bt: {"zh": "免费档带水印、无商用授权；按积分计价，单秒成本要自己折算", "en": "Free tier is watermarked with no commercial licence; credits pricing hides the real per-second cost"}, d: "浏览器端聚合站：18 个图像模型 + 15 个视频模型共用一个积分账本，含 Seedance 2.5 / 2.0、Veo 3.1、Kling 4.0 / 3.0、LTX 2.5、MiniMax H3、FLUX 3、Wan 3.0，以及 Nano Banana 2 / Pro、GPT Image 2、Seedream 5.0 Lite 等；生成前显示积分成本，失败自动退积分。运营方为个人独资的 Kavel，底层经 KIE.ai、PoYo 路由。", t: ["Seedance 2.5", "33 模型", "积分一账通"] },
-  { c: "onestop", rg: "intl", n: "LTX Studio", o: "Lightricks", u: "ltx.studio", v: "ok", k: "分镜到时间线剪辑的完整叙事流水线", of: {"tier": "official-free", "zh": "一次性 800 积分（个人使用）", "en": "800 credits once (personal use)", "verifiedAt": "2026-12-19", "expiresAt": null}, bt: {"zh": "学习曲线较陡，Lite 档不含商用授权", "en": "Steep learning curve; no commercial licence on Lite"}, d: "海外较完整的剧本到导出叙事流水线：分镜、Elements 资产、时间线剪辑与音效设计在同一工作台，当前模型为 LTX-2.5，Standard 档起含 Kling 3.0 Pro、Seedance 2.0、Nano Banana 2。学习曲线较陡。", t: ["分镜流水线", "LTX-2.3", "35 美元/月起"] },
+  {"c":"model","rg":"intl","n":"WaveSpeedAI","o":"WaveSpeedAI","u":"wavespeed.ai","v":"ok","k":"按秒 API 计费的模型聚合层，Wan 3.0 $0.045/秒起","of":{"tier":"official-free","zh":"免注册可用免费工具","en":"Free tools without sign-up","verifiedAt":"2026-12-19","expiresAt":null},"bt":{"zh":"偏 API 与开发者调用，无完整时间线剪辑","en":"API/developer-oriented; no full timeline editing"},"d":"面向开发者的视频与图像模型 API 聚合：Wan 3.0 $0.045/秒、MAGI-2 $0.08/秒、Seedance 2.6 Flash $0.144/秒、Seedance 2.6 $0.342/秒，按秒计费、无需订阅；站内另有免费工具可直接试用。","t":["按秒 API","Wan 3.0","Seedance 2.6","0.045 美元/秒起"]},
+  {"c":"model","rg":"intl","n":"OpenArt","o":"OpenArt","u":"openart.ai","v":"ok","k":"图像与视频一体的创作平台，Free 试用 + 分级订阅","of":{"tier":"official-free","zh":"Free 档可试用","en":"Free trial available","verifiedAt":"2026-12-19","expiresAt":null},"bt":{"zh":"Starter 不含商用授权，商用与加购积分需 Plus 起；未用完积分周期结束清零","en":"Starter excludes commercial rights (Plus or above needed); unused credits expire each cycle"},"d":"图像与视频一体的创作平台：Free 可试用，订阅 Starter $14/月、Plus $34/月、Pro $56/月、Wonder $240/月；商用授权从 Plus 档开始。","t":["图像+视频","Free 试用","14 美元/月起"]},
+  {"c":"model","rg":"intl","n":"getimg.ai","o":"getimg.ai","u":"getimg.ai","v":"ok","k":"图像起家的全模型视频工作台，支持 Veo 3.1 / Kling / Seedance / Wan / MiniMax H3","of":{"tier":"official-free","zh":"免费试用额度","en":"Free trial credits","verifiedAt":"2026-12-19","expiresAt":null},"bt":{"zh":"Entry 仅含部分精选模型，全模型池从 Core $35/月 起","en":"Entry covers only selected models; the full roster starts at Core $35/mo"},"d":"从图像生成扩展到视频的工作台，视频侧支持 Veo 3.1、Kling、Seedance、Wan 与 MiniMax H3。订阅 Entry $15/月、Core $35/月、Plus $79/月、Ultra $199/月。","t":["Veo 3.1","全模型池","15 美元/月起"]},
+  { c: "onestop", rg: "intl", n: "LTX Studio", o: "Lightricks", u: "ltx.io", v: "ok", k: "分镜到时间线剪辑的完整叙事流水线", of: {"tier": "official-free", "zh": "一次性 800 积分（个人使用）", "en": "800 credits once (personal use)", "verifiedAt": "2026-12-19", "expiresAt": null}, bt: {"zh": "学习曲线较陡，Lite 档不含商用授权", "en": "Steep learning curve; no commercial licence on Lite"}, d: "海外较完整的剧本到导出叙事流水线：分镜、Elements 资产、时间线剪辑与音效设计在同一工作台，当前模型为 LTX-2.5，Standard 档起含 Kling 3.0 Pro、Seedance 2.0、Nano Banana 2。学习曲线较陡。", t: ["分镜流水线", "LTX-2.3", "35 美元/月起"] },
   { c: "onestop", rg: "intl", n: "Morphic", o: "Morphic", u: "morphic.today", v: "unchecked", k: "Agent 自动编排多模型并行生成，实时画布", d: "智能体式 Copilot：提交需求后由其规划步骤、为每一步选择模型并发生成，在同一实时画布上完成剪辑。适合团队批量生产。", t: ["Agent 编排", "实时画布", "团队协作"] },
   { c: "onestop", rg: "intl", n: "Soup.video", o: "Soup", u: "soup.video", v: "ok", k: "AI 导演式规划分镜与节奏，按次付费", d: "定位导演而非生成：给出想法与限制，由系统决定故事、覆盖、节奏及各镜头使用的模型。按次付费，1 积分 = 0.01 美元。", t: ["AI 导演", "按次付费", "不订阅"] },
   { c: "onestop", rg: "intl", n: "Sky Studio", o: "Sky Studio", u: "skystudioai.com", v: "ok", k: "角色四视图与对话式分镜，积分不过期", d: "影视画布：通过对话写故事、拆分镜，每个镜头自动附带角色参考图。不订阅、积分不过期，且不使用用户数据训练模型。", t: ["角色四视图", "积分不过期", "隐私承诺"] },
-  { c: "onestop", rg: "intl", n: "HypeStudio", o: "Supercent（韩）", u: "hypestudio.ai", v: "ok", k: "一句话生成整部短剧（封闭测试）", d: "韩国 Supercent 于 12-14 开启封闭测试的 AI 短剧制作工具，主打一句话生成完整短剧或漫剧。配套的 HypeReels 属发行端，此处仅收录制作工具。", t: ["一句话成剧", "封闭测试", "英语市场"] },
+  { c: "onestop", rg: "intl", n: "HypeStudio", o: "Supercent（韩）", u: "hypestudio.ai", v: "ok", k: "一句话生成整部短剧（封闭测试）", d: "韩国 Supercent 旗下的 AI 短剧与自动发布工具，官网首页已从「一句话成剧」转向增长自动化（系列、短视频、自动发布）；价格页未公开具体数字，待人工复核。", t: ["一句话成剧", "封闭测试", "英语市场"] },
   { c: "light", rg: "intl", n: "CapCut", o: "字节跳动", u: "capcut.com", v: "ok", k: "剪辑与 AI 生成一体，TikTok 原生工作流", of: {"tier": "official-free", "zh": "免费档可用，注册送 200 积分", "en": "Free tier + 200 sign-up credits", "verifiedAt": "2026-12-19", "expiresAt": null}, lu: {"key": "seedance-2.6", "date": "2026-12-18", "zh": "Seedance 2.6 入口上线", "en": "Seedance 2.6 entry added"}, bt: {"zh": "深度定制受模板限制，品牌方需注意数据合规", "en": "Templates limit deep customisation; check data compliance"}, d: "剪映国际版，TikTok 原生工作流，内置 Seedance 2.0 Mini 生成。免费档可用，Pro 19.99 美元/月（1,200 积分），Ultra 79 美元/月。品牌方需注意数据合规。", t: ["免费起", "TikTok 原生", "9.99 美元/月"] },
   { c: "light", rg: "intl", n: "Captions", o: "Captions", u: "captions.ai", v: "ok", k: "移动端口播、自动字幕与眼神校正，30+ 语言配音", d: "移动端优先的 AI 剪辑与口播工具，支持自动字幕、眼神校正与数字人。适合个人移动端批量产出。", t: ["移动端", "自动字幕", "数字人"] },
+  {"c":"light","rg":"intl","n":"Creatify","o":"Creatify","u":"creatify.ai","v":"ok","k":"电商 URL 转 UGC 口播广告，15 秒广告约耗 5 积分","of":{"tier":"official-free","zh":"Free：每月 10 积分","en":"Free: 10 credits per month","verifiedAt":"2026-12-19","expiresAt":null},"bt":{"zh":"聚焦电商 URL 转 UGC 口播广告，不适合剧情漫剧","en":"Built for e-commerce URL-to-UGC ads; not suited to narrative comic drama"},"d":"把商品链接转成 UGC 口播广告的一键成片工具，15 秒广告约耗 5 积分。订阅 Free 10 积分/月、Starter $15/月、Pro $55/月、Ultra $95/月、Business $195/月起。","t":["电商口播","URL 转视频","15 美元/月起"]},
   { c: "single", rg: "intl", n: "Synthesia", o: "Synthesia", u: "synthesia.io", v: "ok", k: "企业培训数字人，140+ 语言，可导出 SCORM", of: {"tier": "official-free", "zh": "Basic 免费约 10 分钟/月（带水印）", "en": "Basic: ~10 free minutes/mo (watermarked)", "verifiedAt": "2026-12-19", "expiresAt": null}, bt: {"zh": "数字人仍有 AI 感，只适合口播类内容", "en": "Avatars still feel AI; best for presenter-style video"}, d: "输入脚本输出带配音的数字人视频，支持 140+ 语言。Basic 免费（带水印），Starter 29 美元/月起。企业培训与内部沟通的常用工具，不面向剧情创作。", t: ["数字人", "30+ 语言", "企业"] },
   { c: "single", rg: "intl", n: "HeyGen", o: "HeyGen", u: "heygen.com", v: "unchecked", k: "175+ 语言口型翻译与数字人口播，Pro 档支持 4K", of: {"tier": "official-free", "zh": "每月 3 条带水印视频", "en": "3 watermarked videos per month", "verifiedAt": "2026-12-19", "expiresAt": null}, bt: {"zh": "口型翻译每分钟扣 6–10 积分，量大需 Pro 档", "en": "Lip-sync dubbing uses 6–10 credits/min; volume needs Pro"}, d: "数字人口播与多语言翻译配音，支持 175+ 语言与方言；Pro 档起可用 Seedance 2.5、Veo 3.1 与 4K 导出。人脸与声音克隆需注意授权合规。", t: ["数字人", "翻译配音", "营销"] },
   { c: "single", rg: "intl", n: "D-ID", o: "D-ID", u: "d-id.com", v: "ok", k: "说话头 API，轻量嵌入自有系统", of: {"tier": "official-free", "zh": "提供试用额度", "en": "Trial credits available", "verifiedAt": "2026-12-19", "expiresAt": null}, bt: {"zh": "只做说话头，功能较单一", "en": "Talking-head only; narrow feature set"}, d: "说话头（talking head）API，可将单张照片合成为讲话人物。更适合嵌入自有系统。", t: ["API", "talking head", "轻量"] },
@@ -101,11 +105,11 @@ window.SCENES = [
         "n": "MAGI-2",
         "price": {
           "zh": "¥0.5/秒",
-          "en": "¥0.5/s"
+          "en": "$0.07/s"
         },
         "bill": {
           "zh": "180 秒约 ¥90 · 含重试 ¥225",
-          "en": "180s ≈ ¥90 · retries ≈ ¥225"
+          "en": "180s ≈ $13.4 · retries ≈ $33.6"
         },
         "note": {
           "zh": "1080p 最低单价，适合铺量",
@@ -120,11 +124,11 @@ window.SCENES = [
         },
         "price": {
           "zh": "¥0.6–1.2/秒",
-          "en": "¥0.6–1.2/s"
+          "en": "$0.09–0.18/s"
         },
         "bill": {
           "zh": "180 秒约 ¥108–216 · 含重试 ¥270–540",
-          "en": "180s ≈ ¥108–216 · retries ≈ ¥270–540"
+          "en": "180s ≈ $16.1–32.2 · retries ≈ $40.3–80.6"
         },
         "note": {
           "zh": "国内低价档，需自接 API",
@@ -139,11 +143,11 @@ window.SCENES = [
         },
         "price": {
           "zh": "¥1.2/秒",
-          "en": "¥1.2/s"
+          "en": "$0.18/s"
         },
         "bill": {
           "zh": "180 秒约 ¥216 · 含重试 ¥540",
-          "en": "180s ≈ ¥216 · retries ≈ ¥540"
+          "en": "180s ≈ $32.2 · retries ≈ $80.6"
         },
         "note": {
           "zh": "带原生音频，4–30 秒",
@@ -201,11 +205,11 @@ window.SCENES = [
         },
         "price": {
           "zh": "¥1.2/秒",
-          "en": "¥1.2/s"
+          "en": "$0.18/s"
         },
         "bill": {
           "zh": "15 秒约 ¥18",
-          "en": "15s ≈ ¥18"
+          "en": "15s ≈ $2.7"
         },
         "note": {
           "zh": "原生音频，适合产品镜头",
@@ -231,11 +235,11 @@ window.SCENES = [
         },
         "price": {
           "zh": "¥6.0/秒（4K）",
-          "en": "¥6.0/s (4K)"
+          "en": "$0.9/s (4K)"
         },
         "bill": {
           "zh": "15 秒 4K 约 ¥90",
-          "en": "15s 4K ≈ ¥90"
+          "en": "15s 4K ≈ $13.4"
         },
         "note": {
           "zh": "原生 4K，支持视频编辑与续写",
@@ -247,11 +251,11 @@ window.SCENES = [
         "n": "Veo 3.1",
         "price": {
           "zh": "¥6.43/秒",
-          "en": "¥6.43/s"
+          "en": "$0.96/s"
         },
         "bill": {
           "zh": "15 秒约 ¥96",
-          "en": "15s ≈ ¥96"
+          "en": "15s ≈ $14.3"
         },
         "note": {
           "zh": "物理材质与原生音频标杆",
@@ -263,11 +267,11 @@ window.SCENES = [
         "n": "Runway Gen-4.5",
         "price": {
           "zh": "¥0.64–1.93/秒",
-          "en": "¥0.64–1.93/s"
+          "en": "$0.1–0.29/s"
         },
         "bill": {
           "zh": "15 秒约 ¥10–29",
-          "en": "15s ≈ ¥10–29"
+          "en": "15s ≈ $1.5–4.3"
         },
         "note": {
           "zh": "Aleph 帧级编辑与电影感",
@@ -290,7 +294,7 @@ window.SCENES = [
         "n": "MAGI-2",
         "price": {
           "zh": "¥0.5/秒",
-          "en": "¥0.5/s"
+          "en": "$0.07/s"
         },
         "bill": {
           "zh": "1080p，按秒计费",
@@ -309,7 +313,7 @@ window.SCENES = [
         },
         "price": {
           "zh": "¥0.6–1.2/秒",
-          "en": "¥0.6–1.2/s"
+          "en": "$0.09–0.18/s"
         },
         "bill": {
           "zh": "第三方口径区间",
@@ -328,11 +332,11 @@ window.SCENES = [
         },
         "price": {
           "zh": "¥0.6/秒（720p）",
-          "en": "¥0.6/s (720p)"
+          "en": "$0.09/s (720p)"
         },
         "bill": {
           "zh": "720p ¥0.6 / 1080p ¥1.2",
-          "en": "720p ¥0.6 / 1080p ¥1.2"
+          "en": "720p $0.09 / 1080p $0.18"
         },
         "note": {
           "zh": "官方 API，12-18 上线",
@@ -378,8 +382,8 @@ window.SCENES = [
     if (kling) ad.items.push(JSON.parse(JSON.stringify(kling)));
     ad.items.push({
       n: { zh: "Veo 3.1 Fast", en: "Veo 3.1 Fast" },
-      price: { zh: "¥1.01/秒", en: "¥1.01/s" },
-      bill: { zh: "15 秒约 ¥15", en: "15s ≈ ¥15" },
+      price: { zh: "¥1.01/秒", en: "$0.15/s" },
+      bill: { zh: "15 秒约 ¥15", en: "15s ≈ $2.2" },
       note: { zh: "带音频，仅 API 渠道", en: "With audio, API-only" },
       href: "pricing.html",
       ps: [1.01, 1.01]

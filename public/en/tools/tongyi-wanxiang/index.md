@@ -41,7 +41,7 @@ Tongyi Wanxiang sits in the "Video Generation Models" layer: E-commerce, enterpr
 
 ## Same category
 
-[Jimeng (Dreamina)](https://aividcost.com/en/tools/jimeng/) [Kling AI](https://aividcost.com/en/tools/kling-ai/) [Zhipu Qingying](https://aividcost.com/en/tools/zhipu-qingying/) [Vidu](https://aividcost.com/en/tools/vidu/) [PixVerse](https://aividcost.com/en/tools/pixverse/) [SkyReels](https://aividcost.com/en/tools/skyreels/) [Hailuo AI](https://aividcost.com/en/tools/hailuo-ai/) [Runway](https://aividcost.com/en/tools/runway/) [Higgsfield](https://aividcost.com/en/tools/higgsfield/) [All Video Generation Models →](https://aividcost.com/en/category/models.html)
+[Jimeng (Dreamina)](https://aividcost.com/en/tools/jimeng/) [Kling AI](https://aividcost.com/en/tools/kling-ai/) [Zhipu Qingying](https://aividcost.com/en/tools/zhipu-qingying/) [Vidu](https://aividcost.com/en/tools/vidu/) [PixVerse](https://aividcost.com/en/tools/pixverse/) [SkyReels](https://aividcost.com/en/tools/skyreels/) [Hailuo AI](https://aividcost.com/en/tools/hailuo-ai/) [Runway](https://aividcost.com/en/tools/runway/) [Higgsfield](https://aividcost.com/en/tools/higgsfield/) [WaveSpeedAI](https://aividcost.com/en/tools/wavespeed-ai/) [OpenArt](https://aividcost.com/en/tools/openart/) [getimg.ai](https://aividcost.com/en/tools/getimg-ai/) [All Video Generation Models →](https://aividcost.com/en/category/models.html)
 
 ## FAQ
 

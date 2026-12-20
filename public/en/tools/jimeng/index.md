@@ -41,7 +41,7 @@ Jimeng (Dreamina) sits in the "Video Generation Models" layer: Cinematic shorts,
 
 ## Same category
 
-[Kling AI](https://aividcost.com/en/tools/kling-ai/) [Zhipu Qingying](https://aividcost.com/en/tools/zhipu-qingying/) [Tongyi Wanxiang](https://aividcost.com/en/tools/tongyi-wanxiang/) [Vidu](https://aividcost.com/en/tools/vidu/) [PixVerse](https://aividcost.com/en/tools/pixverse/) [SkyReels](https://aividcost.com/en/tools/skyreels/) [Hailuo AI](https://aividcost.com/en/tools/hailuo-ai/) [Runway](https://aividcost.com/en/tools/runway/) [Higgsfield](https://aividcost.com/en/tools/higgsfield/) [All Video Generation Models →](https://aividcost.com/en/category/models.html)
+[Kling AI](https://aividcost.com/en/tools/kling-ai/) [Zhipu Qingying](https://aividcost.com/en/tools/zhipu-qingying/) [Tongyi Wanxiang](https://aividcost.com/en/tools/tongyi-wanxiang/) [Vidu](https://aividcost.com/en/tools/vidu/) [PixVerse](https://aividcost.com/en/tools/pixverse/) [SkyReels](https://aividcost.com/en/tools/skyreels/) [Hailuo AI](https://aividcost.com/en/tools/hailuo-ai/) [Runway](https://aividcost.com/en/tools/runway/) [Higgsfield](https://aividcost.com/en/tools/higgsfield/) [WaveSpeedAI](https://aividcost.com/en/tools/wavespeed-ai/) [OpenArt](https://aividcost.com/en/tools/openart/) [getimg.ai](https://aividcost.com/en/tools/getimg-ai/) [All Video Generation Models →](https://aividcost.com/en/category/models.html)
 
 ## FAQ
 

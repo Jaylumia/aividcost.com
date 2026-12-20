@@ -41,7 +41,7 @@ chatglm.cn。基础视频生成功能免费开放，可作为零成本起点。�
 
 ## 同类对比
 
-[即梦](https://aividcost.com/tools/jimeng/) [可灵 AI](https://aividcost.com/tools/kling-ai/) [通义万相](https://aividcost.com/tools/tongyi-wanxiang/) [Vidu](https://aividcost.com/tools/vidu/) [PixVerse](https://aividcost.com/tools/pixverse/) [SkyReels](https://aividcost.com/tools/skyreels/) [海螺 AI](https://aividcost.com/tools/hailuo-ai/) [Runway](https://aividcost.com/tools/runway/) [Higgsfield](https://aividcost.com/tools/higgsfield/) [全部视频生成模型 →](https://aividcost.com/category/models.html)
+[即梦](https://aividcost.com/tools/jimeng/) [可灵 AI](https://aividcost.com/tools/kling-ai/) [通义万相](https://aividcost.com/tools/tongyi-wanxiang/) [Vidu](https://aividcost.com/tools/vidu/) [PixVerse](https://aividcost.com/tools/pixverse/) [SkyReels](https://aividcost.com/tools/skyreels/) [海螺 AI](https://aividcost.com/tools/hailuo-ai/) [Runway](https://aividcost.com/tools/runway/) [Higgsfield](https://aividcost.com/tools/higgsfield/) [WaveSpeedAI](https://aividcost.com/tools/wavespeed-ai/) [OpenArt](https://aividcost.com/tools/openart/) [getimg.ai](https://aividcost.com/tools/getimg-ai/) [全部视频生成模型 →](https://aividcost.com/category/models.html)
 
 ## 常见问题
 

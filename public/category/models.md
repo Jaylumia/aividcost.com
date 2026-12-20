@@ -1,5 +1,5 @@
 ---
-title: "视频生成模型：25 个平台收录与选型｜aividcost"
+title: "视频生成模型：28 个平台收录与选型｜aividcost"
 canonical: https://aividcost.com/category/models.html
 lang: zh-CN
 checked: 2026-12-19
@@ -7,7 +7,7 @@ checked: 2026-12-19
 
 # 视频生成模型
 
-底层生成引擎，输出画面，不含剧集组装能力。共 **25** 个平台，按收录顺序排列。
+底层生成引擎，输出画面，不含剧集组装能力。共 **28** 个平台，按收录顺序排列。
 
 ### 即梦 — 字节跳动 · ¥69/月起
 - 官网新人: 注册赠送积分（720P 带水印）
@@ -130,8 +130,8 @@ checked: 2026-12-19
 - 官网新人: 免费档一次性 125 积分
 - 能力标签: Gen-4.5 / Aleph 2.0 / 免费额度
 - 擅长: 电影感画质、Aleph 帧级编辑与表演迁移，多模型同账单
-- 避坑: 积分消耗快，Standard 仅够约 25 秒 Gen-4.5
-- 定价: Standard $15（625 积分） · Pro $35（2,250） / Max $95（9,500） · 年付 $12 / $28 / $76 / 平台已含 Seedance 2.5、Kling 4.0、HappyWan、Nano Banana Pro
+- 避坑: 积分消耗快，Standard（$15/月，625 积分）约够 52 秒 Gen-4.5（12 积分/秒）或 104 秒 Gen-4 Turbo
+- 定价: Standard $15（625 积分 ≈ 52 秒 Gen-4.5 或 104 秒 Gen-4 Turbo） · Pro $35（2,250） / Max $95（9,500） · 年付 $12 / $28 / $76 / 已接入 Seedance 2.6（128 积分/4s）、Kling 4.5 Preview（123 积分/5s）、HappyWan 等
 - 免费额度: Free：一次性 125 积分，永不过期
 - 链接: [完整评测与算账](https://aividcost.com/tools/runway/) · [runwayml.com](https://runwayml.com)
 
@@ -155,7 +155,7 @@ checked: 2026-12-19
 ### Luma Dream Machine — Luma AI · $30/月
 - 能力标签: Ray 3.2 / 关键帧
 - 擅长: 图生视频最多 16 个关键帧、16 位色彩，氛围感强
-- 定价: Plus $30（10,000 积分） · Pro $90（40,000） / Ultra $300（150,000）；覆盖 Luma 与第三方模型
+- 定价: Plus $30/月（10,000 积分） · Pro $90/月（40,000） / Ultra $300/月（150,000）；Ray 3.2 5 秒 720p 约 $0.30 / 1080p 约 $1.20；HDR 2× / HDR+EXR 3×
 - 免费额度: 定价页未列出免费档
 - 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [lumalabs.ai](https://lumalabs.ai)
 
@@ -164,7 +164,7 @@ checked: 2026-12-19
 - 能力标签: Pikaffects / 特效 / 免费额度
 - 擅长: 社媒特效模板与快节奏出片，单条成本低
 - 避坑: 免费与 Starter 档不支持商用，单条上限 30 秒
-- 定价: Starter $10（600 积分） · Creator $35（2,600） / Fancy $95（8,550）；接入 Seedance 2.5、HappyWan 等
+- 定价: Starter $10（600 积分，年付 $8） · Creator $35（2,600，年付 $28） / Fancy $95（8,550，年付 $76）；接入 Seedance 2.5、HappyWan、Kling Image 4.0 等
 - 免费额度: Free：全部模型、无水印，但不含商用授权
 - 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [pika.art](https://pika.art)
 
@@ -187,24 +187,24 @@ checked: 2026-12-19
 - 能力标签: 实时生成 / 多模型 / 免费额度
 - 擅长: 64+ 模型实时对比，可训练 LoRA 锁定角色
 - 避坑: 全量视频模型需 Pro 档（$42/月）
-- 定价: Basic $9（5,000 单元，年付 $5.25） · Pro $42（20,000，年付 $21） / Max $94（40,000，年付 $28）
+- 定价: Basic $9（5,000 单元，年付 $5.25） · Pro $42（20,000，年付 $21） / Max $140（60,000，年付 $42） · Business $200（80,000，年付 $96） / 已接入 Seedance 2.6 / Kling 4.5 Preview / MiniMax H3
 - 免费额度: Free：每日 100 计算单元
 - 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [krea.ai](https://krea.ai)
 
-### Magnific（Freepik） — Freepik · €16/月起
+### Magnific（Freepik） — Freepik · $20/月起
 - 能力标签: 模型最全 / 节点画布
 - 擅长: 模型覆盖最广，2.5 亿版权素材与 Spaces 节点画布
-- 定价: Premium €16（年付 €12，240K 积分/年） · Plus €36（年付 €27，600K） / Pro €88（年付 €66，1.5M）
+- 定价: Premium $20/月 · Premium+ $45/月 · Pro $110/月
 - 免费额度: 积分有效期 1 年，不清零
 - 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [magnific.ai](https://magnific.ai)
 
-### Pollo AI — Pollo · €13/月起
+### Pollo AI — Pollo · $15/月起
 - 官网新人: 提供免费额度
 - 能力标签: 聚合站 / 短视频 / 免费额度
 - 擅长: 多模型一站式聚合，套餐档位灵活
-- 避坑: 聚合平台单价高于直购，促销价波动大
-- 定价: Lite 约 €13/月（400 积分） · Pro 约 €25/月（800） / Ultra 约 €116/月（5,000）；常有折扣，以结算页为准
-- 免费额度: 有免费额度
+- 避坑: 聚合平台单价高于直购，促销价波动大；订阅积分不结转
+- 定价: Lite $15/月（年付 $12，400 积分） · Pro $29/月（800） / Ultra $129/月（5,000）；已上线 Seedance 2.6 与 Kling 4.5 Preview，订阅积分不结转 / 欧洲区结算显示 €13 / €25 / €116（年付）
+- 免费额度: Free：20 积分
 - 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [pollo.ai](https://pollo.ai)
 
 ### Kavel AI — Kavel · $8.33/月起
@@ -216,9 +216,36 @@ checked: 2026-12-19
 - 免费额度: 免费：20 注册积分 + 每日签到（约 100/周）；免登录可用免费引擎（带水印）
 - 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [kavel.ai](https://www.kavel.ai)
 
+### WaveSpeedAI — WaveSpeedAI · 按秒 $0.045 起
+- 官网新人: 免注册可用免费工具
+- 能力标签: 按秒 API / Wan 3.0 / 免费额度
+- 擅长: 按秒 API 计费的模型聚合层，Wan 3.0 $0.045/秒起
+- 避坑: 偏 API 与开发者调用，无完整时间线剪辑
+- 定价: Wan 3.0 $0.045/秒 · MAGI-2 $0.08/秒 / Seedance 2.6 Flash $0.144/秒 · Seedance 2.6 $0.342/秒
+- 免费额度: 免注册可用免费工具
+- 链接: [完整评测与算账](https://aividcost.com/tools/wavespeed-ai/) · [wavespeed.ai](https://wavespeed.ai)
+
+### OpenArt — OpenArt · Starter $14/月起
+- 官网新人: Free 档可试用
+- 能力标签: 图像+视频 / Free 试用 / 免费额度
+- 擅长: 图像与视频一体的创作平台，Free 试用 + 分级订阅
+- 避坑: Starter 不含商用授权，商用与加购积分需 Plus 起；未用完积分周期结束清零
+- 定价: Starter $14/月（4,000 积分，年付折合 $13） · Plus $34/月（12,000，年付 $26） / Pro $56/月（24,000，年付 $36） · Wonder $240/月（106,000，年付 $151）
+- 免费额度: Free 档可试用；商用授权从 Plus 起
+- 链接: [完整评测与算账](https://aividcost.com/tools/openart/) · [openart.ai](https://openart.ai)
+
+### getimg.ai — getimg.ai · Entry $15/月起
+- 官网新人: 免费试用额度
+- 能力标签: Veo 3.1 / 全模型池 / 免费额度
+- 擅长: 图像起家的全模型视频工作台，支持 Veo 3.1 / Kling / Seedance / Wan / MiniMax H3
+- 避坑: Entry 仅含部分精选模型，全模型池从 Core $35/月 起
+- 定价: Entry $15（8,000 积分） · Core $35（19,000 积分） · Plus $79（42,500） · Ultra $199（107,500） / Entry 仅精选模型；Core 起全模型（Veo 3.1 / Kling / Seedance / Wan / MiniMax H3）
+- 免费额度: 免费试用额度
+- 链接: [完整评测与算账](https://aividcost.com/tools/getimg-ai/) · [getimg.ai](https://getimg.ai)
+
 ## 相关阅读
 
-[全部 72 个平台 →](https://aividcost.com/index.html) [价格对照 →](https://aividcost.com/pricing.html) [Seedance 专题 →](https://aividcost.com/seedance/index.html) [三套工作流 →](https://aividcost.com/workflows/free-stack.html)
+[全部 76 个平台 →](https://aividcost.com/index.html) [价格对照 →](https://aividcost.com/pricing.html) [Seedance 专题 →](https://aividcost.com/seedance/index.html) [三套工作流 →](https://aividcost.com/workflows/free-stack.html)
 
 - **独立人工核验**: 价格与免费额度按官网公开页逐项核对，链接分「已核验 / 未检测 / 待核验」三态，不售卖排名。
 - **更新节奏**: Seedance 2.6 / 3.0 等版本变动 24 小时内更新；价格核对日期标注在每张卡片与价格页。

@@ -61,8 +61,8 @@ checked: 2026-12-19
 - 能力标签: 数字人 / 翻译配音 / 免费额度
 - 擅长: 175+ 语言口型翻译与数字人口播，Pro 档支持 4K
 - 避坑: 口型翻译每分钟扣 6–10 积分，量大需 Pro 档
-- 定价: Creator $29（600 积分） · Pro $49（1,000 积分） / Business $149（1,500 积分，另加席位 $20）
-- 免费额度: Free：每月 3 条带水印
+- 定价: Creator $29（600 积分） · Pro $49（1,000 积分；Seedance 2.5 / Veo 3.1 / 4K 导出） / Business $149（1,500 积分，另加席位 $20）；年付送 2 个月
+- 免费额度: Free：每月 3 条带水印视频（单条 1 分钟）
 - 链接: [完整评测与算账](https://aividcost.com/tools/heygen/) · [heygen.com](https://heygen.com)
 
 ### D-ID — D-ID · 按量
@@ -90,16 +90,16 @@ checked: 2026-12-19
 - 免费额度: Free：60 分钟媒体时长/月
 - 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [descript.com](https://descript.com)
 
-### Domo AI — Domo AI · 按积分
+### Domo AI — Domo AI · $9/月起
 - 能力标签: 视频转绘 / 真人转动漫
 - 擅长: 实拍整段转绘为动画，真人转动漫
-- 定价: 订阅 + 积分，按转绘时长扣
-- 免费额度: 有免费额度
+- 定价: Basic $9/月（年付，600 积分） · Standard $29/月（年付，2,200 积分） / 约 $0.013–0.015/积分；覆盖 DomoAI 2.6 / Seedance 2.6 / Kling 4.5 Preview / MiniMax H3
+- 免费额度: 快照未见明确免费档；积分可随时加购
 - 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [domoai.app](https://domoai.app)
 
 ## 相关阅读
 
-[全部 72 个平台 →](https://aividcost.com/index.html) [价格对照 →](https://aividcost.com/pricing.html) [Seedance 专题 →](https://aividcost.com/seedance/index.html) [三套工作流 →](https://aividcost.com/workflows/free-stack.html)
+[全部 76 个平台 →](https://aividcost.com/index.html) [价格对照 →](https://aividcost.com/pricing.html) [Seedance 专题 →](https://aividcost.com/seedance/index.html) [三套工作流 →](https://aividcost.com/workflows/free-stack.html)
 
 - **独立人工核验**: 价格与免费额度按官网公开页逐项核对，链接分「已核验 / 未检测 / 待核验」三态，不售卖排名。
 - **更新节奏**: Seedance 2.6 / 3.0 等版本变动 24 小时内更新；价格核对日期标注在每张卡片与价格页。

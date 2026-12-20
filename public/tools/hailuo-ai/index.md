@@ -41,7 +41,7 @@ hailuoai.com。H3 于 2026-07-31 发布、8 月开源。文本、图片、视频
 
 ## 同类对比
 
-[即梦](https://aividcost.com/tools/jimeng/) [可灵 AI](https://aividcost.com/tools/kling-ai/) [智谱清影](https://aividcost.com/tools/zhipu-qingying/) [通义万相](https://aividcost.com/tools/tongyi-wanxiang/) [Vidu](https://aividcost.com/tools/vidu/) [PixVerse](https://aividcost.com/tools/pixverse/) [SkyReels](https://aividcost.com/tools/skyreels/) [Runway](https://aividcost.com/tools/runway/) [Higgsfield](https://aividcost.com/tools/higgsfield/) [全部视频生成模型 →](https://aividcost.com/category/models.html)
+[即梦](https://aividcost.com/tools/jimeng/) [可灵 AI](https://aividcost.com/tools/kling-ai/) [智谱清影](https://aividcost.com/tools/zhipu-qingying/) [通义万相](https://aividcost.com/tools/tongyi-wanxiang/) [Vidu](https://aividcost.com/tools/vidu/) [PixVerse](https://aividcost.com/tools/pixverse/) [SkyReels](https://aividcost.com/tools/skyreels/) [Runway](https://aividcost.com/tools/runway/) [Higgsfield](https://aividcost.com/tools/higgsfield/) [WaveSpeedAI](https://aividcost.com/tools/wavespeed-ai/) [OpenArt](https://aividcost.com/tools/openart/) [getimg.ai](https://aividcost.com/tools/getimg-ai/) [全部视频生成模型 →](https://aividcost.com/category/models.html)
 
 ## 常见问题
 

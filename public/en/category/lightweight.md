@@ -1,5 +1,5 @@
 ---
-title: "Lightweight One-click: 8 AI video creation platforms compared"
+title: "Lightweight One-click: 9 AI video creation platforms compared"
 canonical: https://aividcost.com/en/category/lightweight.html
 lang: en
 checked: 2026-12-19
@@ -7,7 +7,7 @@ checked: 2026-12-19
 
 # Lightweight One-click
 
-Low-barrier tools for a first finished clip. **8** tools in this layer.
+Low-barrier tools for a first finished clip. **9** tools in this layer.
 
 ### CapCut — ByteDance · $19.99/mo
 - Site Perk: Free tier + 200 sign-up credits
@@ -18,6 +18,15 @@ Low-barrier tools for a first finished clip. **8** tools in this layer.
 - Free tier: Free：基础剪辑与模板，注册送 200 积分
 - Recent update: 12-18 Seedance 2.6 entry added
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [capcut.com](https://capcut.com)
+
+### Creatify — Creatify · From $15/mo
+- Site Perk: Free: 10 credits per month
+- Tags: Free tier
+- Strength: Turns product URLs into UGC talking-head ads
+- Watch out: Built for e-commerce URL-to-UGC ads; not suited to narrative comic drama
+- Pricing: Free 10 credits/mo · Starter $15/mo · Pro $55/mo · Ultra $95/mo · Business from $195/mo; a 15s ad uses ~5 credits; annual sale can bring Starter to $10 and Pro to $27 per month
+- Free tier: Free: 10 credits/mo
+- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/creatify/) · [creatify.ai](https://creatify.ai)
 
 ### Captions — Captions · Subscription
 - Strength: Mobile talking-head, auto captions, eye contact, 30+ language dubbing
@@ -46,9 +55,10 @@ Low-barrier tools for a first finished clip. **8** tools in this layer.
 - Free tier: 免费档可用
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html)
 
-### 灵绘 AI — China indie team · Check site
+### 灵绘 AI — China indie team · From ~$14.8/mo
 - Strength: Comic-drama workbench for individual creators
-- Pricing: Check site. Full plan list on the vendor site.
+- Pricing: Starter ¥99/mo (~100 standard images / 30s standard video) · Plus ¥199/mo (200 / 60s) · Pro ¥399/mo (400 / 150s); 5 standard images = 1s standard video
+- Free tier: No free tier; extra credits purchasable
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [linghuiai.net](https://linghuiai.net)
 
 ### 悠悠漫 — China indie team · Check site
@@ -64,7 +74,7 @@ Low-barrier tools for a first finished clip. **8** tools in this layer.
 
 ## Keep reading
 
-[All 72 tools →](https://aividcost.com/en/index.html) [Pricing comparison →](https://aividcost.com/en/pricing.html) [Seedance hub →](https://aividcost.com/en/seedance/index.html) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack.html)
+[All 76 tools →](https://aividcost.com/en/index.html) [Pricing comparison →](https://aividcost.com/en/pricing.html) [Seedance hub →](https://aividcost.com/en/seedance/index.html) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack.html)
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.

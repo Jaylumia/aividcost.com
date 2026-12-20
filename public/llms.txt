@@ -1,6 +1,6 @@
 # aividcost
 
-> AI 视频创作平台导航（中文 + English）：收录 72 个创作端工具（国内 48 / 海外 24），逐项标注单秒成本、官网新人免费额度、擅长与避坑短板。只收创作端，不含发行与分账平台；不售卖排名。
+> AI 视频创作平台导航（中文 + English）：收录 76 个创作端工具（国内 48 / 海外 28），逐项标注单秒成本、官网新人免费额度、擅长与避坑短板。只收创作端，不含发行与分账平台；不售卖排名。
 
 ## Markdown for agents
 
@@ -19,7 +19,7 @@
 - [Seedance 3.0](https://aividcost.com/seedance/3-0.html): not released; confirmed vs unannounced. Markdown: https://aividcost.com/seedance/3-0.md
 - [AI 短剧工作流](https://aividcost.com/workflows/free-stack.html): zero-budget / indie / studio stacks. Markdown: https://aividcost.com/workflows/free-stack.md
 - [关于 / About](https://aividcost.com/about.html): scope, three-state link verification, pricing check dates. Markdown: https://aividcost.com/about.md
-- [English home](https://aividcost.com/en/): all 72 tools in English. Markdown: https://aividcost.com/en/index.md
+- [English home](https://aividcost.com/en/): all 76 tools in English. Markdown: https://aividcost.com/en/index.md
 
 ## Notes
 

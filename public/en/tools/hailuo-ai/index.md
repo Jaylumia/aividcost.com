@@ -7,18 +7,18 @@ checked: 2026-12-19
 
 # What is Hailuo AI?
 
-MiniMax H3 with native stereo audio; change character, line or voice by chat; from ¥105/mo.
+MiniMax H3 with native stereo audio; change character, line or voice by chat; from $9.99/mo (global).
 
-Video Generation Models · MiniMax · Price From ¥105/mo · Verified · Checked 2026-12-18
+Video Generation Models · MiniMax · Price From $9.99/mo · Verified · Checked 2026-12-18
 
-- **Pricing**: From ¥105/mo
-- **Free tier**: Daily free quota; sign-up gift pack
+- **Pricing**: From $9.99/mo
+- **Free tier**: Daily free quota; starter credit pack
 - **Best for**: Dialogue
 - **Not for**: Projects needing a longer single take
 
 ## Hailuo AI in detail
 
-hailuoai.com. H3 launched Jul 31, 2026, open-sourced in August. Text, image, video and audio share one context; change character, background, line or voice in plain language. Membership is metered in shells: Basic ¥105/mo (promo ¥55, 1,000 shells), Standard ¥385/mo (promo ¥196, 4,500), Master ¥799/mo (promo ¥463, 10,000).
+hailuoai.com. H3 launched Jul 31, 2026, open-sourced in August. Text, image, video and audio share one context; change character, background, line or voice in plain language. Global plans (USD): Standard $9.99/mo, Pro $34.99, Master $79.99, Ultra $124.99, Max $199.99; the China app bills in shells (Basic ¥105/mo, promo ¥55, 1,000 shells; Standard ¥385; Master ¥799).
 
 Hailuo AI sits in the "Video Generation Models" layer: Dialogue, voice and lip-sync together; stylized mood pieces. If your need is "Projects needing a longer single take", it is not the right fit.
 
@@ -30,8 +30,8 @@ Hailuo AI sits in the "Video Generation Models" layer: Dialogue, voice and lip-s
 - **Models / capability**: MiniMax H3 (open-sourced)
 - **Length / cap**: 4–15s / 24fps
 - **Consistency / control**: 12 references · native dual-channel stereo · lip-sync
-- **Pricing**: Basic ¥105/mo (¥55 promo, 1,000 shells) · Standard ¥385/mo (¥196 promo, 4,500) · Master ¥799/mo (¥463 promo, 10,000)
-- **Free tier**: Daily free quota; sign-up gift pack
+- **Pricing**: Global: Standard $9.99 · Pro $34.99 · Master $79.99 · Ultra $124.99 · Max $199.99 per month (China app bills in shells from ¥105/mo)
+- **Free tier**: Daily free quota; starter credit pack
 - **Best for**: Dialogue, voice and lip-sync together; stylized mood pieces
 - **Not for**: Projects needing a longer single take
 - **Official site**: hailuoai.com
@@ -41,13 +41,13 @@ Hailuo AI sits in the "Video Generation Models" layer: Dialogue, voice and lip-s
 
 ## Same category
 
-[Jimeng (Dreamina)](https://aividcost.com/en/tools/jimeng/) [Kling AI](https://aividcost.com/en/tools/kling-ai/) [Zhipu Qingying](https://aividcost.com/en/tools/zhipu-qingying/) [Tongyi Wanxiang](https://aividcost.com/en/tools/tongyi-wanxiang/) [Vidu](https://aividcost.com/en/tools/vidu/) [PixVerse](https://aividcost.com/en/tools/pixverse/) [SkyReels](https://aividcost.com/en/tools/skyreels/) [Runway](https://aividcost.com/en/tools/runway/) [Higgsfield](https://aividcost.com/en/tools/higgsfield/) [All Video Generation Models →](https://aividcost.com/en/category/models.html)
+[Jimeng (Dreamina)](https://aividcost.com/en/tools/jimeng/) [Kling AI](https://aividcost.com/en/tools/kling-ai/) [Zhipu Qingying](https://aividcost.com/en/tools/zhipu-qingying/) [Tongyi Wanxiang](https://aividcost.com/en/tools/tongyi-wanxiang/) [Vidu](https://aividcost.com/en/tools/vidu/) [PixVerse](https://aividcost.com/en/tools/pixverse/) [SkyReels](https://aividcost.com/en/tools/skyreels/) [Runway](https://aividcost.com/en/tools/runway/) [Higgsfield](https://aividcost.com/en/tools/higgsfield/) [WaveSpeedAI](https://aividcost.com/en/tools/wavespeed-ai/) [OpenArt](https://aividcost.com/en/tools/openart/) [getimg.ai](https://aividcost.com/en/tools/getimg-ai/) [All Video Generation Models →](https://aividcost.com/en/category/models.html)
 
 ## FAQ
 
 #### How much does Hailuo AI cost?
 
-Basic ¥105/mo (¥55 promo, 1,000 shells) · Standard ¥385/mo (¥196 promo, 4,500) · Master ¥799/mo (¥463 promo, 10,000). Free tier: Daily free quota; sign-up gift pack.
+Global: Standard $9.99 · Pro $34.99 · Master $79.99 · Ultra $124.99 · Max $199.99 per month (China app bills in shells from ¥105/mo). Free tier: Daily free quota; starter credit pack.
 
 #### What is Hailuo AI best for?
 

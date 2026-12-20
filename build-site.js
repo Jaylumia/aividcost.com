@@ -40,7 +40,7 @@ function pinFirstEn(list) {
 }
 
 // 英文页：面向全球、支持英文界面与国际支付的工具排第一排，其余海外站次之，仅国内版最后；组内保持原顺序
-const EN_GLOBAL_FIRST = ["Runway", "可灵 AI", "海螺 AI", "即梦", "Vidu", "Luma Dream Machine", "Pika", "Google Veo 3.1 / Flow", "Muse", "Higgsfield", "Krea", "LTX Studio", "Kavel AI", "CapCut"];
+const EN_GLOBAL_FIRST = ["Runway", "可灵 AI", "海螺 AI", "即梦", "Vidu", "Luma Dream Machine", "Pika", "Google Veo 3.1 / Flow", "Muse", "Higgsfield", "Krea", "LTX Studio", "Kavel AI", "CapCut", "WaveSpeedAI", "OpenArt", "getimg.ai", "Creatify"];
 function orderEn(list) {
   const rank = s => { const i = EN_GLOBAL_FIRST.indexOf(s.n); return i >= 0 ? i : (s.rg === "intl" ? 1000 : 2000); };
   return list.map((s, i) => ({ s, i })).sort((a, b) => rank(a.s) - rank(b.s) || a.i - b.i).map(x => x.s);
@@ -555,9 +555,9 @@ function enHome() {
     <div class="rel"><a href="${R}en/category/${CAT_SLUG[c.id]}.html">Explore ${esc(EN.cats[c.id].name)} →</a></div></section>`;
   }).join("");
   const faq = [
-    ["Which AI video generator should I start with?", "For a first free clip try Jimeng (sign-up credits), Hailuo AI or Zhipu Qingying. If you will pay, Kling AI starts at ¥58/mo, Runway at $15/mo."],
-    ["How much does AI video cost per second?", "From about ¥0.5/sec (MAGI-2) and ¥1.2/sec (HappyWan) to ~¥6.43/sec (Veo 3.1 with audio). See the pricing page for a full table."],
-    ["Is Seedance better than Kling?", "Seedance 2.5 produces multi-shot scenes with dialogue in one pass; Kling 4.5 Preview is stronger on long continuous takes and costs far less per second via API."],
+    ["Which AI video generator should I start with?", "For a first free clip try Jimeng (sign-up credits), Hailuo AI or Zhipu Qingying. If you will pay, Kling AI Global starts at $10/mo and Runway at $15/mo."],
+    ["How much does AI video cost per second?", "From about $0.07/sec (MAGI-2) and $0.09/sec (Kling API) to ~$0.96/sec (Veo 3.1 with audio); Seedance 2.6 flagship runs $0.22–$0.90/sec. See the pricing page for a full table."],
+    ["Is Seedance better than Kling?", "Seedance 2.6 produces multi-shot scenes with dialogue in one pass; Kling 4.5 Preview is stronger on long continuous takes and costs far less per second via API."],
     ["What does the link status mean?", "Verified: the official URL was reachable from our test network; the check date is stamped in each row's hover panel. Unchecked: overseas sites our network could not reach; the URL comes from official sources. Pending: the product exists but its domain is unconfirmed, so no link is given."]
   ];
   const recent = window.pickUpdates ? window.pickUpdates(3) : SITES.filter(s => s.lu).sort((a, b) => b.lu.date.localeCompare(a.lu.date)).slice(0, 3);
@@ -580,7 +580,7 @@ function enHome() {
 
 <div class="radar-wrap" data-radar>
   <div class="radar radar-row" data-radar-list><span class="rl"><span class="rd-dot"></span>7-day updates</span>${radarItems}</div>
-  <div class="radar" data-radar-fallback hidden><span class="rl">Verified per-second lows</span><span class="rd-item"><span class="rd-tx">MAGI-2 ¥0.5/s (1080p)</span></span><span class="rd-item"><span class="rd-tx">Seedance 2.6 Flash ¥0.6/s (720p)</span></span><span class="rd-item"><span class="rd-tx">Kling API ¥0.6–1.2/s</span></span></div>
+  <div class="radar" data-radar-fallback hidden><span class="rl">Verified per-second lows</span><span class="rd-item"><span class="rd-tx">MAGI-2 $0.07/s (1080p)</span></span><span class="rd-item"><span class="rd-tx">Seedance 2.6 Flash $0.09/s (720p)</span></span><span class="rd-item"><span class="rd-tx">Kling API $0.09–0.18/s</span></span></div>
 </div>
 
 ${wb.mobileControlsHTML("en")}
@@ -591,11 +591,11 @@ ${wb.toolbarHTML("en")}
 <div class="empty" id="empty">No tools match these filters. Clear a filter and try again.</div>
 
 <section class="sec" id="deepdives">
-  <div class="sec-hd"><span class="idx">07</span><h2>Featured deep dives</h2><span class="nt">12 in-depth reviews: capability, pricing and who each is not for</span></div>
+  <div class="sec-hd"><span class="idx">06</span><h2>Featured deep dives</h2><span class="nt">${DETAILS.length} in-depth reviews: capability, pricing and who each is not for</span></div>
   <div class="deepnav">${DETAILS.map(n => `<a href="${R}en/tools/${DETAIL[n].slug}/">${esc((EN.tools[n] || {}).n || n)}</a>`).join("")}</div>
 </section>
 <section class="sec" id="faq">
-  <div class="sec-hd"><span class="idx">08</span><h2>FAQ</h2><span class="nt">Four things to ask before picking a tool</span></div>
+  <div class="sec-hd"><span class="idx">07</span><h2>FAQ</h2><span class="nt">Four things to ask before picking a tool</span></div>
   <div class="faq">${faq.map(f => `<details><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join("")}</div>
 </section>
 <footer class="ft">
@@ -616,9 +616,9 @@ build({ lang: "en", path: "en/index.html", og: "home", alt: { zh: "index.html", 
   desc: `A manually verified directory of ${SITES.length} AI video creation tools: ${cnN} Chinese and ${intlN} global platforms. Per-second pricing, link verification status and explicit not-for notes.`,
   jsonld: [{ "@context": "https://schema.org", "@type": "WebSite", "name": "aividcost", "url": DOM + "/en/", "inLanguage": "en" },
     { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
-      { "@type": "Question", "name": "Which AI video generator should I start with?", "acceptedAnswer": { "@type": "Answer", "text": "For a first free clip try Jimeng (sign-up credits), Hailuo AI or Zhipu Qingying. If you will pay, Kling AI starts at ¥58/mo, Runway at $15/mo." } },
-      { "@type": "Question", "name": "How much does AI video cost per second?", "acceptedAnswer": { "@type": "Answer", "text": "From about ¥0.5/sec (MAGI-2) and ¥1.2/sec (HappyWan) to ~¥6.43/sec (Veo 3.1 with audio). See the pricing page for a full table." } },
-      { "@type": "Question", "name": "Is Seedance better than Kling?", "acceptedAnswer": { "@type": "Answer", "text": "Seedance 2.5 produces multi-shot scenes with dialogue in one pass; Kling 4.5 Preview is stronger on long continuous takes and costs far less per second via API." } },
+      { "@type": "Question", "name": "Which AI video generator should I start with?", "acceptedAnswer": { "@type": "Answer", "text": "For a first free clip try Jimeng (sign-up credits), Hailuo AI or Zhipu Qingying. If you will pay, Kling AI Global starts at $10/mo and Runway at $15/mo." } },
+      { "@type": "Question", "name": "How much does AI video cost per second?", "acceptedAnswer": { "@type": "Answer", "text": "From about $0.07/sec (MAGI-2) and $0.09/sec (Kling API) to ~$0.96/sec (Veo 3.1 with audio); Seedance 2.6 flagship runs $0.22–$0.90/sec. See the pricing page for a full table." } },
+      { "@type": "Question", "name": "Is Seedance better than Kling?", "acceptedAnswer": { "@type": "Answer", "text": "Seedance 2.6 produces multi-shot scenes with dialogue in one pass; Kling 4.5 Preview is stronger on long continuous takes and costs far less per second via API." } },
       { "@type": "Question", "name": "What does the link status mean?", "acceptedAnswer": { "@type": "Answer", "text": "Verified: the official URL was reachable from our test network; the check date is stamped in each row's hover panel. Unchecked: overseas sites our network could not reach; the URL comes from official sources. Pending: the product exists but its domain is unconfirmed, so no link is given." } }
     ] }],
   body: () => enHome() });

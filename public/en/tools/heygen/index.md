@@ -12,7 +12,7 @@ Avatars and dubbing in 175+ languages; Pro adds Seedance 2.5 and 4K export.
 Single-step Tools · HeyGen · Price $29/mo · Unchecked · Checked 2026-12-18
 
 - **Pricing**: $29/mo
-- **Free tier**: 3 watermarked videos/mo
+- **Free tier**: 3 watermarked videos/mo (1 min each)
 - **Best for**: Talking heads
 - **Not for**: Storytelling or comic-drama production
 
@@ -30,8 +30,8 @@ HeyGen sits in the "Single-step Tools" layer: Talking heads, outbound marketing,
 - **Models / capability**: Avatars and talking-head video
 - **Length / cap**: Free: 3 watermarked videos/mo
 - **Consistency / control**: Multilingual voice dubbing · avatar cloning
-- **Pricing**: Creator $29 (600 credits) · Pro $49 (1,000) · Business $149 (1,500; extra seats $20)
-- **Free tier**: 3 watermarked videos/mo
+- **Pricing**: Creator $29 (600 credits) · Pro $49 (1,000; Seedance 2.5, Veo 3.1, 4K export) · Business $149 (1,500; extra seats $20); annual = 2 months free
+- **Free tier**: 3 watermarked videos/mo (1 min each)
 - **Best for**: Talking heads, outbound marketing, corporate training
 - **Not for**: Storytelling or comic-drama production
 - **Official site**: heygen.com
@@ -47,7 +47,7 @@ HeyGen sits in the "Single-step Tools" layer: Talking heads, outbound marketing,
 
 #### How much does HeyGen cost?
 
-Creator $29 (600 credits) · Pro $49 (1,000) · Business $149 (1,500; extra seats $20). Free tier: 3 watermarked videos/mo.
+Creator $29 (600 credits) · Pro $49 (1,000; Seedance 2.5, Veo 3.1, 4K export) · Business $149 (1,500; extra seats $20); annual = 2 months free. Free tier: 3 watermarked videos/mo (1 min each).
 
 #### What is HeyGen best for?
 

@@ -30,7 +30,7 @@ Runway 属于「视频生成模型」一类，适合：剪辑控制、电影感�
 - **支持模型 / 能力**: Gen-4.5 / Aleph 2.0 / Act-Two
 - **时长 / 上限**: Standard 625 积分/月（约 10 条 5 秒 Gen-4.5）
 - **一致性 / 控制**: 帧级编辑 · 表演捕捉 · 多模型聚合
-- **定价**: Standard $15（625 积分） · Pro $35（2,250） / Max $95（9,500） · 年付 $12 / $28 / $76 / 平台已含 Seedance 2.5、Kling 4.0、HappyWan、Nano Banana Pro
+- **定价**: Standard $15（625 积分 ≈ 52 秒 Gen-4.5 或 104 秒 Gen-4 Turbo） · Pro $35（2,250） / Max $95（9,500） · 年付 $12 / $28 / $76 / 已接入 Seedance 2.6（128 积分/4s）、Kling 4.5 Preview（123 积分/5s）、HappyWan 等
 - **免费额度**: Free：一次性 125 积分，永不过期
 - **适合谁**: 剪辑控制、电影感生成、需要多模型统一账单的团队
 - **不适合谁**: 只用单一模型、对价格敏感的个人
@@ -41,13 +41,13 @@ Runway 属于「视频生成模型」一类，适合：剪辑控制、电影感�
 
 ## 同类对比
 
-[即梦](https://aividcost.com/tools/jimeng/) [可灵 AI](https://aividcost.com/tools/kling-ai/) [智谱清影](https://aividcost.com/tools/zhipu-qingying/) [通义万相](https://aividcost.com/tools/tongyi-wanxiang/) [Vidu](https://aividcost.com/tools/vidu/) [PixVerse](https://aividcost.com/tools/pixverse/) [SkyReels](https://aividcost.com/tools/skyreels/) [海螺 AI](https://aividcost.com/tools/hailuo-ai/) [Higgsfield](https://aividcost.com/tools/higgsfield/) [全部视频生成模型 →](https://aividcost.com/category/models.html)
+[即梦](https://aividcost.com/tools/jimeng/) [可灵 AI](https://aividcost.com/tools/kling-ai/) [智谱清影](https://aividcost.com/tools/zhipu-qingying/) [通义万相](https://aividcost.com/tools/tongyi-wanxiang/) [Vidu](https://aividcost.com/tools/vidu/) [PixVerse](https://aividcost.com/tools/pixverse/) [SkyReels](https://aividcost.com/tools/skyreels/) [海螺 AI](https://aividcost.com/tools/hailuo-ai/) [Higgsfield](https://aividcost.com/tools/higgsfield/) [WaveSpeedAI](https://aividcost.com/tools/wavespeed-ai/) [OpenArt](https://aividcost.com/tools/openart/) [getimg.ai](https://aividcost.com/tools/getimg-ai/) [全部视频生成模型 →](https://aividcost.com/category/models.html)
 
 ## 常见问题
 
 #### Runway 多少钱？
 
-Standard $15（625 积分） · Pro $35（2,250） Max $95（9,500） · 年付 $12 / $28 / $76 平台已含 Seedance 2.5、Kling 4.0、HappyWan、Nano Banana Pro。免费额度：Free：一次性 125 积分，永不过期。
+Standard $15（625 积分 ≈ 52 秒 Gen-4.5 或 104 秒 Gen-4 Turbo） · Pro $35（2,250） Max $95（9,500） · 年付 $12 / $28 / $76 已接入 Seedance 2.6（128 积分/4s）、Kling 4.5 Preview（123 积分/5s）、HappyWan 等。免费额度：Free：一次性 125 积分，永不过期。
 
 #### Runway 适合做什么，不适合什么？
 

@@ -1,4 +1,4 @@
-/** 英文站内容层：分类、71 个工具的一句话英文描述、12 个详情页英文编辑字段、UI 文案。 */
+/** 英文站内容层：分类、76 个工具的一句话英文描述、12 个详情页英文编辑字段、UI 文案。 */
 window.EN = {
   cats: {
     model: { name: "Video Generation Models", note: "Foundation engines that generate footage; they do not assemble a drama" },
@@ -11,7 +11,7 @@ window.EN = {
   tools: {
     "即梦": { n: "Jimeng (Dreamina)", t: "ByteDance's flagship generator: Seedance 2.5 video plus Seedream images, wired into CapCut; from ¥69/mo." },
     "可灵 AI": { n: "Kling AI", t: "Kling 4.5 Preview: 45s single-shot generation, dozens of languages, strong camera control." },
-    "海螺 AI": { n: "Hailuo AI", t: "MiniMax H3 with native stereo audio; change character, line or voice by chat; from ¥105/mo." },
+    "海螺 AI": { n: "Hailuo AI", t: "MiniMax H3 with native stereo audio; change character, line or voice by chat; from $9.99/mo (global)." },
     "Vidu": { n: "Vidu", t: "Reference-to-video specialist with strong multi-subject consistency." },
     "通义万相": { n: "Tongyi Wanxiang", t: "Alibaba Wan 3.0 and HappyWan; open API, private deployment, 45s output." },
     "腾讯混元视频": { n: "Tencent HunyuanVideo", t: "HunyuanVideo 1.5, an 8.3B open-weights model you can run locally." },
@@ -30,9 +30,9 @@ window.EN = {
     "Pika": { n: "Pika", t: "Fast social effects plus Seedance 2.5 and HappyWan access; from $10/mo." },
     "Adobe Firefly Video": { n: "Adobe Firefly Video", t: "Commercially safe generation inside Adobe's workflow." },
     "Higgsfield": { n: "Higgsfield", t: "30+ models in one bill; Soul ID, Cinema Studio, Lipsync; from $9/mo yearly." },
-    "Krea": { n: "Krea", t: "Real-time multi-model canvas covering Seedance 2.5 and Kling 4.0; from $9/mo." },
-    "Magnific（Freepik）": { n: "Magnific (Freepik)", t: "Widest model roster plus stock licensing, Spaces canvas and API; from €16/mo." },
-    "Pollo AI": { n: "Pollo AI", t: "Aggregator with broad model coverage for short social video." },
+    "Krea": { n: "Krea", t: "Real-time multi-model canvas covering Seedance 2.6 and Kling 4.5 Preview; from $9/mo (annual $5.25)." },
+    "Magnific（Freepik）": { n: "Magnific (Freepik)", t: "Widest model roster plus stock licensing, Spaces canvas and API; from $20/mo." },
+    "Pollo AI": { n: "Pollo AI", t: "Aggregator with broad model coverage (Seedance 2.6, Kling 4.5 Preview); from $15/mo." },
     "Kavel AI": { n: "Kavel AI", t: "33 image and video models on one credit balance: Seedance 2.5, Veo 3.1, Kling 4.0, LTX 2.5, MiniMax H3; cost shown before you generate." },
 
     "小云雀 AI": { n: "Xiaoyunque AI", t: "ByteDance's script-to-episode agent; up to 100 episodes, 100k-character script upload." },
@@ -84,7 +84,11 @@ window.EN = {
     "D-ID": { n: "D-ID", t: "Talking-head API; put a face on any script." },
     "ElevenLabs": { n: "ElevenLabs", t: "Voice reference standard: cloning, dubbing, music and SFX; from $6/mo." },
     "Descript": { n: "Descript", t: "Edit video by editing text; voice cloning; Hobbyist $16/mo." },
-    "Domo AI": { n: "Domo AI", t: "Restyle live footage into animation or any art style." }
+    "Domo AI": { n: "Domo AI", t: "Restyle live footage or generate clips with Seedance 2.6, Kling 4.5 Preview and MiniMax H3; from $9/mo billed annually." },
+    "WaveSpeedAI": { n: "WaveSpeedAI", t: "Per-second model API: Wan 3.0 $0.045/s, MAGI-2 $0.08/s, Seedance 2.6 Flash $0.144/s and Seedance 2.6 $0.342/s; free tools need no sign-up." },
+    "OpenArt": { n: "OpenArt", t: "Image and video studio: Free trial plus Starter $14/mo, Plus $34/mo, Pro $56/mo and Wonder $240/mo." },
+    "getimg.ai": { n: "getimg.ai", t: "Image-first multi-model workbench covering Veo 3.1, Kling, Seedance, Wan and MiniMax H3; from $15/mo." },
+    "Creatify": { n: "Creatify", t: "Turns product URLs into UGC talking-head ads: a 15s ad uses ~5 credits; Free 10 credits/mo, Starter $15/mo." }
   },
   detail: {
     "即梦": { models: "Seedance 2.5 / Seedream (images)", cap: "30s per generation", cons: "Strong character consistency · smart canvas · native CapCut handoff", fit: "Cinematic shorts, multi-shot stories, storyboard previz, short-form social video", notFor: "Season-long serials (quota is tight); teams needing cross-episode asset management", note: "jimeng.jianying.com. 13.5M monthly actives in Q1 2026, #1 in video generation in China. Membership (Dec 2026): Basic ¥69/mo (725 credits), Standard ¥199/mo (2,210), Advanced ¥998/mo (12,320), Super ¥4,299/mo (54,600); Basic and Standard include unlimited Seedance 2.0 Fast / Mini. Seedance queues can reach tens of hours at peak." },
@@ -94,11 +98,16 @@ window.EN = {
     "Vidu": { models: "Vidu Q4 / S2", cap: "~16s, 2K / 4K", cons: "15 reference images + 3 reference audios · multi-subject consistency", fit: "Character acting, camera language, anime-style content", notFor: "Industrial batch production (better inside someone else's workflow)", note: "vidu.cn. Reference-to-video is the signature; first/last-frame control is precise. S2 adds avatars and live editing." },
     "PixVerse": { models: "V6 / C1 / R2", cap: "A few seconds per clip", cons: "Effect templates · Canvas node graph · CLI", fit: "Social effects, node workflows, batch scripting", notFor: "Long-form work needing Chinese script understanding or episode management", note: "pixverse.ai. Three model lines plus a CLI and Canvas node graph — built for programmatic use." },
     "SkyReels": { models: "SkyReels-V4", cap: "1080p / 32fps", cons: "Audio-video in one pass · avatars · AI music", fit: "Professional teams, quality-first, overseas release", notFor: "Users looking for a ready-made episode workflow", note: "skyreels.ai. Integrates Veo 3.1, Sora 2, Kling, Seedance and more; open-sourced V1, the first video model aimed at AI short drama in China. Paired with overseas distributor DramaWave." },
-    "海螺 AI": { models: "MiniMax H3 (open-sourced)", cap: "4–15s / 24fps", cons: "12 references · native dual-channel stereo · lip-sync", fit: "Dialogue, voice and lip-sync together; stylized mood pieces", notFor: "Projects needing a longer single take", note: "hailuoai.com. H3 launched Jul 31, 2026, open-sourced in August. Text, image, video and audio share one context; change character, background, line or voice in plain language. Membership is metered in shells: Basic ¥105/mo (promo ¥55, 1,000 shells), Standard ¥385/mo (promo ¥196, 4,500), Master ¥799/mo (promo ¥463, 10,000)." },
-    "Runway": { models: "Gen-4.5 / Aleph 2.0 / Act-Two", cap: "Standard: 625 credits/mo (~10 x 5s Gen-4.5 clips)", cons: "Frame-level editing · performance capture · multi-model aggregation", fit: "Editing control, cinematic generation, teams wanting many models on one bill", notFor: "Single-model users who are price sensitive", note: "runwayml.com. Standard $15 (625 credits) / Pro $35 (2,250) / Max $95 (9,500); yearly $12 / $28 / $76. Gen-4.5 is 60 credits per 5s; Aleph 2.0 is 140 per 5s; Kling 4.0 1080p is 118 per 5s. The platform now also hosts Seedance 2.5, HappyWan and Nano Banana Pro, plus App Studio, Runway Ads and an MCP server.  Community verdict: Gen-4.5's ceiling is widely praised and Aleph's frame-level edit is treated as the real moat; the recurring complaints are fast credit burn, peak-hour queues and slow support." },
+    "海螺 AI": { models: "MiniMax H3 (open-sourced)", cap: "4–15s / 24fps", cons: "12 references · native dual-channel stereo · lip-sync", fit: "Dialogue, voice and lip-sync together; stylized mood pieces", notFor: "Projects needing a longer single take", note: "hailuoai.com. H3 launched Jul 31, 2026, open-sourced in August. Text, image, video and audio share one context; change character, background, line or voice in plain language. Global plans (USD): Standard $9.99/mo, Pro $34.99, Master $79.99, Ultra $124.99, Max $199.99; the China app bills in shells (Basic ¥105/mo, promo ¥55, 1,000 shells; Standard ¥385; Master ¥799)." },
+    "Runway": { models: "Gen-4.5 / Aleph 2.0 / Act-Two", cap: "Standard: 625 credits/mo (~10 x 5s Gen-4.5 clips)", cons: "Frame-level editing · performance capture · multi-model aggregation", fit: "Editing control, cinematic generation, teams wanting many models on one bill", notFor: "Single-model users who are price sensitive", note: "runwayml.com. Standard $15 (625 credits) / Pro $35 (2,250) / Max $95 (9,500); yearly $12 / $28 / $76. Gen-4.5 is 60 credits per 5s (12 credits/s), so Standard's 625 credits cover ~52s of Gen-4.5 or ~104s of Gen-4 Turbo; Aleph 2.0 is 140 per 5s; Kling 4.0 1080p is 118 per 5s. The platform now also hosts Seedance 2.5, HappyWan and Nano Banana Pro, plus App Studio, Runway Ads and an MCP server.  Community verdict: Gen-4.5's ceiling is widely praised and Aleph's frame-level edit is treated as the real moat; the recurring complaints are fast credit burn, peak-hour queues and slow support." },
     "HeyGen": { models: "Avatars and talking-head video", cap: "Free: 3 watermarked videos/mo", cons: "Multilingual voice dubbing · avatar cloning", fit: "Talking heads, outbound marketing, corporate training", notFor: "Storytelling or comic-drama production", note: "heygen.com. Creator $29 (600 credits) / Pro $49 (1,000) / Business $149 (1,500; extra seats $20). 175+ languages and dialects; Pro unlocks Seedance 2.5, Veo 3.1 and 4K export. Avatar and voice cloning require consent and licensing care.  Community verdict: 175+ language lip-sync translation is its strongest selling point; lip-sync translation draws 6–10 credits per minute on Creator, so heavy localization needs Pro or above." },
     "ElevenLabs": { models: "TTS in 29+ languages / dubbing / SFX / music", cap: "Free: 10,000 credits/mo", cons: "Voice cloning · re-lip-sync dubbing", fit: "Voiceover, localization, audio-first content", notFor: "Visual generation (it is not a video model)", note: "elevenlabs.io. Starter $6 (30k credits) / Creator $22 (121k) / Pro $99 (600k) / Scale $299 (1.8M) / Business $990 (6M). The platform also covers music, sound effects and dubbing studio; voice quality is the industry benchmark.  Community verdict: G2 rating 4.7/5 from 500+ reviews and the most natural English voices in side-by-side tests; dubbing is billed per output language, so a 10-minute video localized into three languages consumes 30 minutes of quota." },
     "Higgsfield": { models: "30+ models (Cinema Studio 4.0, Soul ID and more)", cap: "Credit based", cons: "Character consistency · camera presets · lip-sync", fit: "Ads and short films, teams wanting many models in one bill", notFor: "Buyers optimizing purely for the cheapest single model", note: "higgsfield.ai. Plans (Dec 2026): Basic $9/mo (120 credits, yearly), Plus $49/mo or $25 yearly (1,000 credits), Ultra $129/mo or $45 yearly (3,000 credits). #1 in global AI video-generation site traffic in March 2026 (24.7M visits).  Community verdict: Soul ID identity lock and Marketing Studio (1,500+ ad templates) are the headline strengths; premium models such as Cinema Studio 4.0 burn credits quickly." }
+,
+    "WaveSpeedAI": { models: "Wan 3.0 / MAGI-2 / Seedance 2.6 / Seedance 2.6 Flash", cap: "Model-dependent (4–30s per run)", cons: "Per-second API billing · one key for several model families · free tools without sign-up", fit: "Developers and teams calling video models at volume or embedding them into products", notFor: "Teams that want a full timeline editor and episode management", note: "wavespeed.ai. Per-second API billing: Wan 3.0 $0.045/s, MAGI-2 $0.08/s, Seedance 2.6 Flash $0.144/s, Seedance 2.6 $0.342/s, with no subscription. Free browser tools work without an account." },
+    "OpenArt": { models: "Multi-model video and image generation", cap: "By model / credits", cons: "Image + video in one studio · several models on one plan · tiered subscriptions", fit: "Solo creators mixing image and video work, and anyone who wants to try it on a free tier", notFor: "Developers optimising for the lowest per-second API price; commercial use on the Starter tier", note: "openart.ai. Free trial available. Plans: Starter $14/mo, Plus $34/mo, Pro $56/mo, Wonder $240/mo. Starter excludes commercial rights — commercial use and credit top-ups start at Plus; unused credits reset to zero each cycle." },
+    "getimg.ai": { models: "Veo 3.1 / Kling / Seedance / Wan / MiniMax H3", cap: "By model / credits", cons: "Image-first workbench covering a full video model roster", fit: "Mixed image-and-video workflows and users comparing several models", notFor: "Buyers expecting Entry to unlock every model; teams needing a script-to-episode timeline", note: "getimg.ai. Plans: Entry $15/mo, Core $35/mo, Plus $79/mo, Ultra $199/mo. Supports Veo 3.1, Kling, Seedance, Wan and MiniMax H3. Entry only includes selected models — the full roster starts at Core $35/mo." },
+    "Creatify": { models: "E-commerce URL to UGC talking-head ads", cap: "Typical 15s ad uses ~5 credits", cons: "Product link to talking-head video · UGC templates · multilingual voiceover", fit: "E-commerce performance ads and bulk talking-head creative", notFor: "Narrative short dramas or comic-drama production", note: "creatify.ai. Free tier: 10 credits/mo. Plans: Starter $15/mo, Pro $55/mo, Ultra $95/mo, Business from $195/mo. A 15s ad uses about 5 credits. Built for e-commerce URL-to-UGC talking-head ads, not for narrative comic drama." }
   },
   price: {
     "即梦": { s: "From ¥69/mo", p: "Basic ¥69/mo (725 credits) · Standard ¥199/mo (2,210) · Advanced ¥998/mo (12,320) · Super ¥4,299/mo (54,600)", f: "Sign-up credits; unlimited Seedance 2.0 Fast / Mini on Basic and Standard" },
@@ -108,15 +117,30 @@ window.EN = {
     "Vidu": { s: "Credits", p: "Subscription + credit packs, metered by model and duration", f: "Free trial credits" },
     "PixVerse": { s: "Credits", p: "Subscription + credits with effect templates", f: "Free credits" },
     "SkyReels": { s: "Credits", p: "Subscription + credits; multi-model access", f: "Free trial credits" },
-    "海螺 AI": { s: "From ¥105/mo", p: "Basic ¥105/mo (¥55 promo, 1,000 shells) · Standard ¥385/mo (¥196 promo, 4,500) · Master ¥799/mo (¥463 promo, 10,000)", f: "Daily free quota; sign-up gift pack" },
-    "Runway": { s: "$15/mo", p: "Standard $15 (625 credits) · Pro $35 (2,250) · Max $95 (9,500); yearly $12 / $28 / $76. Also hosts Seedance 2.5, Kling 4.0, HappyWan, Nano Banana Pro", f: "Free: 125 credits once, never expire" },
+    "海螺 AI": {"s":"From $9.99/mo","p":"Global: Standard $9.99 · Pro $34.99 · Master $79.99 · Ultra $124.99 · Max $199.99 per month (China app bills in shells from ¥105/mo)","f":"Daily free quota; starter credit pack"},
+    "Runway": {"s":"$15/mo","p":"Standard $15/mo (625 credits ≈ 52s of Gen-4.5 or 104s of Gen-4 Turbo; annual $12) · Pro $35/mo (2,250; annual $28) · Max $95/mo (9,500; annual $76); Seedance 2.6 (128 credits/4s), Kling 4.5 Preview (123 credits/5s), HappyWan and more","f":"Free: 125 credits once, never expire"},
     "Muse": { s: "$0.08/sec", p: "Free in Muse app & Meta AI (limits unpublished) · Power $20/mo · Maximum $100/mo · API: Muse Video 2 $0.08/sec (input + output video billed), Muse Image 2 $0.01/image", f: "Free tier available, usage limits unpublished" },
-    "HeyGen": { s: "$29/mo", p: "Creator $29 (600 credits) · Pro $49 (1,000) · Business $149 (1,500; extra seats $20)", f: "Free: 3 watermarked videos/mo" },
+    "HeyGen": {"s":"$29/mo","p":"Creator $29 (600 credits) · Pro $49 (1,000; Seedance 2.5, Veo 3.1, 4K export) · Business $149 (1,500; extra seats $20); annual = 2 months free","f":"Free: 3 watermarked videos/mo (1 min each)"},
     "ElevenLabs": { s: "$22/mo", p: "Starter $6 (30k) · Creator $22 (121k) · Pro $99 (600k) · Scale $299 (1.8M) · Business $990 (6M) credits", f: "Free: 10,000 credits/mo" },
     "Higgsfield": { s: "$9/mo", p: "Basic $9 (120 credits, yearly) · Plus $49/mo (yearly $25, 1,000) · Ultra $129/mo (yearly $45, 3,000)", f: "Credits by tier" },
-    "Kavel AI": { s: "From $8.33/mo", p: "Starter $8.33/mo (billed $100/yr, 23,100 credits/yr) · Creator $24/mo yearly / $29.90 monthly · Pro $30/mo yearly / $49.90 monthly · One-time packs from $19.90 (2,800 credits, never expire)", f: "20 sign-in credits + daily check-in (up to ~100/week); free engine without an account (watermarked)" }
-  },
-  skill: {
+    "Kavel AI": {"s":"From $8.33/mo","p":"Starter $8.33/mo (billed $100/yr, 23,100 credits/yr) · Creator $24/mo yearly / $29.90 monthly · Pro $30/mo yearly / $49.90 monthly · One-time packs from $19.90 (2,800 credits, never expire)","f":"20 sign-in credits + daily check-in (up to ~100/week); free engine without an account (watermarked)"}
+,
+    "Magnific（Freepik）": { s: "From $20/mo", p: "Premium $20/mo · Premium+ $45/mo · Pro $110/mo", f: "Credits valid for 1 year, no monthly reset" },
+    "Pollo AI": {"s":"From $15/mo","p":"Lite $15/mo (annual $12, 400 credits) · Pro $29/mo (800) · Ultra $129/mo (5,000); Seedance 2.6 and Kling 4.5 Preview live; subscription credits do not roll over. EU checkout shows €13 / €25 / €116 billed annually","f":"Free: 20 credits"},
+    "Luma Dream Machine": { s: "From $30/mo", p: "Plus $30/mo (10,000 credits) · Pro $90/mo (40,000) · Ultra $300/mo (150,000); Ray 3.2 5s 720p ≈ $0.30 / 1080p ≈ $1.20; HDR 2x / HDR+EXR 3x", f: "No free tier listed on the pricing page" },
+    "WaveSpeedAI": { s: "From $0.045/s", p: "Per-second API: Wan 3.0 $0.045/s · MAGI-2 $0.08/s · Seedance 2.6 Flash $0.144/s · Seedance 2.6 $0.342/s", f: "Free tools without sign-up" },
+    "OpenArt": {"s":"From $14/mo","p":"Starter $14/mo (4,000 credits; annual-billed ≈ $13) · Plus $34/mo (12,000; ≈ $26) · Pro $56/mo (24,000; ≈ $36) · Wonder $240/mo (106,000; ≈ $151); commercial rights from Plus","f":"Free trial available"},
+    "getimg.ai": {"s":"From $15/mo","p":"Entry $15/mo (8,000 credits; selected models) · Core $35/mo (19,000; all models) · Plus $79/mo (42,500) · Ultra $199/mo (107,500); Veo 3.1, Kling, Seedance, Wan, MiniMax H3","f":"Free trial credits"},
+    "Creatify": {"s":"From $15/mo","p":"Free 10 credits/mo · Starter $15/mo · Pro $55/mo · Ultra $95/mo · Business from $195/mo; a 15s ad uses ~5 credits; annual sale can bring Starter to $10 and Pro to $27 per month","f":"Free: 10 credits/mo"},
+    "Krea": {"s":"From $9/mo","p":"Basic $9/mo (5,000 units; annual $5.25) · Pro $42/mo (20,000; annual $21) · Max $140/mo (60,000; annual $42) · Business $200/mo (80,000; annual $96); Seedance 2.6, Kling 4.5 Preview and MiniMax H3 included","f":"Free: 100 units/day"},
+    "Pika": {"s":"From $10/mo","p":"Starter $10/mo (600 credits; annual $8) · Creator $35/mo (2,600; annual $28) · Fancy $95/mo (8,550; annual $76); Seedance 2.5, HappyWan, Kling Image 4.0","f":"Free: all models, no watermark, no commercial licence"},
+    "Domo AI": {"s":"From $9/mo","p":"Basic $9/mo (annual, 600 credits) · Standard $29/mo (annual, 2,200 credits); about $0.013–0.015 per credit; DomoAI 2.6, Seedance 2.6, Kling 4.5 Preview, MiniMax H3","f":"No clear free tier in the snapshot; top-up credits available"},
+    "Sky Studio": {"s":"Credit packs from $5","p":"One-time packs, no subscription, credits never expire: 500 credits $5 · 1,000 $10 · 2,200 $20 · 5,750 $50 · 12,000 $100","f":"No subscription; credits never expire"},
+    "奇叙TV": {"s":"From ¥0.18/s","p":"¥1 = 10 credits, minimum top-up ¥9.9, credits never expire, no membership. HappyWan from ¥0.18/s (720P ~¥0.35, 1080P ~¥0.7); MAGI-2 1080P from ¥0.27/s; Seedance 2.5 from ¥0.28/s (480P)","f":"No membership; minimum top-up ¥9.9 (99 credits)"},
+    "灵绘 AI": {"s":"From ¥99/mo","p":"Starter ¥99/mo (~100 standard images / 30s standard video) · Plus ¥199/mo (200 / 60s) · Pro ¥399/mo (400 / 150s); 5 standard images = 1s standard video","f":"No free tier; extra credits purchasable"},
+    "Soup.video": {"s":"Pay per use","p":"No subscription; 1 credit = $0.01, top up from $5; video from ✦2/s (PixVerse V6 from ✦3/s, MiniMax H3 from ✦8/s)","f":"Pay as you go; credits never expire"},
+    "HypeStudio": {"s":"Check site","p":"Subscription + credits; the official site exposed no price figures in the 2026-12-19 snapshot (manual check pending)","f":"Check the site / in-app checkout"}
+  },  skill: {
     "即梦": "multi-shot narrative and anime-grade visuals, tied into CapCut",
     "可灵 AI": "large motion, stable long takes and native 4K realism",
     "海螺 AI": "high-motion action and native stereo audio",
@@ -188,7 +212,11 @@ window.EN = {
     "D-ID": "lightweight talking-head API",
     "ElevenLabs": "voice quality and cloning benchmark",
     "Descript": "text-based editing, voice cloning and long-form",
-    "Domo AI": "footage restyling into animation"
+    "Domo AI": "footage restyling into animation",
+    "WaveSpeedAI": "per-second API billing across Wan 3.0, MAGI-2 and Seedance 2.6, no subscription",
+    "OpenArt": "image and video generation on one subscription with a free trial",
+    "getimg.ai": "a full video model roster (Veo 3.1 / Kling / Seedance / Wan / H3) on one plan",
+    "Creatify": "turns product URLs into UGC talking-head ads"
   },
   orgs: {
     "字节跳动":"ByteDance","快手":"Kuaishou","生数科技":"Shengshu Technology","阿里巴巴":"Alibaba","腾讯":"Tencent",
@@ -199,6 +227,7 @@ window.EN = {
     "360 集团":"360 Group","腾讯视频":"Tencent Video","万兴科技 300624":"Wondershare (300624.SZ)","风行在线":"Funshion",
     "大咖数据":"Daka Data","八点八数字科技":"OctoEight Digital","来画科技":"Laihua Tech","国内团队":"China indie team",
     "快歌智能":"Kuaige AI","海马云":"Haima Cloud","哩布哩布":"Liblib","蝉妈妈":"Chanmama","魔珐科技":"Xmov (Mofa AI)",
-    "摄图网":"699pic","Supercent（韩）":"Supercent (KR)"
+    "摄图网":"699pic","Supercent（韩）":"Supercent (KR)",
+    "WaveSpeedAI":"WaveSpeedAI","OpenArt":"OpenArt","getimg.ai":"getimg.ai","Creatify":"Creatify"
   }
 };

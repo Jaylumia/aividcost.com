@@ -112,11 +112,11 @@ checked: 2026-12-19
 - 免费额度: 无需注册，本地工作区
 - 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [beeftv.app](https://beeftv.app)
 
-### 奇叙TV — 成都衍境合一 · 按积分
+### 奇叙TV — 成都衍境合一 · ¥0.18/秒起
 - 能力标签: 世界模型 / 互动影游
 - 擅长: 世界模型录运镜与互动分支剧
-- 定价: 购买积分按用量扣费，无需订阅会员
-- 免费额度: 平台积分计费说明公开
+- 定价: 1 元 = 10 积分，最少充 9.9 元，积分不过期，无会员订阅 / HappyWan ¥0.18/秒起（720P 约 ¥0.35 / 1080P 约 ¥0.7） / MAGI-2 1080P ¥0.27/秒起 · Seedance 2.5 ¥0.28/秒起（480P）
+- 免费额度: 无需会员订阅；最低充值 9.9 元（99 积分）
 - 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [qixu.tv](https://qixu.tv)
 
 ### StoryForge — 独立工具 · 免费
@@ -133,7 +133,7 @@ checked: 2026-12-19
 - 避坑: 学习曲线较陡，Lite 档不含商用授权
 - 定价: Lite $15（8k 积分） · Standard $35（28k） / Pro $125（110k）；Standard 起含 Kling 3.0、Seedance 2.0、Nano Banana 2
 - 免费额度: Free：800 积分，仅个人使用
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [ltx.studio](https://ltx.studio)
+- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [ltx.io](https://ltx.io)
 
 ### Morphic — Morphic · 订阅制
 - 能力标签: Agent 编排 / 实时画布
@@ -145,27 +145,27 @@ checked: 2026-12-19
 ### Soup.video — Soup · 按次计费
 - 能力标签: AI 导演 / 按次付费
 - 擅长: AI 导演式规划分镜与节奏，按次付费
-- 定价: 不订阅，1 积分 = $0.01，充值 $5 起
+- 定价: 不订阅，1 积分 = $0.01，充值 $5 起 / 视频 From ✦2/秒（PixVerse V6 From ✦3/秒、MiniMax H3 From ✦8/秒）
 - 免费额度: 充值即用，积分不过期
 - 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [soup.video](https://soup.video)
 
-### Sky Studio — Sky Studio · 按次计费
+### Sky Studio — Sky Studio · 积分包 $5 起
 - 能力标签: 角色四视图 / 积分不过期
 - 擅长: 角色四视图与对话式分镜，积分不过期
-- 定价: 按量付费，积分不过期
-- 免费额度: 按量付费无订阅
+- 定价: 一次性积分包，无订阅、积分不过期 / 500 积分 $5 · 1,000 积分 $10 · 2,200 积分 $20 / 5,750 积分 $50 · 12,000 积分 $100
+- 免费额度: 无订阅，按量付费；积分永不过期
 - 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [skystudioai.com](https://skystudioai.com)
 
-### HypeStudio — Supercent（韩） · 封闭测试
-- 能力标签: 一句话成剧 / 英语市场
+### HypeStudio — Supercent（韩） · 待人工复核
+- 能力标签: 一句话成剧 / 封闭测试
 - 擅长: 一句话生成整部短剧（封闭测试）
-- 定价: 封闭测试（CBT）阶段，未公开定价
-- 免费额度: 需申请测试资格
+- 定价: 订阅 + 积分；官网未公开价格页，2026-12-19 快照未抓到具体数字
+- 免费额度: 以官网 / 应用内结算为准
 - 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [hypestudio.ai](https://hypestudio.ai)
 
 ## 相关阅读
 
-[全部 72 个平台 →](https://aividcost.com/index.html) [价格对照 →](https://aividcost.com/pricing.html) [Seedance 专题 →](https://aividcost.com/seedance/index.html) [三套工作流 →](https://aividcost.com/workflows/free-stack.html)
+[全部 76 个平台 →](https://aividcost.com/index.html) [价格对照 →](https://aividcost.com/pricing.html) [Seedance 专题 →](https://aividcost.com/seedance/index.html) [三套工作流 →](https://aividcost.com/workflows/free-stack.html)
 
 - **独立人工核验**: 价格与免费额度按官网公开页逐项核对，链接分「已核验 / 未检测 / 待核验」三态，不售卖排名。
 - **更新节奏**: Seedance 2.6 / 3.0 等版本变动 24 小时内更新；价格核对日期标注在每张卡片与价格页。

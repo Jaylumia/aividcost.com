@@ -1,5 +1,5 @@
 ---
-title: "轻量一键成片：8 个平台收录与选型｜aividcost"
+title: "轻量一键成片：9 个平台收录与选型｜aividcost"
 canonical: https://aividcost.com/category/lightweight.html
 lang: zh-CN
 checked: 2026-12-19
@@ -7,7 +7,7 @@ checked: 2026-12-19
 
 # 轻量一键成片
 
-低门槛的快速成片工具。共 **8** 个平台，按收录顺序排列。
+低门槛的快速成片工具。共 **9** 个平台，按收录顺序排列。
 
 ### 白日梦 — 创业团队 · ¥29/月
 - 官网新人: 注册一次性送 500 梦币
@@ -32,10 +32,11 @@ checked: 2026-12-19
 - 免费额度: 免费档可用
 - 链接: [完整评测与算账](https://aividcost.com/pricing.html)
 
-### 灵绘 AI — 国内团队 · 未公开
+### 灵绘 AI — 国内团队 · ¥99/月起
 - 能力标签: 短漫剧 / 工作台
 - 擅长: 短漫剧工作台，适合自媒体
-- 定价: 未公开价目表
+- 定价: Starter ¥99/月（约 100 张标准图 / 30 秒标准视频） / Plus ¥199/月（200 图 / 60 秒） · Pro ¥399/月（400 图 / 150 秒） / 5 张标准图 = 1 秒标准视频；额度不足可按积分充值
+- 免费额度: 无免费档；积分可另购
 - 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [linghuiai.net](https://linghuiai.net)
 
 ### 悠悠漫 — 国内团队 · 未公开
@@ -68,9 +69,18 @@ checked: 2026-12-19
 - 免费额度: 有免费档
 - 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [captions.ai](https://captions.ai)
 
+### Creatify — Creatify · Starter $15/月起
+- 官网新人: Free：每月 10 积分
+- 能力标签: 电商口播 / URL 转视频 / 免费额度
+- 擅长: 电商 URL 转 UGC 口播广告，15 秒广告约耗 5 积分
+- 避坑: 聚焦电商 URL 转 UGC 口播广告，不适合剧情漫剧
+- 定价: Free 10 积分/月 · Starter $15/月 · Pro $55/月 / Ultra $95/月 · Business $195/月起；15 秒广告约耗 5 积分 / 年付促销可低至 Starter $10 / Pro $27 每月
+- 免费额度: Free：每月 10 积分
+- 链接: [完整评测与算账](https://aividcost.com/tools/creatify/) · [creatify.ai](https://creatify.ai)
+
 ## 相关阅读
 
-[全部 72 个平台 →](https://aividcost.com/index.html) [价格对照 →](https://aividcost.com/pricing.html) [Seedance 专题 →](https://aividcost.com/seedance/index.html) [三套工作流 →](https://aividcost.com/workflows/free-stack.html)
+[全部 76 个平台 →](https://aividcost.com/index.html) [价格对照 →](https://aividcost.com/pricing.html) [Seedance 专题 →](https://aividcost.com/seedance/index.html) [三套工作流 →](https://aividcost.com/workflows/free-stack.html)
 
 - **独立人工核验**: 价格与免费额度按官网公开页逐项核对，链接分「已核验 / 未检测 / 待核验」三态，不售卖排名。
 - **更新节奏**: Seedance 2.6 / 3.0 等版本变动 24 小时内更新；价格核对日期标注在每张卡片与价格页。
