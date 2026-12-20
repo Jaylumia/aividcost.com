@@ -99,18 +99,19 @@ checked: 2026-12-19
 - 近期更新: 12-18 Seedance 2.6 API 上线
 - 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [volcengine.com](https://volcengine.com)
 
-### 百度蒸汽机 MuseSteamer — 百度 · 未公开
+### 百度蒸汽机 MuseSteamer — 百度 · 按量 / 询价
 - 能力标签: 多人对话 / 中文语料
 - 擅长: 多人对话与中文语音还原
-- 定价: 企业 / API 报价，需商务询价
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html)
+- 定价: 企业级视频生成与 API 按量计费，具体价格需商务询价 / 千帆 API 文档：<a href="https://cloud.baidu.com/doc/qianfan/index.html" target="_blank" rel="noopener nofollow">cloud.baidu.com/doc/qianfan</a>
+- 免费额度: 以官网活动为准
+- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [huixiang.baidu.com](https://huixiang.baidu.com)
 
 ### 讯飞绘镜 — 科大讯飞 · 未公开
 - 能力标签: PPT 成片 / 科普
 - 擅长: PPT 转视频与知识类配音
 - 定价: 按套餐，PPT 成片与配音有免费档
 - 免费额度: 免费档可用
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html)
+- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [typemovie.art](https://typemovie.art)
 
 ### HappyWan — 阿里巴巴 · ¥1.2/秒
 - 能力标签: 45 秒直出 / 70 组参考
@@ -245,7 +246,7 @@ checked: 2026-12-19
 
 ## 相关阅读
 
-[全部 76 个平台 →](https://aividcost.com/index.html) [价格对照 →](https://aividcost.com/pricing.html) [Seedance 专题 →](https://aividcost.com/seedance/index.html) [三套工作流 →](https://aividcost.com/workflows/free-stack.html)
+[全部 72 个平台 →](https://aividcost.com/index.html) [价格对照 →](https://aividcost.com/pricing.html) [Seedance 专题 →](https://aividcost.com/seedance/index.html) [三套工作流 →](https://aividcost.com/workflows/free-stack.html)
 
 - **独立人工核验**: 价格与免费额度按官网公开页逐项核对，链接分「已核验 / 未检测 / 待核验」三态，不售卖排名。
 - **更新节奏**: Seedance 2.6 / 3.0 等版本变动 24 小时内更新；价格核对日期标注在每张卡片与价格页。
@@ -253,7 +254,7 @@ checked: 2026-12-19
 
 **联盟披露（FTC）：**本站部分外链为联盟推广链接。您通过链接注册或购买，我们可能获得佣金，不影响您的支付价格，也不影响收录顺序、核验结论与「避坑」内容。
 
-价格核对 2026-12-19 · 链接巡检 2026-12-18 · 汇率基准 1 USD = 6.7 CNY · 收录不等于推荐。
+价格核对 2026-12-19 · 链接巡检 2026-12-19 · 汇率基准 1 USD = 6.7 CNY · 收录不等于推荐。
 
 [关于](https://aividcost.com/about.html) [隐私](https://aividcost.com/privacy.html) [免责声明](https://aividcost.com/disclaimer.html) [联系](https://aividcost.com/contact.html) [提交工具](https://aividcost.com/submit.html) [商务合作](https://aividcost.com/media-kit.html)
 

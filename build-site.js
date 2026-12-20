@@ -89,8 +89,8 @@ function footBlock(lang, pre) {
     : [["About", "en/about.html"], ["Privacy", "en/privacy.html"], ["Disclaimer", "en/disclaimer.html"], ["Contact", "en/contact.html"], ["Submit", "en/submit.html"], ["Partnership", "en/media-kit.html"]]
   ).map(([x, h]) => `<a href="${pre}${h}">${x}</a>`).join("");
   const checked = t
-    ? "价格核对 2026-12-19 · 链接巡检 2026-12-18 · 汇率基准 1 USD = 6.7 CNY · 收录不等于推荐。"
-    : "Prices checked 2026-12-19 · Links checked 2026-12-18 · FX baseline 1 USD = 6.7 CNY · Listing is not an endorsement.";
+    ? "价格核对 2026-12-19 · 链接巡检 2026-12-19 · 汇率基准 1 USD = 6.7 CNY · 收录不等于推荐。"
+    : "Prices checked 2026-12-19 · Links checked 2026-12-19 · FX baseline 1 USD = 6.7 CNY · Listing is not an endorsement.";
   return `<footer class="ft">
   <div class="ft-note">${items.map(([b, s]) => `<div class="fn"><b>${b}</b><span>${s}</span></div>`).join("")}</div>
   <p class="ft-disc">${disc}</p>
@@ -489,8 +489,8 @@ LEGAL.forEach(([file, key, zhT, enT, zhD, enD, zhTitle, zhDesc, enTitle, enDesc]
 </header>
 <section>
   <div class="note"><b>${isZh ? "站点规模" : "Site scale"}：</b>${isZh
-    ? `${SITES.length} 个创作端工具（国内 ${cnN} / 海外 ${intlN}），中英双语，${okN} 个链接已实测可访问。链接巡检 2026-12-18，报价核对 2026-12-18。站点上线时间较短，流量自零起步，因此刊例按冷启动价执行，同时接受按注册转化的 CPS 分成测试。`
-    : `${SITES.length} creation tools (China ${cnN} / global ${intlN}), bilingual EN + ZH, ${okN} links verified reachable. Links checked 2026-12-18, pricing checked 2026-12-18. The site is newly launched with traffic starting from zero, so these are launch rates. CPS / revenue-share pilots are welcome.`}</div>
+    ? `${SITES.length} 个创作端工具（国内 ${cnN} / 海外 ${intlN}），中英双语，${okN} 个链接已实测可访问。链接巡检 2026-12-19，报价核对 2026-12-19。站点上线时间较短，流量自零起步，因此刊例按冷启动价执行，同时接受按注册转化的 CPS 分成测试。`
+    : `${SITES.length} creation tools (China ${cnN} / global ${intlN}), bilingual EN + ZH, ${okN} links verified reachable. Links checked 2026-12-19, pricing checked 2026-12-19. The site is newly launched with traffic starting from zero, so these are launch rates. CPS / revenue-share pilots are welcome.`}</div>
 </section>
 <section>
   <h2>${isZh ? "合作方案" : "Packages"}</h2>
@@ -558,7 +558,7 @@ function enHome() {
     ["Which AI video generator should I start with?", "For a first free clip try Jimeng (sign-up credits), Hailuo AI or Zhipu Qingying. If you will pay, Kling AI Global starts at $10/mo and Runway at $15/mo."],
     ["How much does AI video cost per second?", "From about $0.07/sec (MAGI-2) and $0.09/sec (Kling API) to ~$0.96/sec (Veo 3.1 with audio); Seedance 2.6 flagship runs $0.22–$0.90/sec. See the pricing page for a full table."],
     ["Is Seedance better than Kling?", "Seedance 2.6 produces multi-shot scenes with dialogue in one pass; Kling 4.5 Preview is stronger on long continuous takes and costs far less per second via API."],
-    ["What does the link status mean?", "Verified: the official URL was reachable from our test network; the check date is stamped in each row's hover panel. Unchecked: overseas sites our network could not reach; the URL comes from official sources. Pending: the product exists but its domain is unconfirmed, so no link is given."]
+    ["What does the link status mean?", `Verified: the official URL was reachable from our test network; the check date is stamped in each row's hover panel. Unchecked: overseas sites our network could not reach; the URL comes from official sources. Pending is reserved for products whose official domain is not yet confirmed — as of 2026-12-19 all ${SITES.length} listed tools have a confirmed official domain.`]
   ];
   const recent = window.pickUpdates ? window.pickUpdates(3) : SITES.filter(s => s.lu).sort((a, b) => b.lu.date.localeCompare(a.lu.date)).slice(0, 3);
   const cap = t => String(t || "").replace(/^[a-z]/, c => c.toUpperCase());
@@ -605,7 +605,7 @@ ${wb.toolbarHTML("en")}
     <div class="fn"><b>No fake codes</b><span>No invented discount codes or fake countdowns. Every signup perk points to the destination's own official page.</span></div>
   </div>
   <p class="ft-disc"><b>Affiliate disclosure (FTC):</b> Some outbound links on this site are affiliate links. If you sign up or purchase through them we may earn a commission, at no extra cost to you. It does not affect listing order, verification or the Watch out notes.</p>
-  <p>Prices checked 2026-12-19 · Links checked 2026-12-18 · FX baseline 1 USD = 6.7 CNY · Listing is not an endorsement. Industry data indicates that about 98.7% of AI micro-dramas in China do not break even within six months. Tools address throughput, not editorial or distribution judgement.</p>
+  <p>Prices checked 2026-12-19 · Links checked 2026-12-19 · FX baseline 1 USD = 6.7 CNY · Listing is not an endorsement. Industry data indicates that about 98.7% of AI micro-dramas in China do not break even within six months. Tools address throughput, not editorial or distribution judgement.</p>
   <p class="ft-mail"><span>Contact:</span> <a href="mailto:hello@aividcost.com">hello@aividcost.com</a><span>·</span><a href="mailto:partners@aividcost.com">partners@aividcost.com</a><span>·</span><a href="${R}en/pricing.html">Pricing</a><span>·</span><a href="${R}llms.txt">llms.txt</a></p>
   <div class="fl"><a href="${R}en/about.html">About</a><a href="${R}en/privacy.html">Privacy</a><a href="${R}en/disclaimer.html">Disclaimer</a><a href="${R}en/contact.html">Contact</a><a href="${R}en/submit.html">Submit</a><a href="${R}en/media-kit.html">Partnership</a></div>
 </footer>`;
@@ -619,7 +619,7 @@ build({ lang: "en", path: "en/index.html", og: "home", alt: { zh: "index.html", 
       { "@type": "Question", "name": "Which AI video generator should I start with?", "acceptedAnswer": { "@type": "Answer", "text": "For a first free clip try Jimeng (sign-up credits), Hailuo AI or Zhipu Qingying. If you will pay, Kling AI Global starts at $10/mo and Runway at $15/mo." } },
       { "@type": "Question", "name": "How much does AI video cost per second?", "acceptedAnswer": { "@type": "Answer", "text": "From about $0.07/sec (MAGI-2) and $0.09/sec (Kling API) to ~$0.96/sec (Veo 3.1 with audio); Seedance 2.6 flagship runs $0.22–$0.90/sec. See the pricing page for a full table." } },
       { "@type": "Question", "name": "Is Seedance better than Kling?", "acceptedAnswer": { "@type": "Answer", "text": "Seedance 2.6 produces multi-shot scenes with dialogue in one pass; Kling 4.5 Preview is stronger on long continuous takes and costs far less per second via API." } },
-      { "@type": "Question", "name": "What does the link status mean?", "acceptedAnswer": { "@type": "Answer", "text": "Verified: the official URL was reachable from our test network; the check date is stamped in each row's hover panel. Unchecked: overseas sites our network could not reach; the URL comes from official sources. Pending: the product exists but its domain is unconfirmed, so no link is given." } }
+      { "@type": "Question", "name": "What does the link status mean?", "acceptedAnswer": { "@type": "Answer", "text": `Verified: the official URL was reachable from our test network; the check date is stamped in each row's hover panel. Unchecked: overseas sites our network could not reach; the URL comes from official sources. Pending is reserved for products whose official domain is not yet confirmed — as of 2026-12-19 all ${SITES.length} listed tools have a confirmed official domain.` } }
     ] }],
   body: () => enHome() });
 

@@ -1,5 +1,5 @@
 ---
-title: "Industrial Pipelines: 6 AI video creation platforms compared"
+title: "Industrial Pipelines: 5 AI video creation platforms compared"
 canonical: https://aividcost.com/en/category/pipeline.html
 lang: en
 checked: 2026-12-19
@@ -7,7 +7,7 @@ checked: 2026-12-19
 
 # Industrial Pipelines
 
-Batch production pipelines priced by throughput. **6** tools in this layer.
+Batch production pipelines priced by throughput. **5** tools in this layer.
 
 ### 纳米漫剧流水线 — 360 Group · Enterprise custom
 - Strength: Industrial batch production, 30–60 min per episode, large template library
@@ -31,20 +31,15 @@ Batch production pipelines priced by throughput. **6** tools in this layer.
 - Pricing: Enterprise custom. Full plan list on the vendor site.
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [mgc.funshion.com](https://mgc.funshion.com)
 
-### AI 漫工坊 — Daka Data · Custom quote
-- Strength: Full chain with fewer imports and exports
-- Pricing: Custom quote. Full plan list on the vendor site.
-- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html)
-
 ### AniShort — OctoEight Digital · From ~$11.6/mo
 - Strength: Node-based dual-track pipeline, team seats, frame-level review
 - Pricing: From ~$11.6/mo. Full plan list on the vendor site.
 - Free tier: 提供免费体验入口
-- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [anishort.ai](https://anishort.ai)
 
 ## Keep reading
 
-[All 76 tools →](https://aividcost.com/en/index.html) [Pricing comparison →](https://aividcost.com/en/pricing.html) [Seedance hub →](https://aividcost.com/en/seedance/index.html) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack.html)
+[All 72 tools →](https://aividcost.com/en/index.html) [Pricing comparison →](https://aividcost.com/en/pricing.html) [Seedance hub →](https://aividcost.com/en/seedance/index.html) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack.html)
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.
@@ -52,7 +47,7 @@ Batch production pipelines priced by throughput. **6** tools in this layer.
 
 **Affiliate disclosure (FTC):**Some outbound links on this site are affiliate links. If you sign up or purchase through them we may earn a commission, at no extra cost to you. It does not affect listing order, verification or the Watch out notes.
 
-Prices checked 2026-12-19 · Links checked 2026-12-18 · FX baseline 1 USD = 6.7 CNY · Listing is not an endorsement.
+Prices checked 2026-12-19 · Links checked 2026-12-19 · FX baseline 1 USD = 6.7 CNY · Listing is not an endorsement.
 
 [About](https://aividcost.com/en/about.html) [Privacy](https://aividcost.com/en/privacy.html) [Disclaimer](https://aividcost.com/en/disclaimer.html) [Contact](https://aividcost.com/en/contact.html) [Submit](https://aividcost.com/en/submit.html) [Partnership](https://aividcost.com/en/media-kit.html)
 

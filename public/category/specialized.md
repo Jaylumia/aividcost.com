@@ -32,14 +32,14 @@ checked: 2026-12-19
 - 擅长: 数字人口播与直播克隆，模板多
 - 定价: 套餐订阅，按数字人与时长
 - 免费额度: 有试用
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html)
+- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [chanjing.cc](https://www.chanjing.cc)
 
 ### 有言 AI — 魔珐科技 · 按套餐
 - 能力标签: 3D 数字人 / 企业宣传
 - 擅长: 3D 数字人口播与企业宣传
 - 定价: 套餐订阅，按 3D 形象与时长
 - 免费额度: 有试用
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html)
+- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [youyan3d.com](https://www.youyan3d.com)
 
 ### 摄图 AI — 摄图网 · 按会员
 - 能力标签: 素材 / 可商用
@@ -99,7 +99,7 @@ checked: 2026-12-19
 
 ## 相关阅读
 
-[全部 76 个平台 →](https://aividcost.com/index.html) [价格对照 →](https://aividcost.com/pricing.html) [Seedance 专题 →](https://aividcost.com/seedance/index.html) [三套工作流 →](https://aividcost.com/workflows/free-stack.html)
+[全部 72 个平台 →](https://aividcost.com/index.html) [价格对照 →](https://aividcost.com/pricing.html) [Seedance 专题 →](https://aividcost.com/seedance/index.html) [三套工作流 →](https://aividcost.com/workflows/free-stack.html)
 
 - **独立人工核验**: 价格与免费额度按官网公开页逐项核对，链接分「已核验 / 未检测 / 待核验」三态，不售卖排名。
 - **更新节奏**: Seedance 2.6 / 3.0 等版本变动 24 小时内更新；价格核对日期标注在每张卡片与价格页。
@@ -107,7 +107,7 @@ checked: 2026-12-19
 
 **联盟披露（FTC）：**本站部分外链为联盟推广链接。您通过链接注册或购买，我们可能获得佣金，不影响您的支付价格，也不影响收录顺序、核验结论与「避坑」内容。
 
-价格核对 2026-12-19 · 链接巡检 2026-12-18 · 汇率基准 1 USD = 6.7 CNY · 收录不等于推荐。
+价格核对 2026-12-19 · 链接巡检 2026-12-19 · 汇率基准 1 USD = 6.7 CNY · 收录不等于推荐。
 
 [关于](https://aividcost.com/about.html) [隐私](https://aividcost.com/privacy.html) [免责声明](https://aividcost.com/disclaimer.html) [联系](https://aividcost.com/contact.html) [提交工具](https://aividcost.com/submit.html) [商务合作](https://aividcost.com/media-kit.html)
 

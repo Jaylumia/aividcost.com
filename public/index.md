@@ -1,5 +1,5 @@
 ---
-title: "AI 视频创作平台导航｜76 个 AI 短剧 / 漫剧制作工具（国内 + 海外）- aividcost"
+title: "AI 视频创作平台导航｜72 个 AI 短剧 / 漫剧制作工具（国内 + 海外）- aividcost"
 canonical: https://aividcost.com/
 lang: zh-CN
 checked: 2026-12-19
@@ -7,7 +7,7 @@ checked: 2026-12-19
 
 # 全网 AI 视频工具，按秒算清真实成本
 
-**76** 个工具 · 单秒价核验 · 悬停查看完整定价与避坑
+**72** 个工具 · 单秒价核验 · 悬停查看完整定价与避坑
 
 - **MAGI-2** ¥0.5/秒 × 450 秒 → ¥225（最低） https://aividcost.com/pricing.html
 - **可灵 API** ¥0.6–1.2/秒 × 450 秒 → ¥270–540（+¥45） https://aividcost.com/pricing.html
@@ -113,18 +113,19 @@ _底层生成引擎，输出画面，不含剧集组装能力_
 - 近期更新: 12-18 Seedance 2.6 API 上线
 - 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [volcengine.com](https://volcengine.com)
 
-### 百度蒸汽机 MuseSteamer — 百度 · 未公开
+### 百度蒸汽机 MuseSteamer — 百度 · 按量 / 询价
 - 能力标签: 多人对话 / 中文语料
 - 擅长: 多人对话与中文语音还原
-- 定价: 企业 / API 报价，需商务询价
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html)
+- 定价: 企业级视频生成与 API 按量计费，具体价格需商务询价 / 千帆 API 文档：<a href="https://cloud.baidu.com/doc/qianfan/index.html" target="_blank" rel="noopener nofollow">cloud.baidu.com/doc/qianfan</a>
+- 免费额度: 以官网活动为准
+- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [huixiang.baidu.com](https://huixiang.baidu.com)
 
 ### 讯飞绘镜 — 科大讯飞 · 未公开
 - 能力标签: PPT 成片 / 科普
 - 擅长: PPT 转视频与知识类配音
 - 定价: 按套餐，PPT 成片与配音有免费档
 - 免费额度: 免费档可用
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html)
+- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [typemovie.art](https://typemovie.art)
 
 ### HappyWan — 阿里巴巴 · ¥1.2/秒
 - 能力标签: 45 秒直出 / 70 组参考
@@ -257,7 +258,7 @@ _底层生成引擎，输出画面，不含剧集组装能力_
 - 免费额度: 免费试用额度
 - 链接: [完整评测与算账](https://aividcost.com/tools/getimg-ai/) · [getimg.ai](https://getimg.ai)
 
-## 一站式 AI 剧 / 漫剧平台（22 个站点）
+## 一站式 AI 剧 / 漫剧平台（19 个站点）
 
 _从剧本到成片的完整工作台_
 
@@ -268,19 +269,13 @@ _从剧本到成片的完整工作台_
 - 避坑: 首月 39 元后恢复 79 元/月，自定义能力偏弱
 - 定价: 首月 ¥39（1,200 积分），次月起 ¥79/月 / 年付约 ¥759/年；超出积分可另购 500 积分/¥50
 - 免费额度: 每日签到赠积分（约 66/日）
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html)
-
-### 火山剧创 — 字节 / 火山引擎 · 企业订阅
-- 能力标签: 多智能体 / 企业级
-- 擅长: 企业级多智能体协作与全链路短剧
-- 定价: 企业级订阅，未公开价目表
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html)
+- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [xiaoyunque.com](https://www.xiaoyunque.com)
 
 ### 纳逗 Pro — 爱奇艺 · 按项目
 - 能力标签: 影视级 / 分镜
 - 擅长: 影视级分镜与视效分工，成片质感
 - 定价: 按项目议价，偏影视级交付
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html)
+- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [nadoupro.iqiyi.com](https://nadoupro.iqiyi.com)
 
 ### Seko — 商汤科技 · ¥576/年
 - 官网新人: 免费会员每日赠积分（30 分镜）
@@ -302,14 +297,14 @@ _从剧本到成片的完整工作台_
 - 能力标签: 短漫剧 / API
 - 擅长: 阿里云生态 API 与企业套件
 - 定价: API 计费 + 企业套件
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html)
+- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [aliyun.com](https://www.aliyun.com/product/wonderclip)
 
 ### LibTV — LiblibAI · 按积分
 - 能力标签: 节点画布 / 720 全景
 - 擅长: 节点画布与 720° 全景，细粒度可控
 - 定价: 会员 + 积分，促销期低至约 ¥0.2 / 秒
 - 免费额度: 注册赠送积分
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html)
+- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [libtv.com](https://www.libtv.com)
 
 ### 跳跃视界 — 创业团队 · 按积分
 - 能力标签: 按集制作 / 转绘出海
@@ -322,40 +317,27 @@ _从剧本到成片的完整工作台_
 - 能力标签: 出海 / 内容测试
 - 擅长: 短剧内容测试与运营闭环，算力不清零
 - 定价: 商务定制报价，按项目与出海需求谈
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html)
+- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [youxi.fullpeace.net](https://youxi.fullpeace.net)
 
 ### 巨日禄 AI — 智绘星辰 · 按积分
 - 能力标签: 动漫视频 / 早期产品
 - 擅长: 产能型漫剧流水线，老牌动漫视频工具
 - 定价: 按积分计费
 - 免费额度: 有免费体验
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html)
+- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [video.jurilu.com](https://video.jurilu.com)
 
 ### Aniv AI — 创业团队 · 免费起
 - 能力标签: 零基础 / 剧本端
 - 擅长: 剧本到合成一体化，对新手友好
 - 定价: 免费档 + 会员档
 - 免费额度: 免费档可用
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html)
+- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [aniv.ai](https://aniv.ai)
 
 ### 泡漫 — 掌阅科技 · 按积分
 - 能力标签: IP 改编 / 掌阅
 - 擅长: 掌阅网文 IP 改编全流程
 - 定价: 按积分计费，绑定掌阅 IP 体系
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html)
-
-### 博乐一键 AI 短剧 — 博纳影业 · 商务定制
-- 能力标签: 超写实 / 多主角一致
-- 擅长: 超写实真人与多主角一致性
-- 定价: 商务定制，偏机构合作
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html)
-
-### 漫剧工场 — 创业团队 · 公测中
-- 能力标签: 发行一体 / 待核验
-- 擅长: 剧本方与制作方撮合，创作发行一体
-- 定价: 公测阶段，未公开定价
-- 免费额度: 公测期可申请
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html)
+- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [popreels.cn](https://www.popreels.cn)
 
 ### BeefTV — BeefTV（开源） · 开源免费
 - 能力标签: 开源 / 本地优先
@@ -415,7 +397,7 @@ _从剧本到成片的完整工作台_
 - 免费额度: 以官网 / 应用内结算为准
 - 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [hypestudio.ai](https://hypestudio.ai)
 
-## 工业级流水线（6 个站点）
+## 工业级流水线（5 个站点）
 
 _按产量计费的批量生产线_
 
@@ -445,18 +427,12 @@ _按产量计费的批量生产线_
 - 定价: 企业定制，含分发与达人资源
 - 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [mgc.funshion.com](https://mgc.funshion.com)
 
-### AI 漫工坊 — 大咖数据 · 商务定制
-- 能力标签: 全链路 / 系列化
-- 擅长: 从剧本到成片全链路，减少导出导入
-- 定价: 商务定制报价
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html)
-
 ### AniShort — 八点八数字科技 · ¥78/月起
-- 能力标签: 团队协同 / 待核验
+- 能力标签: 团队协同
 - 擅长: 节点化双轨流水线与团队协作、帧级审片
 - 定价: 个人版 ¥89 起/月（首月 ¥78，780 积分） · 旗舰 ¥668/月（5,880 积分） / 团队版 ¥888 / 2,888 / 5,888 / 8,888 每年（5–50 席位）
 - 免费额度: 提供免费体验入口
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html)
+- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [anishort.ai](https://anishort.ai)
 
 ## 轻量一键成片（9 个站点）
 
@@ -483,7 +459,7 @@ _低门槛的快速成片工具_
 - 擅长: 静态漫画一键转动态漫剧
 - 定价: 免费档 + 付费档
 - 免费额度: 免费档可用
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html)
+- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [tt.jiaxunai.cn](https://tt.jiaxunai.cn)
 
 ### 灵绘 AI — 国内团队 · ¥99/月起
 - 能力标签: 短漫剧 / 工作台
@@ -503,7 +479,7 @@ _低门槛的快速成片工具_
 - 擅长: 一键剧本到成片，新手跑通流程
 - 定价: 免费 + 内购解锁高清与去水印
 - 免费额度: 免费档可用
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html)
+- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [kuaichupian.cn](http://www.kuaichupian.cn/)
 
 ### CapCut — 字节跳动 · $19.99/月
 - 官网新人: 免费档可用，注册送 200 积分
@@ -558,14 +534,14 @@ _解决单一环节的补位工具_
 - 擅长: 数字人口播与直播克隆，模板多
 - 定价: 套餐订阅，按数字人与时长
 - 免费额度: 有试用
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html)
+- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [chanjing.cc](https://www.chanjing.cc)
 
 ### 有言 AI — 魔珐科技 · 按套餐
 - 能力标签: 3D 数字人 / 企业宣传
 - 擅长: 3D 数字人口播与企业宣传
 - 定价: 套餐订阅，按 3D 形象与时长
 - 免费额度: 有试用
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html)
+- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [youyan3d.com](https://www.youyan3d.com)
 
 ### 摄图 AI — 摄图网 · 按会员
 - 能力标签: 素材 / 可商用
@@ -639,7 +615,7 @@ _选平台前最常问的四件事_
 
 #### 这些链接都验证过吗？
 
-链接状态分三档：已核验为本机实测可访问；未检测为海外站点、本机网络不可达，域名按官方来源填写；待核验为产品真实存在但官方域名尚未确认，因此不提供跳转。价格核对与链接核对日期均为 2026-12-19。
+链接状态分三档：已核验为本机实测可访问；未检测为海外站点、本机网络不可达，域名按官方来源填写；待核验仅用于官方域名尚未确认的新增产品。截至 2026-12-19，全站收录工具均已确证官方域名，均可正常跳转。价格与链接核对日期均为 2026-12-19。
 
 #### 国内平台和海外平台怎么选？
 
@@ -655,7 +631,7 @@ _选平台前最常问的四件事_
 
 **联盟披露（FTC）：**本站部分外链为联盟推广链接。您通过链接注册或购买，我们可能获得佣金，不影响您的支付价格，也不影响收录顺序、核验结论与「避坑」内容。
 
-**数据说明**：站点信息整理自官方发布、公开报道与第三方评测，收录日期 2026-12-12，最后更新 2026-12-19。链接分三档：**已核验**为本机实测可访问；**未检测**为海外站点、本机网络不可达，域名按官方来源填写，可用性需自行确认；**待核验**为产品真实存在但官方域名尚未确认，不提供跳转。
+**数据说明**：站点信息整理自官方发布、公开报道与第三方评测，收录日期 2026-12-12，最后更新 2026-12-19。链接分三档：**已核验**为本机实测可访问；**未检测**为海外站点、本机网络不可达，域名按官方来源填写，可用性需自行确认；**待核验**仅用于新增产品域名尚未确认的情况。截至 2026-12-19，全站收录工具均已确证官方域名，不再有待核验条目。
 
 **已停止服务的产品**：OpenAI 的 Sora 已于 2026 年 4 月 26 日关闭 App、9 月关闭 API。部分早期推荐仍在提及，阅读时可直接略过。
 

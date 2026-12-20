@@ -36,7 +36,6 @@ window.EN = {
     "Kavel AI": { n: "Kavel AI", t: "33 image and video models on one credit balance: Seedance 2.5, Veo 3.1, Kling 4.0, LTX 2.5, MiniMax H3; cost shown before you generate." },
 
     "小云雀 AI": { n: "Xiaoyunque AI", t: "ByteDance's script-to-episode agent; up to 100 episodes, 100k-character script upload." },
-    "火山剧创": { n: "Volcengine Drama", t: "Volcengine's enterprise drama pipeline staffed by multiple AI agents." },
     "纳逗 Pro": { n: "Nadou Pro", t: "iQiyi's film-grade directing agent for professional productions." },
     "Seko": { n: "Seko", t: "SenseTime's one-person crew; 100-episode consistency, multi-speaker lip sync." },
     "天工短剧工作台": { n: "Tiangong Drama Workbench", t: "Kunlun's multi-agent drama bench for overseas teams." },
@@ -47,8 +46,6 @@ window.EN = {
     "巨日禄 AI": { n: "Jurilu AI", t: "One of China's earliest one-stop AI comic-video platforms (2024)." },
     "Aniv AI": { n: "Aniv AI", t: "Script-first animation studio for beginners." },
     "泡漫": { n: "Paoman", t: "Zhangyue's IP-based comic drama workflow." },
-    "博乐一键 AI 短剧": { n: "Bole One-click Drama", t: "Bona Film's photoreal AI short drama with multi-protagonist consistency." },
-    "漫剧工场": { n: "Manju Factory", t: "Comic-drama factory combining creation and distribution." },
     "BeefTV": { n: "BeefTV", t: "Local-first open-source agent workbench; MCP/CLI; bring your own models." },
     "奇叙TV": { n: "Qixu TV", t: "World-model camera capture and branching interactive drama on a canvas." },
     "StoryForge": { n: "StoryForge", t: "Local-only desktop suite for novels and comic drama; free." },
@@ -62,7 +59,6 @@ window.EN = {
     "WorkRally 我可接力": { n: "WorkRally", t: "Tencent Video's industrial pipeline with auto model routing and copyright vault." },
     "万兴剧厂": { n: "Wondershare ReelMate", t: "Wondershare's drama factory; 1 person, 10 episodes a day." },
     "橙星梦工厂": { n: "Chengxing Dream Factory", t: "Funshion's eight-agent factory plus an IP pool and distribution." },
-    "AI 漫工坊": { n: "AI Man Gongfang", t: "Full-chain workbench from script to finished episode." },
     "AniShort": { n: "AniShort", t: "OctoEight's node-based dual-track pipeline for professional teams." },
 
     "白日梦": { n: "Daydream (Bairimeng)", t: "Up to 6-minute single clips, from ¥29/mo." },
@@ -139,7 +135,8 @@ window.EN = {
     "奇叙TV": {"s":"From ¥0.18/s","p":"¥1 = 10 credits, minimum top-up ¥9.9, credits never expire, no membership. HappyWan from ¥0.18/s (720P ~¥0.35, 1080P ~¥0.7); MAGI-2 1080P from ¥0.27/s; Seedance 2.5 from ¥0.28/s (480P)","f":"No membership; minimum top-up ¥9.9 (99 credits)"},
     "灵绘 AI": {"s":"From ¥99/mo","p":"Starter ¥99/mo (~100 standard images / 30s standard video) · Plus ¥199/mo (200 / 60s) · Pro ¥399/mo (400 / 150s); 5 standard images = 1s standard video","f":"No free tier; extra credits purchasable"},
     "Soup.video": {"s":"Pay per use","p":"No subscription; 1 credit = $0.01, top up from $5; video from ✦2/s (PixVerse V6 from ✦3/s, MiniMax H3 from ✦8/s)","f":"Pay as you go; credits never expire"},
-    "HypeStudio": {"s":"Check site","p":"Subscription + credits; the official site exposed no price figures in the 2026-12-19 snapshot (manual check pending)","f":"Check the site / in-app checkout"}
+    "HypeStudio": {"s":"Check site","p":"Subscription + credits; the official site exposed no price figures in the 2026-12-19 snapshot (manual check pending)","f":"Check the site / in-app checkout"},
+    "百度蒸汽机 MuseSteamer": { s: "Usage-based / quote", p: 'Enterprise video generation and API billed by usage; pricing on request. Qianfan API docs: <a href="https://cloud.baidu.com/doc/qianfan/index.html" target="_blank" rel="noopener nofollow">cloud.baidu.com/doc/qianfan</a>', f: "Check the site for current offers" }
   },  skill: {
     "即梦": "multi-shot narrative and anime-grade visuals, tied into CapCut",
     "可灵 AI": "large motion, stable long takes and native 4K realism",
@@ -156,7 +153,6 @@ window.EN = {
     "HappyWan": "45s single pass, 70 references, lowest 1080p API tier",
     "MAGI-2": "open-weights 480B model at about ¥0.5/sec for 1080p",
     "小云雀 AI": "long scripts to episodes, character sheets and smart previz",
-    "火山剧创": "enterprise multi-agent short-drama workflow",
     "纳逗 Pro": "film-grade storyboarding and VFX division of labour",
     "Seko": "cross-episode consistency (SekoIDX) and multi-speaker lip-sync",
     "天工短剧工作台": "multi-agent pipeline and asset extraction, built for overseas teams",
@@ -167,8 +163,6 @@ window.EN = {
     "巨日禄 AI": "production-line comic drama from a long-running platform",
     "Aniv AI": "script-to-assembly workflow, beginner-friendly",
     "泡漫": "Zhangyue web-novel IP adaptation",
-    "博乐一键 AI 短剧": "photoreal humans with multi-protagonist consistency",
-    "漫剧工场": "marketplace linking script owners and studios",
     "BeefTV": "open-source local-first Agent canvas with MCP/CLI",
     "奇叙TV": "world-model camera capture and branching drama",
     "StoryForge": "offline desktop suite for novels and comic drama",
@@ -176,7 +170,6 @@ window.EN = {
     "WorkRally 我可接力": "Tencent Video auto shot routing and copyright vault",
     "万兴剧厂": "Filmora finishing loop, balance of quality and throughput",
     "橙星梦工厂": "eight agents, script library and one-click distribution",
-    "AI 漫工坊": "full chain with fewer imports and exports",
     "AniShort": "node-based dual-track pipeline, team seats, frame-level review",
     "白日梦": "novel-to-video for 6-minute clips, low-cost entry",
     "来画": "template animation and avatars across formats",

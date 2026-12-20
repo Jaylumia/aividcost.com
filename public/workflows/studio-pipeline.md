@@ -50,11 +50,11 @@ checked: 2026-12-19
 - 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [mgc.funshion.com](https://mgc.funshion.com)
 
 ### AniShort — 八点八数字科技 · ¥78/月起
-- 能力标签: 团队协同 / 待核验
+- 能力标签: 团队协同
 - 擅长: 节点化双轨流水线与团队协作、帧级审片
 - 定价: 个人版 ¥89 起/月（首月 ¥78，780 积分） · 旗舰 ¥668/月（5,880 积分） / 团队版 ¥888 / 2,888 / 5,888 / 8,888 每年（5–50 席位）
 - 免费额度: 提供免费体验入口
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html)
+- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [anishort.ai](https://anishort.ai)
 
 [零成本流](https://aividcost.com/workflows/free-stack.html) [独立性价比流](https://aividcost.com/workflows/indie-budget.html) [工作室批量流](https://aividcost.com/workflows/studio-pipeline.html) [价格对照 →](https://aividcost.com/pricing.html)
 
@@ -64,7 +64,7 @@ checked: 2026-12-19
 
 **联盟披露（FTC）：**本站部分外链为联盟推广链接。您通过链接注册或购买，我们可能获得佣金，不影响您的支付价格，也不影响收录顺序、核验结论与「避坑」内容。
 
-价格核对 2026-12-19 · 链接巡检 2026-12-18 · 汇率基准 1 USD = 6.7 CNY · 收录不等于推荐。
+价格核对 2026-12-19 · 链接巡检 2026-12-19 · 汇率基准 1 USD = 6.7 CNY · 收录不等于推荐。
 
 [关于](https://aividcost.com/about.html) [隐私](https://aividcost.com/privacy.html) [免责声明](https://aividcost.com/disclaimer.html) [联系](https://aividcost.com/contact.html) [提交工具](https://aividcost.com/submit.html) [商务合作](https://aividcost.com/media-kit.html)
 

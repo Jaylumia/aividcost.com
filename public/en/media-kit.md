@@ -9,7 +9,7 @@ checked: 2026-12-19
 
 aividcost lists **creation-side** AI video and short-drama tools only — no distribution portals, no link listings. Visitors come here to compare per-second costs, check free quotas and find alternatives, typically immediately before subscribing.
 
-**Site scale：**76 creation tools (China 48 / global 28), bilingual EN + ZH, 48 links verified reachable. Links checked 2026-12-18, pricing checked 2026-12-18. The site is newly launched with traffic starting from zero, so these are launch rates. CPS / revenue-share pilots are welcome.
+**Site scale：**72 creation tools (China 44 / global 28), bilingual EN + ZH, 63 links verified reachable. Links checked 2026-12-19, pricing checked 2026-12-19. The site is newly launched with traffic starting from zero, so these are launch rates. CPS / revenue-share pilots are welcome.
 
 ## Packages
 
@@ -43,7 +43,7 @@ Please include the product name, official URL, the package (or CPS intent) and y
 
 **Affiliate disclosure (FTC):**Some outbound links on this site are affiliate links. If you sign up or purchase through them we may earn a commission, at no extra cost to you. It does not affect listing order, verification or the Watch out notes.
 
-Prices checked 2026-12-19 · Links checked 2026-12-18 · FX baseline 1 USD = 6.7 CNY · Listing is not an endorsement.
+Prices checked 2026-12-19 · Links checked 2026-12-19 · FX baseline 1 USD = 6.7 CNY · Listing is not an endorsement.
 
 [About](https://aividcost.com/en/about.html) [Privacy](https://aividcost.com/en/privacy.html) [Disclaimer](https://aividcost.com/en/disclaimer.html) [Contact](https://aividcost.com/en/contact.html) [Submit](https://aividcost.com/en/submit.html) [Partnership](https://aividcost.com/en/media-kit.html)
 

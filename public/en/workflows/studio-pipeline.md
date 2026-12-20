@@ -49,7 +49,7 @@ Enterprise / quote · Quoted by episode count and compute · 30–60 min per epi
 - Strength: Node-based dual-track pipeline, team seats, frame-level review
 - Pricing: From ~$11.6/mo. Full plan list on the vendor site.
 - Free tier: 提供免费体验入口
-- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [anishort.ai](https://anishort.ai)
 
 [Zero-budget](https://aividcost.com/en/workflows/free-stack.html) [Indie budget](https://aividcost.com/en/workflows/indie-budget.html) [Studio pipeline](https://aividcost.com/en/workflows/studio-pipeline.html) [Pricing →](https://aividcost.com/en/pricing.html)
 
@@ -59,7 +59,7 @@ Enterprise / quote · Quoted by episode count and compute · 30–60 min per epi
 
 **Affiliate disclosure (FTC):**Some outbound links on this site are affiliate links. If you sign up or purchase through them we may earn a commission, at no extra cost to you. It does not affect listing order, verification or the Watch out notes.
 
-Prices checked 2026-12-19 · Links checked 2026-12-18 · FX baseline 1 USD = 6.7 CNY · Listing is not an endorsement.
+Prices checked 2026-12-19 · Links checked 2026-12-19 · FX baseline 1 USD = 6.7 CNY · Listing is not an endorsement.
 
 [About](https://aividcost.com/en/about.html) [Privacy](https://aividcost.com/en/privacy.html) [Disclaimer](https://aividcost.com/en/disclaimer.html) [Contact](https://aividcost.com/en/contact.html) [Submit](https://aividcost.com/en/submit.html) [Partnership](https://aividcost.com/en/media-kit.html)
 

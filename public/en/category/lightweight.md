@@ -53,7 +53,7 @@ Low-barrier tools for a first finished clip. **9** tools in this layer.
 - Strength: Static comics to motion drama in one click
 - Pricing: Free tier. Full plan list on the vendor site.
 - Free tier: 免费档可用
-- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [tt.jiaxunai.cn](https://tt.jiaxunai.cn)
 
 ### 灵绘 AI — China indie team · From ~$14.8/mo
 - Strength: Comic-drama workbench for individual creators
@@ -70,11 +70,11 @@ Low-barrier tools for a first finished clip. **9** tools in this layer.
 - Strength: One-click script-to-video for first-timers
 - Pricing: Free + IAP. Full plan list on the vendor site.
 - Free tier: 免费档可用
-- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [kuaichupian.cn](http://www.kuaichupian.cn/)
 
 ## Keep reading
 
-[All 76 tools →](https://aividcost.com/en/index.html) [Pricing comparison →](https://aividcost.com/en/pricing.html) [Seedance hub →](https://aividcost.com/en/seedance/index.html) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack.html)
+[All 72 tools →](https://aividcost.com/en/index.html) [Pricing comparison →](https://aividcost.com/en/pricing.html) [Seedance hub →](https://aividcost.com/en/seedance/index.html) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack.html)
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.
@@ -82,7 +82,7 @@ Low-barrier tools for a first finished clip. **9** tools in this layer.
 
 **Affiliate disclosure (FTC):**Some outbound links on this site are affiliate links. If you sign up or purchase through them we may earn a commission, at no extra cost to you. It does not affect listing order, verification or the Watch out notes.
 
-Prices checked 2026-12-19 · Links checked 2026-12-18 · FX baseline 1 USD = 6.7 CNY · Listing is not an endorsement.
+Prices checked 2026-12-19 · Links checked 2026-12-19 · FX baseline 1 USD = 6.7 CNY · Listing is not an endorsement.
 
 [About](https://aividcost.com/en/about.html) [Privacy](https://aividcost.com/en/privacy.html) [Disclaimer](https://aividcost.com/en/disclaimer.html) [Contact](https://aividcost.com/en/contact.html) [Submit](https://aividcost.com/en/submit.html) [Partnership](https://aividcost.com/en/media-kit.html)
 

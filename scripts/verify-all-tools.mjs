@@ -38,6 +38,7 @@ const TIMEOUT = 10000;
 const CONC = 5;
 const baseOf = u => String(u || "").toLowerCase().replace(/^https?:\/\//, "").replace(/^www\./, "").replace(/\/.*$/, "").replace(/[^a-z0-9]+/g, "_");
 const hostOf = u => String(u || "").toLowerCase().replace(/^https?:\/\//, "").replace(/\/.*$/, "").replace(/^www\./, "");
+const siteOrigin = u => { const s = String(u || "").trim(); const m = /^(https?):\/\/([^/?#]+)/i.exec(s); if (m) return m[1].toLowerCase() + "://" + m[2].toLowerCase(); return "https://" + s.replace(/\/.*$/, ""); };
 const existsIcon = base => {
   if (!fs.existsSync(ICON_DIR)) return null;
   return fs.readdirSync(ICON_DIR).find(f => f.startsWith(base + ".") && /\.(ico|png|svg|gif|webp)$/i.test(f)) || null;
@@ -199,17 +200,18 @@ async function grabIcon(host, html, finalUrl) {
 /* ---------- 单站巡检 ---------- */
 async function checkSite(s) {
   const host = hostOf(s.u);
+  const origin = siteOrigin(s.u);
   const base = baseOf(s.u);
   const before = existsIcon(base);
   const r = {
     name: s.n, cat: s.c, catName: CAT_NAME[s.c] || s.c, rg: s.rg || "cn",
-    domain: s.u, host, dataV: s.v || "",
+    domain: s.u, host, origin, dataV: s.v || "",
     home: null, pricing: { tried: [], picked: null }, logo: { before, after: before, got: null },
     priceText: "", priceHits: []
   };
   if (!host) return r;
 
-  const home = await fetchPage("https://" + host + "/");
+  const home = await fetchPage(origin + "/");
   r.home = {
     ok: home.ok, status: home.status, error: home.error || "",
     finalUrl: home.finalUrl, redirected: !!home.redirected,
@@ -221,7 +223,7 @@ async function checkSite(s) {
   // 常见价格页
   const paths = ["/pricing", "/plans", "/price"];
   const found = await Promise.all(paths.map(async p => {
-    const x = await fetchPage("https://" + host + p + "/");
+    const x = await fetchPage(origin + p + "/");
     return { path: p, ok: x.ok, status: x.status, error: x.error || "", finalUrl: x.finalUrl, redirected: !!x.redirected, ct: x.ct, html: x.status === 200 ? x.body : "", ms: x.ms };
   }));
   r.pricing.tried = found.map(x => ({ path: x.path, ok: x.ok, status: x.status, error: x.error, finalUrl: x.finalUrl, redirected: x.redirected }));
@@ -232,7 +234,7 @@ async function checkSite(s) {
   if (!picked && home.status === 200 && /html/i.test(home.ct) && html) {
     const txt0 = htmlToText(html);
     if (/(?:pricing|plans|\$|¥|€|per\s+month|\/\s*mo\b|积分|价格|定价)/i.test(txt0)) {
-      pickHtml = html; baseForText = home.finalUrl || ("https://" + host + "/");
+      pickHtml = html; baseForText = home.finalUrl || (origin + "/");
       picked = { status: home.status, ct: home.ct };
       pickedPath = "(homepage)";
     }
@@ -247,7 +249,7 @@ async function checkSite(s) {
 
   // Logo
   if (!before) {
-    const got = await grabIcon(host, html || (pickHtml || ""), home.finalUrl || ("https://" + host + "/"));
+    const got = await grabIcon(host, html || (pickHtml || ""), home.finalUrl || (origin + "/"));
     if (got.ok) { r.logo.got = got; r.logo.after = got.file; }
   }
   return r;

@@ -1,5 +1,5 @@
 ---
-title: "一站式 AI 剧 / 漫剧平台：22 个平台收录与选型｜aividcost"
+title: "一站式 AI 剧 / 漫剧平台：19 个平台收录与选型｜aividcost"
 canonical: https://aividcost.com/category/all-in-one.html
 lang: zh-CN
 checked: 2026-12-19
@@ -7,7 +7,7 @@ checked: 2026-12-19
 
 # 一站式 AI 剧 / 漫剧平台
 
-从剧本到成片的完整工作台。共 **22** 个平台，按收录顺序排列。
+从剧本到成片的完整工作台。共 **19** 个平台，按收录顺序排列。
 
 ### 小云雀 AI — 字节跳动 / 剪映 · ¥39 首月
 - 官网新人: 每日签到赠积分
@@ -16,19 +16,13 @@ checked: 2026-12-19
 - 避坑: 首月 39 元后恢复 79 元/月，自定义能力偏弱
 - 定价: 首月 ¥39（1,200 积分），次月起 ¥79/月 / 年付约 ¥759/年；超出积分可另购 500 积分/¥50
 - 免费额度: 每日签到赠积分（约 66/日）
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html)
-
-### 火山剧创 — 字节 / 火山引擎 · 企业订阅
-- 能力标签: 多智能体 / 企业级
-- 擅长: 企业级多智能体协作与全链路短剧
-- 定价: 企业级订阅，未公开价目表
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html)
+- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [xiaoyunque.com](https://www.xiaoyunque.com)
 
 ### 纳逗 Pro — 爱奇艺 · 按项目
 - 能力标签: 影视级 / 分镜
 - 擅长: 影视级分镜与视效分工，成片质感
 - 定价: 按项目议价，偏影视级交付
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html)
+- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [nadoupro.iqiyi.com](https://nadoupro.iqiyi.com)
 
 ### Seko — 商汤科技 · ¥576/年
 - 官网新人: 免费会员每日赠积分（30 分镜）
@@ -50,14 +44,14 @@ checked: 2026-12-19
 - 能力标签: 短漫剧 / API
 - 擅长: 阿里云生态 API 与企业套件
 - 定价: API 计费 + 企业套件
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html)
+- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [aliyun.com](https://www.aliyun.com/product/wonderclip)
 
 ### LibTV — LiblibAI · 按积分
 - 能力标签: 节点画布 / 720 全景
 - 擅长: 节点画布与 720° 全景，细粒度可控
 - 定价: 会员 + 积分，促销期低至约 ¥0.2 / 秒
 - 免费额度: 注册赠送积分
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html)
+- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [libtv.com](https://www.libtv.com)
 
 ### 跳跃视界 — 创业团队 · 按积分
 - 能力标签: 按集制作 / 转绘出海
@@ -70,40 +64,27 @@ checked: 2026-12-19
 - 能力标签: 出海 / 内容测试
 - 擅长: 短剧内容测试与运营闭环，算力不清零
 - 定价: 商务定制报价，按项目与出海需求谈
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html)
+- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [youxi.fullpeace.net](https://youxi.fullpeace.net)
 
 ### 巨日禄 AI — 智绘星辰 · 按积分
 - 能力标签: 动漫视频 / 早期产品
 - 擅长: 产能型漫剧流水线，老牌动漫视频工具
 - 定价: 按积分计费
 - 免费额度: 有免费体验
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html)
+- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [video.jurilu.com](https://video.jurilu.com)
 
 ### Aniv AI — 创业团队 · 免费起
 - 能力标签: 零基础 / 剧本端
 - 擅长: 剧本到合成一体化，对新手友好
 - 定价: 免费档 + 会员档
 - 免费额度: 免费档可用
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html)
+- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [aniv.ai](https://aniv.ai)
 
 ### 泡漫 — 掌阅科技 · 按积分
 - 能力标签: IP 改编 / 掌阅
 - 擅长: 掌阅网文 IP 改编全流程
 - 定价: 按积分计费，绑定掌阅 IP 体系
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html)
-
-### 博乐一键 AI 短剧 — 博纳影业 · 商务定制
-- 能力标签: 超写实 / 多主角一致
-- 擅长: 超写实真人与多主角一致性
-- 定价: 商务定制，偏机构合作
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html)
-
-### 漫剧工场 — 创业团队 · 公测中
-- 能力标签: 发行一体 / 待核验
-- 擅长: 剧本方与制作方撮合，创作发行一体
-- 定价: 公测阶段，未公开定价
-- 免费额度: 公测期可申请
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html)
+- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [popreels.cn](https://www.popreels.cn)
 
 ### BeefTV — BeefTV（开源） · 开源免费
 - 能力标签: 开源 / 本地优先
@@ -165,7 +146,7 @@ checked: 2026-12-19
 
 ## 相关阅读
 
-[全部 76 个平台 →](https://aividcost.com/index.html) [价格对照 →](https://aividcost.com/pricing.html) [Seedance 专题 →](https://aividcost.com/seedance/index.html) [三套工作流 →](https://aividcost.com/workflows/free-stack.html)
+[全部 72 个平台 →](https://aividcost.com/index.html) [价格对照 →](https://aividcost.com/pricing.html) [Seedance 专题 →](https://aividcost.com/seedance/index.html) [三套工作流 →](https://aividcost.com/workflows/free-stack.html)
 
 - **独立人工核验**: 价格与免费额度按官网公开页逐项核对，链接分「已核验 / 未检测 / 待核验」三态，不售卖排名。
 - **更新节奏**: Seedance 2.6 / 3.0 等版本变动 24 小时内更新；价格核对日期标注在每张卡片与价格页。
@@ -173,7 +154,7 @@ checked: 2026-12-19
 
 **联盟披露（FTC）：**本站部分外链为联盟推广链接。您通过链接注册或购买，我们可能获得佣金，不影响您的支付价格，也不影响收录顺序、核验结论与「避坑」内容。
 
-价格核对 2026-12-19 · 链接巡检 2026-12-18 · 汇率基准 1 USD = 6.7 CNY · 收录不等于推荐。
+价格核对 2026-12-19 · 链接巡检 2026-12-19 · 汇率基准 1 USD = 6.7 CNY · 收录不等于推荐。
 
 [关于](https://aividcost.com/about.html) [隐私](https://aividcost.com/privacy.html) [免责声明](https://aividcost.com/disclaimer.html) [联系](https://aividcost.com/contact.html) [提交工具](https://aividcost.com/submit.html) [商务合作](https://aividcost.com/media-kit.html)
 

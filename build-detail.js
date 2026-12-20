@@ -105,7 +105,7 @@ function buildPage(s, d, lang) {
     sec2: "关键参数",
     rows: [["厂商", ORG, true], ["定位", cat], ["擅长", s.k || "—"], ["支持模型 / 能力", models], ["时长 / 上限", cap], ["一致性 / 控制", cons], ["定价", pr.p], ["免费额度", freeTxt || "未公开"], ["适合谁", fit], ["不适合谁", notFor]]
       .concat(s.u ? [["官网", s.u]] : []).concat([["最后核对", "2026-12-18"]]),
-    cta: s.u ? ["访问官网 ↗", s.a || `https://${esc(s.u)}`, s.a ? "sponsored noopener" : "noopener"] : null, ghost: "看单价对照 →",
+    cta: s.u ? ["访问官网 ↗", s.a || (/^https?:\/\//i.test(s.u) ? s.u : `https://${esc(s.u)}`), s.a ? "sponsored noopener" : "noopener"] : null, ghost: "看单价对照 →",
     sec3: "同类对比", sec4: "常见问题",
     foot: `数据整理自官方发布、公开报道与第三方评测，最后核对 2026-12-18。报价与权益随时会变，以官网为准。收录不等于推荐。`,
     priv: "隐私政策", disc: "免责声明"
@@ -119,7 +119,7 @@ function buildPage(s, d, lang) {
     sec2: "Key specs",
     rows: [["Vendor", ORG, true], ["Layer", catEn], ["Strength", (EN.skill || {})[s.n] || "—"], ["Models / capability", models], ["Length / cap", cap], ["Consistency / control", cons], ["Pricing", pr.p], ["Free tier", freeTxt || "—"], ["Best for", fit], ["Not for", notFor]]
       .concat(s.u ? [["Official site", s.u]] : []).concat([["Last checked", "2026-12-18"]]),
-    cta: s.u ? ["Visit official site ↗", s.a || `https://${esc(s.u)}`, s.a ? "sponsored noopener" : "noopener"] : null, ghost: "Compare per-second cost →",
+    cta: s.u ? ["Visit official site ↗", s.a || (/^https?:\/\//i.test(s.u) ? s.u : `https://${esc(s.u)}`), s.a ? "sponsored noopener" : "noopener"] : null, ghost: "Compare per-second cost →",
     sec3: "Same category", sec4: "FAQ",
     foot: `Compiled from official announcements, public reporting and third-party reviews; last checked 2026-12-18. Prices change — verify on the official site. Listing is not endorsement.`,
     priv: "Privacy", disc: "Disclaimer"

@@ -30,7 +30,7 @@ checked: 2026-12-19
 - 擅长: 静态漫画一键转动态漫剧
 - 定价: 免费档 + 付费档
 - 免费额度: 免费档可用
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html)
+- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [tt.jiaxunai.cn](https://tt.jiaxunai.cn)
 
 ### 灵绘 AI — 国内团队 · ¥99/月起
 - 能力标签: 短漫剧 / 工作台
@@ -50,7 +50,7 @@ checked: 2026-12-19
 - 擅长: 一键剧本到成片，新手跑通流程
 - 定价: 免费 + 内购解锁高清与去水印
 - 免费额度: 免费档可用
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html)
+- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [kuaichupian.cn](http://www.kuaichupian.cn/)
 
 ### CapCut — 字节跳动 · $19.99/月
 - 官网新人: 免费档可用，注册送 200 积分
@@ -80,7 +80,7 @@ checked: 2026-12-19
 
 ## 相关阅读
 
-[全部 76 个平台 →](https://aividcost.com/index.html) [价格对照 →](https://aividcost.com/pricing.html) [Seedance 专题 →](https://aividcost.com/seedance/index.html) [三套工作流 →](https://aividcost.com/workflows/free-stack.html)
+[全部 72 个平台 →](https://aividcost.com/index.html) [价格对照 →](https://aividcost.com/pricing.html) [Seedance 专题 →](https://aividcost.com/seedance/index.html) [三套工作流 →](https://aividcost.com/workflows/free-stack.html)
 
 - **独立人工核验**: 价格与免费额度按官网公开页逐项核对，链接分「已核验 / 未检测 / 待核验」三态，不售卖排名。
 - **更新节奏**: Seedance 2.6 / 3.0 等版本变动 24 小时内更新；价格核对日期标注在每张卡片与价格页。
@@ -88,7 +88,7 @@ checked: 2026-12-19
 
 **联盟披露（FTC）：**本站部分外链为联盟推广链接。您通过链接注册或购买，我们可能获得佣金，不影响您的支付价格，也不影响收录顺序、核验结论与「避坑」内容。
 
-价格核对 2026-12-19 · 链接巡检 2026-12-18 · 汇率基准 1 USD = 6.7 CNY · 收录不等于推荐。
+价格核对 2026-12-19 · 链接巡检 2026-12-19 · 汇率基准 1 USD = 6.7 CNY · 收录不等于推荐。
 
 [关于](https://aividcost.com/about.html) [隐私](https://aividcost.com/privacy.html) [免责声明](https://aividcost.com/disclaimer.html) [联系](https://aividcost.com/contact.html) [提交工具](https://aividcost.com/submit.html) [商务合作](https://aividcost.com/media-kit.html)
 

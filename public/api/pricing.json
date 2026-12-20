@@ -1,6 +1,6 @@
 {
  "name": "aividcost pricing index",
- "description": "Machine-readable index of 76 AI video creation tools (China 48 / global 28): pricing, official signup offers, strengths, caveats and link verification status.",
+ "description": "Machine-readable index of 72 AI video creation tools (China 44 / global 28): pricing, official signup offers, strengths, caveats and link verification status.",
  "url": "https://aividcost.com/api/pricing.json",
  "site": "https://aividcost.com/",
  "license": "Free to use with attribution to https://aividcost.com",
@@ -14,11 +14,11 @@
   "to": "CNY",
   "rate": 6.7
  },
- "count": 76,
+ "count": 72,
  "counts": {
-  "cn": 48,
+  "cn": 44,
   "intl": 28,
-  "verifiedLinks": 48,
+  "verifiedLinks": 63,
   "officialOffers": 29
  },
  "notes": [
@@ -497,12 +497,11 @@
    "category": "model",
    "categoryZh": "视频生成模型",
    "categoryEn": "Video Generation Models",
-   "url": null,
-   "linkStatus": "pending",
+   "url": "https://huixiang.baidu.com",
+   "linkStatus": "verified",
    "tags": [
     "多人对话",
-    "中文语料",
-    "待核验"
+    "中文语料"
    ],
    "strength": {
     "zh": "多人对话与中文语音还原",
@@ -512,11 +511,15 @@
    "officialOffer": null,
    "pricing": {
     "zh": {
-     "from": "未公开",
-     "plans": "企业 / API 报价，需商务询价",
-     "free": null
+     "from": "按量 / 询价",
+     "plans": "企业级视频生成与 API 按量计费，具体价格需商务询价 · 千帆 API 文档：<a href=\"https://cloud.baidu.com/doc/qianfan/index.html\" target=\"_blank\" rel=\"noopener nofollow\">cloud.baidu.com/doc/qianfan</a>",
+     "free": "以官网活动为准"
     },
-    "en": null
+    "en": {
+     "from": "Usage-based / quote",
+     "plans": "Enterprise video generation and API billed by usage; pricing on request. Qianfan API docs: <a href=\"https://cloud.baidu.com/doc/qianfan/index.html\" target=\"_blank\" rel=\"noopener nofollow\">cloud.baidu.com/doc/qianfan</a>",
+     "free": "Check the site for current offers"
+    }
    },
    "latestUpdate": null,
    "detailPage": null,
@@ -531,12 +534,11 @@
    "category": "model",
    "categoryZh": "视频生成模型",
    "categoryEn": "Video Generation Models",
-   "url": null,
-   "linkStatus": "pending",
+   "url": "https://typemovie.art",
+   "linkStatus": "verified",
    "tags": [
     "PPT 成片",
-    "科普",
-    "待核验"
+    "科普"
    ],
    "strength": {
     "zh": "PPT 转视频与知识类配音",
@@ -633,8 +635,8 @@
    "category": "onestop",
    "categoryZh": "一站式 AI 剧 / 漫剧平台",
    "categoryEn": "All-in-one AI Drama Platforms",
-   "url": null,
-   "linkStatus": "pending",
+   "url": "https://www.xiaoyunque.com",
+   "linkStatus": "verified",
    "tags": [
     "剧本直出",
     "100 集",
@@ -668,40 +670,6 @@
    "detailPageEn": null
   },
   {
-   "name": "火山剧创",
-   "nameEn": "Volcengine Drama",
-   "org": "字节 / 火山引擎",
-   "orgEn": "ByteDance / Volcengine",
-   "region": "cn",
-   "category": "onestop",
-   "categoryZh": "一站式 AI 剧 / 漫剧平台",
-   "categoryEn": "All-in-one AI Drama Platforms",
-   "url": null,
-   "linkStatus": "pending",
-   "tags": [
-    "多智能体",
-    "企业级",
-    "待核验"
-   ],
-   "strength": {
-    "zh": "企业级多智能体协作与全链路短剧",
-    "en": "enterprise multi-agent short-drama workflow"
-   },
-   "caveat": null,
-   "officialOffer": null,
-   "pricing": {
-    "zh": {
-     "from": "企业订阅",
-     "plans": "企业级订阅，未公开价目表",
-     "free": null
-    },
-    "en": null
-   },
-   "latestUpdate": null,
-   "detailPage": null,
-   "detailPageEn": null
-  },
-  {
    "name": "纳逗 Pro",
    "nameEn": "Nadou Pro",
    "org": "爱奇艺",
@@ -710,12 +678,11 @@
    "category": "onestop",
    "categoryZh": "一站式 AI 剧 / 漫剧平台",
    "categoryEn": "All-in-one AI Drama Platforms",
-   "url": null,
-   "linkStatus": "pending",
+   "url": "https://nadoupro.iqiyi.com",
+   "linkStatus": "verified",
    "tags": [
     "影视级",
-    "分镜",
-    "待核验"
+    "分镜"
    ],
    "strength": {
     "zh": "影视级分镜与视效分工，成片质感",
@@ -821,12 +788,11 @@
    "category": "onestop",
    "categoryZh": "一站式 AI 剧 / 漫剧平台",
    "categoryEn": "All-in-one AI Drama Platforms",
-   "url": null,
-   "linkStatus": "pending",
+   "url": "https://www.aliyun.com/product/wonderclip",
+   "linkStatus": "verified",
    "tags": [
     "短漫剧",
-    "API",
-    "待核验"
+    "API"
    ],
    "strength": {
     "zh": "阿里云生态 API 与企业套件",
@@ -855,12 +821,11 @@
    "category": "onestop",
    "categoryZh": "一站式 AI 剧 / 漫剧平台",
    "categoryEn": "All-in-one AI Drama Platforms",
-   "url": null,
-   "linkStatus": "pending",
+   "url": "https://www.libtv.com",
+   "linkStatus": "verified",
    "tags": [
     "节点画布",
-    "720 全景",
-    "待核验"
+    "720 全景"
    ],
    "strength": {
     "zh": "节点画布与 720° 全景，细粒度可控",
@@ -923,12 +888,11 @@
    "category": "onestop",
    "categoryZh": "一站式 AI 剧 / 漫剧平台",
    "categoryEn": "All-in-one AI Drama Platforms",
-   "url": null,
-   "linkStatus": "pending",
+   "url": "https://youxi.fullpeace.net",
+   "linkStatus": "verified",
    "tags": [
     "出海",
-    "内容测试",
-    "待核验"
+    "内容测试"
    ],
    "strength": {
     "zh": "短剧内容测试与运营闭环，算力不清零",
@@ -957,12 +921,11 @@
    "category": "onestop",
    "categoryZh": "一站式 AI 剧 / 漫剧平台",
    "categoryEn": "All-in-one AI Drama Platforms",
-   "url": null,
-   "linkStatus": "pending",
+   "url": "https://video.jurilu.com",
+   "linkStatus": "verified",
    "tags": [
     "动漫视频",
-    "早期产品",
-    "待核验"
+    "早期产品"
    ],
    "strength": {
     "zh": "产能型漫剧流水线，老牌动漫视频工具",
@@ -991,12 +954,11 @@
    "category": "onestop",
    "categoryZh": "一站式 AI 剧 / 漫剧平台",
    "categoryEn": "All-in-one AI Drama Platforms",
-   "url": null,
-   "linkStatus": "pending",
+   "url": "https://aniv.ai",
+   "linkStatus": "verified",
    "tags": [
     "零基础",
-    "剧本端",
-    "待核验"
+    "剧本端"
    ],
    "strength": {
     "zh": "剧本到合成一体化，对新手友好",
@@ -1025,12 +987,11 @@
    "category": "onestop",
    "categoryZh": "一站式 AI 剧 / 漫剧平台",
    "categoryEn": "All-in-one AI Drama Platforms",
-   "url": null,
-   "linkStatus": "pending",
+   "url": "https://www.popreels.cn",
+   "linkStatus": "verified",
    "tags": [
     "IP 改编",
-    "掌阅",
-    "待核验"
+    "掌阅"
    ],
    "strength": {
     "zh": "掌阅网文 IP 改编全流程",
@@ -1043,74 +1004,6 @@
      "from": "按积分",
      "plans": "按积分计费，绑定掌阅 IP 体系",
      "free": null
-    },
-    "en": null
-   },
-   "latestUpdate": null,
-   "detailPage": null,
-   "detailPageEn": null
-  },
-  {
-   "name": "博乐一键 AI 短剧",
-   "nameEn": "Bole One-click Drama",
-   "org": "博纳影业",
-   "orgEn": "Bona Film",
-   "region": "cn",
-   "category": "onestop",
-   "categoryZh": "一站式 AI 剧 / 漫剧平台",
-   "categoryEn": "All-in-one AI Drama Platforms",
-   "url": null,
-   "linkStatus": "pending",
-   "tags": [
-    "超写实",
-    "多主角一致",
-    "待核验"
-   ],
-   "strength": {
-    "zh": "超写实真人与多主角一致性",
-    "en": "photoreal humans with multi-protagonist consistency"
-   },
-   "caveat": null,
-   "officialOffer": null,
-   "pricing": {
-    "zh": {
-     "from": "商务定制",
-     "plans": "商务定制，偏机构合作",
-     "free": null
-    },
-    "en": null
-   },
-   "latestUpdate": null,
-   "detailPage": null,
-   "detailPageEn": null
-  },
-  {
-   "name": "漫剧工场",
-   "nameEn": "Manju Factory",
-   "org": "创业团队",
-   "orgEn": "Indie team",
-   "region": "cn",
-   "category": "onestop",
-   "categoryZh": "一站式 AI 剧 / 漫剧平台",
-   "categoryEn": "All-in-one AI Drama Platforms",
-   "url": null,
-   "linkStatus": "pending",
-   "tags": [
-    "发行一体",
-    "公测中",
-    "待核验"
-   ],
-   "strength": {
-    "zh": "剧本方与制作方撮合，创作发行一体",
-    "en": "marketplace linking script owners and studios"
-   },
-   "caveat": null,
-   "officialOffer": null,
-   "pricing": {
-    "zh": {
-     "from": "公测中",
-     "plans": "公测阶段，未公开定价",
-     "free": "公测期可申请"
     },
     "en": null
    },
@@ -1361,40 +1254,6 @@
    "detailPageEn": null
   },
   {
-   "name": "AI 漫工坊",
-   "nameEn": "AI Man Gongfang",
-   "org": "大咖数据",
-   "orgEn": "Daka Data",
-   "region": "cn",
-   "category": "industrial",
-   "categoryZh": "工业级流水线",
-   "categoryEn": "Industrial Pipelines",
-   "url": null,
-   "linkStatus": "pending",
-   "tags": [
-    "全链路",
-    "系列化",
-    "待核验"
-   ],
-   "strength": {
-    "zh": "从剧本到成片全链路，减少导出导入",
-    "en": "full chain with fewer imports and exports"
-   },
-   "caveat": null,
-   "officialOffer": null,
-   "pricing": {
-    "zh": {
-     "from": "商务定制",
-     "plans": "商务定制报价",
-     "free": null
-    },
-    "en": null
-   },
-   "latestUpdate": null,
-   "detailPage": null,
-   "detailPageEn": null
-  },
-  {
    "name": "AniShort",
    "nameEn": "AniShort",
    "org": "八点八数字科技",
@@ -1403,12 +1262,11 @@
    "category": "industrial",
    "categoryZh": "工业级流水线",
    "categoryEn": "Industrial Pipelines",
-   "url": null,
-   "linkStatus": "pending",
+   "url": "https://anishort.ai",
+   "linkStatus": "verified",
    "tags": [
     "888–5888 元/年",
-    "团队协同",
-    "待核验"
+    "团队协同"
    ],
    "strength": {
     "zh": "节点化双轨流水线与团队协作、帧级审片",
@@ -1514,12 +1372,11 @@
    "category": "light",
    "categoryZh": "轻量一键成片",
    "categoryEn": "Lightweight One-click",
-   "url": null,
-   "linkStatus": "pending",
+   "url": "https://tt.jiaxunai.cn",
+   "linkStatus": "verified",
    "tags": [
     "漫画转动态",
-    "零基础",
-    "待核验"
+    "零基础"
    ],
    "strength": {
     "zh": "静态漫画一键转动态漫剧",
@@ -1619,12 +1476,12 @@
    "category": "light",
    "categoryZh": "轻量一键成片",
    "categoryEn": "Lightweight One-click",
-   "url": null,
-   "linkStatus": "pending",
+   "url": "http://www.kuaichupian.cn/",
+   "linkStatus": "verified",
    "tags": [
     "一键成片",
     "新手",
-    "待核验"
+    "移动端 App"
    ],
    "strength": {
     "zh": "一键剧本到成片，新手跑通流程",
@@ -1739,12 +1596,11 @@
    "category": "single",
    "categoryZh": "单点补位工具",
    "categoryEn": "Single-step Tools",
-   "url": null,
-   "linkStatus": "pending",
+   "url": "https://www.chanjing.cc",
+   "linkStatus": "verified",
    "tags": [
     "数字人",
-    "口播",
-    "待核验"
+    "口播"
    ],
    "strength": {
     "zh": "数字人口播与直播克隆，模板多",
@@ -1773,12 +1629,11 @@
    "category": "single",
    "categoryZh": "单点补位工具",
    "categoryEn": "Single-step Tools",
-   "url": null,
-   "linkStatus": "pending",
+   "url": "https://www.youyan3d.com",
+   "linkStatus": "verified",
    "tags": [
     "3D 数字人",
-    "企业宣传",
-    "待核验"
+    "企业宣传"
    ],
    "strength": {
     "zh": "3D 数字人口播与企业宣传",
