@@ -23,7 +23,7 @@ Tools that cover a single step of the chain. **11** tools in this layer.
 - Tags: Free tier
 - Strength: Lip-sync translation in 175+ languages, 4K export from Pro
 - Watch out: Lip-sync dubbing uses 6–10 credits/min; volume needs Pro
-- Pricing: Creator $29 (600 credits) · Pro $49 (1,000; Seedance 2.5, Veo 3.1, 4K export) · Business $149 (1,500; extra seats $20); annual = 2 months free
+- Pricing: Creator $29 (600 credits) · Pro $49 (1,000; Seedance, Veo 3.1, 4K export) · Business $149 (1,500; extra seats $20); annual = 2 months free
 - Free tier: Free: 3 watermarked videos/mo (1 min each)
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/heygen/) · [heygen.com](https://heygen.com)
 

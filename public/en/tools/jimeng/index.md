@@ -7,7 +7,7 @@ checked: 2026-12-19
 
 # What is Jimeng (Dreamina)?
 
-ByteDance's flagship generator: Seedance 2.5 video plus Seedream images, wired into CapCut; from ¥69/mo.
+ByteDance's flagship generator: Seedance 2.6 video plus Seedream images, wired into CapCut; from ¥69/mo.
 
 Video Generation Models · ByteDance · Price From ¥69/mo · Verified · Checked 2026-12-18
 
@@ -27,7 +27,7 @@ Jimeng (Dreamina) sits in the "Video Generation Models" layer: Cinematic shorts,
 - **Vendor**: **ByteDance**
 - **Layer**: Video Generation Models
 - **Strength**: multi-shot narrative and anime-grade visuals, tied into CapCut
-- **Models / capability**: Seedance 2.5 / Seedream (images)
+- **Models / capability**: Seedance 2.6 / Seedream (images)
 - **Length / cap**: 30s per generation
 - **Consistency / control**: Strong character consistency · smart canvas · native CapCut handoff
 - **Pricing**: Basic ¥69/mo (725 credits) · Standard ¥199/mo (2,210) · Advanced ¥998/mo (12,320) · Super ¥4,299/mo (54,600)

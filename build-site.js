@@ -144,7 +144,7 @@ function shell(p, body, pre) {
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 ${headMeta(p)}
-<link rel="stylesheet" href="/assets/css/ds.css?v=8">
+<link rel="stylesheet" href="/assets/css/ds.css?v=9">
 </head>
 <body class="app-body">
 <div class="shell" id="shell">
@@ -171,7 +171,7 @@ ${body}
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 ${headMeta(p)}
-<link rel="stylesheet" href="/assets/css/ds.css?v=8">
+<link rel="stylesheet" href="/assets/css/ds.css?v=9">
 </head>
 <body>
 ${topbar(p.lang, pre, p.active || "", otherHref, SITES.length)}
@@ -753,7 +753,7 @@ console.log("generated pages:", out.length, "; sitemap urls:", sm.length);
 (function () {
   const sites = SITES.map(s => ({
     n: s.n, en: (EN.tools[s.n] || {}).n || s.n, o: s.o, oe: (EN.orgs || {})[s.o] || s.o,
-    c: s.c, u: s.u || "", a: s.a || "", slug: DETAIL[s.n] ? DETAIL[s.n].slug : "",
+    c: s.c, u: s.u || "", a: s.affUrl || s.a || "", slug: DETAIL[s.n] ? DETAIL[s.n].slug : "",
     of: (s.of && !(s.of.expiresAt && s.of.expiresAt < "2026-12-19")) ? 1 : 0, t: s.t || [], k: s.k || ""
   }));
   const dirJs = path.join(dir, "public", "assets", "js");

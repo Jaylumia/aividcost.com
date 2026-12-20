@@ -7,7 +7,7 @@ checked: 2026-12-19
 
 # What is Runway?
 
-Gen-4.5 and Aleph 2.0, now with Kling 4.0, Seedance 2.5 and HappyWan on one bill; from $15/mo.
+Gen-4.5 and Aleph 2.0, now with Kling 4.5 Preview, Seedance 2.6 and HappyWan on one bill; from $15/mo.
 
 Video Generation Models · Runway AI · Price $15/mo · Unchecked · Checked 2026-12-18
 
@@ -18,7 +18,7 @@ Video Generation Models · Runway AI · Price $15/mo · Unchecked · Checked 202
 
 ## Runway in detail
 
-runwayml.com. Standard $15 (625 credits) / Pro $35 (2,250) / Max $95 (9,500); yearly $12 / $28 / $76. Gen-4.5 is 60 credits per 5s (12 credits/s), so Standard's 625 credits cover ~52s of Gen-4.5 or ~104s of Gen-4 Turbo; Aleph 2.0 is 140 per 5s; Kling 4.0 1080p is 118 per 5s. The platform now also hosts Seedance 2.5, HappyWan and Nano Banana Pro, plus App Studio, Runway Ads and an MCP server. Community verdict: Gen-4.5's ceiling is widely praised and Aleph's frame-level edit is treated as the real moat; the recurring complaints are fast credit burn, peak-hour queues and slow support.
+runwayml.com. Standard $15 (625 credits) / Pro $35 (2,250) / Max $95 (9,500); yearly $12 / $28 / $76. Gen-4.5 is 60 credits per 5s (12 credits/s), so Standard's 625 credits cover ~52s of Gen-4.5 or ~104s of Gen-4 Turbo; Aleph 2.0 is 140 per 5s; Kling 4.0 1080p is 118 per 5s. The platform now also hosts Seedance 2.6, HappyWan and Nano Banana Pro, plus App Studio, Runway Ads and an MCP server. Community verdict: Gen-4.5's ceiling is widely praised and Aleph's frame-level edit is treated as the real moat; the recurring complaints are fast credit burn, peak-hour queues and slow support.
 
 Runway sits in the "Video Generation Models" layer: Editing control, cinematic generation, teams wanting many models on one bill. If your need is "Single-model users who are price sensitive", it is not the right fit.
 

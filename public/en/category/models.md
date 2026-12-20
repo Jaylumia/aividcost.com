@@ -68,7 +68,7 @@ Foundation engines that generate footage; they do not assemble a drama. **28** t
 - Tags: Pikaffects / Free tier
 - Strength: Social effect templates, fast turnaround and low cost per clip
 - Watch out: No commercial licence on Free/Starter; 30s clip cap
-- Pricing: Starter $10/mo (600 credits; annual $8) · Creator $35/mo (2,600; annual $28) · Fancy $95/mo (8,550; annual $76); Seedance 2.5, HappyWan, Kling Image 4.0
+- Pricing: Starter $10/mo (600 credits; annual $8) · Creator $35/mo (2,600; annual $28) · Fancy $95/mo (8,550; annual $76); Seedance, HappyWan, Kling Image 4.0
 - Free tier: Free: all models, no watermark, no commercial licence
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [pika.art](https://pika.art)
 
@@ -107,7 +107,7 @@ Foundation engines that generate footage; they do not assemble a drama. **28** t
 
 ### Kavel AI — Kavel · From $8.33/mo
 - Site Perk: 20 sign-in credits + daily check-in (~100/week); free engine without an account
-- Tags: Seedance 2.5 / Free tier
+- Tags: Seedance / Free tier
 - Strength: 33 image + video models on one credit balance, cost preview before every run, failed runs refunded
 - Watch out: Free tier is watermarked with no commercial licence; credits pricing hides the real per-second cost
 - Pricing: Starter $8.33/mo (billed $100/yr, 23,100 credits/yr) · Creator $24/mo yearly / $29.90 monthly · Pro $30/mo yearly / $49.90 monthly · One-time packs from $19.90 (2,800 credits, never expire)
@@ -158,7 +158,7 @@ Foundation engines that generate footage; they do not assemble a drama. **28** t
 - Tags: Free tier
 - Strength: One-stop multi-model aggregator with flexible plans
 - Watch out: Aggregator pricing runs above direct and promos fluctuate; subscription credits do not roll over
-- Pricing: Lite $15/mo (annual $12, 400 credits) · Pro $29/mo (800) · Ultra $129/mo (5,000); Seedance 2.6 and Kling 4.5 Preview live; subscription credits do not roll over. EU checkout shows €13 / €25 / €116 billed annually
+- Pricing: Lite $15/mo (annual $12, 400 credits) · Pro $29/mo (800) · Ultra $129/mo (5,000); Seedance 2.6 and Kling 4.5 Preview live; subscription credits do not roll over. EU checkout bills in EUR at local equivalent rates
 - Free tier: Free: 20 credits
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [pollo.ai](https://pollo.ai)
 
@@ -233,7 +233,7 @@ Foundation engines that generate footage; they do not assemble a drama. **28** t
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [qianwen.com](https://qianwen.com)
 
 ### MAGI-2 — Sand.ai · ~$0.075/s
-- Strength: Open-weights 480B model at about ¥0.5/sec for 1080p
+- Strength: Open-weights 480B model at about $0.07/sec for 1080p
 - Pricing: ~$0.075/s. Full plan list on the vendor site.
 - Free tier: API 已开放申请；个人可在 LibTV 体验
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [sand.ai](https://sand.ai)

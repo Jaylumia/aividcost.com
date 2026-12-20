@@ -196,7 +196,8 @@ module.exports = function makeCard(cfg) {
       : pre + (isZh ? "pricing.html" : "en/pricing.html");
     var cta;
     if (s.u) {
-      var out = s.a || (/^https?:\/\//i.test(s.u) ? s.u : "https://" + s.u);
+      var aff = s.affUrl || s.a;
+      var out = aff || (/^https?:\/\//i.test(s.u) ? s.u : "https://" + s.u);
       cta = '<a class="btn btn-cta" data-cta href="' + esc(out) + '" target="_blank" rel="noopener nofollow sponsored" data-track-out title="' + esc(out) + '"><span class="dom">' + esc(cleanDomain(s.u)) + "</span>" + ARROW_SVG + "</a>";
     } else {
       cta = '<span class="btn btn-cta is-off" aria-disabled="true">' + (isZh ? "待核验" : "Pending") + "</span>";
