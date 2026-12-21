@@ -53,13 +53,13 @@ checked: 2026-12-19
 - 免费额度: 每日免费额度；新人注册有积分礼包
 - 链接: [完整评测与算账](https://aividcost.com/tools/hailuo-ai/) · [hailuoai.com](https://hailuoai.com)
 
-### ElevenLabs — ElevenLabs · $22/月
-- 官网新人: 每月 10,000 积分
+### ElevenLabs — ElevenLabs · $6/月起
+- 官网新人: 每月 10,000 积分（非商用）
 - 能力标签: 配音标准 / 29+ 语言 / 免费额度
-- 擅长: 配音音质与音色克隆的行业参照
-- 避坑: 配音按输出语言分别计费，多语种成倍消耗额度
-- 定价: Starter $6（30k） · Creator $22（121k） · Pro $99（600k） / Scale $299（1.8M） · Business $990（6M）
-- 免费额度: Free：每月 10,000 积分
+- 擅长: 配音音质与音色克隆行业参照，Starter $6/月起含商用
+- 避坑: 配音按输出语言分别计费，多语种成倍消耗额度；联盟计划走 PartnerStack（Starter/Creator/Pro/Scale 前 12 个月 22% 复购，Business 11%），affUrl 占位待获批填入
+- 定价: Starter $6/月（年付 $5，30,000 积分，含商用授权与 ElevenLabs Music 商用） · Creator $22/月（121,000 积分） / Pro $99（600k） · Scale $299（1.8M） · Business $990（6M） / ElevenLabs Music API 约 $0.15/分钟
+- 免费额度: Free：每月 10,000 积分（非商用）
 - 链接: [完整评测与算账](https://aividcost.com/tools/elevenlabs/) · [elevenlabs.io](https://elevenlabs.io)
 
 ### CapCut — 字节跳动 · $19.99/月

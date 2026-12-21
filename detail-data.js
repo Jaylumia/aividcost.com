@@ -97,12 +97,12 @@ window.DETAIL = {
   },
   "ElevenLabs": {
     slug: "elevenlabs",
-    models: "TTS 29+ 语言 / 配音 / 音效 / 音乐",
+    models: "TTS 29+ 语言 / 配音 / 声音克隆 / 音效 / 音乐",
     cap: "Free 每月 10,000 积分",
-    cons: "声音克隆 · 重对口型配音",
-    fit: "配音、多语言本地化、有声内容",
-    notFor: "画面生成（它并非视频模型）",
-    note: "elevenlabs.io。Starter $6（30k 积分）/ Creator $22（121k）/ Pro $99（600k）/ Scale $299（1.8M）/ Business $990（6M）。平台已扩展至音乐、音效与配音工作室；音质是行业参照标准。口碑：G2 评分 4.7/5（500 余条评论），英语语音自然度在多家横评中列第一；配音按输出语言分别计费，10 分钟视频译成三种语言按 30 分钟额度扣。"
+    cons: "声音克隆 · 重对口型配音 · ElevenLabs Music",
+    fit: "配音、多语言本地化、有声内容与 AI 音乐",
+    notFor: "画面生成（它并非视频模型）；需要免费商用授权的团队",
+    note: "elevenlabs.io。Starter $6/月（年付 $5，30,000 积分，含商用授权与 ElevenLabs Music 商用）/ Creator $22/月（121,000 积分）/ Pro $99（600k）/ Scale $299（1.8M）/ Business $990（6M）。ElevenLabs Music API 约 $0.15/分钟。联盟计划走 PartnerStack：Starter / Creator / Pro / Scale 前 12 个月 22% 复购，Business 11%；affUrl 占位待获批填入。Free 每月 10,000 积分（非商用）。"
   },
   "Higgsfield": {
     slug: "higgsfield",
@@ -149,5 +149,176 @@ window.DETAIL = {
     fit: "电商投放、效果广告批量口播素材",
     notFor: "剧情短剧、漫剧等叙事内容",
     note: "creatify.ai。Free 档每月 10 积分；订阅 Starter $15/月、Pro $55/月、Ultra $95/月、Business $195/月起。15 秒广告约耗 5 积分。聚焦电商 URL 转 UGC 口播广告，不适合剧情漫剧。"
+  },
+  "Suno": {
+    slug: "suno",
+    models: "Suno 人声歌曲模型",
+    cap: "完整歌曲（含人声）",
+    cons: "歌词驱动 · 完整编曲 · 多风格",
+    fit: "个人写歌、短视频配乐、社媒传播",
+    notFor: "需要无限制下载或纯伴奏版权分发的团队",
+    note: "suno.com。Free 每日 50 积分（2026-09-03 起无月度下载，仅 7 次试用下载）；Pro $10/月（年付 $8，20 次下载/月），Premier $30/月（60 次/月），Platinum $120/月（120 次）。真实下载成本约 $0.50/首，年付约 $0.40/首。"
+  },
+  "Mureka": {
+    slug: "mureka",
+    models: "Mureka 音乐生成模型",
+    cap: "完整歌曲 / 器乐",
+    cons: "人声歌曲 · 多语言风格 · 官方 API",
+    fit: "批量歌曲生成、需要 API 接入的产品团队",
+    notFor: "只想一次性买断版权的个人",
+    note: "mureka.ai。Pro $10/月（年付 $8，约 500 首 MP3）、Premier $30/月（年付 $24，约 2,000 首）。官方 API 位于 platform.mureka.ai：$10 试用后最低 $1,000 起充；第三方 AIMLAPI V9.5 约 $0.15/次。"
+  },
+  "Google Flow Music": {
+    slug: "google-flow-music",
+    models: "Lyria 4 / Lyria 3.5",
+    cap: "完整歌曲 / 编辑",
+    cons: "音乐工作台 · 分轨与编辑 · SynthID 水印",
+    fit: "需要工作台创作与 Google 生态集成的团队",
+    notFor: "希望免费 API 或去水印输出的开发者",
+    note: "producer.ai（原 ProducerAI，Google Labs）。Free 每日补积分；Starter $8/月（年付 $6）、Plus $24/月、Member $64/月。Gemini API 无免费档：Lyria 3.5 $0.08/首、Lyria 4 $0.10/首，每次编辑另算 $0.10；输出带 SynthID 水印与 C2PA。"
+  },
+  "Soundraw": {
+    slug: "soundraw",
+    models: "Soundraw 伴奏生成",
+    cap: "自定义时长 BGM",
+    cons: "纯伴奏 · 无人声 · 可调情绪与长度",
+    fit: "视频 BGM、直播背景、播客垫乐",
+    notFor: "需要人声演唱或完整歌曲的项目",
+    note: "soundraw.io。Free 仅试听不可下载；Creator 月付 $16.99、年付约 $11.04/月（2026-11 核验），无限 MP3 下载，含个人与 10 人以下团队商用。无人声。"
+  },
+  "Stable Audio": {
+    slug: "stable-audio",
+    models: "Stable Audio 生成模型",
+    cap: "≤3 分钟纯乐 / 音效",
+    cons: "纯音乐 · 氛围音效 · 时长可控",
+    fit: "游戏音效、播客垫乐、短片氛围底轨",
+    notFor: "需要带歌词人声演唱的歌曲",
+    note: "stableaudio.com。Solo $12/月（660 积分，约 250 首 ≤3 分钟）、Session $30/月、Producer $90/月、Studio $199/月。偏纯乐与氛围音效，不适合带歌词人声曲。"
+  },
+  "Mubert": {
+    slug: "mubert",
+    models: "Mubert 背景音乐模型",
+    cap: "loop / 无限背景乐",
+    cons: "按场景生成 · 长时背景 · 商用档",
+    fit: "直播、门店、App 与视频背景音乐",
+    notFor: "流媒体发行或需要永久授权的项目",
+    note: "mubert.com。Free 25 首/5 次下载（带水印，非商用）；Creator $14/月（仅非商用）；Pro $39/月（500 生成/无限下载，可商用）；Ultra $89/月（含客户外包与 App/游戏）。退订后不可用于新项目，禁流媒体发行与 Content ID，不退款（2026-12-14 核验）。"
+  },
+  "AIVA": {
+    slug: "aiva",
+    models: "AIVA 作曲模型",
+    cap: "完整配乐（MIDI / 音频）",
+    cons: "影视配乐 · 多风格 · 分轨导出",
+    fit: "短片配乐、游戏音乐、需要买断版权的制作",
+    notFor: "需要带歌词人声演唱的流行歌曲",
+    note: "aiva.ai。Free 每月 3 次下载且 AIVA 持版权；Standard €11/月（年付，15 下载/月，受限变现）；Pro €33/月（年付，300 下载 + WAV，用户持有完整版权）。"
+  },
+  "Udio": {
+    slug: "udio",
+    models: "Udio 音乐生成模型",
+    cap: "完整人声歌曲",
+    cons: "高保真人声 · 多风格 · 可续写",
+    fit: "灵感创作与试听（下载前确认最新政策）",
+    notFor: "需要导出商用或流媒体发行的项目",
+    note: "udio.com。2025-10-29 与 UMG 合作后关闭音视频/分轨下载（2025-11 仅开放过 48 小时窗口），过渡期协议生效且无法导出发行；2026-07 另有 Sony Music 二次起诉。订阅自 $10/月起。"
+  },
+  "MiniMax Music 2.5 / 2.6": {
+    slug: "minimax-music",
+    models: "MiniMax Music 2.6 / 2.5",
+    cap: "2.6 最长约 6 分钟；2.5 约 4 分钟",
+    cons: "API 调用 · MP3 输出 · 多风格人声",
+    fit: "需要接入音乐生成 API 的产品与批量场景",
+    notFor: "需要无损 WAV/FLAC 交付或官网免费档的用户",
+    note: "minimax.io。官网无永久免费档，预充值积分约 300 积分/次（估算约 $0.075/首，待控制台复核）；Venice API 上 2.6 与 2.5 均约 $0.18/首；官网以 MP3 为主，无 WAV/FLAC。"
+  },
+  "Vocuno": {
+    slug: "vocuno",
+    models: "Suno 等多模型聚合",
+    cap: "完整歌曲",
+    cons: "一个订阅多模型 · 积分制 · WAV 档",
+    fit: "同时比较多个音乐模型、需要月付额度的创作者",
+    notFor: "只使用单一模型且追求最低单价的用户",
+    note: "vocuno.com。Starter 4,000 积分（约 160 首 Suno，年付 $15/月，$19/月）；Pro $49/月（年付 $34，含 WAV）；Studio $99/月（年付 $69）。预留 25% 复购联盟 affUrl 待接入。"
+  },
+  "Fish Audio": {
+    slug: "fish-audio",
+    models: "Fish Audio s2-pro / s1（2026-12-31 停用）",
+    cap: "任意长度 TTS（按积分 / 字节）",
+    cons: "声音克隆 · 多语言 · 声音市场",
+    fit: "配音、有声书、需要克隆音色的 API 集成",
+    notFor: "预算敏感且以中文为主的大批量 API 调用（字节计费更贵）",
+    note: "fish.audio。Free 8,000 积分（约 7 分钟）；Plus $15/月（年付 $11，约 200 分钟）、Pro $100/月（年付 $75，约 1,620 分钟）；API s2-pro $15/M UTF-8 bytes，中文每字 3 字节；s1 将于 2026-12-31 停用。"
+  },
+  "Cartesia": {
+    slug: "cartesia",
+    models: "Sonic 3.6",
+    cap: "实时流式 TTS",
+    cons: "首包 <90ms · 44 语种 · 800+ 音色",
+    fit: "语音助手、实时客服、游戏角色对话",
+    notFor: "需要音乐或带伴奏歌曲生成的场景",
+    note: "cartesia.ai。Sonic 3.6 首包 <90ms、44 语种、800+ 音色；Free 20k 积分（约 27 分钟，非商用/无克隆）；Pro $5/月（100k 积分 ≈ $0.038/分钟，按 750 字符/分钟）；Startup $49/月、Scale $299/月。"
+  },
+  "MiniMax Audio": {
+    slug: "minimax-audio",
+    models: "MiniMax Audio / Speech / Music",
+    cap: "配音与完整歌曲",
+    cons: "配音 · 克隆 · 歌曲生成 · 多语言",
+    fit: "短视频配音、出海本地化、歌曲生成",
+    notFor: "超低延迟实时语音（可看 Cartesia）",
+    note: "minimax.io/audio。Free 10,000 积分（约 12 分钟 HD / ~33 首歌曲，标注免费期生成歌曲含商用）；Starter 100k、Creator $17/月（年付 $13，330k）、Standard $38/月、Pro $150/月。"
+  },
+  "Speechify Studio": {
+    slug: "speechify-studio",
+    models: "Speechify Studio 配音 / 译制",
+    cap: "长文本与视频译制",
+    cons: "长配音 · 多语言译制 · 商用授权",
+    fit: "有声书、课程、长视频本地化",
+    notFor: "只想按月短试的用户（仅年付）",
+    note: "speechify.com/pricing-studio/。Free 600 积分；Starter $100/年（86,400 积分，含商用/配音/译制）、Creator $300/年（345,600 积分）；仅支持年付，不适合单月试用。"
+  },
+  "Murf AI": {
+    slug: "murf-ai",
+    models: "Murf Studio TTS",
+    cap: "长文本配音（按分钟计）",
+    cons: "多音色 · 团队协作 · API",
+    fit: "课件、企业培训、口播视频配音",
+    notFor: "需要免费下载试用的个人（Free 不可下载）",
+    note: "murf.ai。Free 总计 10 分钟（不可下载、无商用）；Creator $19/月（$228/年，24 小时/年）、Business $66/月（$792/年，96 小时/年）；重录同样扣减年池；API 含 $10 免费试算，TTS $0.01–$0.03/千字符。"
+  },
+  "Sonilo": {
+    slug: "sonilo",
+    models: "Sonilo V1.1",
+    cap: "按视频长度生成配乐 / 音效",
+    cons: "视频转音频 · 音乐与音效 · 按秒 API",
+    fit: "剪辑后自动补配乐与音效的批量视频工作流",
+    notFor: "需要完整人声歌曲或官网直订发票的团队",
+    note: "sonilo.com。官网直订价待核验；第三方 Segmind 视频转音频 $0.01125/秒（音乐或音效）、$0.0225/秒（双轨）；Venice Sonilo V1.1 音效 $0.1242/分钟。"
+  },
+  "海绵音乐": {
+    slug: "haimian-music",
+    models: "海绵音乐生成模型",
+    cap: "完整歌曲 / 人声",
+    cons: "网页版免费 · 人声歌曲 · 抖音生态",
+    fit: "个人娱乐写歌、短视频配乐试水",
+    notFor: "需要明确商业授权或 API 批量调用的团队",
+    note: "haimian.com。抖音旗下网页版免费 AI 写歌；据 2026-06 协议报道，版权由用户与平台共同享有，个人非商用外须平台授权，平台保留独占商业开发权。"
+  },
+  "天工 AI 音乐": {
+    slug: "tiangong-ai-music",
+    models: "天工音乐模型（与 Mureka 同集团）",
+    cap: "完整歌曲 / 人声",
+    cons: "国内直连 · 中文界面 · 昆仑万维生态",
+    fit: "国内个人与团队快速尝试中文 AI 写歌",
+    notFor: "需要公开稳定 API 或明确商用条款的项目",
+    note: "music.tiangong.cn。昆仑万维国内版（Mureka 同集团），公开页未披露最新档位，需手机登录后核验。"
+  },
+  "魔音工坊": {
+    slug: "moyin",
+    models: "魔音工坊配音模型",
+    cap: "短视频 / 有声书配音",
+    cons: "多音色 · 声音克隆 · 中文口播",
+    fit: "短视频口播、有声书与课程配音",
+    notFor: "需要公开 API 或明确海外商用授权的团队",
+    note: "moyin.com。短视频/有声书配音平台；价格来自 2026-06 第三方评测，约 ¥48/月起，官网具体分档与音色解锁门槛待登录复核。"
   }
 };

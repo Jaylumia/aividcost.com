@@ -9,7 +9,7 @@ checked: 2026-12-19
 
 以模板特效见长，提供 Canvas 节点画布与 CLI，适合工程化批量脚本。
 
-视频生成模型 · 爱诗科技 · 定价 按积分 · 已核验 · 最后核对 2026-12-18
+视频生成模型 · 爱诗科技 · 定价 按积分 · 已核验 · 最后核对 ${CHK}
 
 - **定价**: 按积分
 - **免费额度**: 免费额度
@@ -35,7 +35,7 @@ PixVerse 属于「视频生成模型」一类，适合：社媒特效、节点�
 - **适合谁**: 社媒特效、节点工作流、批量脚本
 - **不适合谁**: 需要中文剧本理解与多集管理的长内容
 - **官网**: pixverse.ai
-- **最后核对**: 2026-12-18
+- **最后核对**: ${CHK}
 
 [访问官网 ↗](https://pixverse.ai) [看单价对照 →](https://aividcost.com/pricing)
 
@@ -63,6 +63,6 @@ PixVerse 属于「视频生成模型」一类，适合：社媒特效、节点�
 
 **联盟披露（FTC）：**本站部分外链为联盟推广链接。您通过链接注册或购买，我们可能获得佣金，不影响您的支付价格；「推荐」排序会优先展示已合作工具，「最低价 / 最近更新」排序、核验状态、单价与「避坑」说明保持独立。
 
-数据整理自官方发布、公开报道与第三方评测，最后核对 2026-12-18。报价与权益随时会变，以官网为准。收录不等于推荐。 [隐私政策](https://aividcost.com/privacy) · [免责声明](https://aividcost.com/disclaimer)
+数据整理自官方发布、公开报道与第三方评测，最后核对 2026-12-19。报价与权益随时会变，以官网为准。收录不等于推荐。 [隐私政策](https://aividcost.com/privacy) · [免责声明](https://aividcost.com/disclaimer)
 
 联络：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com) · [模型与价格](https://aividcost.com/pricing)

@@ -9,7 +9,7 @@ checked: 2026-12-19
 
 音画同出，支持原生双声道。可通过自然语言修改角色、背景、台词与音色。H3 已开源；会员按贝壳计费，基础档 105 元/月（限时 55 元）。
 
-视频生成模型 · MiniMax · 定价 ¥105/月起 · 已核验 · 最后核对 2026-12-18
+视频生成模型 · MiniMax · 定价 ¥105/月起 · 已核验 · 最后核对 ${CHK}
 
 - **定价**: ¥105/月起
 - **免费额度**: 每日免费额度；新人注册有积分礼包
@@ -35,7 +35,7 @@ hailuoai.com。H3 于 2026-07-31 发布、8 月开源。文本、图片、视频
 - **适合谁**: 口型、台词与音色一体输出；风格化氛围片
 - **不适合谁**: 需要单条长叙事时长的项目
 - **官网**: hailuoai.com
-- **最后核对**: 2026-12-18
+- **最后核对**: ${CHK}
 
 [访问官网 ↗](https://hailuoai.com) [看单价对照 →](https://aividcost.com/pricing)
 
@@ -63,6 +63,6 @@ hailuoai.com。H3 于 2026-07-31 发布、8 月开源。文本、图片、视频
 
 **联盟披露（FTC）：**本站部分外链为联盟推广链接。您通过链接注册或购买，我们可能获得佣金，不影响您的支付价格；「推荐」排序会优先展示已合作工具，「最低价 / 最近更新」排序、核验状态、单价与「避坑」说明保持独立。
 
-数据整理自官方发布、公开报道与第三方评测，最后核对 2026-12-18。报价与权益随时会变，以官网为准。收录不等于推荐。 [隐私政策](https://aividcost.com/privacy) · [免责声明](https://aividcost.com/disclaimer)
+数据整理自官方发布、公开报道与第三方评测，最后核对 2026-12-19。报价与权益随时会变，以官网为准。收录不等于推荐。 [隐私政策](https://aividcost.com/privacy) · [免责声明](https://aividcost.com/disclaimer)
 
 联络：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com) · [模型与价格](https://aividcost.com/pricing)

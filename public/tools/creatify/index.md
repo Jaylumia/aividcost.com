@@ -9,7 +9,7 @@ checked: 2026-12-19
 
 把商品链接转成 UGC 口播广告的一键成片工具，15 秒广告约耗 5 积分。订阅 Free 10 积分/月、Starter $15/月、Pro $55/月、Ultra $95/月、Business $195/月起。
 
-轻量一键成片 · Creatify · 定价 Starter $15/月起 · 已核验 · 最后核对 2026-12-18
+轻量一键成片 · Creatify · 定价 Starter $15/月起 · 已核验 · 最后核对 ${CHK}
 
 - **定价**: Starter $15/月起
 - **免费额度**: Free：每月 10 积分
@@ -35,7 +35,7 @@ Creatify 属于「轻量一键成片」一类，适合：电商投放、效果�
 - **适合谁**: 电商投放、效果广告批量口播素材
 - **不适合谁**: 剧情短剧、漫剧等叙事内容
 - **官网**: creatify.ai
-- **最后核对**: 2026-12-18
+- **最后核对**: ${CHK}
 
 [访问官网 ↗](https://creatify.ai) [看单价对照 →](https://aividcost.com/pricing)
 
@@ -63,6 +63,6 @@ Free 10 积分/月 · Starter $15/月 · Pro $55/月 Ultra $95/月 · Business $
 
 **联盟披露（FTC）：**本站部分外链为联盟推广链接。您通过链接注册或购买，我们可能获得佣金，不影响您的支付价格；「推荐」排序会优先展示已合作工具，「最低价 / 最近更新」排序、核验状态、单价与「避坑」说明保持独立。
 
-数据整理自官方发布、公开报道与第三方评测，最后核对 2026-12-18。报价与权益随时会变，以官网为准。收录不等于推荐。 [隐私政策](https://aividcost.com/privacy) · [免责声明](https://aividcost.com/disclaimer)
+数据整理自官方发布、公开报道与第三方评测，最后核对 2026-12-19。报价与权益随时会变，以官网为准。收录不等于推荐。 [隐私政策](https://aividcost.com/privacy) · [免责声明](https://aividcost.com/disclaimer)
 
 联络：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com) · [模型与价格](https://aividcost.com/pricing)

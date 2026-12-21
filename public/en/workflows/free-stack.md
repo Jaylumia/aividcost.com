@@ -53,13 +53,13 @@ First clip at $0 · ¥0 per episode (within free tiers) · First clip: 1–2 hou
 - Free tier: Daily free quota; starter credit pack
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/hailuo-ai/) · [hailuoai.com](https://hailuoai.com)
 
-### ElevenLabs — ElevenLabs · $22/mo
-- Site Perk: 10,000 credits per month
+### ElevenLabs — ElevenLabs · From $6/mo
+- Site Perk: 10,000 credits per month (non-commercial)
 - Tags: Free tier
-- Strength: Voice quality and cloning benchmark
-- Watch out: Dubbing bills per output language; multilingual multiplies usage
-- Pricing: Starter $6 (30k) · Creator $22 (121k) · Pro $99 (600k) · Scale $299 (1.8M) · Business $990 (6M) credits
-- Free tier: Free: 10,000 credits/mo
+- Strength: Voice quality and cloning benchmark; Starter $6/mo with commercial rights
+- Watch out: Dubbing bills per output language, multiplying usage; affiliate programme runs via PartnerStack (22% recurring for 12 months on Starter/Creator/Pro/Scale, 11% on Business), affUrl placeholder pending approval
+- Pricing: Starter $6/mo (annual $5; 30,000 credits; commercial licence incl. ElevenLabs Music) · Creator $22/mo (121,000) · Pro $99 (600k) · Scale $299 (1.8M) · Business $990 (6M) / ElevenLabs Music API ≈$0.15/min
+- Free tier: Free: 10,000 credits/mo (non-commercial)
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/elevenlabs/) · [elevenlabs.io](https://elevenlabs.io)
 
 ### CapCut — ByteDance · $19.99/mo

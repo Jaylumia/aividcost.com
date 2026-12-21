@@ -9,7 +9,7 @@ checked: 2026-12-19
 
 ByteDance's flagship generator: Seedance 2.6 video plus Seedream images, wired into CapCut; from ~$10.3/mo.
 
-Video Generation Models · ByteDance · Price From ~$10.3/mo · Verified · Checked 2026-12-18
+Video Generation Models · ByteDance · Price From ~$10.3/mo · Verified · Checked ${CHK}
 
 - **Pricing**: From ~$10.3/mo
 - **Free tier**: Sign-up credits; unlimited Seedance 2.0 Fast / Mini on Basic and Standard
@@ -35,7 +35,7 @@ Jimeng (Dreamina) sits in the "Video Generation Models" layer: Cinematic shorts,
 - **Best for**: Cinematic shorts, multi-shot stories, storyboard previz, short-form social video
 - **Not for**: Season-long serials (quota is tight); teams needing cross-episode asset management
 - **Official site**: jimeng.jianying.com
-- **Last checked**: 2026-12-18
+- **Last checked**: ${CHK}
 
 [Visit official site ↗](https://jimeng.jianying.com) [Compare per-second cost →](https://aividcost.com/en/pricing)
 
@@ -63,6 +63,6 @@ jimeng.jianying.com. Link tested reachable.
 
 **Affiliate disclosure (FTC):** Some outbound links on this site are affiliate links. If you sign up or purchase through them we may earn a commission, at no extra cost to you. The Recommended sort may place partner tools first; the Lowest price / Recently updated sorts, verification status, rates and Watch out notes stay independent.
 
-Compiled from official announcements, public reporting and third-party reviews; last checked 2026-12-18. Prices change — verify on the official site. Listing is not endorsement. [Privacy](https://aividcost.com/en/privacy) · [Disclaimer](https://aividcost.com/en/disclaimer)
+Compiled from official announcements, public reporting and third-party reviews; last checked 2026-12-19. Prices change — verify on the official site. Listing is not endorsement. [Privacy](https://aividcost.com/en/privacy) · [Disclaimer](https://aividcost.com/en/disclaimer)
 
 Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com) · [Pricing](https://aividcost.com/en/pricing)

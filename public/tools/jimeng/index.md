@@ -9,7 +9,7 @@ checked: 2026-12-19
 
 AI 图像与视频生成平台，与剪映工作流直连。2026 年一季度月活 1352.5 万；会员 69 元/月起（725 积分），最高 4,299 元/月（54,600 积分）。
 
-视频生成模型 · 字节跳动 · 定价 ¥69/月起 · 已核验 · 最后核对 2026-12-18
+视频生成模型 · 字节跳动 · 定价 ¥69/月起 · 已核验 · 最后核对 ${CHK}
 
 - **定价**: ¥69/月起
 - **免费额度**: 注册赠送积分；基础与标准档含 Seedance 2.0 Fast / Mini 限时无限生成
@@ -35,7 +35,7 @@ jimeng.jianying.com。2026 年一季度月活 1352.5 万、下载量 558.9 万�
 - **适合谁**: 电影质感短片、多镜头故事、分镜预演、抖音及短视频创作
 - **不适合谁**: 一季数十集的连载（额度不足）；需要跨集资产管理的团队
 - **官网**: jimeng.jianying.com
-- **最后核对**: 2026-12-18
+- **最后核对**: ${CHK}
 
 [访问官网 ↗](https://jimeng.jianying.com) [看单价对照 →](https://aividcost.com/pricing)
 
@@ -63,6 +63,6 @@ jimeng.jianying.com。2026 年一季度月活 1352.5 万、下载量 558.9 万�
 
 **联盟披露（FTC）：**本站部分外链为联盟推广链接。您通过链接注册或购买，我们可能获得佣金，不影响您的支付价格；「推荐」排序会优先展示已合作工具，「最低价 / 最近更新」排序、核验状态、单价与「避坑」说明保持独立。
 
-数据整理自官方发布、公开报道与第三方评测，最后核对 2026-12-18。报价与权益随时会变，以官网为准。收录不等于推荐。 [隐私政策](https://aividcost.com/privacy) · [免责声明](https://aividcost.com/disclaimer)
+数据整理自官方发布、公开报道与第三方评测，最后核对 2026-12-19。报价与权益随时会变，以官网为准。收录不等于推荐。 [隐私政策](https://aividcost.com/privacy) · [免责声明](https://aividcost.com/disclaimer)
 
 联络：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com) · [模型与价格](https://aividcost.com/pricing)

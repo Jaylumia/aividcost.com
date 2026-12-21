@@ -441,7 +441,7 @@ const cn = sites.filter(s => !s.rg || s.rg === "cn").length, intl = sites.filter
 
 const llms = `# aividcost
 
-> AI 视频创作平台导航（中文 + English）：收录 ${sites.length} 个创作端工具（国内 ${cn} / 海外 ${intl}），逐项标注单秒成本、官网新人免费额度、擅长与避坑短板。只收创作端，不含发行与分账平台；不售卖排名。
+> AI 视频与音频创作平台导航（中文 + English）：收录 ${sites.length} 个创作端工具（国内 ${cn} / 海外 ${intl}），覆盖视频模型、一站式剧集、工业流水线、轻量成片、单点工具与 AI 音频音乐六类；逐项标注单秒 / 按首成本、官网新人免费额度、擅长与避坑短板。只收创作端，不含发行与分账平台；不售卖排名。
 
 ## Markdown for agents
 
@@ -460,11 +460,12 @@ const llms = `# aividcost
 - [AI 短剧工作流](${DOM}/workflows/free-stack): zero-budget / indie / studio stacks. Markdown: ${DOM}/workflows/free-stack.md
 - [关于 / About](${DOM}/about): scope, three-state link verification, pricing check dates. Markdown: ${DOM}/about.md
 - [English home](${DOM}/en/): all ${sites.length} tools in English. Markdown: ${DOM}/en/index.md
+- [AI 音频与音乐 / Audio & Music](${DOM}/category/audio-music): 20 AI music, voiceover and TTS tools (Suno, ElevenLabs, Mureka and more). Markdown: ${DOM}/category/audio-music.md
 
 ## Notes
 
 - Prices checked ${CHECKED}; FX baseline 1 USD = 6.7 CNY. Links carry three states: verified / unchecked / pending.
-- Outbound links may be affiliate links (rel="sponsored"); this never affects listing order, verification or caveats.
+- Outbound links may be affiliate links (rel="sponsored"): the Recommended sort can place partner tools first; Lowest price / Recently updated sorts, verification, rates and caveats stay independent.
 `;
 fs.writeFileSync(path.join(PUB, "llms.txt"), llms, "utf8");
 
@@ -472,7 +473,7 @@ fs.mkdirSync(path.join(PUB, ".well-known"), { recursive: true });
 const catalog = {
   name: "aividcost",
   url: DOM + "/",
-  description: `AI video creation tools directory: ${sites.length} creation-side platforms (China ${cn} / global ${intl}) with per-second pricing, official signup perks and blunt caveats. Bilingual zh-CN / en.`,
+  description: `AI video & audio creation tools directory: ${sites.length} creation-side platforms (China ${cn} / global ${intl}) with per-second and per-track pricing, official signup perks and blunt caveats. Bilingual zh-CN / en.`,
   inLanguage: ["zh-CN", "en"],
   updated: CHECKED,
   markdown_negotiation: { accept: "text/markdown", suffix: ".md", example: DOM + "/en/pricing.md" },
@@ -544,6 +545,7 @@ function cleanText(v) {
       url: urlOf(s),
       linkStatus: linkStatus(s),
       tags: s.t || [],
+      tagsEn: s.te || [],
       strength: { zh: s.k || null, en: EN_SKILL[s.n] || null },
       caveat: s.bt ? { zh: s.bt.zh || null, en: s.bt.en || null } : null,
       officialOffer: s.of ? { tier: s.of.tier || "official-free", zh: s.of.zh || null, en: s.of.en || null, verifiedAt: s.of.verifiedAt || null, expiresAt: s.of.expiresAt || null } : null,
@@ -560,7 +562,7 @@ function cleanText(v) {
   const cnN = tools.filter(t => t.region === "cn").length, intlN = tools.length - cnN;
   const index = {
     name: "aividcost pricing index",
-    description: `Machine-readable index of ${tools.length} AI video creation tools (China ${cnN} / global ${intlN}): pricing, official signup offers, strengths, caveats and link verification status.`,
+    description: `Machine-readable index of ${tools.length} AI video & audio creation tools (China ${cnN} / global ${intlN}): pricing, official signup offers, strengths, caveats and link verification status.`,
     url: `${DOM}/api/pricing.json`,
     site: `${DOM}/`,
     license: `Free to use with attribution to ${DOM}`,

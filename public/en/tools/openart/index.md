@@ -9,7 +9,7 @@ checked: 2026-12-19
 
 Image and video studio: Free trial plus Starter $14/mo, Plus $34/mo, Pro $56/mo and Wonder $240/mo.
 
-Video Generation Models · OpenArt · Price From $14/mo · Verified · Checked 2026-12-18
+Video Generation Models · OpenArt · Price From $14/mo · Verified · Checked ${CHK}
 
 - **Pricing**: From $14/mo
 - **Free tier**: Free trial available
@@ -35,7 +35,7 @@ OpenArt sits in the "Video Generation Models" layer: Solo creators mixing image 
 - **Best for**: Solo creators mixing image and video work, and anyone who wants to try it on a free tier
 - **Not for**: Developers optimising for the lowest per-second API price; commercial use on the Starter tier
 - **Official site**: openart.ai
-- **Last checked**: 2026-12-18
+- **Last checked**: ${CHK}
 
 [Visit official site ↗](https://openart.ai) [Compare per-second cost →](https://aividcost.com/en/pricing)
 
@@ -63,6 +63,6 @@ openart.ai. Link tested reachable.
 
 **Affiliate disclosure (FTC):** Some outbound links on this site are affiliate links. If you sign up or purchase through them we may earn a commission, at no extra cost to you. The Recommended sort may place partner tools first; the Lowest price / Recently updated sorts, verification status, rates and Watch out notes stay independent.
 
-Compiled from official announcements, public reporting and third-party reviews; last checked 2026-12-18. Prices change — verify on the official site. Listing is not endorsement. [Privacy](https://aividcost.com/en/privacy) · [Disclaimer](https://aividcost.com/en/disclaimer)
+Compiled from official announcements, public reporting and third-party reviews; last checked 2026-12-19. Prices change — verify on the official site. Listing is not endorsement. [Privacy](https://aividcost.com/en/privacy) · [Disclaimer](https://aividcost.com/en/disclaimer)
 
 Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com) · [Pricing](https://aividcost.com/en/pricing)

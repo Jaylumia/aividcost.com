@@ -633,6 +633,8 @@ body.app-body{background:#F3F3F5}
 .sb-item:hover .ric-all .rd{transform:translate(.8px,.8px)}
 .sb-item:hover .ric-calc .ra{transform:translateY(-.9px)}
 .sb-item:hover .ric-bolt .ra{transform:scale(1.1) rotate(-6deg)}
+.sb-item:hover .ric-audio .ra{transform:translateY(-1px)}
+.sb-item:hover .ric-audio .rb{transform:translateY(1px)}
 .ric-industrial circle{fill:#F3F3F5}
 .sb-item.on .ric-industrial circle,.sb-item:hover .ric-industrial circle{fill:#FFFFFF}
 

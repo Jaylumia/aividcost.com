@@ -9,7 +9,7 @@ checked: 2026-12-19
 
 Kunlun's SkyReels-V4; multi-model access and overseas distribution tie-in.
 
-Video Generation Models · Kunlun Tech · Price Credits · Verified · Checked 2026-12-18
+Video Generation Models · Kunlun Tech · Price Credits · Verified · Checked ${CHK}
 
 - **Pricing**: Credits
 - **Free tier**: Free trial credits
@@ -35,7 +35,7 @@ SkyReels sits in the "Video Generation Models" layer: Professional teams, qualit
 - **Best for**: Professional teams, quality-first, overseas release
 - **Not for**: Users looking for a ready-made episode workflow
 - **Official site**: skyreels.ai
-- **Last checked**: 2026-12-18
+- **Last checked**: ${CHK}
 
 [Visit official site ↗](https://skyreels.ai) [Compare per-second cost →](https://aividcost.com/en/pricing)
 
@@ -63,6 +63,6 @@ skyreels.ai. Link tested reachable.
 
 **Affiliate disclosure (FTC):** Some outbound links on this site are affiliate links. If you sign up or purchase through them we may earn a commission, at no extra cost to you. The Recommended sort may place partner tools first; the Lowest price / Recently updated sorts, verification status, rates and Watch out notes stay independent.
 
-Compiled from official announcements, public reporting and third-party reviews; last checked 2026-12-18. Prices change — verify on the official site. Listing is not endorsement. [Privacy](https://aividcost.com/en/privacy) · [Disclaimer](https://aividcost.com/en/disclaimer)
+Compiled from official announcements, public reporting and third-party reviews; last checked 2026-12-19. Prices change — verify on the official site. Listing is not endorsement. [Privacy](https://aividcost.com/en/privacy) · [Disclaimer](https://aividcost.com/en/disclaimer)
 
 Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com) · [Pricing](https://aividcost.com/en/pricing)

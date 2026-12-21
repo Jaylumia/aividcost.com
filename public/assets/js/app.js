@@ -626,7 +626,7 @@
     function buildTip(c) {
       var ds = c.dataset;
       var vs = ds.vs || "";
-      var vTxt = vs === "verified" ? (zh ? "2026-12 已核验" : "Verified Dec 2026") : (vs === "unchecked" ? (zh ? "未检测" : "Unchecked") : (zh ? "待核验" : "Pending"));
+      var vTxt = vs === "verified" ? (ds.vd ? (zh ? ds.vd + " 已核验" : "Verified " + ds.vd) : (zh ? "2026-12 已核验" : "Verified Dec 2026")) : (vs === "unchecked" ? (zh ? "未检测" : "Unchecked") : (zh ? "待核验" : "Pending"));
       var vCls = vs === "verified" ? "" : " other";
       var spec = ds.spec || "—";
       var bill = ds.f || (zh ? "免费额度未公开" : "Free tier not published");
@@ -640,7 +640,7 @@
       var html = '<div class="tip-hd"><div class="th-main"><b class="tn">' + esc(ds.nl || ds.n) + '</b><span class="to">' + esc(ds.o || "") + '</span></div><span class="th-v' + vCls + '"><i></i>' + esc(vTxt) + "</span></div>" +
         offer +
         '<div class="tip-grid">' +
-        '<div class="tg tg-est"><span>' + (zh ? "3 分钟成片预估（2.5×）" : "3-min clip est. (2.5×)") + '</span><b>' + estHtml + "</b></div>" +
+        '<div class="tg tg-est"><span>' + (c.classList.contains("mt-audio") ? (zh ? "音频计费口径" : "Audio billing") : (zh ? "3 分钟成片预估（2.5×）" : "3-min clip est. (2.5×)")) + '</span><b>' + estHtml + "</b></div>" +
         '<div class="tg"><span>' + (zh ? "核心规格与计费口径" : "Specs & billing") + '</span><b>' + esc(spec) + "<i>" + esc(bill) + "</i></b></div>" +
         "</div>";
       if (ds.p) html += '<div class="tip-sec tip-pr"><b>' + (zh ? "完整定价" : "Full pricing") + "</b><p>" + ds.p + "</p></div>";

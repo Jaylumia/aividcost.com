@@ -7,7 +7,9 @@ checked: 2026-12-19
 
 # Submit a tool / claim a listing
 
-Free listing: email the tool name, official site, one-line positioning and pricing model. Reviewed in queue, no guarantee of inclusion.
+**Category**:
+
+Free listing: email the tool name, official site, category, one-line positioning and pricing model. Reviewed in queue, no guarantee of inclusion.
 
 Expedited review: $29 one-off (about ¥199), checked and published within 48 hours. Payment does not affect the assessment; whether a not-for note is included is not for sale.
 

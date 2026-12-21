@@ -9,7 +9,7 @@ checked: 2026-12-19
 
 Per-second model API: Wan 3.0 $0.045/s, MAGI-2 $0.08/s, Seedance 2.6 Flash $0.144/s and Seedance 2.6 $0.342/s; free tools need no sign-up.
 
-Video Generation Models · WaveSpeedAI · Price From $0.045/s · Verified · Checked 2026-12-18
+Video Generation Models · WaveSpeedAI · Price From $0.045/s · Verified · Checked ${CHK}
 
 - **Pricing**: From $0.045/s
 - **Free tier**: Free tools without sign-up
@@ -35,7 +35,7 @@ WaveSpeedAI sits in the "Video Generation Models" layer: Developers and teams ca
 - **Best for**: Developers and teams calling video models at volume or embedding them into products
 - **Not for**: Teams that want a full timeline editor and episode management
 - **Official site**: wavespeed.ai
-- **Last checked**: 2026-12-18
+- **Last checked**: ${CHK}
 
 [Visit official site ↗](https://wavespeed.ai) [Compare per-second cost →](https://aividcost.com/en/pricing)
 
@@ -63,6 +63,6 @@ wavespeed.ai. Link tested reachable.
 
 **Affiliate disclosure (FTC):** Some outbound links on this site are affiliate links. If you sign up or purchase through them we may earn a commission, at no extra cost to you. The Recommended sort may place partner tools first; the Lowest price / Recently updated sorts, verification status, rates and Watch out notes stay independent.
 
-Compiled from official announcements, public reporting and third-party reviews; last checked 2026-12-18. Prices change — verify on the official site. Listing is not endorsement. [Privacy](https://aividcost.com/en/privacy) · [Disclaimer](https://aividcost.com/en/disclaimer)
+Compiled from official announcements, public reporting and third-party reviews; last checked 2026-12-19. Prices change — verify on the official site. Listing is not endorsement. [Privacy](https://aividcost.com/en/privacy) · [Disclaimer](https://aividcost.com/en/disclaimer)
 
 Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com) · [Pricing](https://aividcost.com/en/pricing)

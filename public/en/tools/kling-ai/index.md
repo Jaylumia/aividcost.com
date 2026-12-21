@@ -9,7 +9,7 @@ checked: 2026-12-19
 
 The official Kling API bills 4.5 Preview (no input video) in Units: 0.42 Units/s at 480p and 1.57 Units/s at 1080p. At Package 1 pricing of $500 for 3,250 Units (about $0.15386 per Unit) that works out to roughly $0.065/s and $0.242/s. On the global subscription (kling.ai), Pro at $37/mo includes 3,000 credits — 4 credits/s at 480p (about $0.049/s) and 15 credits/s at 1080p (about $0.185/s); Standard starts at $10/mo. The China site (klingai.com) bills in CNY membership tiers with different plans. Note: Preview has no Reference-to-Video and no 720p or 4K tier.
 
-Video Generation Models · Kuaishou · Price From ~$8.7/mo · Verified · Checked 2026-12-18
+Video Generation Models · Kuaishou · Price From ~$8.7/mo · Verified · Checked ${CHK}
 
 - **Pricing**: From ~$8.7/mo
 - **Free tier**: Daily credits for non-members
@@ -58,7 +58,7 @@ Kling AI sits in the "Video Generation Models" layer: Long takes, follow/orbit s
 - **Best for**: Long takes, follow/orbit shots, action scenes, ads, multilingual dialogue for short-drama export
 - **Not for**: Cross-episode project management; purely local deployment
 - **Official site**: klingai.com
-- **Last checked**: 2026-12-18
+- **Last checked**: ${CHK}
 
 [Visit official site ↗](https://klingai.com) [Compare per-second cost →](https://aividcost.com/en/pricing)
 
@@ -98,6 +98,6 @@ klingai.com. Link tested reachable.
 
 **Affiliate disclosure (FTC):** Some outbound links on this site are affiliate links. If you sign up or purchase through them we may earn a commission, at no extra cost to you. The Recommended sort may place partner tools first; the Lowest price / Recently updated sorts, verification status, rates and Watch out notes stay independent.
 
-Compiled from official announcements, public reporting and third-party reviews; last checked 2026-12-18. Prices change — verify on the official site. Listing is not endorsement. [Privacy](https://aividcost.com/en/privacy) · [Disclaimer](https://aividcost.com/en/disclaimer)
+Compiled from official announcements, public reporting and third-party reviews; last checked 2026-12-19. Prices change — verify on the official site. Listing is not endorsement. [Privacy](https://aividcost.com/en/privacy) · [Disclaimer](https://aividcost.com/en/disclaimer)
 
 Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com) · [Pricing](https://aividcost.com/en/pricing)

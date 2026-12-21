@@ -9,7 +9,7 @@ checked: 2026-12-19
 
 官方 Kling API 对 4.5 Preview（无输入视频）按 Units 计费：480p 0.42 Units/s、1080p 1.57 Units/s。按 Package 1 的 $500 / 3,250 Units（约 $0.15386/Unit）折算，约 $0.065/s 与 $0.242/s。海外订阅（kling.ai）Pro 档 $37/月含 3,000 积分：480p 4 积分/s（约 $0.049/s）、1080p 15 积分/s（约 $0.185/s），Standard $10/月起。国内站（klingai.com）以人民币会员与灵感值计费，档位不同。注意：Preview 不含 Reference-to-Video，也没有 720p 与 4K 档位。
 
-视频生成模型 · 快手 · 定价 ¥58/月起 · 已核验 · 最后核对 2026-12-18
+视频生成模型 · 快手 · 定价 ¥58/月起 · 已核验 · 最后核对 ${CHK}
 
 - **定价**: ¥58/月起
 - **免费额度**: 非会员每日赠送灵感值
@@ -58,7 +58,7 @@ klingai.com。4.5 Preview 于 2026-12-14 发布：45 秒直出、数十种语言
 - **适合谁**: 长镜头、跟拍环绕、动作戏、广告；短剧出海的多语种对白
 - **不适合谁**: 需要跨集成片管理；要求纯本地部署
 - **官网**: klingai.com
-- **最后核对**: 2026-12-18
+- **最后核对**: ${CHK}
 
 [访问官网 ↗](https://klingai.com) [看单价对照 →](https://aividcost.com/pricing)
 
@@ -98,6 +98,6 @@ klingai.com。4.5 Preview 于 2026-12-14 发布：45 秒直出、数十种语言
 
 **联盟披露（FTC）：**本站部分外链为联盟推广链接。您通过链接注册或购买，我们可能获得佣金，不影响您的支付价格；「推荐」排序会优先展示已合作工具，「最低价 / 最近更新」排序、核验状态、单价与「避坑」说明保持独立。
 
-数据整理自官方发布、公开报道与第三方评测，最后核对 2026-12-18。报价与权益随时会变，以官网为准。收录不等于推荐。 [隐私政策](https://aividcost.com/privacy) · [免责声明](https://aividcost.com/disclaimer)
+数据整理自官方发布、公开报道与第三方评测，最后核对 2026-12-19。报价与权益随时会变，以官网为准。收录不等于推荐。 [隐私政策](https://aividcost.com/privacy) · [免责声明](https://aividcost.com/disclaimer)
 
 联络：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com) · [模型与价格](https://aividcost.com/pricing)

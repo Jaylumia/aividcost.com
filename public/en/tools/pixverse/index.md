@@ -9,7 +9,7 @@ checked: 2026-12-19
 
 V6 / C1 / R2 with effect templates, Canvas node graphs and a CLI.
 
-Video Generation Models · AIsphere · Price Credits · Verified · Checked 2026-12-18
+Video Generation Models · AIsphere · Price Credits · Verified · Checked ${CHK}
 
 - **Pricing**: Credits
 - **Free tier**: Free credits
@@ -35,7 +35,7 @@ PixVerse sits in the "Video Generation Models" layer: Social effects, node workf
 - **Best for**: Social effects, node workflows, batch scripting
 - **Not for**: Long-form work needing Chinese script understanding or episode management
 - **Official site**: pixverse.ai
-- **Last checked**: 2026-12-18
+- **Last checked**: ${CHK}
 
 [Visit official site ↗](https://pixverse.ai) [Compare per-second cost →](https://aividcost.com/en/pricing)
 
@@ -63,6 +63,6 @@ pixverse.ai. Link tested reachable.
 
 **Affiliate disclosure (FTC):** Some outbound links on this site are affiliate links. If you sign up or purchase through them we may earn a commission, at no extra cost to you. The Recommended sort may place partner tools first; the Lowest price / Recently updated sorts, verification status, rates and Watch out notes stay independent.
 
-Compiled from official announcements, public reporting and third-party reviews; last checked 2026-12-18. Prices change — verify on the official site. Listing is not endorsement. [Privacy](https://aividcost.com/en/privacy) · [Disclaimer](https://aividcost.com/en/disclaimer)
+Compiled from official announcements, public reporting and third-party reviews; last checked 2026-12-19. Prices change — verify on the official site. Listing is not endorsement. [Privacy](https://aividcost.com/en/privacy) · [Disclaimer](https://aividcost.com/en/disclaimer)
 
 Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com) · [Pricing](https://aividcost.com/en/pricing)

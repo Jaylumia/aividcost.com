@@ -9,7 +9,7 @@ checked: 2026-12-19
 
 图像与视频一体的创作平台：Free 可试用，订阅 Starter $14/月、Plus $34/月、Pro $56/月、Wonder $240/月；商用授权从 Plus 档开始。
 
-视频生成模型 · OpenArt · 定价 Starter $14/月起 · 已核验 · 最后核对 2026-12-18
+视频生成模型 · OpenArt · 定价 Starter $14/月起 · 已核验 · 最后核对 ${CHK}
 
 - **定价**: Starter $14/月起
 - **免费额度**: Free 档可试用；商用授权从 Plus 起
@@ -35,7 +35,7 @@ OpenArt 属于「视频生成模型」一类，适合：个人创作者、图像
 - **适合谁**: 个人创作者、图像与视频混合生产、想先用 Free 档试用的用户
 - **不适合谁**: 只关注最低单秒 API 价格的开发者；停留在 Starter 档却需要商用授权的用户
 - **官网**: openart.ai
-- **最后核对**: 2026-12-18
+- **最后核对**: ${CHK}
 
 [访问官网 ↗](https://openart.ai) [看单价对照 →](https://aividcost.com/pricing)
 
@@ -63,6 +63,6 @@ Starter $14/月（4,000 积分，年付折合 $13） · Plus $34/月（12,000，
 
 **联盟披露（FTC）：**本站部分外链为联盟推广链接。您通过链接注册或购买，我们可能获得佣金，不影响您的支付价格；「推荐」排序会优先展示已合作工具，「最低价 / 最近更新」排序、核验状态、单价与「避坑」说明保持独立。
 
-数据整理自官方发布、公开报道与第三方评测，最后核对 2026-12-18。报价与权益随时会变，以官网为准。收录不等于推荐。 [隐私政策](https://aividcost.com/privacy) · [免责声明](https://aividcost.com/disclaimer)
+数据整理自官方发布、公开报道与第三方评测，最后核对 2026-12-19。报价与权益随时会变，以官网为准。收录不等于推荐。 [隐私政策](https://aividcost.com/privacy) · [免责声明](https://aividcost.com/disclaimer)
 
 联络：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com) · [模型与价格](https://aividcost.com/pricing)

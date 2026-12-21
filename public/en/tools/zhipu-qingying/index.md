@@ -9,7 +9,7 @@ checked: 2026-12-19
 
 Zhipu's free basic video generation; a zero-cost starting point.
 
-Video Generation Models · Zhipu AI · Price Free tier · Verified · Checked 2026-12-18
+Video Generation Models · Zhipu AI · Price Free tier · Verified · Checked ${CHK}
 
 - **Pricing**: Free tier
 - **Free tier**: Free basic generation
@@ -35,7 +35,7 @@ Zhipu Qingying sits in the "Video Generation Models" layer: Zero-cost trials, li
 - **Best for**: Zero-cost trials, lightweight generation
 - **Not for**: Projects needing strong consistency or multi-episode serials
 - **Official site**: chatglm.cn
-- **Last checked**: 2026-12-18
+- **Last checked**: ${CHK}
 
 [Visit official site ↗](https://chatglm.cn) [Compare per-second cost →](https://aividcost.com/en/pricing)
 
@@ -63,6 +63,6 @@ chatglm.cn. Link tested reachable.
 
 **Affiliate disclosure (FTC):** Some outbound links on this site are affiliate links. If you sign up or purchase through them we may earn a commission, at no extra cost to you. The Recommended sort may place partner tools first; the Lowest price / Recently updated sorts, verification status, rates and Watch out notes stay independent.
 
-Compiled from official announcements, public reporting and third-party reviews; last checked 2026-12-18. Prices change — verify on the official site. Listing is not endorsement. [Privacy](https://aividcost.com/en/privacy) · [Disclaimer](https://aividcost.com/en/disclaimer)
+Compiled from official announcements, public reporting and third-party reviews; last checked 2026-12-19. Prices change — verify on the official site. Listing is not endorsement. [Privacy](https://aividcost.com/en/privacy) · [Disclaimer](https://aividcost.com/en/disclaimer)
 
 Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com) · [Pricing](https://aividcost.com/en/pricing)

@@ -9,7 +9,7 @@ checked: 2026-12-19
 
 30+ 模型的聚合器，强项是广告与短片：Soul ID 固定人设、Cinema Studio 4.0 控制运镜、Lipsync Studio 配音，统一按积分结算。
 
-视频生成模型 · Higgsfield AI · 定价 $9/月起 · 已核验 · 最后核对 2026-12-18
+视频生成模型 · Higgsfield AI · 定价 $9/月起 · 已核验 · 最后核对 ${CHK}
 
 - **定价**: $9/月起
 - **免费额度**: 按档位发放积分
@@ -35,7 +35,7 @@ Higgsfield 属于「视频生成模型」一类，适合：广告与短片、需
 - **适合谁**: 广告与短片、需要在一个账单内使用多家模型
 - **不适合谁**: 只关注单一模型最低价的用户
 - **官网**: higgsfield.ai
-- **最后核对**: 2026-12-18
+- **最后核对**: ${CHK}
 
 [访问官网 ↗](https://higgsfield.ai) [看单价对照 →](https://aividcost.com/pricing)
 
@@ -63,6 +63,6 @@ Basic $9（120 积分，年付） · Plus $49/月（年付 $25，1,000） Ultra 
 
 **联盟披露（FTC）：**本站部分外链为联盟推广链接。您通过链接注册或购买，我们可能获得佣金，不影响您的支付价格；「推荐」排序会优先展示已合作工具，「最低价 / 最近更新」排序、核验状态、单价与「避坑」说明保持独立。
 
-数据整理自官方发布、公开报道与第三方评测，最后核对 2026-12-18。报价与权益随时会变，以官网为准。收录不等于推荐。 [隐私政策](https://aividcost.com/privacy) · [免责声明](https://aividcost.com/disclaimer)
+数据整理自官方发布、公开报道与第三方评测，最后核对 2026-12-19。报价与权益随时会变，以官网为准。收录不等于推荐。 [隐私政策](https://aividcost.com/privacy) · [免责声明](https://aividcost.com/disclaimer)
 
 联络：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com) · [模型与价格](https://aividcost.com/pricing)

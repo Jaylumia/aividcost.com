@@ -1,6 +1,6 @@
 # aividcost
 
-> AI 视频创作平台导航（中文 + English）：收录 72 个创作端工具（国内 44 / 海外 28），逐项标注单秒成本、官网新人免费额度、擅长与避坑短板。只收创作端，不含发行与分账平台；不售卖排名。
+> AI 视频与音频创作平台导航（中文 + English）：收录 91 个创作端工具（国内 47 / 海外 44），覆盖视频模型、一站式剧集、工业流水线、轻量成片、单点工具与 AI 音频音乐六类；逐项标注单秒 / 按首成本、官网新人免费额度、擅长与避坑短板。只收创作端，不含发行与分账平台；不售卖排名。
 
 ## Markdown for agents
 
@@ -19,9 +19,10 @@
 - [Seedance 3.0](https://aividcost.com/seedance/3-0/): not released; confirmed vs unannounced. Markdown: https://aividcost.com/seedance/3-0/index.md
 - [AI 短剧工作流](https://aividcost.com/workflows/free-stack): zero-budget / indie / studio stacks. Markdown: https://aividcost.com/workflows/free-stack.md
 - [关于 / About](https://aividcost.com/about): scope, three-state link verification, pricing check dates. Markdown: https://aividcost.com/about.md
-- [English home](https://aividcost.com/en/): all 72 tools in English. Markdown: https://aividcost.com/en/index.md
+- [English home](https://aividcost.com/en/): all 91 tools in English. Markdown: https://aividcost.com/en/index.md
+- [AI 音频与音乐 / Audio & Music](https://aividcost.com/category/audio-music): 20 AI music, voiceover and TTS tools (Suno, ElevenLabs, Mureka and more). Markdown: https://aividcost.com/category/audio-music.md
 
 ## Notes
 
 - Prices checked 2026-12-19; FX baseline 1 USD = 6.7 CNY. Links carry three states: verified / unchecked / pending.
-- Outbound links may be affiliate links (rel="sponsored"); this never affects listing order, verification or caveats.
+- Outbound links may be affiliate links (rel="sponsored"): the Recommended sort can place partner tools first; Lowest price / Recently updated sorts, verification, rates and caveats stay independent.

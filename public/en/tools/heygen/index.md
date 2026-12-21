@@ -9,7 +9,7 @@ checked: 2026-12-19
 
 Avatars and dubbing in 175+ languages; Pro adds Seedance and 4K export.
 
-Single-step Tools · HeyGen · Price $29/mo · Unchecked · Checked 2026-12-18
+Single-step Tools · HeyGen · Price $29/mo · Unchecked · Checked ${CHK}
 
 - **Pricing**: $29/mo
 - **Free tier**: 3 watermarked videos/mo (1 min each)
@@ -35,13 +35,13 @@ HeyGen sits in the "Single-step Tools" layer: Talking heads, outbound marketing,
 - **Best for**: Talking heads, outbound marketing, corporate training
 - **Not for**: Storytelling or comic-drama production
 - **Official site**: heygen.com
-- **Last checked**: 2026-12-18
+- **Last checked**: ${CHK}
 
 [Visit official site ↗](https://heygen.com) [Compare per-second cost →](https://aividcost.com/en/pricing)
 
 ## Same category
 
-[ElevenLabs](https://aividcost.com/en/tools/elevenlabs/) [All Single-step Tools →](https://aividcost.com/en/category/specialized)
+[All Single-step Tools →](https://aividcost.com/en/category/specialized)
 
 ## FAQ
 
@@ -63,6 +63,6 @@ heygen.com. Overseas site we could not reach from our test network; domain taken
 
 **Affiliate disclosure (FTC):** Some outbound links on this site are affiliate links. If you sign up or purchase through them we may earn a commission, at no extra cost to you. The Recommended sort may place partner tools first; the Lowest price / Recently updated sorts, verification status, rates and Watch out notes stay independent.
 
-Compiled from official announcements, public reporting and third-party reviews; last checked 2026-12-18. Prices change — verify on the official site. Listing is not endorsement. [Privacy](https://aividcost.com/en/privacy) · [Disclaimer](https://aividcost.com/en/disclaimer)
+Compiled from official announcements, public reporting and third-party reviews; last checked 2026-12-19. Prices change — verify on the official site. Listing is not endorsement. [Privacy](https://aividcost.com/en/privacy) · [Disclaimer](https://aividcost.com/en/disclaimer)
 
 Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com) · [Pricing](https://aividcost.com/en/pricing)

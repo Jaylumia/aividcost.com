@@ -7,51 +7,51 @@ checked: 2026-12-19
 
 # What is ElevenLabs?
 
-Voice reference standard: cloning, dubbing, music and SFX; from $6/mo.
+Voice reference standard: cloning, dubbing, SFX and music; Starter $6/mo (annual $5) with commercial rights.
 
-Single-step Tools · ElevenLabs · Price $22/mo · Verified · Checked 2026-12-18
+Audio & Music · ElevenLabs · Price From $6/mo · Verified · Checked ${CHK}
 
-- **Pricing**: $22/mo
-- **Free tier**: 10,000 credits/mo
+- **Pricing**: From $6/mo
+- **Free tier**: 10,000 credits/mo (non-commercial)
 - **Best for**: Voiceover
 - **Not for**: Visual generation (it is not a video model)
 
 ## ElevenLabs in detail
 
-elevenlabs.io. Starter $6 (30k credits) / Creator $22 (121k) / Pro $99 (600k) / Scale $299 (1.8M) / Business $990 (6M). The platform also covers music, sound effects and dubbing studio; voice quality is the industry benchmark. Community verdict: G2 rating 4.7/5 from 500+ reviews and the most natural English voices in side-by-side tests; dubbing is billed per output language, so a 10-minute video localized into three languages consumes 30 minutes of quota.
+elevenlabs.io. Starter $6/mo (annual $5; 30,000 credits; commercial licence incl. ElevenLabs Music) / Creator $22/mo (121,000) / Pro $99 (600k) / Scale $299 (1.8M) / Business $990 (6M). ElevenLabs Music API ≈$0.15/min. Affiliate programme runs via PartnerStack: 22% recurring for the first 12 months on Starter / Creator / Pro / Scale, 11% on Business; affUrl placeholder pending approval. Free: 10,000 credits/mo (non-commercial).
 
-ElevenLabs sits in the "Single-step Tools" layer: Voiceover, localization, audio-first content. If your need is "Visual generation (it is not a video model)", it is not the right fit.
+ElevenLabs sits in the "Audio & Music" layer: Voiceover, multilingual localisation, audio-first content and AI music. If your need is "Visual generation (it is not a video model)", it is not the right fit.
 
 ## Key specs
 
 - **Vendor**: **ElevenLabs**
-- **Layer**: Single-step Tools
-- **Strength**: voice quality and cloning benchmark
-- **Models / capability**: TTS in 29+ languages / dubbing / SFX / music
+- **Layer**: Audio & Music
+- **Strength**: voice quality and cloning benchmark; Starter $6/mo with commercial rights
+- **Models / capability**: TTS in 29+ languages / dubbing / voice cloning / SFX / music
 - **Length / cap**: Free: 10,000 credits/mo
-- **Consistency / control**: Voice cloning · re-lip-sync dubbing
-- **Pricing**: Starter $6 (30k) · Creator $22 (121k) · Pro $99 (600k) · Scale $299 (1.8M) · Business $990 (6M) credits
-- **Free tier**: 10,000 credits/mo
-- **Best for**: Voiceover, localization, audio-first content
-- **Not for**: Visual generation (it is not a video model)
+- **Consistency / control**: Voice cloning · re-lip-sync dubbing · ElevenLabs Music
+- **Pricing**: Starter $6/mo (annual $5; 30,000 credits; commercial licence incl. ElevenLabs Music) · Creator $22/mo (121,000) · Pro $99 (600k) · Scale $299 (1.8M) · Business $990 (6M) / ElevenLabs Music API ≈$0.15/min
+- **Free tier**: 10,000 credits/mo (non-commercial)
+- **Best for**: Voiceover, multilingual localisation, audio-first content and AI music
+- **Not for**: Visual generation (it is not a video model); teams needing free commercial rights
 - **Official site**: elevenlabs.io
-- **Last checked**: 2026-12-18
+- **Last checked**: ${CHK}
 
 [Visit official site ↗](https://elevenlabs.io) [Compare per-second cost →](https://aividcost.com/en/pricing)
 
 ## Same category
 
-[HeyGen](https://aividcost.com/en/tools/heygen/) [All Single-step Tools →](https://aividcost.com/en/category/specialized)
+[Suno](https://aividcost.com/en/tools/suno/) [Mureka](https://aividcost.com/en/tools/mureka/) [Google Flow Music](https://aividcost.com/en/tools/google-flow-music/) [Soundraw](https://aividcost.com/en/tools/soundraw/) [Stable Audio](https://aividcost.com/en/tools/stable-audio/) [Mubert](https://aividcost.com/en/tools/mubert/) [AIVA](https://aividcost.com/en/tools/aiva/) [Udio](https://aividcost.com/en/tools/udio/) [MiniMax Music 2.5 / 2.6](https://aividcost.com/en/tools/minimax-music/) [Vocuno](https://aividcost.com/en/tools/vocuno/) [Fish Audio](https://aividcost.com/en/tools/fish-audio/) [Cartesia](https://aividcost.com/en/tools/cartesia/) [MiniMax Audio](https://aividcost.com/en/tools/minimax-audio/) [Speechify Studio](https://aividcost.com/en/tools/speechify-studio/) [Murf AI](https://aividcost.com/en/tools/murf-ai/) [Sonilo](https://aividcost.com/en/tools/sonilo/) [Haimian Music](https://aividcost.com/en/tools/haimian-music/) [Tiangong AI Music](https://aividcost.com/en/tools/tiangong-ai-music/) [Moyin](https://aividcost.com/en/tools/moyin/) [All Audio & Music →](https://aividcost.com/en/category/audio-music)
 
 ## FAQ
 
 #### How much does ElevenLabs cost?
 
-Starter $6 (30k) · Creator $22 (121k) · Pro $99 (600k) · Scale $299 (1.8M) · Business $990 (6M) credits. Free tier: 10,000 credits/mo.
+Starter $6/mo (annual $5; 30,000 credits; commercial licence incl. ElevenLabs Music) · Creator $22/mo (121,000) · Pro $99 (600k) · Scale $299 (1.8M) · Business $990 (6M) ElevenLabs Music API ≈$0.15/min. Free tier: 10,000 credits/mo (non-commercial).
 
 #### What is ElevenLabs best for?
 
-Best for: Voiceover, localization, audio-first content. Not for: Visual generation (it is not a video model).
+Best for: Voiceover, multilingual localisation, audio-first content and AI music. Not for: Visual generation (it is not a video model); teams needing free commercial rights.
 
 #### What is the official site for ElevenLabs?
 
@@ -63,6 +63,6 @@ elevenlabs.io. Link tested reachable.
 
 **Affiliate disclosure (FTC):** Some outbound links on this site are affiliate links. If you sign up or purchase through them we may earn a commission, at no extra cost to you. The Recommended sort may place partner tools first; the Lowest price / Recently updated sorts, verification status, rates and Watch out notes stay independent.
 
-Compiled from official announcements, public reporting and third-party reviews; last checked 2026-12-18. Prices change — verify on the official site. Listing is not endorsement. [Privacy](https://aividcost.com/en/privacy) · [Disclaimer](https://aividcost.com/en/disclaimer)
+Compiled from official announcements, public reporting and third-party reviews; last checked 2026-12-21. Prices change — verify on the official site. Listing is not endorsement. [Privacy](https://aividcost.com/en/privacy) · [Disclaimer](https://aividcost.com/en/disclaimer)
 
 Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com) · [Pricing](https://aividcost.com/en/pricing)

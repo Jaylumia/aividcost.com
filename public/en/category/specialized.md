@@ -1,5 +1,5 @@
 ---
-title: "Single-step Tools: 11 AI video creation platforms compared"
+title: "Single-step Tools: 10 AI video creation platforms compared"
 canonical: https://aividcost.com/en/category/specialized
 lang: en
 checked: 2026-12-19
@@ -7,7 +7,7 @@ checked: 2026-12-19
 
 # Single-step Tools
 
-Tools that cover a single step of the chain. **11** tools in this layer.
+Tools that cover a single step of the chain. **10** tools in this layer.
 
 ### Synthesia — Synthesia · From $29/mo
 - Site Perk: Basic: ~10 free minutes/mo (watermarked)
@@ -35,15 +35,6 @@ Tools that cover a single step of the chain. **11** tools in this layer.
 - Pricing: Usage-based. Full plan list on the vendor site.
 - Free tier: 有试用额度
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [d-id.com](https://d-id.com)
-
-### ElevenLabs — ElevenLabs · $22/mo
-- Site Perk: 10,000 credits per month
-- Tags: Free tier
-- Strength: Voice quality and cloning benchmark
-- Watch out: Dubbing bills per output language; multilingual multiplies usage
-- Pricing: Starter $6 (30k) · Creator $22 (121k) · Pro $99 (600k) · Scale $299 (1.8M) · Business $990 (6M) credits
-- Free tier: Free: 10,000 credits/mo
-- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/elevenlabs/) · [elevenlabs.io](https://elevenlabs.io)
 
 ### Descript — Descript · From $16/mo
 - Strength: Text-based editing, voice cloning and long-form
@@ -94,7 +85,7 @@ Tools that cover a single step of the chain. **11** tools in this layer.
 
 ## Keep reading
 
-[All 72 tools →](https://aividcost.com/en/) [Pricing comparison →](https://aividcost.com/en/pricing) [Seedance hub →](https://aividcost.com/en/seedance/) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack)
+[All 91 tools →](https://aividcost.com/en/) [Pricing comparison →](https://aividcost.com/en/pricing) [Seedance hub →](https://aividcost.com/en/seedance/) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack)
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.

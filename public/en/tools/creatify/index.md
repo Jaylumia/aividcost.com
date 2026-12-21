@@ -9,7 +9,7 @@ checked: 2026-12-19
 
 Turns product URLs into UGC talking-head ads: a 15s ad uses ~5 credits; Free 10 credits/mo, Starter $15/mo.
 
-Lightweight One-click · Creatify · Price From $15/mo · Verified · Checked 2026-12-18
+Lightweight One-click · Creatify · Price From $15/mo · Verified · Checked ${CHK}
 
 - **Pricing**: From $15/mo
 - **Free tier**: 10 credits/mo
@@ -35,7 +35,7 @@ Creatify sits in the "Lightweight One-click" layer: E-commerce performance ads a
 - **Best for**: E-commerce performance ads and bulk talking-head creative
 - **Not for**: Narrative short dramas or comic-drama production
 - **Official site**: creatify.ai
-- **Last checked**: 2026-12-18
+- **Last checked**: ${CHK}
 
 [Visit official site ↗](https://creatify.ai) [Compare per-second cost →](https://aividcost.com/en/pricing)
 
@@ -63,6 +63,6 @@ creatify.ai. Link tested reachable.
 
 **Affiliate disclosure (FTC):** Some outbound links on this site are affiliate links. If you sign up or purchase through them we may earn a commission, at no extra cost to you. The Recommended sort may place partner tools first; the Lowest price / Recently updated sorts, verification status, rates and Watch out notes stay independent.
 
-Compiled from official announcements, public reporting and third-party reviews; last checked 2026-12-18. Prices change — verify on the official site. Listing is not endorsement. [Privacy](https://aividcost.com/en/privacy) · [Disclaimer](https://aividcost.com/en/disclaimer)
+Compiled from official announcements, public reporting and third-party reviews; last checked 2026-12-19. Prices change — verify on the official site. Listing is not endorsement. [Privacy](https://aividcost.com/en/privacy) · [Disclaimer](https://aividcost.com/en/disclaimer)
 
 Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com) · [Pricing](https://aividcost.com/en/pricing)

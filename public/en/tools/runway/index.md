@@ -9,7 +9,7 @@ checked: 2026-12-19
 
 Gen-4.5 and Aleph 2.0, now with Kling 4.5 Preview, Seedance 2.6 and HappyWan on one bill; from $15/mo.
 
-Video Generation Models · Runway AI · Price $15/mo · Unchecked · Checked 2026-12-18
+Video Generation Models · Runway AI · Price $15/mo · Unchecked · Checked ${CHK}
 
 - **Pricing**: $15/mo
 - **Free tier**: 125 credits once, never expire
@@ -35,7 +35,7 @@ Runway sits in the "Video Generation Models" layer: Editing control, cinematic g
 - **Best for**: Editing control, cinematic generation, teams wanting many models on one bill
 - **Not for**: Single-model users who are price sensitive
 - **Official site**: runwayml.com
-- **Last checked**: 2026-12-18
+- **Last checked**: ${CHK}
 
 [Visit official site ↗](https://runwayml.com) [Compare per-second cost →](https://aividcost.com/en/pricing)
 
@@ -63,6 +63,6 @@ runwayml.com. Overseas site we could not reach from our test network; domain tak
 
 **Affiliate disclosure (FTC):** Some outbound links on this site are affiliate links. If you sign up or purchase through them we may earn a commission, at no extra cost to you. The Recommended sort may place partner tools first; the Lowest price / Recently updated sorts, verification status, rates and Watch out notes stay independent.
 
-Compiled from official announcements, public reporting and third-party reviews; last checked 2026-12-18. Prices change — verify on the official site. Listing is not endorsement. [Privacy](https://aividcost.com/en/privacy) · [Disclaimer](https://aividcost.com/en/disclaimer)
+Compiled from official announcements, public reporting and third-party reviews; last checked 2026-12-19. Prices change — verify on the official site. Listing is not endorsement. [Privacy](https://aividcost.com/en/privacy) · [Disclaimer](https://aividcost.com/en/disclaimer)
 
 Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com) · [Pricing](https://aividcost.com/en/pricing)

@@ -20,7 +20,7 @@ const { cleanHtml } = require(path.join(dir, "clean-urls.js"));
 
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const catName = Object.fromEntries(CATS.map(c => [c.id, c.name]));
-const CAT_SLUG = { model: "models", onestop: "all-in-one", industrial: "pipeline", light: "lightweight", single: "specialized" };
+const CAT_SLUG = { model: "models", onestop: "all-in-one", industrial: "pipeline", light: "lightweight", single: "specialized", audio: "audio-music" };
 const NAMES = Object.keys(DETAIL);
 const byName = Object.fromEntries(SITES.map(s => [s.n, s]));
 
@@ -30,6 +30,7 @@ const MAG_SVG = `<svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="
 function buildPage(s, d, lang) {
   const isZh = lang === "zh";
   const slug = d.slug;
+  const CHK = s.vd || "2026-12-19";
   const cat = catName[s.c];
   const catEn = EN.cats[s.c].name;
   const en = EN.detail[s.n];
@@ -104,29 +105,29 @@ function buildPage(s, d, lang) {
     brand: "aividcost", nav: [["index.html", "站点收录"], ["pricing.html", "模型与价格"], ["seedance/index.html", "Seedance"], ["workflows/free-stack.html", "工作流"]],
     crumbHome: "首页", cat,
     h1: `${name} 是什么？`,
-    priceLabel: `定价 ${pr.s}`, dateLabel: "最后核对 2026-12-18",
+    priceLabel: `定价 ${pr.s}`, dateLabel: "最后核对 ${CHK}",
     k: [["定价", pr.s], ["免费额度", freeTxt || "—"], ["最适合", fit.split("、")[0]], ["不适合", notFor.split("；")[0]]],
     sec1: `${name} 详细介绍`, more: `${name} 属于「${cat}」一类，适合：${fit}。若需求为「${notFor.split("；")[0]}」，则不适合。`,
     sec2: "关键参数",
     rows: [["厂商", ORG, true], ["定位", cat], ["擅长", s.k || "—"], ["支持模型 / 能力", models], ["时长 / 上限", cap], ["一致性 / 控制", cons], ["定价", pr.p], ["免费额度", freeTxt || "未公开"], ["适合谁", fit], ["不适合谁", notFor]]
-      .concat(s.u ? [["官网", s.u]] : []).concat([["最后核对", "2026-12-18"]]),
+      .concat(s.u ? [["官网", s.u]] : []).concat([["最后核对", "${CHK}"]]),
     cta: s.u ? ["访问官网 ↗", (s.affUrl || s.a) || (/^https?:\/\//i.test(s.u) ? s.u : `https://${esc(s.u)}`), (s.affUrl || s.a) ? "sponsored noopener" : "noopener"] : null, ghost: "看单价对照 →",
     sec3: "同类对比", sec4: "常见问题",
-    foot: `数据整理自官方发布、公开报道与第三方评测，最后核对 2026-12-18。报价与权益随时会变，以官网为准。收录不等于推荐。`,
+    foot: `数据整理自官方发布、公开报道与第三方评测，最后核对 ${CHK}。报价与权益随时会变，以官网为准。收录不等于推荐。`,
     priv: "隐私政策", disc: "免责声明"
   } : {
     brand: "aividcost", nav: [["en/index.html", "Tools"], ["en/pricing.html", "Pricing"], ["en/seedance/index.html", "Seedance"], ["en/workflows/free-stack.html", "Workflows"]],
     crumbHome: "Home", cat: catEn,
     h1: `What is ${name}?`,
-    priceLabel: `Price ${pr.s}`, dateLabel: "Checked 2026-12-18",
+    priceLabel: `Price ${pr.s}`, dateLabel: "Checked ${CHK}",
     k: [["Pricing", pr.s], ["Free tier", freeTxt || "—"], ["Best for", fit.split(",")[0]], ["Not for", notFor.split(";")[0]]],
     sec1: `${name} in detail`, more: `${name} sits in the "${catEn}" layer: ${fit}. If your need is "${notFor.split(";")[0]}", it is not the right fit.`,
     sec2: "Key specs",
     rows: [["Vendor", ORG, true], ["Layer", catEn], ["Strength", (EN.skill || {})[s.n] || "—"], ["Models / capability", models], ["Length / cap", cap], ["Consistency / control", cons], ["Pricing", pr.p], ["Free tier", freeTxt || "—"], ["Best for", fit], ["Not for", notFor]]
-      .concat(s.u ? [["Official site", s.u]] : []).concat([["Last checked", "2026-12-18"]]),
+      .concat(s.u ? [["Official site", s.u]] : []).concat([["Last checked", "${CHK}"]]),
     cta: s.u ? ["Visit official site ↗", (s.affUrl || s.a) || (/^https?:\/\//i.test(s.u) ? s.u : `https://${esc(s.u)}`), (s.affUrl || s.a) ? "sponsored noopener" : "noopener"] : null, ghost: "Compare per-second cost →",
     sec3: "Same category", sec4: "FAQ",
-    foot: `Compiled from official announcements, public reporting and third-party reviews; last checked 2026-12-18. Prices change — verify on the official site. Listing is not endorsement.`,
+    foot: `Compiled from official announcements, public reporting and third-party reviews; last checked ${CHK}. Prices change — verify on the official site. Listing is not endorsement.`,
     priv: "Privacy", disc: "Disclaimer"
   };
 

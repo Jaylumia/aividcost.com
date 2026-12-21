@@ -9,7 +9,7 @@ checked: 2026-12-19
 
 数字人口播与多语言翻译配音，支持 175+ 语言与方言；Pro 档起可用 Seedance 2.5、Veo 3.1 与 4K 导出。人脸与声音克隆需注意授权合规。
 
-单点补位工具 · HeyGen · 定价 $29/月 · 未检测 · 最后核对 2026-12-18
+单点补位工具 · HeyGen · 定价 $29/月 · 未检测 · 最后核对 ${CHK}
 
 - **定价**: $29/月
 - **免费额度**: Free：每月 3 条带水印视频（单条 1 分钟）
@@ -35,13 +35,13 @@ HeyGen 属于「单点补位工具」一类，适合：口播、出海投放、�
 - **适合谁**: 口播、出海投放、企业培训
 - **不适合谁**: 剧情向、漫剧向创作
 - **官网**: heygen.com
-- **最后核对**: 2026-12-18
+- **最后核对**: ${CHK}
 
 [访问官网 ↗](https://heygen.com) [看单价对照 →](https://aividcost.com/pricing)
 
 ## 同类对比
 
-[ElevenLabs](https://aividcost.com/tools/elevenlabs/) [全部单点补位工具 →](https://aividcost.com/category/specialized)
+[全部单点补位工具 →](https://aividcost.com/category/specialized)
 
 ## 常见问题
 
@@ -63,6 +63,6 @@ Creator $29（600 积分） · Pro $49（1,000 积分；Seedance 2.5 / Veo 3.1 /
 
 **联盟披露（FTC）：**本站部分外链为联盟推广链接。您通过链接注册或购买，我们可能获得佣金，不影响您的支付价格；「推荐」排序会优先展示已合作工具，「最低价 / 最近更新」排序、核验状态、单价与「避坑」说明保持独立。
 
-数据整理自官方发布、公开报道与第三方评测，最后核对 2026-12-18。报价与权益随时会变，以官网为准。收录不等于推荐。 [隐私政策](https://aividcost.com/privacy) · [免责声明](https://aividcost.com/disclaimer)
+数据整理自官方发布、公开报道与第三方评测，最后核对 2026-12-19。报价与权益随时会变，以官网为准。收录不等于推荐。 [隐私政策](https://aividcost.com/privacy) · [免责声明](https://aividcost.com/disclaimer)
 
 联络：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com) · [模型与价格](https://aividcost.com/pricing)

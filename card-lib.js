@@ -100,6 +100,7 @@ function buildEst(s, zpr, isZh) {
     return { v: ut, s: ur + " × 450s" };
   }
   var lab = isZh ? (zpr && zpr.s && zpr.s !== "—" ? zpr.s : "见官网") : enPrice((zpr && zpr.s) || "");
+  if (s.c === "audio") return { v: isZh ? "按音频单位计费" : "Audio billing unit", s: (isZh ? "当前公开价：" : "Listed price: ") + lab };
   return { v: isZh ? "无公开单秒价" : "No public per-second rate", s: (isZh ? "按套餐 / 积分：" : "Plans / credits: ") + lab };
 }
 
@@ -110,27 +111,38 @@ function cleanDomain(u) {
 }
 var ARROW_SVG = '<svg class="cta-arr" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>';
 
-/* 排序用「单价」估算（折算 CNY / 秒等效）：有单秒价取单秒低价，只有月费按月费/450 秒折算，免费/开源靠前，积分/未知靠后 */
+/* 排序用「单价」估算：按计费单位分桶（可折算项在前，避免 $/首、$/M bytes 与视频 $/s 硬排）；
+   桶号：0 免费/开源 · 1xx 每秒 · 2xx 每分钟 · 3xx 每首 · 4xx 每月 · 5xx 每年 · 6xx 每千字符 · 7xx 每 M bytes · 9999 未知 */
 function priceKey(zpr) {
-  var txt = [(zpr && zpr.s) || "", (zpr && zpr.p) || ""].join(" ");
-  var m = /(?:¥|\$|€)\s*([\d.]+)(?:\s*[–\-~]\s*([\d.]+))?\s*\/\s*(?:秒|s\b|sec)/i.exec(txt);
-  if (m) {
-    var v = parseFloat(m[1]);
-    if (/^\$/.test(m[0])) v *= 6.7;
-    else if (/^€/.test(m[0])) v *= 7.3;
-    return Math.round(v * 1000) / 1000;
-  }
-  var mm = /(?:¥|\$|€)\s*([\d.]+)(?:\s*[–\-~]\s*([\d.]+))?\s*\/\s*(?:月|mo)/i.exec(txt);
-  if (mm) {
-    var v2 = parseFloat(mm[1]);
-    if (/^\$/.test(mm[0])) v2 *= 6.7;
-    else if (/^€/.test(mm[0])) v2 *= 7.3;
-    return Math.round((v2 / 450) * 1000) / 1000;
-  }
   var s1 = (zpr && zpr.s) || "";
+  var txt = [s1, (zpr && zpr.p) || ""].join(" ");
+  function conv(num, sym) {
+    var v = parseFloat(num);
+    if (isNaN(v)) return NaN;
+    if (sym === "$") v *= 6.7;
+    else if (sym === "€") v *= 7.3;
+    return v;
+  }
+  var re = /(¥|\$|€)\s*(?:~\s*)?(\d+(?:\.\d+)?)(?:\s*[–\-~]\s*(\d+(?:\.\d+)?))?\s*\/\s*([^\s<,，。]+)/g;
+  var m, best = null;
+  while ((m = re.exec(txt))) {
+    var unit = m[4].toLowerCase();
+    var val = conv(m[2], m[1]);
+    if (isNaN(val)) continue;
+    var bucket = 9999;
+    if (/^(秒|s|sec)/.test(unit)) bucket = 100;
+    else if (/^(分钟|min)/.test(unit)) bucket = 200;
+    else if (/^(首|track)/.test(unit)) bucket = 300;
+    else if (/^(月|mo)/.test(unit)) bucket = 400 + val / 450;
+    else if (/^(年|yr)/.test(unit)) bucket = 500 + val / 12 / 450;
+    else if (/^(千字符|1k)/.test(unit)) bucket = 600 + val;
+    else if (/^(m|mb|bytes?|utf)/.test(unit)) bucket = 700 + val;
+    if (bucket !== 9999 && (best === null || bucket < best)) best = bucket;
+  }
+  if (best !== null) return Math.round(best * 1000) / 1000;
   if (/免费|free/i.test(s1)) return 0.001;
   if (/开源/i.test(s1)) return 0.002;
-  if (/按积分|按量|按次|按算力|按套餐|credits|usage|pay per|compute|plan/i.test(s1)) return 50;
+  if (/按积分|按量|按次|按算力|按套餐|credits|usage|pay per|compute|plan|verify|check/i.test(s1)) return 8000;
   return 9999;
 }
 
@@ -174,7 +186,8 @@ module.exports = function makeCard(cfg) {
     var pinList = isZh ? (PINNED.zh || []) : (PINNED.en || []);
     var isPinned = !!(s.sponsored || pinList.indexOf(s.n) !== -1);
 
-    var tagList = (s.t || []).filter(function (t) {
+    var rawTags = isZh ? (s.t || []) : ((s.te && s.te.length) ? s.te : (s.t || []));
+    var tagList = rawTags.filter(function (t) {
       if (zpr && t === zpr.s) return false;
       if (PRICEY.test(t) || /^[¥$€]/.test(t)) return false;
       if (hasOf && /^(免费额度|免费档|免费|free|free tier|free credits)$/i.test(t)) return false;
@@ -211,7 +224,7 @@ module.exports = function makeCard(cfg) {
 
     var q = (isZh
       ? [s.n, s.o, s.d || "", s.k || "", bt, ofTxt, luTxt, (s.t || []).filter(function (t) { return !/[¥$€]/.test(t); }).join(" ")].join(" ")
-      : [en.n || s.n, s.n, org, en.t || "", strength, bt, ofTxt, luTxt, (s.t || []).filter(function (t) { return !/[¥$€]/.test(t); }).join(" ")].join(" ")).toLowerCase();
+      : [en.n || s.n, s.n, org, en.t || "", strength, bt, ofTxt, luTxt, ((s.te && s.te.length) ? s.te : (s.t || [])).filter(function (t) { return !/[¥$€]/.test(t); }).join(" ")].join(" ")).toLowerCase();
 
     var attrs = [
       'class="card mt-' + s.c + (hasOf ? " has-of" : "") + (isPinned ? " is-pinned" : "") + '"',
@@ -219,7 +232,7 @@ module.exports = function makeCard(cfg) {
       'data-k="' + esc(strength) + '"', bt ? 'data-bt="' + esc(bt) + '"' : "",
       'data-p="' + esc(tipP) + '"', 'data-f="' + esc(tipF) + '"',
       'data-est="' + esc(est.v) + '"', 'data-est2="' + esc(est.s) + '"', 'data-spec="' + esc(spec) + '"', 'data-link="' + esc(detailHref) + '"',
-      'data-vs="' + vState + '"', 'data-vd="' + CHECKED + '"',
+      'data-vs="' + vState + '"', 'data-vd="' + esc(s.vd || (s.of && s.of.verifiedAt) || CHECKED) + '"',
       'data-c="' + s.c + '"', 'data-rg="' + (s.rg || "cn") + '"', 'data-ok="' + (ok ? 1 : 0) + '"',
       'data-of="' + (hasOf ? 1 : 0) + '"', hasOf ? 'data-offer="' + esc(ofTxt) + '"' : "",
       'data-exp="' + esc(s.of && s.of.expiresAt ? s.of.expiresAt : "") + '"',

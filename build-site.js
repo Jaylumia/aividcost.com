@@ -25,7 +25,7 @@ const { cleanHtml } = require(path.join(dir, "clean-urls.js"));
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const S = SITES;
 const byName = Object.fromEntries(SITES.map(s => [s.n, s]));
-const CAT_SLUG = { model: "models", onestop: "all-in-one", industrial: "pipeline", light: "lightweight", single: "specialized" };
+const CAT_SLUG = { model: "models", onestop: "all-in-one", industrial: "pipeline", light: "lightweight", single: "specialized", audio: "audio-music" };
 const DETAILS = Object.keys(DETAIL);
 const hasDetail = n => !!DETAIL[n];
 const cnN = SITES.filter(s => (s.rg || "cn") === "cn").length;
@@ -424,9 +424,9 @@ ${w.steps.map(st => `<tr><td>${esc(st[0])}</td><td>${esc(st[1])}</td><td class="
 const LEGAL = [
   ["about.html", "about", "关于我们", "About", "我们收录什么、怎么核验", "What we list and how we verify",
     "关于 aividcost：收录范围、三态核验标准与编辑原则｜aividcost",
-    `aividcost只收录 AI 视频创作端工具（不含发行平台），共 ${SITES.length} 个站点、5 大分类；说明收录范围、三态链接核验标准与价格核对方式。`,
+    `aividcost只收录 AI 视频与音频创作端工具（不含发行平台），共 ${SITES.length} 个站点、6 大分类；说明收录范围、三态链接核验标准与价格核对方式。`,
     "About aividcost: what we list and how we verify links | aividcost",
-    `aividcost lists ${SITES.length} creation-side AI video tools across five layers, with three link verification states and dated price checks.`],
+    `aividcost lists ${SITES.length} creation-side AI video and audio tools across six layers, with three link verification states and dated price checks.`],
   ["privacy.html", "privacy", "隐私政策", "Privacy Policy", "数据、Cookie、localStorage 与统计说明", "Data, cookies, localStorage and analytics",
     "隐私政策：数据收集、Cookie 与本地存储说明｜aividcost",
     "aividcost为静态信息站，不收集个人信息；仅用浏览器 localStorage 保存主题与语言偏好，并以 geo_hint Cookie 提供语言提示。",
@@ -463,9 +463,10 @@ LEGAL.forEach(([file, key, zhT, enT, zhD, enD, zhTitle, zhDesc, enTitle, enDesc]
 [["zh", "submit.html", 0], ["en", "en/submit.html", 1]].forEach(([lang, pth, depth]) => {
   const pre = "../".repeat(depth);
   const T = PAGES.legal.submit[lang];
+  const catSel = `<div class="note" style="margin:0 0 14px"><label><b>${lang === "zh" ? "所属分类" : "Category"}</b>${lang === "zh" ? "：" : ": "}<select aria-label="${lang === "zh" ? "所属分类" : "Category"}" style="height:32px;border:1px solid var(--border);border-radius:8px;padding:0 8px;margin-left:6px;background:#fff;font-family:inherit;font-size:12.5px;color:var(--text-primary)">${CATS.map(c => `<option value="${c.id}">${esc(lang === "zh" ? c.name : ((EN.cats[c.id] || {}).name || c.name))}</option>`).join("")}</select></label></div>`;
   const body = `<nav class="crumb"><a href="${pre}${lang === "zh" ? "index.html" : "en/index.html"}">${lang === "zh" ? "首页" : "Home"}</a> / <span>${lang === "zh" ? "提交工具" : "Submit"}</span></nav>
 <header class="hero"><h1>${lang === "zh" ? "提交工具 / 认领收录" : "Submit a tool / claim a listing"}</h1></header>
-<section>${T.map(p => `<p>${esc(p)}</p>`).join("")}</section>
+<section>${catSel}${T.map(p => `<p>${esc(p)}</p>`).join("")}</section>
 <section><div class="rel"><a href="mailto:hello@aividcost.com">hello@aividcost.com</a><a href="${pre}${lang === "zh" ? "media-kit.html" : "en/media-kit.html"}">${lang === "zh" ? "商务合作与赞助刊例 →" : "Sponsorship & media kit →"}</a></div></section>`;
   build({ lang, path: pth, og: "default", alt: { zh: "submit.html", en: "en/submit.html" },
     title: lang === "zh" ? "提交工具与认领收录：免费排队与加急核验｜aividcost" : "Submit a tool or claim a listing: free queue and fast-track | aividcost",
@@ -651,8 +652,8 @@ ${wb.toolbarHTML("en")}
 }
 
 build({ lang: "en", path: "en/index.html", og: "home", alt: { zh: "index.html", en: "en/index.html" }, appShell: true,
-  title: `${SITES.length} AI Video Creation Tools (Global and China): Pricing and Verification | aividcost`,
-  desc: `A manually verified directory of ${SITES.length} AI video creation tools: ${cnN} Chinese and ${intlN} global platforms. Per-second pricing, link verification status and explicit not-for notes.`,
+  title: `${SITES.length} AI Video & Audio Creation Tools (Global and China): Pricing and Verification | aividcost`,
+  desc: `A manually verified directory of ${SITES.length} AI video and audio creation tools: ${cnN} Chinese and ${intlN} global platforms. Per-second and per-track pricing, link verification status and explicit not-for notes.`,
   jsonld: [{ "@context": "https://schema.org", "@type": "WebSite", "name": "aividcost", "url": DOM + "/en/", "inLanguage": "en" },
     { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
       { "@type": "Question", "name": "Which AI video generator should I start with?", "acceptedAnswer": { "@type": "Answer", "text": "For a first free clip try Jimeng (sign-up credits), Hailuo AI or Zhipu Qingying. If you will pay, Kling AI Global starts at $10/mo and Runway at $15/mo." } },

@@ -233,8 +233,8 @@ window.PAGES = {
   },
   legal: {
     about: {
-      zh: ["aividcost 收录 AI 视频创作平台，共五类 72 家：视频生成模型、一站式 AI 剧 / 漫剧平台、工业级流水线、轻量成片、单点工具。发行与分账平台不予收录。", "仅收录可核验的信息：链接状态分三态（已核验 / 未检测 / 待核验），价格标注核对日期，每页写明「不适合谁」。不售卖排名，不接受付费修改评价。"],
-      en: ["aividcost lists AI video creation platforms — 72 tools across five layers: video models, all-in-one drama platforms, industrial pipelines, lightweight generators, and single-step tools. Distribution and revenue-share platforms are deliberately excluded.", "We only claim what we can check: three-state links (verified / unchecked / pending), prices stamped with a check date, and an explicit not-for line on every page. We never sell ranking."]
+      zh: ["aividcost 收录 AI 视频与音频创作平台，共六类 91 家：视频生成模型、一站式 AI 剧 / 漫剧平台、工业级流水线、轻量成片、单点工具、AI 音频与音乐。发行与分账平台不予收录。", "仅收录可核验的信息：链接状态分三态（已核验 / 未检测 / 待核验），价格标注核对日期，每页写明「不适合谁」。不售卖排名，不接受付费修改评价。"],
+      en: ["aividcost lists AI video and audio creation platforms — 91 tools across six layers: video models, all-in-one drama platforms, industrial pipelines, lightweight generators, single-step tools, and AI audio and music. Distribution and revenue-share platforms are deliberately excluded.", "We only claim what we can check: three-state links (verified / unchecked / pending), prices stamped with a check date, and an explicit not-for line on every page. We never sell ranking."]
     },
     privacy: {
       zh: ["本站不要求注册，不收集姓名、手机号等个人信息。", "本地存储：您选择的深浅色主题、语言偏好、已关闭的地区提示保存在浏览器的 localStorage 中，不上传服务器。", "访问日志与统计：托管服务商可能记录 IP、浏览器标识与访问时间，用于安全与匿名流量统计；如启用统计工具，仅用于匿名访问分析，不用于识别个人。", "第三方链接：点击官网或返佣链接会离开本站，对方的隐私政策适用。", "商务联系邮箱来件仅在处理合作事宜期间保留。如需查询或删除，可邮件联系。"],
@@ -251,8 +251,8 @@ window.PAGES = {
         "Corrections from listed vendors are always free, and no payment can change a listing assessment or its price figures. Privacy questions about local preferences or the geo_hint cookie can go to the same address: include the browser and page involved so we can reproduce the issue."]
     },
     submit: {
-      zh: ["免费收录：发邮件说明平台名称、官网、一句话定位、定价方式，排队审阅，不保证收录。", "加急审核：$29（约 ¥199）一次性，48 小时内核验并优先上线；付费不改变评价内容，是否标注「不适合谁」不受付费影响。", "已收录平台认领：可要求更正数据或申请删除收录，均免费。"],
-      en: ["Free listing: email the tool name, official site, one-line positioning and pricing model. Reviewed in queue, no guarantee of inclusion.", "Expedited review: $29 one-off (about ¥199), checked and published within 48 hours. Payment does not affect the assessment; whether a not-for note is included is not for sale.", "Claim an existing listing: request data corrections or removal, free of charge."]
+      zh: ["免费收录：发邮件说明平台名称、官网、所属分类、一句话定位、定价方式，排队审阅，不保证收录。", "加急审核：$29（约 ¥199）一次性，48 小时内核验并优先上线；付费不改变评价内容，是否标注「不适合谁」不受付费影响。", "已收录平台认领：可要求更正数据或申请删除收录，均免费。"],
+      en: ["Free listing: email the tool name, official site, category, one-line positioning and pricing model. Reviewed in queue, no guarantee of inclusion.", "Expedited review: $29 one-off (about ¥199), checked and published within 48 hours. Payment does not affect the assessment; whether a not-for note is included is not for sale.", "Claim an existing listing: request data corrections or removal, free of charge."]
     }
   },
   vs: {

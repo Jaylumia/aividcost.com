@@ -1,0 +1,68 @@
+---
+title: "Fish Audio: pricing, free tier and who it is (not) for - aividcost"
+canonical: https://aividcost.com/en/tools/fish-audio/
+lang: en
+checked: 2026-12-19
+---
+
+# What is Fish Audio?
+
+Voice cloning and multilingual TTS: Plus $15/mo (annual $11); API s2-pro bills $15 per M UTF-8 bytes.
+
+Audio & Music · Fish Audio · Price From $11/mo (annual) · Verified · Checked ${CHK}
+
+- **Pricing**: From $11/mo (annual)
+- **Free tier**: 8,000 credits, ~7 min
+- **Best for**: Voiceover
+- **Not for**: Cost-sensitive high-volume Chinese API calls (byte billing costs more)
+
+## Fish Audio in detail
+
+fish.audio. Free 8,000 credits (~7 min); Plus $15/mo (annual $11, ~200 min), Pro $100/mo (annual $75, ~1,620 min); API s2-pro costs $15 per M UTF-8 bytes — Chinese uses 3 bytes per character; s1 retires Dec 31, 2026.
+
+Fish Audio sits in the "Audio & Music" layer: Voiceover, audiobooks and API integrations needing cloned voices. If your need is "Cost-sensitive high-volume Chinese API calls (byte billing costs more)", it is not the right fit.
+
+## Key specs
+
+- **Vendor**: **Fish Audio**
+- **Layer**: Audio & Music
+- **Strength**: voice cloning and multilingual TTS with byte-metered API
+- **Models / capability**: Fish Audio s2-pro / s1 (s1 retires Dec 31, 2026)
+- **Length / cap**: Any-length TTS (credits / bytes)
+- **Consistency / control**: Voice cloning · multilingual · voice marketplace
+- **Pricing**: Free: 8,000 credits (~7 min) / Plus $15/mo (annual $11, ~200 min) · Pro $100/mo (annual $75, ~1,620 min) / API s2-pro: $15 per M UTF-8 bytes (s1 retires Dec 31, 2026)
+- **Free tier**: 8,000 credits, ~7 min
+- **Best for**: Voiceover, audiobooks and API integrations needing cloned voices
+- **Not for**: Cost-sensitive high-volume Chinese API calls (byte billing costs more)
+- **Official site**: fish.audio
+- **Last checked**: ${CHK}
+
+[Visit official site ↗](https://fish.audio) [Compare per-second cost →](https://aividcost.com/en/pricing)
+
+## Same category
+
+[ElevenLabs](https://aividcost.com/en/tools/elevenlabs/) [Suno](https://aividcost.com/en/tools/suno/) [Mureka](https://aividcost.com/en/tools/mureka/) [Google Flow Music](https://aividcost.com/en/tools/google-flow-music/) [Soundraw](https://aividcost.com/en/tools/soundraw/) [Stable Audio](https://aividcost.com/en/tools/stable-audio/) [Mubert](https://aividcost.com/en/tools/mubert/) [AIVA](https://aividcost.com/en/tools/aiva/) [Udio](https://aividcost.com/en/tools/udio/) [MiniMax Music 2.5 / 2.6](https://aividcost.com/en/tools/minimax-music/) [Vocuno](https://aividcost.com/en/tools/vocuno/) [Cartesia](https://aividcost.com/en/tools/cartesia/) [MiniMax Audio](https://aividcost.com/en/tools/minimax-audio/) [Speechify Studio](https://aividcost.com/en/tools/speechify-studio/) [Murf AI](https://aividcost.com/en/tools/murf-ai/) [Sonilo](https://aividcost.com/en/tools/sonilo/) [Haimian Music](https://aividcost.com/en/tools/haimian-music/) [Tiangong AI Music](https://aividcost.com/en/tools/tiangong-ai-music/) [Moyin](https://aividcost.com/en/tools/moyin/) [All Audio & Music →](https://aividcost.com/en/category/audio-music)
+
+## FAQ
+
+#### How much does Fish Audio cost?
+
+Free: 8,000 credits (~7 min) Plus $15/mo (annual $11, ~200 min) · Pro $100/mo (annual $75, ~1,620 min) API s2-pro: $15 per M UTF-8 bytes (s1 retires Dec 31, 2026). Free tier: 8,000 credits, ~7 min.
+
+#### What is Fish Audio best for?
+
+Best for: Voiceover, audiobooks and API integrations needing cloned voices. Not for: Cost-sensitive high-volume Chinese API calls (byte billing costs more).
+
+#### What is the official site for Fish Audio?
+
+fish.audio. Link tested reachable.
+
+- **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
+- **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.
+- **No fake codes**: No invented discount codes or fake countdowns. Every signup perk points to the destination's own official page.
+
+**Affiliate disclosure (FTC):** Some outbound links on this site are affiliate links. If you sign up or purchase through them we may earn a commission, at no extra cost to you. The Recommended sort may place partner tools first; the Lowest price / Recently updated sorts, verification status, rates and Watch out notes stay independent.
+
+Compiled from official announcements, public reporting and third-party reviews; last checked 2026-12-21. Prices change — verify on the official site. Listing is not endorsement. [Privacy](https://aividcost.com/en/privacy) · [Disclaimer](https://aividcost.com/en/disclaimer)
+
+Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com) · [Pricing](https://aividcost.com/en/pricing)

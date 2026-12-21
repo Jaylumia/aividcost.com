@@ -1,6 +1,6 @@
 {
  "name": "aividcost pricing index",
- "description": "Machine-readable index of 72 AI video creation tools (China 44 / global 28): pricing, official signup offers, strengths, caveats and link verification status.",
+ "description": "Machine-readable index of 91 AI video & audio creation tools (China 47 / global 44): pricing, official signup offers, strengths, caveats and link verification status.",
  "url": "https://aividcost.com/api/pricing.json",
  "site": "https://aividcost.com/",
  "license": "Free to use with attribution to https://aividcost.com",
@@ -14,12 +14,12 @@
   "to": "CNY",
   "rate": 6.7
  },
- "count": 72,
+ "count": 91,
  "counts": {
-  "cn": 44,
-  "intl": 28,
-  "verifiedLinks": 63,
-  "officialOffers": 29
+  "cn": 47,
+  "intl": 44,
+  "verifiedLinks": 82,
+  "officialOffers": 39
  },
  "notes": [
   "Prices are checked against each vendor's public pages; checkedAt is the check date. FX baseline 1 USD = 6.7 CNY.",
@@ -46,6 +46,7 @@
     "免费额度",
     "剪映打通"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "多镜头叙事与二次元画质，剪映生态打通",
     "en": "multi-shot narrative and anime-grade visuals, tied into CapCut"
@@ -97,6 +98,7 @@
     "45 秒直出",
     "样片模式"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "大动态动作、长镜头人物稳定与 4K 写实",
     "en": "large motion, stable long takes and native 4K realism"
@@ -136,7 +138,7 @@
    "name": "海螺 AI",
    "nameEn": "Hailuo AI",
    "org": "MiniMax",
-   "orgEn": null,
+   "orgEn": "MiniMax",
    "region": "cn",
    "category": "model",
    "categoryZh": "视频生成模型",
@@ -148,6 +150,7 @@
     "原生音频",
     "双声道"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "高动态动作与原生双声道音画",
     "en": "high-motion action and native stereo audio"
@@ -195,6 +198,7 @@
     "参考生视频",
     "2K/4K"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "参考生视频，多主体与首尾帧一致性强，单价低",
     "en": "reference-to-video with strong multi-subject and keyframe control, low cost"
@@ -242,6 +246,7 @@
     "API",
     "私有化"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "API 开放与私有化部署，长时段性价比",
     "en": "open API and private deployment, long-form value"
@@ -283,6 +288,7 @@
     "本地部署",
     "8.3B"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "开源可本地部署，8.3B 轻量",
     "en": "open weights for local runs, 8.3B lightweight"
@@ -316,6 +322,7 @@
     "免费",
     "基础生成"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "零成本入门，基础生成免费",
     "en": "zero-cost basic generation"
@@ -363,6 +370,7 @@
     "CLI",
     "节点画布"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "社媒特效模板、多画幅与批量脚本",
     "en": "social effect templates, multi-aspect ratios and CLI scripting"
@@ -410,6 +418,7 @@
     "音画同出",
     "出海"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "多引擎聚合，音画同出与短剧出海",
     "en": "multi-model aggregation, synced audio, overseas tie-in"
@@ -457,6 +466,7 @@
     "Seedance 2.6",
     "企业"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "企业级 API，Seedance 2.6 / Seedream 批量调用",
     "en": "enterprise API for Seedance 2.6 / Seedream at scale"
@@ -503,6 +513,7 @@
     "多人对话",
     "中文语料"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "多人对话与中文语音还原",
     "en": "multi-speaker dialogue and Chinese voice detail"
@@ -540,6 +551,7 @@
     "PPT 成片",
     "科普"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "PPT 转视频与知识类配音",
     "en": "PPT-to-video and explainer content"
@@ -574,6 +586,7 @@
     "70 组参考",
     "0.3 元/秒起"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "45 秒直出、70 组参考，1080p 单价最低档",
     "en": "45s single pass, 70 references, lowest 1080p API tier"
@@ -608,6 +621,7 @@
     "¥0.5/秒",
     "将开源"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "开源 480B 大模型，1080p 约 ¥0.5/秒",
     "en": "open-weights 480B model at about $0.07/sec for 1080p"
@@ -642,6 +656,7 @@
     "100 集",
     "39 元/月起"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "长剧本直出剧集、角色三视图与智能预演",
     "en": "long scripts to episodes, character sheets and smart previz"
@@ -684,6 +699,7 @@
     "影视级",
     "分镜"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "影视级分镜与视效分工，成片质感",
     "en": "film-grade storyboarding and VFX division of labour"
@@ -718,6 +734,7 @@
     "多人对口型",
     "576 元/年起"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "跨集角色一致（SekoIDX）与多人独立口型",
     "en": "cross-episode consistency (SekoIDX) and multi-speaker lip-sync"
@@ -761,6 +778,7 @@
     "资产库",
     "出海"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "多 Agent 拆解流程、资产提取，偏出海",
     "en": "multi-agent pipeline and asset extraction, built for overseas teams"
@@ -794,6 +812,7 @@
     "短漫剧",
     "API"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "阿里云生态 API 与企业套件",
     "en": "Alibaba Cloud API and enterprise kit"
@@ -827,6 +846,7 @@
     "节点画布",
     "720 全景"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "节点画布与 720° 全景，细粒度可控",
     "en": "node canvas with 720° scene control"
@@ -861,6 +881,7 @@
     "转绘出海",
     "3D 导演台"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "按集制作、转绘出海与接单广场",
     "en": "per-episode production, style transfer for export, job board"
@@ -894,6 +915,7 @@
     "出海",
     "内容测试"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "短剧内容测试与运营闭环，算力不清零",
     "en": "content testing and feedback loop for short dramas"
@@ -927,6 +949,7 @@
     "动漫视频",
     "早期产品"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "产能型漫剧流水线，老牌动漫视频工具",
     "en": "production-line comic drama from a long-running platform"
@@ -960,6 +983,7 @@
     "零基础",
     "剧本端"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "剧本到合成一体化，对新手友好",
     "en": "script-to-assembly workflow, beginner-friendly"
@@ -993,6 +1017,7 @@
     "IP 改编",
     "掌阅"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "掌阅网文 IP 改编全流程",
     "en": "Zhangyue web-novel IP adaptation"
@@ -1027,6 +1052,7 @@
     "本地优先",
     "MCP/CLI"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "开源本地优先，Agent + MCP 可编程画布",
     "en": "open-source local-first Agent canvas with MCP/CLI"
@@ -1061,6 +1087,7 @@
     "互动影游",
     "按积分"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "世界模型录运镜与互动分支剧",
     "en": "world-model camera capture and branching drama"
@@ -1099,6 +1126,7 @@
     "桌面端",
     "免费"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "桌面端本地运行，小说与漫剧一条龙",
     "en": "offline desktop suite for novels and comic drama"
@@ -1133,6 +1161,7 @@
     "世界模型",
     "企业定制"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "工业级批量，30–60 分钟一集，模板与资产多",
     "en": "industrial batch production, 30–60 min per episode, large template library"
@@ -1167,6 +1196,7 @@
     "版权存证",
     "企业"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "腾讯视频 Auto 分镜调度与版权存证",
     "en": "Tencent Video auto shot routing and copyright vault"
@@ -1201,6 +1231,7 @@
     "后剪辑闭环",
     "上市公司"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "万兴喵影后剪辑闭环，质量与量产平衡",
     "en": "Filmora finishing loop, balance of quality and throughput"
@@ -1235,6 +1266,7 @@
     "IP 池",
     "发行一体"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "八大智能体与剧本广场，一键分发变现",
     "en": "eight agents, script library and one-click distribution"
@@ -1268,6 +1300,7 @@
     "888–5888 元/年",
     "团队协同"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "节点化双轨流水线与团队协作、帧级审片",
     "en": "node-based dual-track pipeline, team seats, frame-level review"
@@ -1302,6 +1335,7 @@
     "29 元/月",
     "小说推文"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "小说推文，单条最长 6 分钟，性价比入门",
     "en": "novel-to-video for 6-minute clips, low-cost entry"
@@ -1345,6 +1379,7 @@
     "模板化",
     "多形态"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "模板化动画与数字人，多形态覆盖",
     "en": "template animation and avatars across formats"
@@ -1378,6 +1413,7 @@
     "漫画转动态",
     "零基础"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "静态漫画一键转动态漫剧",
     "en": "static comics to motion drama in one click"
@@ -1411,6 +1447,7 @@
     "短漫剧",
     "工作台"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "短漫剧工作台，适合自媒体",
     "en": "comic-drama workbench for individual creators"
@@ -1449,6 +1486,7 @@
     "短剧",
     "零门槛"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "低门槛漫剧短剧，快速出样",
     "en": "low-barrier comic-drama drafts"
@@ -1483,6 +1521,7 @@
     "新手",
     "移动端 App"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "一键剧本到成片，新手跑通流程",
     "en": "one-click script-to-video for first-timers"
@@ -1517,6 +1556,7 @@
     "ComfyUI",
     "按算力"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "ComfyUI 节点工作流，模型与节点最全",
     "en": "largest ComfyUI node and model library"
@@ -1560,6 +1600,7 @@
     "素材",
     "LoRA"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "模型与素材社区，LoRA 与角色立绘",
     "en": "model and asset community, LoRA and character art"
@@ -1602,6 +1643,7 @@
     "数字人",
     "口播"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "数字人口播与直播克隆，模板多",
     "en": "digital human cloning and live streaming"
@@ -1635,6 +1677,7 @@
     "3D 数字人",
     "企业宣传"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "3D 数字人口播与企业宣传",
     "en": "3D avatar presenters for corporate video"
@@ -1669,6 +1712,7 @@
     "可商用",
     "封面"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "封面海报与可商用素材",
     "en": "covers, posters and commercial-safe assets"
@@ -1703,6 +1747,7 @@
     "Aleph 2.0",
     "帧级编辑"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "电影感画质、Aleph 帧级编辑与表演迁移，多模型同账单",
     "en": "cinematic quality, Aleph frame-level editing, performance capture and many models on one bill"
@@ -1750,6 +1795,7 @@
     "原生音频",
     "30 秒"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "原生音画同步、4–30 秒单镜，多镜头自动拼接与对话式改片",
     "en": "native synced audio, 4–30s single takes, automatic multi-shot stitching and chat-based video edits"
@@ -1801,6 +1847,7 @@
     "原生音频",
     "4K"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "物理材质最真实、原生音画同步，Flow 按镜头编排",
     "en": "most realistic physics and native audio, with Flow for shot-by-shot planning"
@@ -1835,6 +1882,7 @@
     "关键帧",
     "氛围感"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "图生视频最多 16 个关键帧、16 位色彩，氛围感强",
     "en": "up to 16 keyframes in image-to-video, 16-bit colour, strong atmosphere"
@@ -1873,6 +1921,7 @@
     "特效",
     "快速"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "社媒特效模板与快节奏出片，单条成本低",
     "en": "social effect templates, fast turnaround and low cost per clip"
@@ -1920,6 +1969,7 @@
     "Adobe 生态",
     "品牌工作流"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "授权素材训练、商用最稳妥，Premiere 内直接生成",
     "en": "licensed-data training for commercial safety, runs inside Premiere"
@@ -1954,6 +2004,7 @@
     "Soul ID",
     "15 美元/月起"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "30+ 模型一账通，Soul ID 锁人设、Cinema Studio 控运镜",
     "en": "30+ models on one bill, Soul ID identity lock, Cinema Studio camera control"
@@ -1992,6 +2043,7 @@
     "9 美元/月起",
     "多模型"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "64+ 模型实时对比，可训练 LoRA 锁定角色",
     "en": "64+ models side by side, LoRA training to lock a character"
@@ -2039,6 +2091,7 @@
     "节点画布",
     "图库授权"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "模型覆盖最广，2.5 亿版权素材与 Spaces 节点画布",
     "en": "widest model roster, 250M licensed assets and Spaces node canvas"
@@ -2077,6 +2130,7 @@
     "短视频",
     "多模型"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "多模型一站式聚合，套餐档位灵活",
     "en": "one-stop multi-model aggregator with flexible plans"
@@ -2124,6 +2178,7 @@
     "33 模型",
     "积分一账通"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "33 个图像与视频模型一账通，生成前先显示积分成本",
     "en": "33 image + video models on one credit balance, cost preview before every run, failed runs refunded"
@@ -2172,6 +2227,7 @@
     "Seedance 2.6",
     "0.045 美元/秒起"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "按秒 API 计费的模型聚合层，Wan 3.0 $0.045/秒起",
     "en": "per-second API billing across Wan 3.0, MAGI-2 and Seedance 2.6, no subscription"
@@ -2219,6 +2275,7 @@
     "Free 试用",
     "14 美元/月起"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "图像与视频一体的创作平台，Free 试用 + 分级订阅",
     "en": "image and video generation on one subscription with a free trial"
@@ -2266,6 +2323,7 @@
     "全模型池",
     "15 美元/月起"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "图像起家的全模型视频工作台，支持 Veo 3.1 / Kling / Seedance / Wan / MiniMax H3",
     "en": "a full video model roster (Veo 3.1 / Kling / Seedance / Wan / H3) on one plan"
@@ -2313,6 +2371,7 @@
     "LTX-2.3",
     "35 美元/月起"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "分镜到时间线剪辑的完整叙事流水线",
     "en": "storyboard-to-timeline narrative pipeline"
@@ -2356,6 +2415,7 @@
     "实时画布",
     "团队协作"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "Agent 自动编排多模型并行生成，实时画布",
     "en": "agent-orchestrated parallel generation on a live canvas"
@@ -2390,6 +2450,7 @@
     "按次付费",
     "不订阅"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "AI 导演式规划分镜与节奏，按次付费",
     "en": "AI director planning shots and pacing, pay per use"
@@ -2428,6 +2489,7 @@
     "积分不过期",
     "隐私承诺"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "角色四视图与对话式分镜，积分不过期",
     "en": "character four-views and chat storyboarding, credits never expire"
@@ -2466,6 +2528,7 @@
     "封闭测试",
     "英语市场"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "一句话生成整部短剧（封闭测试）",
     "en": "one-sentence full drama generation (closed beta)"
@@ -2504,6 +2567,7 @@
     "TikTok 原生",
     "9.99 美元/月"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "剪辑与 AI 生成一体，TikTok 原生工作流",
     "en": "editing plus AI generation, TikTok-native workflow"
@@ -2551,6 +2615,7 @@
     "自动字幕",
     "数字人"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "移动端口播、自动字幕与眼神校正，30+ 语言配音",
     "en": "mobile talking-head, auto captions, eye contact, 30+ language dubbing"
@@ -2585,6 +2650,7 @@
     "URL 转视频",
     "15 美元/月起"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "电商 URL 转 UGC 口播广告，15 秒广告约耗 5 积分",
     "en": "turns product URLs into UGC talking-head ads"
@@ -2632,6 +2698,7 @@
     "30+ 语言",
     "企业"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "企业培训数字人，140+ 语言，可导出 SCORM",
     "en": "corporate training avatars, 140+ languages, SCORM export"
@@ -2675,6 +2742,7 @@
     "翻译配音",
     "营销"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "175+ 语言口型翻译与数字人口播，Pro 档支持 4K",
     "en": "lip-sync translation in 175+ languages, 4K export from Pro"
@@ -2722,6 +2790,7 @@
     "talking head",
     "轻量"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "说话头 API，轻量嵌入自有系统",
     "en": "lightweight talking-head API"
@@ -2755,41 +2824,42 @@
    "org": "ElevenLabs",
    "orgEn": null,
    "region": "intl",
-   "category": "single",
-   "categoryZh": "单点补位工具",
-   "categoryEn": "Single-step Tools",
+   "category": "audio",
+   "categoryZh": "AI 音频与音乐",
+   "categoryEn": "Audio & Music",
    "url": "https://elevenlabs.io",
    "linkStatus": "verified",
    "tags": [
     "配音标准",
     "29+ 语言",
-    "22 美元/月"
+    "$6/月起"
    ],
+   "tagsEn": [],
    "strength": {
-    "zh": "配音音质与音色克隆的行业参照",
-    "en": "voice quality and cloning benchmark"
+    "zh": "配音音质与音色克隆行业参照，Starter $6/月起含商用",
+    "en": "voice quality and cloning benchmark; Starter $6/mo with commercial rights"
    },
    "caveat": {
-    "zh": "配音按输出语言分别计费，多语种成倍消耗额度",
-    "en": "Dubbing bills per output language; multilingual multiplies usage"
+    "zh": "配音按输出语言分别计费，多语种成倍消耗额度；联盟计划走 PartnerStack（Starter/Creator/Pro/Scale 前 12 个月 22% 复购，Business 11%），affUrl 占位待获批填入",
+    "en": "Dubbing bills per output language, multiplying usage; affiliate programme runs via PartnerStack (22% recurring for 12 months on Starter/Creator/Pro/Scale, 11% on Business), affUrl placeholder pending approval"
    },
    "officialOffer": {
     "tier": "official-free",
-    "zh": "每月 10,000 积分",
-    "en": "10,000 credits per month",
-    "verifiedAt": "2026-12-19",
+    "zh": "每月 10,000 积分（非商用）",
+    "en": "10,000 credits per month (non-commercial)",
+    "verifiedAt": "2026-12-21",
     "expiresAt": null
    },
    "pricing": {
     "zh": {
-     "from": "$22/月",
-     "plans": "Starter $6（30k） · Creator $22（121k） · Pro $99（600k） · Scale $299（1.8M） · Business $990（6M）",
-     "free": "Free：每月 10,000 积分"
+     "from": "$6/月起",
+     "plans": "Starter $6/月（年付 $5，30,000 积分，含商用授权与 ElevenLabs Music 商用） · Creator $22/月（121,000 积分） · Pro $99（600k） · Scale $299（1.8M） · Business $990（6M） · ElevenLabs Music API 约 $0.15/分钟",
+     "free": "Free：每月 10,000 积分（非商用）"
     },
     "en": {
-     "from": "$22/mo",
-     "plans": "Starter $6 (30k) · Creator $22 (121k) · Pro $99 (600k) · Scale $299 (1.8M) · Business $990 (6M) credits",
-     "free": "Free: 10,000 credits/mo"
+     "from": "From $6/mo",
+     "plans": "Starter $6/mo (annual $5; 30,000 credits; commercial licence incl. ElevenLabs Music) · Creator $22/mo (121,000) · Pro $99 (600k) · Scale $299 (1.8M) · Business $990 (6M) · ElevenLabs Music API ≈$0.15/min",
+     "free": "Free: 10,000 credits/mo (non-commercial)"
     }
    },
    "latestUpdate": null,
@@ -2812,6 +2882,7 @@
     "声音克隆",
     "长内容"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "改文字即改视频，声音克隆与长内容剪辑",
     "en": "text-based editing, voice cloning and long-form"
@@ -2846,6 +2917,7 @@
     "真人转动漫",
     "出海"
    ],
+   "tagsEn": [],
    "strength": {
     "zh": "实拍整段转绘为动画，真人转动漫",
     "en": "footage restyling into animation"
@@ -2867,6 +2939,902 @@
    "latestUpdate": null,
    "detailPage": null,
    "detailPageEn": null
+  },
+  {
+   "name": "Suno",
+   "nameEn": "Suno",
+   "org": "Suno",
+   "orgEn": "Suno",
+   "region": "intl",
+   "category": "audio",
+   "categoryZh": "AI 音频与音乐",
+   "categoryEn": "Audio & Music",
+   "url": "https://suno.com",
+   "linkStatus": "verified",
+   "tags": [
+    "人声歌曲",
+    "完整编曲"
+   ],
+   "tagsEn": [
+    "Full Songs",
+    "Vocals"
+   ],
+   "strength": {
+    "zh": "人声歌曲与完整编曲，免费档每日积分",
+    "en": "full vocal songs and arrangements, daily free credits"
+   },
+   "caveat": {
+    "zh": "Free 自 2026-09-03 起无月度下载；Pro 仅 20 次下载/月、Premier 60 次/月，真实下载成本约 $0.50/首（年付 $0.40/首）",
+    "en": "Free has no monthly downloads since Sep 3, 2026 (7 trial downloads only); Pro allows 20 downloads/mo and Premier 60/mo — real cost ~$0.50/track ($0.40 annual)"
+   },
+   "officialOffer": {
+    "tier": "official-free",
+    "zh": "Free 每日 50 积分（7 次试用下载）",
+    "en": "Free: 50 credits/day (7 trial downloads)",
+    "verifiedAt": "2026-12-21",
+    "expiresAt": null
+   },
+   "pricing": {
+    "zh": {
+     "from": "$10/月起",
+     "plans": "Free：每日 50 积分（2026-09-03 起无月度下载，仅 7 次试用下载） · Pro $10/月（年付 $8；20 次下载/月，真实下载成本约 $0.50/首、年付 $0.40/首） · Premier $30/月（60 次下载/月） · Platinum $120/月（120 次下载）",
+     "free": "Free：每日 50 积分，7 次试用下载"
+    },
+    "en": {
+     "from": "From $10/mo",
+     "plans": "Free: 50 credits/day (no monthly downloads since Sep 3, 2026; 7 trial downloads only) · Pro $10/mo (annual $8; 20 downloads/mo, real cost ~$0.50/track, $0.40 annual) · Premier $30/mo (60 downloads/mo) · Platinum $120/mo (120 downloads)",
+     "free": "Free: 50 credits/day, 7 trial downloads"
+    }
+   },
+   "latestUpdate": null,
+   "detailPage": "https://aividcost.com/tools/suno/",
+   "detailPageEn": "https://aividcost.com/en/tools/suno/"
+  },
+  {
+   "name": "Mureka",
+   "nameEn": "Mureka",
+   "org": "昆仑万维",
+   "orgEn": "Kunlun Tech",
+   "region": "intl",
+   "category": "audio",
+   "categoryZh": "AI 音频与音乐",
+   "categoryEn": "Audio & Music",
+   "url": "https://mureka.ai",
+   "linkStatus": "verified",
+   "tags": [
+    "人声歌曲",
+    "API"
+   ],
+   "tagsEn": [
+    "Full Songs",
+    "API"
+   ],
+   "strength": {
+    "zh": "人声歌曲与 API，多语言风格覆盖",
+    "en": "vocal songs and API access across languages"
+   },
+   "caveat": {
+    "zh": "Pro 约 500 首 MP3、Premier $30/月约 2,000 首；官方 API（platform.mureka.ai）充 $10 试用后最低 $1,000 起充，第三方 AIMLAPI V9.5 约 $0.15/次",
+    "en": "Pro gives ~500 MP3 tracks and Premier $30/mo ~2,000; official API (platform.mureka.ai) offers a $10 trial then requires a $1,000 minimum top-up; third-party AIMLAPI V9.5 ~$0.15/run"
+   },
+   "officialOffer": null,
+   "pricing": {
+    "zh": {
+     "from": "$10/月起",
+     "plans": "Pro $10/月（年付 $8；约 500 首 MP3） · Premier $30/月（年付 $24；约 2,000 首） · 官方 API：platform.mureka.ai，$10 试用后最低 $1,000 起充 · 第三方 AIMLAPI V9.5 约 $0.15/次",
+     "free": "无永久免费档"
+    },
+    "en": {
+     "from": "From $10/mo",
+     "plans": "Pro $10/mo (annual $8; ~500 MP3 tracks) · Premier $30/mo (annual $24; ~2,000 tracks) · Official API (platform.mureka.ai): $10 trial, then $1,000 minimum top-up · Third-party AIMLAPI V9.5 ~$0.15/run",
+     "free": "No permanent free tier"
+    }
+   },
+   "latestUpdate": null,
+   "detailPage": "https://aividcost.com/tools/mureka/",
+   "detailPageEn": "https://aividcost.com/en/tools/mureka/"
+  },
+  {
+   "name": "Google Flow Music",
+   "nameEn": "Google Flow Music",
+   "org": "Google Labs",
+   "orgEn": "Google Labs",
+   "region": "intl",
+   "category": "audio",
+   "categoryZh": "AI 音频与音乐",
+   "categoryEn": "Audio & Music",
+   "url": "https://producer.ai",
+   "linkStatus": "verified",
+   "tags": [
+    "音乐工作台",
+    "Lyria 4"
+   ],
+   "tagsEn": [
+    "Music Studio",
+    "Lyria 4"
+   ],
+   "strength": {
+    "zh": "Google Labs 音乐工作台，Lyria 4 与每日免费补积分",
+    "en": "Google Labs music studio with Lyria 4 and daily free credits"
+   },
+   "caveat": {
+    "zh": "原 ProducerAI（Google Labs）；Gemini API 无免费档：Lyria 3.5 $0.08/首、Lyria 4 $0.10/首，每次编辑另算 $0.10；输出带 SynthID 水印与 C2PA",
+    "en": "Formerly ProducerAI (Google Labs); Gemini API has no free tier: Lyria 3.5 $0.08/song, Lyria 4 $0.10/song and every edit adds $0.10; output carries SynthID watermark and C2PA"
+   },
+   "officialOffer": {
+    "tier": "official-free",
+    "zh": "Free 每日补积分",
+    "en": "Free: daily credit refill",
+    "verifiedAt": "2026-12-21",
+    "expiresAt": null
+   },
+   "pricing": {
+    "zh": {
+     "from": "$8/月起",
+     "plans": "Free：每日补积分 · Starter $8/月（年付 $6） · Plus $24/月 · Member $64/月 · Gemini API：Lyria 3.5 $0.08/首、Lyria 4 $0.10/首；每次编辑另算 $0.10",
+     "free": "Free：每日补积分"
+    },
+    "en": {
+     "from": "From $8/mo",
+     "plans": "Free: daily credit refill · Starter $8/mo (annual $6) · Plus $24/mo · Member $64/mo · Gemini API: Lyria 3.5 $0.08/song, Lyria 4 $0.10/song; every edit adds $0.10",
+     "free": "Free: daily credit refill"
+    }
+   },
+   "latestUpdate": null,
+   "detailPage": "https://aividcost.com/tools/google-flow-music/",
+   "detailPageEn": "https://aividcost.com/en/tools/google-flow-music/"
+  },
+  {
+   "name": "Soundraw",
+   "nameEn": "Soundraw",
+   "org": "Soundraw",
+   "orgEn": "Soundraw",
+   "region": "intl",
+   "category": "audio",
+   "categoryZh": "AI 音频与音乐",
+   "categoryEn": "Audio & Music",
+   "url": "https://soundraw.io",
+   "linkStatus": "verified",
+   "tags": [
+    "纯伴奏",
+    "无人声"
+   ],
+   "tagsEn": [
+    "Instrumental",
+    "No Vocals"
+   ],
+   "strength": {
+    "zh": "纯伴奏与无人声，无限 MP3 下载",
+    "en": "instrumental-only music with unlimited MP3 downloads"
+   },
+   "caveat": {
+    "zh": "Free 仅试听不可下载；Creator 月付 $16.99、年付约 $11.04（2026-11 核验），无限 MP3 下载含个人与 10 人以下团队商用；全程无人声",
+    "en": "Free is preview-only with no downloads; Creator $16.99/mo or ~$11.04 annual (checked Nov 2026), unlimited MP3 downloads licensed for individuals and teams under 10; no vocals at all"
+   },
+   "officialOffer": null,
+   "pricing": {
+    "zh": {
+     "from": "$11.04/月起（年付）",
+     "plans": "Free：仅试听，不可下载 · Creator：月付 $16.99，年付约 $11.04/月（2026-11 核验） · 无限 MP3 下载，含个人与 10 人以下团队商用；无人声",
+     "free": "Free：仅试听"
+    },
+    "en": {
+     "from": "From $11.04/mo (annual)",
+     "plans": "Free: preview only, no downloads · Creator: $16.99/mo or ~$11.04/mo annual (checked Nov 2026) · Unlimited MP3 downloads, licensed for individuals and teams under 10; no vocals",
+     "free": "Free: preview only"
+    }
+   },
+   "latestUpdate": null,
+   "detailPage": "https://aividcost.com/tools/soundraw/",
+   "detailPageEn": "https://aividcost.com/en/tools/soundraw/"
+  },
+  {
+   "name": "Stable Audio",
+   "nameEn": "Stable Audio",
+   "org": "Stability AI",
+   "orgEn": "Stability AI",
+   "region": "intl",
+   "category": "audio",
+   "categoryZh": "AI 音频与音乐",
+   "categoryEn": "Audio & Music",
+   "url": "https://stableaudio.com",
+   "linkStatus": "verified",
+   "tags": [
+    "纯音乐音效",
+    "氛围"
+   ],
+   "tagsEn": [
+    "Instrumental",
+    "SFX"
+   ],
+   "strength": {
+    "zh": "纯音乐与音效生成，适合氛围与配乐底轨",
+    "en": "instrumentals and ambient SFX generation"
+   },
+   "caveat": {
+    "zh": "Solo $12/月（660 积分，约 250 首 ≤3 分钟）；Session $30、Producer $90、Studio $199；偏纯乐与氛围音效，不适合带歌词人声曲",
+    "en": "Solo $12/mo (660 credits, ~250 tracks up to 3 min); Session $30, Producer $90, Studio $199; built for instrumentals and ambient SFX, not lyric vocals"
+   },
+   "officialOffer": null,
+   "pricing": {
+    "zh": {
+     "from": "$12/月起",
+     "plans": "Solo $12/月（660 积分，约 250 首 ≤3 分钟） · Session $30/月 · Producer $90/月 · Studio $199/月",
+     "free": "无免费档"
+    },
+    "en": {
+     "from": "From $12/mo",
+     "plans": "Solo $12/mo (660 credits, ~250 tracks up to 3 min) · Session $30/mo · Producer $90/mo · Studio $199/mo",
+     "free": "No free tier"
+    }
+   },
+   "latestUpdate": null,
+   "detailPage": "https://aividcost.com/tools/stable-audio/",
+   "detailPageEn": "https://aividcost.com/en/tools/stable-audio/"
+  },
+  {
+   "name": "Mubert",
+   "nameEn": "Mubert",
+   "org": "Mubert",
+   "orgEn": "Mubert",
+   "region": "intl",
+   "category": "audio",
+   "categoryZh": "AI 音频与音乐",
+   "categoryEn": "Audio & Music",
+   "url": "https://mubert.com",
+   "linkStatus": "verified",
+   "tags": [
+    "背景纯乐",
+    "商用授权"
+   ],
+   "tagsEn": [
+    "Background",
+    "Commercial"
+   ],
+   "strength": {
+    "zh": "背景纯乐与商用授权，按生成次数计费",
+    "en": "background music with commercial licensing tiers"
+   },
+   "caveat": {
+    "zh": "Free 带水印非商用；Creator $14/月仅非商用，变现须上 Pro $39/月（500 生成/无限下载）；退订后不可用于新项目，禁流媒体发行与 Content ID，不退款（2026-12-14 核验）",
+    "en": "Free is watermarked and non-commercial; Creator $14/mo stays non-commercial — monetisation needs Pro $39/mo (500 generations/unlimited downloads); after cancellation no new projects, no streaming/Content ID, no refunds (checked Dec 14, 2026)"
+   },
+   "officialOffer": {
+    "tier": "official-free",
+    "zh": "Free 25 首/5 次下载（带水印，非商用）",
+    "en": "Free: 25 tracks / 5 downloads (watermarked, non-commercial)",
+    "verifiedAt": "2026-12-21",
+    "expiresAt": null
+   },
+   "pricing": {
+    "zh": {
+     "from": "$14/月起",
+     "plans": "Free：25 首/5 次下载（带水印，非商用） · Creator $14/月（100 生成/50 下载，仅非商用） · Pro $39/月（500 生成/无限下载，可商用） · Ultra $89/月（含客户外包与 App/游戏）",
+     "free": "Free：25 首/5 次下载，带水印"
+    },
+    "en": {
+     "from": "From $14/mo",
+     "plans": "Free: 25 tracks / 5 downloads (watermarked, non-commercial) · Creator $14/mo (100 generations / 50 downloads, non-commercial only) · Pro $39/mo (500 generations / unlimited downloads, commercial) · Ultra $89/mo (client work, apps and games)",
+     "free": "Free: 25 tracks / 5 downloads, watermarked"
+    }
+   },
+   "latestUpdate": null,
+   "detailPage": "https://aividcost.com/tools/mubert/",
+   "detailPageEn": "https://aividcost.com/en/tools/mubert/"
+  },
+  {
+   "name": "AIVA",
+   "nameEn": "AIVA",
+   "org": "AIVA",
+   "orgEn": "AIVA",
+   "region": "intl",
+   "category": "audio",
+   "categoryZh": "AI 音频与音乐",
+   "categoryEn": "Audio & Music",
+   "url": "https://aiva.ai",
+   "linkStatus": "verified",
+   "tags": [
+    "配乐",
+    "版权"
+   ],
+   "tagsEn": [
+    "Film Score",
+    "Copyright"
+   ],
+   "strength": {
+    "zh": "配乐与影视风格，Pro 档用户持完整版权",
+    "en": "film and soundtrack composition with full copyright on Pro"
+   },
+   "caveat": {
+    "zh": "Free 3 次下载/月且 AIVA 持版权；Standard €11/月（年付，15 下载，受限变现）；Pro €33/月（年付，300 下载 + WAV，用户持有完整版权）",
+    "en": "Free gives 3 downloads/mo and AIVA keeps the copyright; Standard €11/mo (annual, 15 downloads, restricted monetisation); Pro €33/mo (annual, 300 downloads + WAV, you own full copyright)"
+   },
+   "officialOffer": {
+    "tier": "official-free",
+    "zh": "Free 每月 3 次下载（AIVA 持版权）",
+    "en": "Free: 3 downloads/mo (AIVA keeps copyright)",
+    "verifiedAt": "2026-12-21",
+    "expiresAt": null
+   },
+   "pricing": {
+    "zh": {
+     "from": "€11/月起（年付）",
+     "plans": "Free：每月 3 次下载（AIVA 持版权） · Standard €11/月（年付；15 下载/月，受限变现） · Pro €33/月（年付；300 下载 + WAV，用户持有完整版权）",
+     "free": "Free：每月 3 次下载，版权归 AIVA"
+    },
+    "en": {
+     "from": "From €11/mo (annual)",
+     "plans": "Free: 3 downloads/mo (AIVA keeps copyright) · Standard €11/mo (annual; 15 downloads/mo, restricted monetisation) · Pro €33/mo (annual; 300 downloads + WAV, you own full copyright)",
+     "free": "Free: 3 downloads/mo, AIVA owns copyright"
+    }
+   },
+   "latestUpdate": null,
+   "detailPage": "https://aividcost.com/tools/aiva/",
+   "detailPageEn": "https://aividcost.com/en/tools/aiva/"
+  },
+  {
+   "name": "Udio",
+   "nameEn": "Udio",
+   "org": "Udio",
+   "orgEn": "Udio",
+   "region": "intl",
+   "category": "audio",
+   "categoryZh": "AI 音频与音乐",
+   "categoryEn": "Audio & Music",
+   "url": "https://udio.com",
+   "linkStatus": "verified",
+   "tags": [
+    "人声歌曲",
+    "下载受限"
+   ],
+   "tagsEn": [
+    "Full Songs",
+    "Download limits"
+   ],
+   "strength": {
+    "zh": "高保真人声歌曲（当前下载受限）",
+    "en": "high-fidelity vocal songs (downloads currently restricted)"
+   },
+   "caveat": {
+    "zh": "高亮警示：2025-10-29 与 UMG 合作后关闭音视频/分轨下载（2025-11 仅开放过 48 小时窗口），过渡期协议生效且无法导出发行；2026-07 另遭 Sony Music 二次起诉",
+    "en": "Warning: since the Oct 29, 2025 UMG tie-up, audio/video and stem downloads are closed (only one 48-hour window in Nov 2025) and the transition deal blocks exporting for release; Sony Music filed a second suit in Jul 2026"
+   },
+   "officialOffer": null,
+   "pricing": {
+    "zh": {
+     "from": "$10/月起",
+     "plans": "Standard $10/月 · Pro 等更高档位以官网为准 · 当前音频/视频与分轨下载受 UMG 协议限制（仅历史短时窗口开放）",
+     "free": "免费额度以官网为准"
+    },
+    "en": {
+     "from": "From $10/mo",
+     "plans": "Standard $10/mo · higher tiers on the official site · Audio/video and stem downloads are restricted under the UMG deal (only a short historical window)",
+     "free": "Check the site for free credits"
+    }
+   },
+   "latestUpdate": null,
+   "detailPage": "https://aividcost.com/tools/udio/",
+   "detailPageEn": "https://aividcost.com/en/tools/udio/"
+  },
+  {
+   "name": "MiniMax Music 2.5 / 2.6",
+   "nameEn": "MiniMax Music 2.5 / 2.6",
+   "org": "MiniMax",
+   "orgEn": "MiniMax",
+   "region": "intl",
+   "category": "audio",
+   "categoryZh": "AI 音频与音乐",
+   "categoryEn": "Audio & Music",
+   "url": "https://minimax.io",
+   "linkStatus": "verified",
+   "tags": [
+    "音乐 API",
+    "最长 6 分钟"
+   ],
+   "tagsEn": [
+    "Music API",
+    "Up to 6 min"
+   ],
+   "strength": {
+    "zh": "人声歌曲 API，最长约 6 分钟",
+    "en": "music generation API, up to 6-minute tracks"
+   },
+   "caveat": {
+    "zh": "官网无永久免费档，预充值积分约 300 积分/次（估算约 $0.075/首，待控制台复核）；Venice API 上 2.6（最长约 6 分钟）与 2.5（约 4 分钟）均约 $0.18/首；官网以 MP3 为主，无 WAV/FLAC",
+    "en": "No permanent free tier; prepaid credits ~300/run (estimated ~$0.075/track, verify in console); on Venice API both 2.6 (up to ~6 min) and 2.5 (~4 min) cost ~$0.18/track; official output is MP3 only, no WAV/FLAC"
+   },
+   "officialOffer": null,
+   "pricing": {
+    "zh": {
+     "from": "API ~$0.18/首",
+     "plans": "官网：无永久免费档，预充值约 300 积分/次（估算约 $0.075/首，待控制台复核，MP3 输出） · Venice API：2.6（最长约 6 分钟）与 2.5（约 4 分钟）均约 $0.18/首",
+     "free": "无永久免费档"
+    },
+    "en": {
+     "from": "API ~$0.18/track",
+     "plans": "Official site: no permanent free tier, prepaid ~300 credits/run (estimated ~$0.075/track, verify in console; MP3 output) · Venice API: 2.6 (up to ~6 min) and 2.5 (~4 min) both ~$0.18/track",
+     "free": "No permanent free tier"
+    }
+   },
+   "latestUpdate": null,
+   "detailPage": "https://aividcost.com/tools/minimax-music/",
+   "detailPageEn": "https://aividcost.com/en/tools/minimax-music/"
+  },
+  {
+   "name": "Vocuno",
+   "nameEn": "Vocuno",
+   "org": "Vocuno",
+   "orgEn": "Vocuno",
+   "region": "intl",
+   "category": "audio",
+   "categoryZh": "AI 音频与音乐",
+   "categoryEn": "Audio & Music",
+   "url": "https://vocuno.com",
+   "linkStatus": "verified",
+   "tags": [
+    "音乐聚合",
+    "多模型"
+   ],
+   "tagsEn": [
+    "Music Aggregator",
+    "Multi-model"
+   ],
+   "strength": {
+    "zh": "多模型音乐聚合，一次订阅调用 Suno 等",
+    "en": "multi-model music aggregation with one subscription"
+   },
+   "caveat": {
+    "zh": "Starter 4,000 积分约 160 首 Suno；Pro $49/月（年付 $34，含 WAV）、Studio $99/月（年付 $69）；25% 复购联盟预留 affUrl 待接入",
+    "en": "Starter 4,000 credits ≈160 Suno tracks; Pro $49/mo (annual $34, WAV included), Studio $99/mo (annual $69); 25% recurring affiliate slot reserved (affUrl pending)"
+   },
+   "officialOffer": null,
+   "pricing": {
+    "zh": {
+     "from": "$15/月起（年付）",
+     "plans": "Starter 4,000 积分（约 160 首 Suno），年付 $15/月 · Pro $49/月（年付 $34，含 WAV） · Studio $99/月（年付 $69） · 月付价 $19/月起；25% 复购联盟待接入",
+     "free": "无免费档"
+    },
+    "en": {
+     "from": "From $15/mo (annual)",
+     "plans": "Starter 4,000 credits (~160 Suno tracks), annual $15/mo · Pro $49/mo (annual $34, WAV included) · Studio $99/mo (annual $69) · Monthly from $19/mo; 25% recurring affiliate pending",
+     "free": "No free tier"
+    }
+   },
+   "latestUpdate": null,
+   "detailPage": "https://aividcost.com/tools/vocuno/",
+   "detailPageEn": "https://aividcost.com/en/tools/vocuno/"
+  },
+  {
+   "name": "Fish Audio",
+   "nameEn": "Fish Audio",
+   "org": "Fish Audio",
+   "orgEn": "Fish Audio",
+   "region": "intl",
+   "category": "audio",
+   "categoryZh": "AI 音频与音乐",
+   "categoryEn": "Audio & Music",
+   "url": "https://fish.audio",
+   "linkStatus": "verified",
+   "tags": [
+    "配音克隆",
+    "API"
+   ],
+   "tagsEn": [
+    "TTS & Clone",
+    "API"
+   ],
+   "strength": {
+    "zh": "声音克隆与多语言 TTS，API 按字节约计费",
+    "en": "voice cloning and multilingual TTS with byte-metered API"
+   },
+   "caveat": {
+    "zh": "Free 8k 积分约 7 分钟；Plus $15/月（年付 $11，约 200 分钟）、Pro $100/月（年付 $75，约 1,620 分钟）；API s2-pro $15/M UTF-8 bytes，中文每字 3 字节，同字数约比英文贵 3 倍；s1 将于 2026-12-31 停用",
+    "en": "Free 8k credits ≈7 minutes; Plus $15/mo (annual $11, ~200 min), Pro $100/mo (annual $75, ~1,620 min); API s2-pro bills $15 per M UTF-8 bytes — Chinese is 3 bytes/char, roughly 3× English cost per character; s1 retires Dec 31, 2026"
+   },
+   "officialOffer": {
+    "tier": "official-free",
+    "zh": "Free 8,000 积分（约 7 分钟）",
+    "en": "Free: 8,000 credits (~7 min)",
+    "verifiedAt": "2026-12-21",
+    "expiresAt": null
+   },
+   "pricing": {
+    "zh": {
+     "from": "$11/月起（年付）",
+     "plans": "Free：8,000 积分（约 7 分钟） · Plus $15/月（年付 $11，约 200 分钟） · Pro $100/月（年付 $75，约 1,620 分钟） · API s2-pro：$15 / M UTF-8 bytes（s1 于 2026-12-31 停用）",
+     "free": "Free：8,000 积分，约 7 分钟"
+    },
+    "en": {
+     "from": "From $11/mo (annual)",
+     "plans": "Free: 8,000 credits (~7 min) · Plus $15/mo (annual $11, ~200 min) · Pro $100/mo (annual $75, ~1,620 min) · API s2-pro: $15 per M UTF-8 bytes (s1 retires Dec 31, 2026)",
+     "free": "Free: 8,000 credits, ~7 min"
+    }
+   },
+   "latestUpdate": null,
+   "detailPage": "https://aividcost.com/tools/fish-audio/",
+   "detailPageEn": "https://aividcost.com/en/tools/fish-audio/"
+  },
+  {
+   "name": "Cartesia",
+   "nameEn": "Cartesia",
+   "org": "Cartesia",
+   "orgEn": "Cartesia",
+   "region": "intl",
+   "category": "audio",
+   "categoryZh": "AI 音频与音乐",
+   "categoryEn": "Audio & Music",
+   "url": "https://cartesia.ai",
+   "linkStatus": "verified",
+   "tags": [
+    "实时语音",
+    "API"
+   ],
+   "tagsEn": [
+    "Realtime TTS",
+    "API"
+   ],
+   "strength": {
+    "zh": "低延迟实时语音 TTS，Sonic 3.6 多语种",
+    "en": "low-latency realtime TTS across 44 languages"
+   },
+   "caveat": {
+    "zh": "Sonic 3.6 首包 <90ms、44 语种、800+ 音色；Free 20k 积分约 27 分钟且非商用/无克隆；Pro $5/月（100k 积分 ≈ $0.038/分钟，按 750 字符/分钟）；Startup $49/月、Scale $299/月",
+    "en": "Sonic 3.6: <90ms first byte, 44 languages, 800+ voices; Free 20k credits ≈27 min, non-commercial and no cloning; Pro $5/mo (100k credits ≈ $0.038/min at 750 chars/min); Startup $49/mo, Scale $299/mo"
+   },
+   "officialOffer": {
+    "tier": "official-free",
+    "zh": "Free 20,000 积分（约 27 分钟，非商用）",
+    "en": "Free: 20,000 credits (~27 min, non-commercial)",
+    "verifiedAt": "2026-12-21",
+    "expiresAt": null
+   },
+   "pricing": {
+    "zh": {
+     "from": "$5/月起",
+     "plans": "Free：20,000 积分（约 27 分钟，非商用/无克隆） · Pro $5/月（100k 积分 ≈ $0.038/分钟，按 750 字符/分钟） · Startup $49/月 · Scale $299/月",
+     "free": "Free：20,000 积分，约 27 分钟"
+    },
+    "en": {
+     "from": "From $5/mo",
+     "plans": "Free: 20,000 credits (~27 min, non-commercial, no cloning) · Pro $5/mo (100k credits ≈ $0.038/min at 750 chars/min) · Startup $49/mo · Scale $299/mo",
+     "free": "Free: 20,000 credits, ~27 min"
+    }
+   },
+   "latestUpdate": null,
+   "detailPage": "https://aividcost.com/tools/cartesia/",
+   "detailPageEn": "https://aividcost.com/en/tools/cartesia/"
+  },
+  {
+   "name": "MiniMax Audio",
+   "nameEn": "MiniMax Audio",
+   "org": "MiniMax",
+   "orgEn": "MiniMax",
+   "region": "intl",
+   "category": "audio",
+   "categoryZh": "AI 音频与音乐",
+   "categoryEn": "Audio & Music",
+   "url": "https://minimax.io/audio",
+   "linkStatus": "verified",
+   "tags": [
+    "配音克隆",
+    "多语言"
+   ],
+   "tagsEn": [
+    "TTS & Clone",
+    "Multilingual"
+   ],
+   "strength": {
+    "zh": "配音、克隆与歌曲生成，免费额度含商用",
+    "en": "TTS, voice cloning and song generation with commercial-use free credits"
+   },
+   "caveat": {
+    "zh": "Free 10k 积分约 12 分钟 HD 或约 33 首歌曲（标注免费期生成歌曲含商用）；Starter 100k、Creator $17/月（年付 $13，330k）、Standard $38/月、Pro $150/月",
+    "en": "Free 10k credits ≈12 min HD or ~33 songs (free-period songs marked commercially usable); Starter 100k, Creator $17/mo (annual $13, 330k), Standard $38/mo, Pro $150/mo"
+   },
+   "officialOffer": {
+    "tier": "official-free",
+    "zh": "Free 10,000 积分（约 12 分钟）",
+    "en": "Free: 10,000 credits (~12 min)",
+    "verifiedAt": "2026-12-21",
+    "expiresAt": null
+   },
+   "pricing": {
+    "zh": {
+     "from": "$5/月起",
+     "plans": "Free：10,000 积分（约 12 分钟 HD / ~33 首歌曲，免费期生成歌曲含商用） · Starter 100k 积分；Creator $17/月（年付 $13，330k） · Standard $38/月 · Pro $150/月",
+     "free": "Free：10,000 积分，约 12 分钟"
+    },
+    "en": {
+     "from": "From $5/mo",
+     "plans": "Free: 10,000 credits (~12 min HD or ~33 songs; free-period songs marked commercial-use) · Starter 100k credits; Creator $17/mo (annual $13, 330k) · Standard $38/mo · Pro $150/mo",
+     "free": "Free: 10,000 credits, ~12 min"
+    }
+   },
+   "latestUpdate": null,
+   "detailPage": "https://aividcost.com/tools/minimax-audio/",
+   "detailPageEn": "https://aividcost.com/en/tools/minimax-audio/"
+  },
+  {
+   "name": "Speechify Studio",
+   "nameEn": "Speechify Studio",
+   "org": "Speechify",
+   "orgEn": "Speechify",
+   "region": "intl",
+   "category": "audio",
+   "categoryZh": "AI 音频与音乐",
+   "categoryEn": "Audio & Music",
+   "url": "https://speechify.com/pricing-studio/",
+   "linkStatus": "verified",
+   "tags": [
+    "长配音",
+    "译制"
+   ],
+   "tagsEn": [
+    "Voiceover",
+    "Dubbing"
+   ],
+   "strength": {
+    "zh": "长配音与译制，年付大积分池含商用",
+    "en": "long-form voiceover and dubbing on annual credit pools"
+   },
+   "caveat": {
+    "zh": "Free 600 积分；Starter $100/年（86,400 积分，含商用/配音/译制）、Creator $300/年（345,600 积分）；仅支持年付，不适合单月试用",
+    "en": "Free 600 credits; Starter $100/yr (86,400 credits with commercial use, voiceover and dubbing), Creator $300/yr (345,600 credits); annual billing only — no single-month trial"
+   },
+   "officialOffer": {
+    "tier": "official-free",
+    "zh": "Free 600 积分",
+    "en": "Free: 600 credits",
+    "verifiedAt": "2026-12-21",
+    "expiresAt": null
+   },
+   "pricing": {
+    "zh": {
+     "from": "$100/年起",
+     "plans": "Free：600 积分 · Starter $100/年（86,400 积分，含商用 / 配音 / 译制） · Creator $300/年（345,600 积分）；仅支持年付",
+     "free": "Free：600 积分"
+    },
+    "en": {
+     "from": "From $100/yr",
+     "plans": "Free: 600 credits · Starter $100/yr (86,400 credits with commercial use, voiceover and dubbing) · Creator $300/yr (345,600 credits); annual billing only",
+     "free": "Free: 600 credits"
+    }
+   },
+   "latestUpdate": null,
+   "detailPage": "https://aividcost.com/tools/speechify-studio/",
+   "detailPageEn": "https://aividcost.com/en/tools/speechify-studio/"
+  },
+  {
+   "name": "Murf AI",
+   "nameEn": "Murf AI",
+   "org": "Murf AI",
+   "orgEn": "Murf AI",
+   "region": "intl",
+   "category": "audio",
+   "categoryZh": "AI 音频与音乐",
+   "categoryEn": "Audio & Music",
+   "url": "https://murf.ai",
+   "linkStatus": "verified",
+   "tags": [
+    "课件配音",
+    "API"
+   ],
+   "tagsEn": [
+    "Studio TTS",
+    "API"
+   ],
+   "strength": {
+    "zh": "课件与口播配音，团队小时池与 API",
+    "en": "course and explainer voiceover with team hour pools and API"
+   },
+   "caveat": {
+    "zh": "Free 总计 10 分钟但不可下载、无商用；Creator $19/月（$228/年，24 小时/年）、Business $66/月（$792/年，96 小时/年）；重录同样扣减年池；API 含 $10 免费试算，TTS $0.01–$0.03/千字符",
+    "en": "Free is 10 minutes total with no downloads and no commercial use; Creator $19/mo ($228/yr, 24 h/yr), Business $66/mo ($792/yr, 96 h/yr); re-renders burn the same annual pool; API includes a $10 trial, TTS $0.01–$0.03 per 1k characters"
+   },
+   "officialOffer": {
+    "tier": "official-free",
+    "zh": "Free 总计 10 分钟（不可下载、无商用）",
+    "en": "Free: 10 minutes total (no download, no commercial use)",
+    "verifiedAt": "2026-12-21",
+    "expiresAt": null
+   },
+   "pricing": {
+    "zh": {
+     "from": "$19/月起（年付）",
+     "plans": "Free：总计 10 分钟（不可下载、无商用） · Creator $19/月（$228/年，24 小时/年） · Business $66/月（$792/年，96 小时/年） · 重录同样扣减年池；API 含 $10 免费试算，TTS $0.01–$0.03/千字符",
+     "free": "Free：总计 10 分钟，不可下载"
+    },
+    "en": {
+     "from": "From $19/mo (annual)",
+     "plans": "Free: 10 minutes total (no download, no commercial use) · Creator $19/mo ($228/yr, 24 h/yr) · Business $66/mo ($792/yr, 96 h/yr) · Re-renders burn the same annual pool; API $10 trial, TTS $0.01–$0.03 per 1k characters",
+     "free": "Free: 10 minutes total, no downloads"
+    }
+   },
+   "latestUpdate": null,
+   "detailPage": "https://aividcost.com/tools/murf-ai/",
+   "detailPageEn": "https://aividcost.com/en/tools/murf-ai/"
+  },
+  {
+   "name": "Sonilo",
+   "nameEn": "Sonilo",
+   "org": "Sonilo",
+   "orgEn": "Sonilo",
+   "region": "intl",
+   "category": "audio",
+   "categoryZh": "AI 音频与音乐",
+   "categoryEn": "Audio & Music",
+   "url": "https://sonilo.com",
+   "linkStatus": "verified",
+   "tags": [
+    "视频配音效",
+    "API"
+   ],
+   "tagsEn": [
+    "Video-to-Audio",
+    "API"
+   ],
+   "strength": {
+    "zh": "视频配音效与配乐，按秒 API 生成",
+    "en": "video-to-music and sound-effect generation by the second"
+   },
+   "caveat": {
+    "zh": "官网直订价待核验；第三方路由：Segmind 视频转音频 $0.01125/秒（音乐或音效）、$0.0225/秒（双轨）；Venice Sonilo V1.1 音效 $0.1242/分钟",
+    "en": "Official direct pricing unverified; third-party routes: Segmind video-to-audio $0.01125/s (music or SFX) or $0.0225/s (dual track); Venice Sonilo V1.1 SFX $0.1242/min"
+   },
+   "officialOffer": null,
+   "pricing": {
+    "zh": {
+     "from": "API $0.01125/秒",
+     "plans": "官网直订价：待核验 · Segmind：视频转音频 $0.01125/秒（音乐或音效）、$0.0225/秒（双轨） · Venice Sonilo V1.1 音效 $0.1242/分钟",
+     "free": "无免费档"
+    },
+    "en": {
+     "from": "API $0.01125/s",
+     "plans": "Official direct price: unverified · Segmind: video-to-audio $0.01125/s (music or SFX), $0.0225/s (dual track) · Venice Sonilo V1.1 SFX $0.1242/min",
+     "free": "No free tier"
+    }
+   },
+   "latestUpdate": null,
+   "detailPage": "https://aividcost.com/tools/sonilo/",
+   "detailPageEn": "https://aividcost.com/en/tools/sonilo/"
+  },
+  {
+   "name": "海绵音乐",
+   "nameEn": "Haimian Music",
+   "org": "字节跳动 / 抖音",
+   "orgEn": "ByteDance / Douyin",
+   "region": "cn",
+   "category": "audio",
+   "categoryZh": "AI 音频与音乐",
+   "categoryEn": "Audio & Music",
+   "url": "https://haimian.com",
+   "linkStatus": "verified",
+   "tags": [
+    "人声歌曲",
+    "免费试用"
+   ],
+   "tagsEn": [
+    "Full Songs",
+    "Free to try"
+   ],
+   "strength": {
+    "zh": "抖音旗下网页版免费写歌（商用需授权）",
+    "en": "free web songwriting from Douyin, licence needed for commercial use"
+   },
+   "caveat": {
+    "zh": "抖音旗下网页版免费 AI 写歌；据 2026-06 协议报道，版权由用户与平台共同享有，个人非商用外须平台授权，平台保留独占商业开发权",
+    "en": "ByteDance/Douyin's free web AI song maker; per Jun 2026 reporting, copyright is shared between user and platform — commercial use needs a platform licence and the platform keeps exclusive commercial development rights"
+   },
+   "officialOffer": {
+    "tier": "official-free",
+    "zh": "网页版免费使用（商用需授权）",
+    "en": "Free on web (commercial licence required)",
+    "verifiedAt": "2026-12-21",
+    "expiresAt": null
+   },
+   "pricing": {
+    "zh": {
+     "from": "免费（商用需授权）",
+     "plans": "网页版免费使用；商用需平台授权 · 据 2026-06 协议报道：版权由用户与平台共同享有，平台保留独占商业开发权",
+     "free": "网页版免费使用"
+    },
+    "en": {
+     "from": "Free · License req.",
+     "plans": "Free on web; commercial use requires a platform licence · Per Jun 2026 reporting: copyright is shared by user and platform; the platform keeps exclusive commercial development rights",
+     "free": "Free on web"
+    }
+   },
+   "latestUpdate": null,
+   "detailPage": "https://aividcost.com/tools/haimian-music/",
+   "detailPageEn": "https://aividcost.com/en/tools/haimian-music/"
+  },
+  {
+   "name": "天工 AI 音乐",
+   "nameEn": "Tiangong AI Music",
+   "org": "昆仑万维",
+   "orgEn": "Kunlun Tech",
+   "region": "cn",
+   "category": "audio",
+   "categoryZh": "AI 音频与音乐",
+   "categoryEn": "Audio & Music",
+   "url": "https://music.tiangong.cn",
+   "linkStatus": "verified",
+   "tags": [
+    "人声歌曲",
+    "待核验"
+   ],
+   "tagsEn": [
+    "Full Songs",
+    "Verify"
+   ],
+   "strength": {
+    "zh": "昆仑万维国内版 AI 音乐（待登录核验）",
+    "en": "Kunlun's China-only AI music generation (pricing unverified)"
+   },
+   "caveat": {
+    "zh": "昆仑万维国内版（Mureka 同集团），公开页未披露最新档位，需手机登录后核验",
+    "en": "Kunlun Tech's China-only edition (sister product to Mureka); public pages do not list current tiers — sign in by phone to verify"
+   },
+   "officialOffer": null,
+   "pricing": {
+    "zh": {
+     "from": "待官网核验",
+     "plans": "公开页未披露最新套餐档位，需手机登录后核验",
+     "free": "以官网为准"
+    },
+    "en": {
+     "from": "Verify on site",
+     "plans": "Public pages do not list current tiers; sign in by phone to check pricing",
+     "free": "Check the site"
+    }
+   },
+   "latestUpdate": null,
+   "detailPage": "https://aividcost.com/tools/tiangong-ai-music/",
+   "detailPageEn": "https://aividcost.com/en/tools/tiangong-ai-music/"
+  },
+  {
+   "name": "魔音工坊",
+   "nameEn": "Moyin",
+   "org": "魔音工坊",
+   "orgEn": "Moyin",
+   "region": "cn",
+   "category": "audio",
+   "categoryZh": "AI 音频与音乐",
+   "categoryEn": "Audio & Music",
+   "url": "https://moyin.com",
+   "linkStatus": "verified",
+   "tags": [
+    "短视频配音",
+    "待核验"
+   ],
+   "tagsEn": [
+    "Voiceover",
+    "Verify"
+   ],
+   "strength": {
+    "zh": "短视频与有声书配音，约 ¥48/月起",
+    "en": "short-video and audiobook voiceover with many voices"
+   },
+   "caveat": {
+    "zh": "短视频/有声书配音平台；价格来自 2026-06 第三方评测，官网具体分档与音色解锁门槛待登录复核",
+    "en": "Short-video and audiobook voiceover platform; price comes from a Jun 2026 third-party review — plan tiers and voice-unlock thresholds need a signed-in check"
+   },
+   "officialOffer": null,
+   "pricing": {
+    "zh": {
+     "from": "约 ¥48/月起",
+     "plans": "短视频 / 有声书配音平台；价格来自 2026-06 第三方评测 · 官网具体分档与音色解锁门槛待登录复核",
+     "free": "以官网为准"
+    },
+    "en": {
+     "from": "From ~$7/mo est. (CNY, verify)",
+     "plans": "Short-video / audiobook voiceover platform; price from a Jun 2026 third-party review (about CNY 48/mo ≈ $7) · Official tiers and voice-unlock thresholds need a signed-in check",
+     "free": "Check the site"
+    }
+   },
+   "latestUpdate": null,
+   "detailPage": "https://aividcost.com/tools/moyin/",
+   "detailPageEn": "https://aividcost.com/en/tools/moyin/"
   }
  ]
 }

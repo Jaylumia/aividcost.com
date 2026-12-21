@@ -22,7 +22,8 @@ const ICONS = {
   single: '<svg class="ric ric-single" viewBox="0 0 16 16" aria-hidden="true"><g class="ra"><path d="M3 3h3.9v1.5a1.3 1.3 0 1 0 2.6 0V3H13v3.9h-1.5a1.3 1.3 0 1 0 0 2.6H13V13H9.5v-1.5a1.3 1.3 0 1 0-2.6 0V13H3V9.1h1.5a1.3 1.3 0 1 0 0-2.6H3z"/></g></svg>',
   all: '<svg class="ric ric-all" viewBox="0 0 16 16" aria-hidden="true"><rect class="ra" x="2.4" y="2.4" width="4.6" height="4.6" rx="1.1"/><rect class="rb" x="9" y="2.4" width="4.6" height="4.6" rx="1.1"/><rect class="rc" x="2.4" y="9" width="4.6" height="4.6" rx="1.1"/><rect class="rd" x="9" y="9" width="4.6" height="4.6" rx="1.1"/></svg>',
   calc: '<svg class="ric ric-calc" viewBox="0 0 16 16" aria-hidden="true"><rect x="2.6" y="2.2" width="10.8" height="11.6" rx="2"/><path d="M5.2 5.3h5.6"/><path class="ra" d="M5.2 8.2h.01M8 8.2h.01M10.8 8.2h.01M5.2 10.8h.01M8 10.8h.01M10.8 10.8h.01"/></svg>',
-  bolt: '<svg class="ric ric-bolt" viewBox="0 0 16 16" aria-hidden="true"><g class="ra"><path d="M8.9 1.7 3.2 8.9h4.1l-.5 5.4 6.2-7.5H8.4z"/></g></svg>'
+  bolt: '<svg class="ric ric-bolt" viewBox="0 0 16 16" aria-hidden="true"><g class="ra"><path d="M8.9 1.7 3.2 8.9h4.1l-.5 5.4 6.2-7.5H8.4z"/></g></svg>',
+  audio: '<svg class="ric ric-audio" viewBox="0 0 16 16" aria-hidden="true"><path d="M6.3 11.9V4.4l6.2-1.5v7.5"/><circle class="ra" cx="4.6" cy="12" r="1.8"/><circle class="rb" cx="10.8" cy="10.5" r="1.8"/></svg>'
 };
 
 /* 分类顺序：全部工具第 1 位（默认激活），其后为 5 个分类 */
@@ -31,7 +32,7 @@ function catItems(lang) {
   const sites = (window.SITES || []);
   const cats = (window.CATS || []);
   const EN = window.EN || {};
-  const shorts = { model: "Video Models", onestop: "All-in-one Drama", industrial: "Industrial Pipelines", light: "Lightweight", single: "Single-step Tools" };
+  const shorts = { model: "Video Models", onestop: "All-in-one Drama", industrial: "Industrial Pipelines", light: "Lightweight", single: "Single-step Tools", audio: "Audio & Music" };
   const items = cats.map(c => ({
     v: c.id,
     icon: c.id,
@@ -213,6 +214,9 @@ function mobileControlsHTML(lang) {
 function submitDialogHTML(lang) {
   const zh = lang === "zh";
   const opt = (v, t) => `<option value="${v}">${esc(t)}</option>`;
+  const catList = window.CATS || [];
+  const ENO = window.EN || {};
+  const catOpts = catList.map(c => opt(c.id, zh ? c.name : (((ENO.cats || {})[c.id] || {}).name || c.name))).join("\n              ");
   return `<dialog class="sub-dlg" id="submitDlg" aria-labelledby="subDlgTitle" data-lang="${zh ? "zh" : "en"}"
   data-title="${zh ? "工具收录申请" : "Tool submission"}"
   data-sep="${zh ? "：" : ": "}"
@@ -241,11 +245,7 @@ function submitDialogHTML(lang) {
           <label class="sub-f"><span>${zh ? "所属分类" : "Category"} <b>*</b></span>
             <select name="category" required data-label="${zh ? "所属分类" : "Category"}">
               <option value="">${zh ? "请选择" : "Select one"}</option>
-              ${opt("model", zh ? "视频生成模型" : "Video Models")}
-              ${opt("onestop", zh ? "一站式 AI 剧 / 漫剧平台" : "All-in-one AI Drama")}
-              ${opt("industrial", zh ? "工业级流水线" : "Industrial Pipelines")}
-              ${opt("light", zh ? "轻量一键成片" : "Lightweight Turnkey")}
-              ${opt("single", zh ? "单点补位工具" : "Single-step Tools")}
+              ${catOpts}
             </select>
           </label>
           <label class="sub-f"><span>${zh ? "面向地区" : "Region"} <b>*</b></span>

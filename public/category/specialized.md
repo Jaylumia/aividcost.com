@@ -1,5 +1,5 @@
 ---
-title: "单点补位工具：11 个平台收录与选型｜aividcost"
+title: "单点补位工具：10 个平台收录与选型｜aividcost"
 canonical: https://aividcost.com/category/specialized
 lang: zh-CN
 checked: 2026-12-19
@@ -7,7 +7,7 @@ checked: 2026-12-19
 
 # 单点补位工具
 
-解决单一环节的补位工具。共 **11** 个平台，按收录顺序排列。
+解决单一环节的补位工具。共 **10** 个平台，按收录顺序排列。
 
 ### RunningHub — 海马云 · 按算力
 - 官网新人: 注册赠送算力
@@ -74,15 +74,6 @@ checked: 2026-12-19
 - 免费额度: 有试用额度
 - 链接: [完整评测与算账](https://aividcost.com/pricing) · [d-id.com](https://d-id.com)
 
-### ElevenLabs — ElevenLabs · $22/月
-- 官网新人: 每月 10,000 积分
-- 能力标签: 配音标准 / 29+ 语言 / 免费额度
-- 擅长: 配音音质与音色克隆的行业参照
-- 避坑: 配音按输出语言分别计费，多语种成倍消耗额度
-- 定价: Starter $6（30k） · Creator $22（121k） · Pro $99（600k） / Scale $299（1.8M） · Business $990（6M）
-- 免费额度: Free：每月 10,000 积分
-- 链接: [完整评测与算账](https://aividcost.com/tools/elevenlabs/) · [elevenlabs.io](https://elevenlabs.io)
-
 ### Descript — Descript · $16/月起
 - 能力标签: 文本剪辑 / 声音克隆
 - 擅长: 改文字即改视频，声音克隆与长内容剪辑
@@ -99,7 +90,7 @@ checked: 2026-12-19
 
 ## 相关阅读
 
-[全部 72 个平台 →](https://aividcost.com/) [价格对照 →](https://aividcost.com/pricing) [Seedance 专题 →](https://aividcost.com/seedance/) [三套工作流 →](https://aividcost.com/workflows/free-stack)
+[全部 91 个平台 →](https://aividcost.com/) [价格对照 →](https://aividcost.com/pricing) [Seedance 专题 →](https://aividcost.com/seedance/) [三套工作流 →](https://aividcost.com/workflows/free-stack)
 
 - **独立人工核验**: 价格与免费额度按官网公开页逐项核对，链接分「已核验 / 未检测 / 待核验」三态，不售卖排名。
 - **更新节奏**: Seedance 2.6 / 3.0 等版本变动 24 小时内更新；价格核对日期标注在每张卡片与价格页。

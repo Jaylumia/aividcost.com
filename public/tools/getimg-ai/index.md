@@ -9,7 +9,7 @@ checked: 2026-12-19
 
 从图像生成扩展到视频的工作台，视频侧支持 Veo 3.1、Kling、Seedance、Wan 与 MiniMax H3。订阅 Entry $15/月、Core $35/月、Plus $79/月、Ultra $199/月。
 
-视频生成模型 · getimg.ai · 定价 Entry $15/月起 · 已核验 · 最后核对 2026-12-18
+视频生成模型 · getimg.ai · 定价 Entry $15/月起 · 已核验 · 最后核对 ${CHK}
 
 - **定价**: Entry $15/月起
 - **免费额度**: 免费试用额度
@@ -35,7 +35,7 @@ getimg.ai 属于「视频生成模型」一类，适合：图像与视频混合�
 - **适合谁**: 图像与视频混合工作流、需要多模型对比的用户
 - **不适合谁**: 只想用 Entry 低价解锁全部模型的用户；需要剧本到成片时间线的团队
 - **官网**: getimg.ai
-- **最后核对**: 2026-12-18
+- **最后核对**: ${CHK}
 
 [访问官网 ↗](https://getimg.ai) [看单价对照 →](https://aividcost.com/pricing)
 
@@ -63,6 +63,6 @@ Entry $15（8,000 积分） · Core $35（19,000 积分） · Plus $79（42,500�
 
 **联盟披露（FTC）：**本站部分外链为联盟推广链接。您通过链接注册或购买，我们可能获得佣金，不影响您的支付价格；「推荐」排序会优先展示已合作工具，「最低价 / 最近更新」排序、核验状态、单价与「避坑」说明保持独立。
 
-数据整理自官方发布、公开报道与第三方评测，最后核对 2026-12-18。报价与权益随时会变，以官网为准。收录不等于推荐。 [隐私政策](https://aividcost.com/privacy) · [免责声明](https://aividcost.com/disclaimer)
+数据整理自官方发布、公开报道与第三方评测，最后核对 2026-12-19。报价与权益随时会变，以官网为准。收录不等于推荐。 [隐私政策](https://aividcost.com/privacy) · [免责声明](https://aividcost.com/disclaimer)
 
 联络：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com) · [模型与价格](https://aividcost.com/pricing)
