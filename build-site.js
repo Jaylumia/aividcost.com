@@ -148,7 +148,7 @@ function shell(p, body, pre) {
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 ${headMeta(p)}
-<link rel="stylesheet" href="/assets/css/ds.css?v=10">
+<link rel="stylesheet" href="/assets/css/ds.css?v=11">
 </head>
 <body class="app-body">
 <div class="shell" id="shell">
@@ -163,6 +163,7 @@ ${body}
 <div id="geobanner" class="geo-banner" hidden data-lang="${p.lang}" data-msg="${esc(geo.msg)}" data-btn="${esc(geo.btn)}" data-no="${esc(geo.no)}"></div>
 <div class="tip" id="tip" role="tooltip"></div>
 <div class="sb-tip" id="sbTip" role="tooltip"></div>
+${wb.submitDialogHTML(p.lang)}
 <script src="${pre}data.js" defer></script>
 <script src="${pre}assets/js/search-index.js" defer></script>
 <script src="${pre}assets/js/app.js" defer></script>
@@ -175,7 +176,7 @@ ${body}
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 ${headMeta(p)}
-<link rel="stylesheet" href="/assets/css/ds.css?v=10">
+<link rel="stylesheet" href="/assets/css/ds.css?v=11">
 </head>
 <body>
 ${topbar(p.lang, pre, p.active || "", otherHref, SITES.length)}
@@ -609,7 +610,6 @@ function enHome() {
 <header class="work-head">
   <div class="wh-main">
     <h1>AI Video Tools, Priced per Second.</h1>
-    <p class="wh-sub" id="sub"><b>${total}</b> tools · Per-second verified · hover for full pricing and watch-outs</p>
   </div>
   ${wb.sponsorBarHTML("en")}
 </header>

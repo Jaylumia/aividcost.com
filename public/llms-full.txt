@@ -1707,8 +1707,6 @@ checked: 2026-12-19
 
 # AI Video Tools, Priced per Second.
 
-**72** tools · Per-second verified · hover for full pricing and watch-outs
-
 - **MAGI-2** $0.07/s × 450s → $33.6（Lowest） https://aividcost.com/en/pricing
 - **Kling API** $0.09–0.18/s × 450s → $40.3–80.6（+$6.7） https://aividcost.com/en/pricing
 - **Seedance 2.6 Flash** $0.18/s × 450s → $80.6（+$47.0） https://aividcost.com/en/seedance/2-6/
@@ -4475,8 +4473,6 @@ checked: 2026-12-19
 ---
 
 # 全网 AI 视频工具，按秒算清真实成本
-
-**72** 个工具 · 单秒价核验 · 悬停查看完整定价与避坑
 
 - **MAGI-2** ¥0.5/秒 × 450 秒 → ¥225（最低） https://aividcost.com/pricing
 - **可灵 API** ¥0.6–1.2/秒 × 450 秒 → ¥270–540（+¥45） https://aividcost.com/pricing

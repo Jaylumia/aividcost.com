@@ -32,8 +32,6 @@ const intlN = SITES.filter(s => s.rg === "intl").length;
 const okN = SITES.filter(isOk).length;
 const offerN = SITES.filter(s => s.of).length;
 
-// 首屏一行精简副标：工具数 · 单秒价核验 · 悬停查看完整定价与避坑（不含"卡片写清避坑"字样）
-const sub = `<b>${SITES.length}</b> 个工具 · 单秒价核验 · 悬停查看完整定价与避坑`;
 
 /* 横向双层凹槽算账条：上半行 场景 Tabs + 倍率滑块 + 货币切换 + 完整测算器；下半行 3 列 Top3 结果（默认场景 0 / 2.5× / CNY） */
 function fmt(v) { return "¥" + Math.round(v).toLocaleString("en-US"); }
@@ -109,9 +107,9 @@ html = wrap("SIDEBAR", wb.sidebarHTML("zh", ""));
 html = wrap("MTOP", wb.mobileTopHTML("zh", ""));
 html = wrap("LANG", wb.langSwitchHTML("zh", ""));
 html = wrap("SPONSOR", wb.sponsorBarHTML("zh"));
+html = wrap("SUBDLG", wb.submitDialogHTML("zh"));
 html = wrap("TOOLBAR", wb.toolbarHTML("zh"));
 html = wrap("MOBILE", wb.mobileControlsHTML("zh"));
-html = wrap("SUB", `<p class="wh-sub" id="sub">${sub}</p>`);
 const FX_RATE = 6.7, LOW_480 = 0.3, LOW_1080 = 0.5, HERO_MULT = 2.5;
 const heroSec = (SCENES[0] && SCENES[0].sec) || 180;
 const yuan = v => "¥" + Math.round(v).toLocaleString("en-US");

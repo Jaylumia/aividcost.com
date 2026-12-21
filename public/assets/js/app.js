@@ -845,6 +845,163 @@
     }
   }
 
+  /* ---------- 6. 申请收录弹窗（原生 dialog，仅在有入口的页面启用） ---------- */
+  function bindSubmitDialog() {
+    var dlg = $("#submitDlg");
+    if (!dlg) return;
+    var form = $("#submitForm", dlg);
+    if (!form) return;
+    var result = $("[data-sub-result]", dlg);
+    var summaryEl = $("[data-sub-summary]", dlg);
+    var statusEl = $("[data-sub-status]", dlg);
+    var mailEl = $("[data-mail-submit]", dlg);
+    var apiSel = form.elements.api, apiDoc = form.elements.apiDoc, apiWrap = $("[data-api-doc]", dlg);
+    var models = form.elements.models, counter = $('[data-cnt-for="models"]', dlg);
+    var web = form.elements.website;
+    var lastFocus = null;
+
+    function isHttpsUrl(v) {
+      var t = String(v || "").trim();
+      if (t.slice(0, 8) !== "https://" || t.length < 10) return false;
+      try { return new URL(t).protocol === "https:"; } catch (err) { return false; }
+    }
+    function lock(on) { if (d.body) d.body.classList.toggle("modal-open", !!on); }
+    function setStatus(t) { if (statusEl) statusEl.textContent = t || ""; }
+    function focusEl(el) { if (!el) return; try { setTimeout(function () { el.focus(); }, 40); } catch (e) {} }
+    function openDlg(trigger) {
+      lastFocus = trigger || d.activeElement;
+      if (apiWrap && apiSel) apiWrap.hidden = apiSel.value !== "yes";
+      if (typeof dlg.showModal === "function") { if (!dlg.open) dlg.showModal(); }
+      else { dlg.setAttribute("open", ""); }
+      lock(true);
+      var first = form.hidden ? $("[data-copy-submit]", dlg) : form.querySelector("input,select,textarea");
+      focusEl(first);
+    }
+    function onClosed() {
+      lock(false);
+      if (lastFocus && lastFocus.focus) { try { lastFocus.focus(); } catch (e) {} }
+    }
+    function closeDlg() {
+      if (typeof dlg.close === "function" && dlg.open) dlg.close();
+      else { dlg.removeAttribute("open"); onClosed(); }
+    }
+    dlg.addEventListener("close", onClosed);
+
+    d.addEventListener("click", function (e) {
+      var opener = e.target.closest ? e.target.closest("[data-open-submit]") : null;
+      if (opener) { e.preventDefault(); openDlg(opener); return; }
+      if (!dlg.open) return;
+      var closer = e.target.closest ? e.target.closest("[data-close-submit]") : null;
+      if (closer && dlg.contains(closer)) { e.preventDefault(); closeDlg(); return; }
+      if (e.target === dlg) closeDlg();
+    });
+    dlg.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") { e.preventDefault(); closeDlg(); }
+    });
+
+    function syncApi() {
+      var yes = !!apiSel && apiSel.value === "yes";
+      if (apiWrap) apiWrap.hidden = !yes;
+      if (apiDoc) {
+        apiDoc.required = yes;
+        apiDoc.disabled = !yes;
+        if (!yes) { apiDoc.value = ""; apiDoc.setCustomValidity(""); }
+      }
+    }
+    if (apiSel) apiSel.addEventListener("change", syncApi);
+    syncApi();
+
+    if (models && counter) {
+      models.addEventListener("input", function () { counter.textContent = models.value.length + "/200"; });
+    }
+    if (web) web.addEventListener("input", function () { web.setCustomValidity(""); });
+    if (apiDoc) apiDoc.addEventListener("input", function () { apiDoc.setCustomValidity(""); });
+
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      if (form.elements.hp_company && form.elements.hp_company.value) return;
+      if (web) web.setCustomValidity("");
+      if (apiDoc) apiDoc.setCustomValidity("");
+      var httpsErr = dlg.getAttribute("data-https-err") || "https:// required";
+      if (web && !isHttpsUrl(web.value)) web.setCustomValidity(httpsErr);
+      if (apiSel && apiSel.value === "yes" && apiDoc && !isHttpsUrl(apiDoc.value)) apiDoc.setCustomValidity(httpsErr);
+      if (!form.checkValidity()) { form.reportValidity(); return; }
+
+      var sep = dlg.getAttribute("data-sep") || ": ";
+      var lines = [dlg.getAttribute("data-title") || "Tool submission"];
+      $$("[data-label]", form).forEach(function (el) {
+        if (el.disabled) return;
+        var box = el.closest ? el.closest("label") : null;
+        if (box && box.hidden) return;
+        var v = (el.value || "").trim();
+        if (!v) return;
+        if (el.tagName === "SELECT") {
+          var op = el.options[el.selectedIndex];
+          if (op) v = op.text;
+        }
+        lines.push(el.getAttribute("data-label") + sep + v);
+      });
+      lines.push((dlg.getAttribute("data-date-label") || "Submitted") + sep + new Date().toISOString().slice(0, 10));
+      var text = lines.join("\n");
+      summaryEl.textContent = text;
+      var subject = (dlg.getAttribute("data-subject") || "Tool submission") + sep + (form.elements.name.value || "").trim();
+      mailEl.setAttribute("href", "mailto:hello@aividcost.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(text));
+      form.hidden = true;
+      result.hidden = false;
+      setStatus("");
+      focusEl($("[data-copy-submit]", dlg));
+    });
+
+    function legacyCopy(text) {
+      var ta = d.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.top = "-1000px";
+      ta.style.opacity = "0";
+      d.body.appendChild(ta);
+      ta.select();
+      var ok = false;
+      try { ok = d.execCommand("copy"); } catch (err) {}
+      ta.remove();
+      return ok;
+    }
+    function selectSummary() {
+      try {
+        var range = d.createRange();
+        range.selectNodeContents(summaryEl);
+        var sel = window.getSelection();
+        sel.removeAllRanges();
+        sel.addRange(range);
+      } catch (err) {}
+    }
+    function reportCopied(ok) {
+      if (ok) setStatus(dlg.getAttribute("data-copied") || "Copied");
+      else { selectSummary(); setStatus(dlg.getAttribute("data-copy-failed") || "Copy failed"); }
+    }
+    var copyBtn = $("[data-copy-submit]", dlg);
+    if (copyBtn) {
+      copyBtn.addEventListener("click", function () {
+        var text = summaryEl.textContent || "";
+        var syncOk = legacyCopy(text);
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(function () { reportCopied(true); }, function () { reportCopied(syncOk); });
+        } else {
+          reportCopied(syncOk);
+        }
+      });
+    }
+    var editBtn = $("[data-edit-submit]", dlg);
+    if (editBtn) {
+      editBtn.addEventListener("click", function () {
+        result.hidden = true;
+        form.hidden = false;
+        setStatus("");
+        focusEl(form.querySelector("input,select,textarea"));
+      });
+    }
+  }
+
   /* ---------- boot ---------- */
   function boot() {
     applyExpiry();
@@ -855,6 +1012,7 @@
     bindCmdk();
     bindHoverCard();
     bindGeoBanner();
+    bindSubmitDialog();
     bindSidebar();
     syncFilterUI();
     applyFilters();

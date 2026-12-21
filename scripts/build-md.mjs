@@ -82,7 +82,7 @@ function findAll(n, pred, out = []) {
 function findAllCls(n, c) { return findAll(n, x => hasCls(x, c)); }
 
 const SKIP_TAGS = new Set(["script", "style", "svg", "noscript", "template", "input", "select", "button", "option", "textarea", "iframe", "head", "meta", "link", "canvas", "video", "source"]);
-const SKIP_CLS = new Set(["filterbar", "deepnav", "calc-ctrl", "calc-tabs", "calc-head", "calc-foot", "calc-top", "calc-more", "tip", "geo-banner", "crumb", "cmdk-backdrop", "tooltip", "sb", "m-top", "m-ctrl", "m-cats", "m-filters", "list-head", "sb-tip", "wh-tools", "work-bar", "lang-switch", "sponsor-bar", "list-tools", "sort-seg", "sheet-backdrop"]);
+const SKIP_CLS = new Set(["filterbar", "deepnav", "calc-ctrl", "calc-tabs", "calc-head", "calc-foot", "calc-top", "calc-more", "tip", "geo-banner", "crumb", "cmdk-backdrop", "tooltip", "sb", "m-top", "m-ctrl", "m-cats", "m-filters", "list-head", "sb-tip", "wh-tools", "work-bar", "lang-switch", "sponsor-bar", "sponsor-slots", "sub-dlg", "side-submit", "list-tools", "sort-seg", "sheet-backdrop"]);
 function skipNode(n) {
   if (!n || n.tag === "#text") return false;
   if (SKIP_TAGS.has(n.tag)) return true;

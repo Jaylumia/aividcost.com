@@ -7,8 +7,6 @@ checked: 2026-12-19
 
 # 全网 AI 视频工具，按秒算清真实成本
 
-**72** 个工具 · 单秒价核验 · 悬停查看完整定价与避坑
-
 - **MAGI-2** ¥0.5/秒 × 450 秒 → ¥225（最低） https://aividcost.com/pricing
 - **可灵 API** ¥0.6–1.2/秒 × 450 秒 → ¥270–540（+¥45） https://aividcost.com/pricing
 - **Seedance 2.6 Flash** ¥1.2/秒 × 450 秒 → ¥540（+¥315） https://aividcost.com/seedance/2-6/

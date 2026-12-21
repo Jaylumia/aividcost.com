@@ -86,7 +86,7 @@ function sidebarHTML(lang, pre) {
   </div>
   <div class="sb-scroll">
     <div class="sb-group">
-      <div class="sb-hd"><span>${I.cats}</span>${I.catsE ? `<i>${I.catsE}</i>` : ""}</div>
+      <div class="sb-hd"><span>${I.cats}</span>${I.catsE ? `<i>${I.catsE}</i>` : ""}<button type="button" class="sb-add" data-open-submit>+ ${zh ? "申请收录" : "Submit"}</button></div>
       <div class="sb-nav" data-sb-nav>
         <span class="sb-pill" aria-hidden="true"></span>
         ${catBtns}
@@ -136,20 +136,28 @@ function langSwitchHTML(lang, pre) {
     `</div>`;
 }
 
-/* 顶部标题右侧原生赞助条（配置见 data/sponsors.js） */
+/* 顶部赞助位：数据驱动的双槽位并排卡片（配置见 data/sponsors.js 的 SPONSOR_SLOTS） */
+const SP_PLUS = '<svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.2" y="2.2" width="11.6" height="11.6" rx="2.4"/><path d="M8 5.2v5.6M5.2 8h5.6"/></svg>';
 function sponsorBarHTML(lang) {
   const zh = lang === "zh";
-  const SP = ((window.SPONSORS || {})[zh ? "zh" : "en"]) || {};
-  const t = SP.top || {};
-  if (!t.href) return "";
-  const ext = t.external !== false && /^https?:/i.test(t.href);
-  const rel = ext ? ' target="_blank" rel="noopener nofollow sponsored" data-track-out' : "";
-  return `<aside class="sponsor-bar" aria-label="${esc(t.label || (zh ? "赞助推荐" : "Featured"))}">
-  <span class="sp-badge">${esc(t.label || (zh ? "赞助推荐" : "Featured"))}</span>
-  <span class="sp-ic" aria-hidden="true">${SP_IC}</span>
-  <span class="sp-tx">${esc(t.text || "")}</span>
-  <a class="sp-cta" href="${esc(t.href)}"${rel}>${esc(t.cta || (zh ? "了解详情" : "Explore"))}${SP_ARROW}</a>
-  <a class="sp-co" href="mailto:partners@aividcost.com">${esc(t.sponsorLabel || (zh ? "合作" : "Sponsor"))}</a>
+  const cfg = window.SPONSOR_SLOTS || {};
+  const slots = (cfg[zh ? "zh" : "en"] || []).filter(Boolean);
+  if (!slots.length) return "";
+  const cards = slots.map((s, i) => {
+    const kind = s.kind === "reserved" ? "reserved" : "sponsor";
+    const ext = s.external !== false && /^https?:/i.test(s.href || "");
+    const rel = ext ? ' target="_blank" rel="noopener nofollow sponsored" data-track-out' : "";
+    const icon = s.icon === "plus" ? SP_PLUS : SP_IC;
+    return `<article class="sp-card is-${kind}" data-slot="${i + 1}">
+    <div class="sp-top"><span class="sp-ic" aria-hidden="true">${icon}</span><b class="sp-title">${esc(s.title || "")}</b><span class="sp-badge">${esc(s.badge || (kind === "reserved" ? (zh ? "预留" : "Partner") : (zh ? "赞助" : "Sponsored")))}</span></div>
+    <div class="sp-bot"><span class="sp-sub">${esc(s.sub || "")}</span><a class="sp-cta" href="${esc(s.href || "#")}"${rel}>${esc(s.cta || (zh ? "了解详情" : "Explore"))}${SP_ARROW}</a></div>
+  </article>`;
+  }).join("");
+  const allFilled = slots.length > 1 && slots.every(s => (s.kind || "sponsor") === "sponsor" && s.href && !/^mailto:/i.test(s.href));
+  const foot = allFilled ? `<a class="sp-foot" href="mailto:partners@aividcost.com">${zh ? "Sponsor / 广告合作" : "Sponsor / Advertise"}</a>` : "";
+  return `<aside class="sponsor-slots" aria-label="${zh ? "赞助与广告位" : "Sponsorship slots"}">
+  ${cards}
+  ${foot}
 </aside>`;
 }
 
@@ -196,8 +204,104 @@ function mobileControlsHTML(lang) {
       <button type="button" data-f="rg" data-v="intl">${zh ? "海外" : "Global"}</button>
     </div>
     <label class="switch m-switch"><input type="checkbox" data-f="gift"><span class="sw"></span><span class="sl">${ICON_GIFT}${zh ? "官网新人额度" : "Signup credits"}<span class="dim"> (${offerN})</span></span></label>
+    <button type="button" class="m-submit" data-open-submit>+ ${zh ? "申请收录" : "Submit"}</button>
   </div>
 </div>`;
 }
 
-module.exports = { sidebarHTML, langSwitchHTML, sponsorBarHTML, toolbarHTML, mobileTopHTML, mobileControlsHTML, catItems, LOGO_SVG, ICONS, ICON_GIFT };
+/* 申请收录弹窗（原生 <dialog>，无外部依赖；表单字段随语言切换） */
+function submitDialogHTML(lang) {
+  const zh = lang === "zh";
+  const opt = (v, t) => `<option value="${v}">${esc(t)}</option>`;
+  return `<dialog class="sub-dlg" id="submitDlg" aria-labelledby="subDlgTitle" data-lang="${zh ? "zh" : "en"}"
+  data-title="${zh ? "工具收录申请" : "Tool submission"}"
+  data-sep="${zh ? "：" : ": "}"
+  data-subject="${zh ? "工具收录申请" : "Tool submission"}"
+  data-copied="${zh ? "已复制申请模板，可直接粘贴到邮件发送。" : "Submission template copied — paste it into your email."}"
+  data-copy-failed="${zh ? "自动复制失败，已选中摘要文本，请按 Ctrl/⌘+C 复制。" : "Copy failed — the summary is selected, press Ctrl/⌘+C to copy."}"
+  data-https-err="${zh ? "请输入以 https:// 开头的官网地址" : "Enter an official URL starting with https://"}"
+  data-date-label="${zh ? "提交日期" : "Submitted"}">
+  <div class="sub-box">
+    <div class="sub-head">
+      <div>
+        <p class="sub-eyebrow">SUBMIT A TOOL</p>
+        <h2 id="subDlgTitle">${zh ? "申请收录工具" : "Submit a tool"}</h2>
+      </div>
+      <button type="button" class="sub-x" data-close-submit aria-label="${zh ? "关闭" : "Close"}">×</button>
+    </div>
+    <div class="sub-body">
+      <form class="sub-form" id="submitForm" novalidate>
+        <div class="sub-grid">
+          <label class="sub-f"><span>${zh ? "工具名称" : "Tool name"} <b>*</b></span>
+            <input name="name" type="text" required maxlength="80" autocomplete="organization" data-label="${zh ? "工具名称" : "Tool name"}" placeholder="${zh ? "如：Seedance Studio" : "e.g. Seedance Studio"}">
+          </label>
+          <label class="sub-f"><span>${zh ? "官网地址" : "Official website"} <b>*</b></span>
+            <input name="website" type="url" required inputmode="url" data-label="${zh ? "官网地址" : "Official website"}" placeholder="https://acme-video.ai">
+          </label>
+          <label class="sub-f"><span>${zh ? "所属分类" : "Category"} <b>*</b></span>
+            <select name="category" required data-label="${zh ? "所属分类" : "Category"}">
+              <option value="">${zh ? "请选择" : "Select one"}</option>
+              ${opt("model", zh ? "视频生成模型" : "Video Models")}
+              ${opt("onestop", zh ? "一站式 AI 剧 / 漫剧平台" : "All-in-one AI Drama")}
+              ${opt("industrial", zh ? "工业级流水线" : "Industrial Pipelines")}
+              ${opt("light", zh ? "轻量一键成片" : "Lightweight Turnkey")}
+              ${opt("single", zh ? "单点补位工具" : "Single-step Tools")}
+            </select>
+          </label>
+          <label class="sub-f"><span>${zh ? "面向地区" : "Region"} <b>*</b></span>
+            <select name="region" required data-label="${zh ? "面向地区" : "Region"}">
+              <option value="">${zh ? "请选择" : "Select one"}</option>
+              ${opt("global", zh ? "全球海外" : "Global / overseas")}
+              ${opt("cn", zh ? "中国大陆" : "Chinese mainland")}
+              ${opt("bilingual", zh ? "中英双语" : "Bilingual (ZH + EN)")}
+            </select>
+          </label>
+          <label class="sub-f sub-wide"><span>${zh ? "计费模式与最低公开价" : "Pricing model and lowest public price"} <b>*</b></span>
+            <input name="pricing" type="text" required maxlength="120" data-label="${zh ? "计费模式与最低公开价" : "Pricing model and lowest public price"}" placeholder="${zh ? "如：订阅 $15/月（720p），或按秒 ¥0.3/秒（480p）" : "e.g. $15/mo subscription (720p) or pay-as-you-go $0.3/s (480p)"}">
+          </label>
+          <label class="sub-f"><span>${zh ? "官方新人免费额度" : "Official signup free tier"}</span>
+            <input name="offer" type="text" maxlength="100" data-label="${zh ? "官方新人免费额度" : "Official signup free tier"}" placeholder="${zh ? "选填，如：注册送 200 积分" : "Optional, e.g. 200 signup credits"}">
+          </label>
+          <label class="sub-f"><span>${zh ? "是否提供公开 API" : "Public API"}</span>
+            <select name="api" data-label="${zh ? "是否提供公开 API" : "Public API"}">
+              <option value="">${zh ? "选填" : "Optional"}</option>
+              ${opt("yes", zh ? "是" : "Yes")}
+              ${opt("no", zh ? "否" : "No")}
+              ${opt("enterprise", zh ? "仅企业定制" : "Enterprise only")}
+            </select>
+          </label>
+          <label class="sub-f sub-wide" data-api-doc hidden><span>${zh ? "API 文档链接" : "API documentation URL"} <b>*</b></span>
+            <input name="apiDoc" type="url" inputmode="url" data-label="${zh ? "API 文档链接" : "API documentation URL"}" placeholder="https://docs.acme-video.ai/api">
+          </label>
+          <label class="sub-f sub-wide"><span>${zh ? "核心模型与已知限制" : "Core models and known limitations"} <b>*</b> <i class="sub-cnt" data-cnt-for="models">0/200</i></span>
+            <textarea name="models" required maxlength="200" rows="3" data-label="${zh ? "核心模型与已知限制" : "Core models and known limitations"}" placeholder="${zh ? "写清支持的模型、时长/分辨率上限、商用授权、水印等限制" : "Models supported, max length/resolution, commercial rights, watermark and other limits"}"></textarea>
+          </label>
+          <label class="sub-f"><span>${zh ? "联系邮箱" : "Contact email"} <b>*</b></span>
+            <input name="email" type="email" required autocomplete="email" data-label="${zh ? "联系邮箱" : "Contact email"}" placeholder="name@company.com">
+          </label>
+          <label class="sub-f"><span>${zh ? "联盟计划或首页赞助意向" : "Affiliate or homepage sponsorship interest"}</span>
+            <input name="intent" type="text" maxlength="100" data-label="${zh ? "联盟计划或首页赞助意向" : "Affiliate or homepage sponsorship interest"}" placeholder="${zh ? "选填，如：可提供联盟佣金 / 咨询首页赞助" : "Optional, e.g. affiliate program / homepage sponsorship"}">
+          </label>
+        </div>
+        <label class="sub-hp" aria-hidden="true">Company website<input type="text" name="hp_company" tabindex="-1" autocomplete="off"></label>
+        <div class="sub-actions">
+          <button type="button" class="btn ghost" data-close-submit>${zh ? "取消" : "Cancel"}</button>
+          <button type="submit" class="btn">${zh ? "生成申请摘要" : "Generate summary"}</button>
+        </div>
+        <p class="sub-note">${zh ? "免费收录，通常 1–3 个工作日核验上线；广告位/赞助请联系 partners@aividcost.com" : "Free listing, usually reviewed and published within 1–3 business days. For ad slots or sponsorship, contact partners@aividcost.com"}</p>
+      </form>
+      <div class="sub-result" data-sub-result hidden>
+        <pre class="sub-summary" data-sub-summary></pre>
+        <div class="sub-result-actions">
+          <button type="button" class="btn" data-copy-submit>${zh ? "一键复制申请模板" : "Copy submission template"}</button>
+          <a class="btn ghost" data-mail-submit href="mailto:hello@aividcost.com">${zh ? "用邮箱客户端发送" : "Send with email client"}</a>
+          <button type="button" class="sub-link" data-edit-submit>${zh ? "返回修改" : "Edit again"}</button>
+          <span class="sub-status" data-sub-status role="status" aria-live="polite"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</dialog>`;
+}
+
+module.exports = { sidebarHTML, langSwitchHTML, sponsorBarHTML, submitDialogHTML, toolbarHTML, mobileTopHTML, mobileControlsHTML, catItems, LOGO_SVG, ICONS, ICON_GIFT };
