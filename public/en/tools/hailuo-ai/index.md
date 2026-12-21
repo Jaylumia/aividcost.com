@@ -30,7 +30,7 @@ Hailuo AI sits in the "Video Generation Models" layer: Dialogue, voice and lip-s
 - **Models / capability**: MiniMax H3 (open-sourced)
 - **Length / cap**: 4–15s / 24fps
 - **Consistency / control**: 12 references · native dual-channel stereo · lip-sync
-- **Pricing**: Global: Standard $9.99 · Pro $34.99 · Master $79.99 · Ultra $124.99 · Max $199.99 per month (China app bills in shells from ¥105/mo)
+- **Pricing**: Global: Standard $9.99 · Pro $34.99 · Master $79.99 · Ultra $124.99 · Max $199.99 per month (China app bills in shells from ~$15.7/mo list)
 - **Free tier**: Daily free quota; starter credit pack
 - **Best for**: Dialogue, voice and lip-sync together; stylized mood pieces
 - **Not for**: Projects needing a longer single take
@@ -47,7 +47,7 @@ Hailuo AI sits in the "Video Generation Models" layer: Dialogue, voice and lip-s
 
 #### How much does Hailuo AI cost?
 
-Global: Standard $9.99 · Pro $34.99 · Master $79.99 · Ultra $124.99 · Max $199.99 per month (China app bills in shells from ¥105/mo). Free tier: Daily free quota; starter credit pack.
+Global: Standard $9.99 · Pro $34.99 · Master $79.99 · Ultra $124.99 · Max $199.99 per month (China app bills in shells from ~$15.7/mo list). Free tier: Daily free quota; starter credit pack.
 
 #### What is Hailuo AI best for?
 

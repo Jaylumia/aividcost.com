@@ -10,6 +10,8 @@ global.window = {};
 require(path.join(dir, "data.js"));
 require(path.join(dir, "detail-data.js"));
 require(path.join(dir, "content-en.js"));
+require(path.join(dir, "detail-overrides.js"));
+const OV = window.DETAIL_PRICING || {};
 const SITES = window.SITES, CATS = window.CATS, DETAIL = window.DETAIL, EN = window.EN;
 const DOM = "https://aividcost.com";
 
@@ -34,6 +36,7 @@ function buildPage(s, d, lang) {
   const pr = isZh ? (PRICE[s.n] || { s: "未公开", p: "未公开报价", f: "" }) : (EN.price[s.n] || { s: "—", p: "—", f: "" });
   const freeTxt = isZh ? (pr.f || "").replace(/^免费[：:]\s*/, "") : (pr.f || "").replace(/^Free:\s*/i, "");
   const enTool = EN.tools[s.n] || {};
+  const ov = (OV[s.n] && OV[s.n][lang]) || null;
   const name = isZh ? s.n : (enTool.n || s.n);
   const tagline = isZh ? s.d : (enTool.t || s.d);
   const models = isZh ? d.models : en.models;
@@ -55,7 +58,7 @@ function buildPage(s, d, lang) {
     ? (s.v === "unchecked" ? `<span class="tag warn">未检测</span>` : (s.u ? `<span class="tag ok">已核验</span>` : `<span class="tag warn">待核验</span>`))
     : (s.v === "unchecked" ? `<span class="tag warn">Unchecked</span>` : (s.u ? `<span class="tag ok">Verified</span>` : `<span class="tag warn">Pending</span>`));
 
-  const faqs = isZh ? [
+  const baseFaqs = isZh ? [
     [`${name} 多少钱？`, `${pr.p}。${freeTxt ? "免费额度：" + freeTxt + "。" : ""}`],
     [`${name} 适合做什么，不适合什么？`, `适合：${fit}。不适合：${notFor}。`],
     [`${name} 官网是哪个？`, s.u ? `官网 ${s.u}。${s.v === "unchecked" ? "该站为海外站点，本机网络未能连通，域名按官方填写。" : "链接已实测可访问。"}` : `官方域名尚未确认，本站暂不做跳转。`]
@@ -64,6 +67,7 @@ function buildPage(s, d, lang) {
     [`What is ${name} best for?`, `Best for: ${fit}. Not for: ${notFor}.`],
     [`What is the official site for ${name}?`, s.u ? `${s.u}. ${s.v === "unchecked" ? "Overseas site we could not reach from our test network; domain taken from official sources." : "Link tested reachable."}` : `Official domain unconfirmed — we do not link out.`]
   ];
+  const faqs = ov && ov.faq ? [...ov.faq, ...baseFaqs.slice(1)] : baseFaqs;
   const plainBr = t => String(t).replace(/<br\s*\/?>/gi, " ");
   const htmlBr = t => esc(t).replace(/&lt;br\s*\/?&gt;/gi, "<br>");
   const faqHtml = faqs.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${htmlBr(a)}</p></details>`).join("\n    ");
@@ -71,12 +75,12 @@ function buildPage(s, d, lang) {
   const rel = NAMES.filter(n => n !== s.n && byName[n].c === s.c).map(n => ({ slug: DETAIL[n].slug, name: isZh ? n : ((EN.tools[n] || {}).n || n) }));
   const relHtml = `<div class="rel">${rel.map(r => `<a href="../${r.slug}/">${esc(r.name)}</a>`).join("")}<a href="${pre}${isZh ? "category/" + CAT_SLUG[s.c] + ".html" : "en/category/" + CAT_SLUG[s.c] + ".html"}">${isZh ? "全部" + esc(cat) + " →" : "All " + esc(catEn) + " →"}</a></div>`;
 
-  const title = isZh
+  const title = (ov && ov.title) || (isZh
     ? `${name} 是什么？价格、免费额度与适用场景 - aividcost`
-    : `${name}: pricing, free tier and who it is (not) for - aividcost`;
-  const desc = isZh
+    : `${name}: pricing, free tier and who it is (not) for - aividcost`);
+  const desc = (ov && ov.desc) || (isZh
     ? `${name}（${ORG}）：${tagline} 查看定价、免费额度、适用场景与同类对比。`
-    : `${name} (${ORG}): ${tagline} Compare per-second pricing, free credits, best fit and alternatives.`;
+    : `${name} (${ORG}): ${tagline} Compare per-second pricing, free credits, best fit and alternatives.`);
 
   const ld = {
     "@context": "https://schema.org",
@@ -84,7 +88,7 @@ function buildPage(s, d, lang) {
       Object.assign({
         "@type": "SoftwareApplication", "name": name, "alternateName": ORG,
         "applicationCategory": "MultimediaApplication", "operatingSystem": "Web",
-        "description": tagline,
+        "description": (ov && ov.lead) || tagline,
         "isPartOf": { "@type": "WebSite", "name": isZh ? "aividcost" : "aividcost", "url": DOM + (isZh ? "/" : "/en/") }
       }, s.u ? { url: "https://" + s.u } : {}),
       { "@type": "BreadcrumbList", "itemListElement": [
@@ -174,8 +178,8 @@ ${JSON.stringify(ld, null, 1)}
 <main class="wrap narrow">
   <nav class="crumb" aria-label="Breadcrumb"><a href="${pre}${isZh ? "index.html" : "en/index.html"}">${L.crumbHome}</a><span>/</span><a href="${pre}${isZh ? "category/" + CAT_SLUG[s.c] + ".html" : "en/category/" + CAT_SLUG[s.c] + ".html"}">${esc(L.cat)}</a><span>/</span><span>${esc(name)}</span></nav>
 
-  <h1>${esc(L.h1)}</h1>
-  <p class="lead">${esc(tagline)}</p>
+  <h1>${esc((ov && ov.h1) || L.h1)}</h1>
+  <p class="lead">${esc((ov && ov.lead) || tagline)}</p>
 
   <div class="meta">
     <span class="tag ac">${esc(L.cat)}</span>
@@ -191,6 +195,8 @@ ${JSON.stringify(ld, null, 1)}
     <div class="k"><b>${L.k[2][0]}</b><span>${esc(L.k[2][1])}</span></div>
     <div class="k"><b>${L.k[3][0]}</b><span>${esc(L.k[3][1])}</span></div>
   </div>
+
+  ${(ov && ov.extraHtml) || ""}
 
   <section>
     <h2>${esc(L.sec1)}</h2>

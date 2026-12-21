@@ -109,7 +109,7 @@ html = wrap("SPONSOR", wb.sponsorBarHTML("zh"));
 html = wrap("TOOLBAR", wb.toolbarHTML("zh"));
 html = wrap("MOBILE", wb.mobileControlsHTML("zh"));
 html = wrap("SUB", `<p class="wh-sub" id="sub">${sub}</p>`);
-html = wrap("HERO", `<div class="calc-hero" id="heroCalc" data-hero-calc aria-label="3 秒场景算账">${calcHTML()}</div>`);
+html = wrap("HERO", `<div class="calc-hero" id="heroCalc" data-hero-calc aria-label="3 秒场景算账">${calcHTML()}</div><p class="note" data-calc-summary>当前最低单秒价：HappyWan 480p ¥0.3/秒起（1080p 最低 MAGI-2 ¥0.5/秒）。3 分钟（180 秒）成片：最低档 1× 约 ¥54、2.5× 重试约 ¥135；1080p 最低档 1× 约 ¥90、2.5× 重试约 ¥225。<a href="pricing"><b>查看完整价格对照与测算 →</b></a></p>`);
 html = wrap("RADAR", radarHtml);
 html = wrap("SECTIONS", `<div id="sections">${sections}</div>`);
 

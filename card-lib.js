@@ -209,8 +209,8 @@ module.exports = function makeCard(cfg) {
     var tipF = isZh ? (zpr && zpr.f ? zpr.f : "") : (epr && epr.f ? sent(epr.f) : (zpr && zpr.f ? sent(zpr.f) : ""));
 
     var q = (isZh
-      ? [s.n, s.o, s.d || "", s.k || "", bt, ofTxt, luTxt, (s.t || []).join(" ")].join(" ")
-      : [en.n || s.n, s.n, org, en.t || "", strength, bt, ofTxt, luTxt, (s.t || []).join(" ")].join(" ")).toLowerCase();
+      ? [s.n, s.o, s.d || "", s.k || "", bt, ofTxt, luTxt, (s.t || []).filter(function (t) { return !/[¥$€]/.test(t); }).join(" ")].join(" ")
+      : [en.n || s.n, s.n, org, en.t || "", strength, bt, ofTxt, luTxt, (s.t || []).filter(function (t) { return !/[¥$€]/.test(t); }).join(" ")].join(" ")).toLowerCase();
 
     var attrs = [
       'class="card mt-' + s.c + (hasOf ? " has-of" : "") + (isPinned ? " is-pinned" : "") + '"',

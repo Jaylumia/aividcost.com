@@ -1,20 +1,43 @@
 ---
-title: "Kling AI: pricing, free tier and who it is (not) for - aividcost"
+title: "Kling 4.5 Preview Pricing (2026): API Units, Credits & Cost per Clip | aividcost"
 canonical: https://aividcost.com/en/tools/kling-ai/
 lang: en
 checked: 2026-12-19
 ---
 
-# What is Kling AI?
+# Kling 4.5 Preview Pricing (2026): API Units, Credits & Cost per Clip
 
-Kling 4.5 Preview: 45s single-shot generation, dozens of languages, strong camera control.
+The official Kling API bills 4.5 Preview (no input video) in Units: 0.42 Units/s at 480p and 1.57 Units/s at 1080p. At Package 1 pricing of $500 for 3,250 Units (about $0.15386 per Unit) that works out to roughly $0.065/s and $0.242/s. On the global subscription (kling.ai), Pro at $37/mo includes 3,000 credits — 4 credits/s at 480p (about $0.049/s) and 15 credits/s at 1080p (about $0.185/s); Standard starts at $10/mo. The China site (klingai.com) bills in CNY membership tiers with different plans. Note: Preview has no Reference-to-Video and no 720p or 4K tier.
 
-Video Generation Models · Kuaishou · Price From ¥58/mo · Verified · Checked 2026-12-18
+Video Generation Models · Kuaishou · Price From ~$8.7/mo · Verified · Checked 2026-12-18
 
-- **Pricing**: From ¥58/mo
+- **Pricing**: From ~$8.7/mo
 - **Free tier**: Daily credits for non-members
 - **Best for**: Long takes
 - **Not for**: Cross-episode project management
+
+## Kling 4.5 Preview pricing breakdown (no input video)
+
+| Route | 480p | 1080p | Notes |
+| --- | --- | --- | --- |
+| **Official Kling API (Units/s)** | 0.42 Units/s / ≈ $0.065/s | 1.57 Units/s / ≈ $0.242/s | Package 1: $500 / 3,250 Units ≈ $0.15386 per Unit |
+| **Global subscription (kling.ai) — Pro $37/mo** | 4 credits/s / ≈ $0.049/s | 15 credits/s / ≈ $0.185/s | 3,000 credits/mo; Standard starts at $10/mo |
+| **10-second clip** | API $0.65 · sub $0.49 | API $2.42 · sub $1.85 | Output only, 1× ideal |
+| **30-second clip** | API $1.95 · sub $1.47 | API $7.26 · sub $5.55 | Multiply by 2.5 for retries |
+
+Checked 2026-12-19. Subscription cost per second = monthly price ÷ credits × credits per second: $37 ÷ 3,000 = $0.01233 per credit; 4 credits/s → $0.049/s, 15 credits/s → $0.185/s. API cost = Units/s × $0.15386.
+
+## Global (kling.ai) vs China (klingai.com)
+
+|   | Global — kling.ai | China — klingai.com |
+| --- | --- | --- |
+| **Currency & tiers** | USD: Standard from $10/mo; Pro $37/mo for 3,000 credits | CNY: Gold ¥58 (660 credits), Platinum ¥234 (3,000), Diamond ¥586 (8,000), Black Diamond ¥4,049 (57,000) per month |
+| **4.5 Preview credits** | 480p 4 credits/s; 1080p 15 credits/s | Deducted from CNY membership credits; per-second rates can differ from the global plan |
+| **API billing** | Official API bills Units/s: 480p 0.42, 1080p 1.57 | Same Units-based API; settlement currency follows the account region |
+
+**Missing in Preview** No Reference-to-Video, and no 720p or 4K tier — Preview offers 480p and 1080p only. Use Kling 4.0 or another model for those.
+
+China tiers are quoted in CNY (¥) and global tiers in USD ($); do not mix them when comparing costs.
 
 ## Kling AI in detail
 
@@ -30,7 +53,7 @@ Kling AI sits in the "Video Generation Models" layer: Long takes, follow/orbit s
 - **Models / capability**: Kling 4.5 Preview / Kling 4.0 / Kling Image 4.0
 - **Length / cap**: 45s single shot (4.5 Preview); 30s native with extension (4.0)
 - **Consistency / control**: 15 multimodal references · 10 keyframes · lip-sync · 16k-token prompts
-- **Pricing**: Gold ¥58 · Platinum ¥234 · Diamond ¥586 · Black Diamond ¥4,049 per month
+- **Pricing**: Gold ~$8.7 · Platinum ~$34.9 · Diamond ~$87.5 · Black Diamond ~$604 per month
 - **Free tier**: Daily credits for non-members
 - **Best for**: Long takes, follow/orbit shots, action scenes, ads, multilingual dialogue for short-drama export
 - **Not for**: Cross-episode project management; purely local deployment
@@ -45,9 +68,21 @@ Kling AI sits in the "Video Generation Models" layer: Long takes, follow/orbit s
 
 ## FAQ
 
-#### How much does Kling AI cost?
+#### How much does Kling 4.5 Preview cost?
 
-Gold ¥58 · Platinum ¥234 · Diamond ¥586 · Black Diamond ¥4,049 per month. Free tier: Daily credits for non-members.
+Official API with no input video: 480p 0.42 Units/s (about $0.065/s at $500/3,250 Units) and 1080p 1.57 Units/s (about $0.242/s). Global Pro at $37/mo includes 3,000 credits: 480p 4 credits/s (about $0.049/s), 1080p 15 credits/s (about $0.185/s). Checked 2026-12-19.
+
+#### Does Kling 4.5 Preview have a free tier?
+
+Non-members get daily credits for basic generations; regular use needs a subscription or API top-up.
+
+#### Which resolutions and features does Kling 4.5 Preview support?
+
+Only 480p and 1080p with 45s single takes; there is no Reference-to-Video and no 720p or 4K tier.
+
+#### What is the difference between Kling global and China?
+
+Global kling.ai bills in USD (Standard from $10/mo, Pro $37/mo for 3,000 credits); China klingai.com bills in CNY membership credits (Gold from ¥58/mo). The API bills in Units on both.
 
 #### What is Kling AI best for?
 

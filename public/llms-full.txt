@@ -857,30 +857,73 @@ Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividco
 <!-- page: /en/alternatives/runway-alternatives -->
 
 ---
-title: "Cheaper Runway alternatives in 2026: per-second cost comparison | aividcost"
+title: "Cheaper Runway Alternatives 2026: Cost at 10s, 30s & 3-Min | aividcost"
 canonical: https://aividcost.com/en/alternatives/runway-alternatives
 lang: en
 checked: 2026-12-19
 ---
 
-# Cheaper Runway alternatives in 2026: per-second cost comparison
+# Cheaper Runway alternatives (2026): cost at 10s, 30s and 3 minutes
 
-Runway's value is its editing suite (Aleph 2.0 frame-level edits, Act-Two performance capture). If you mainly need generation, you pay a premium: Gen-4.5 costs $0.288/sec on Standard monthly, while direct Chinese models are cheaper by 3–10x.
+Runway Gen-4.5 costs $0.288/s on the Standard plan ($0.096/s on Max annual, $0.12/s on the Runway Dev API). A 3-minute video therefore costs $51.84 on Standard, $21.60 on the Dev API and $17.28 on Max annual. Direct routes go lower: Kling 4.5 Preview from $0.065/s (480p), Seedance 2.6 Flash ~$0.102/s (720p), HappyWan from $0.05/s (480p, $0.20/s at 1080p) and MAGI-2 ~$0.075/s (1080p). Runway still wins when you need frame-level editing: Aleph 2.0 is billed at 28 credits/s.
 
-- USD/sec | CNY/sec | Notes
-- **Runway Gen-4.5 (Standard monthly)** | $0.288/sec | ≈¥1.93/sec | Reference
-- **Runway Gen-4.5 (Max yearly)** | $0.096/sec | ≈¥0.64/sec | Needs $95/mo plan
-- **Kling 3.0 Pro (direct, yearly)** | $0.098/sec | ≈¥0.66/sec | Best if you stay on Kling
-- **HappyWan 1080p (Alibaba API)** | ¥1.2/sec | ≈$0.18/sec | 45s output, 70 references
-- **MAGI-2 1080p (Sand.ai)** | ¥0.5/sec | ≈$0.07/sec | Open-weights planned
-- **Seedance 2.5 (token-billed)** | ≈¥3.74/sec | ≈$0.56/sec | Premium; multi-shot
-- **Veo 3.1 with audio (API)** | $0.40/sec | ≈¥2.68/sec | Top quality
+Cost comparison · 10s · 30s · 180s · Checked 2026-12-19
 
-**Verdict:** If you need frame-level editing and a multi-model bill, Runway stays worth $15/mo. If you generate at volume on one model, go direct: MAGI-2 and HappyWan are the cheapest 1080p routes in this table.
+## (a) Same-condition cost: 10s, 30s and 180s
+
+| Route | USD/sec | 10s | 30s | 180s (3 min) | vs Runway Standard at 180s |
+| --- | --- | --- | --- | --- | --- |
+| **Runway Gen-4.5 — Standard monthly** | $0.288 | $2.88 | $8.64 | $51.84 | Baseline |
+| **Runway Gen-4.5 — Max annual** | $0.096 | $0.96 | $2.88 | $17.28 | −67% |
+| **Runway Gen-4.5 — Runway Dev API** | $0.12 | $1.20 | $3.60 | $21.60 | −58% |
+| **Kling 4.5 Preview — official API (480p)** | $0.065 | $0.65 | $1.95 | $11.70 | −77% |
+| **Kling 4.5 Preview — official API (1080p)** | $0.242 | $2.42 | $7.26 | $43.56 | −16% |
+| **Kling 4.5 Preview via Runway credits (1080p)** | $0.590 | $5.90 | $17.70 | $106.20 | +105% |
+| **Seedance 2.6 via Runway credits (720p)** | $0.768 | $7.68 | $23.04 | $138.24 | +167% |
+| **Seedance 2.6 Flash — direct API (720p)** | ~$0.102 | $1.02 | $3.06 | $18.36 | −65% |
+| **Seedance 2.6 flagship — direct API (720p)** | ~$0.253 | $2.53 | $7.59 | $45.54 | −12% |
+| **HappyWan — official API (1080p)** | $0.20 | $2.00 | $6.00 | $36.00 | −31% |
+| **MAGI-2 — API (1080p)** | ~$0.075 | $0.75 | $2.25 | $13.50 | −74% |
+
+All figures at 1× ideal length; multiply by 2.5 for a realistic retry budget. Runway credit routing works out at $0.024 per credit on Standard ($15 for 625 credits): Kling 4.5 Preview 1080p uses 123 credits per 5s (24.6 credits/s); Seedance 2.6 720p uses 128 credits per 4s (32 credits/s). Direct API rates checked 2026-12-19.
+
+## (b) Output quality and stability
+
+| Dimension | Runway Gen-4.5 | Kling 4.5 Preview | Seedance 2.6 | HappyWan |
+| --- | --- | --- | --- | --- |
+| **Camera & motion control** | Strong; frame-level direction and Aleph 2.0 edits | Long single takes (45s), follow/orbit moves, 10 keyframes | Multi-shot camera language inside one generation; up to 50 references | Motion transfer and all-round references; 45s output |
+| **Multi-shot narrative** | Storyboard-driven; shots are stitched separately | Multi-shot via storyboard; 16k-token prompts, dozens of languages and dialects | Native multi-shot with dialogue in one pass | Single long take; scene changes via references |
+| **Physics & consistency** | High on cinematic shots; repeated takes vary | Stable characters and action; sample mode (480p preview → 1080p) | Better long-take consistency than 2.5; native 4K on the flagship | Strong reference adherence with up to 70 multimodal references |
+| **Native audio** | Music, voice and sound effects generated in the plan | Dialogue, lip-sync and dialects built in | Native audio in the same pass | Native audio with video |
+
+Qualitative comparison from vendor specs and published reviews, checked 2026-12-19; test on your own shots before committing a production budget.
+
+## (c) Editing capabilities
+
+| Editing capability | Runway | Kling 4.5 Preview | Seedance 2.6 | HappyWan |
+| --- | --- | --- | --- | --- |
+| **Frame-level video editing** | Aleph 2.0: 28 credits/s → $0.672/s Standard, $0.224/s Max annual | Not included in Preview | Video Edit with multimodal references | Video editing supported per API listing |
+| **Local redraw / region edit** | Aleph 2.0 frame-level edit | Not included in Preview | Video Edit with multimodal references | Video edit per API listing |
+| **First / last frame control** | Yes, image-to-video | Yes; 10 keyframes | Yes, first/last frame with references | Yes |
+| **Extend / continue** | Clip extension | 45s single pass on 4.5 Preview; 30s + extension on 4.0 | Edit and Extend on 4–30s clips | Up to 45s single pass |
+| **Performance / motion transfer** | Act-Two performance capture | Motion references | Up to 50 multimodal references (30 images + 10 videos + 10 audios) | Motion transfer |
+
+Kling 4.5 Preview does not include Reference-to-Video and has no 720p or 4K tier — use Kling 4.0 or another model when you need those.
+
+## (d) Who should stay, and who should switch
+
+| If you are… | Stay or move | Why |
+| --- | --- | --- |
+| **Editing frames, replacing performances, or putting 5+ models on one bill** | Stay on Runway | Aleph 2.0 at 28 credits/s and Act-Two are not matched by cheaper APIs, and Standard at $15/mo is the cheapest way in. |
+| **Rendering one model at volume** | Go direct to the model API | Kling 4.5 Preview 480p is $0.065/s vs $0.590/s through Runway credits; Seedance 2.6 Flash 720p is ~$0.102/s vs $0.768/s routed. |
+| **Winning on the lowest 1080p bill** | HappyWan or MAGI-2 | HappyWan is $0.20/s at 1080p and MAGI-2 ~$0.075/s — both below Runway Max annual ($0.096/s) and far below Standard ($0.288/s). |
+| **Wanting many models on one small subscription** | Aggregators and low-cost subscriptions | Runway Standard ($15), Krea ($9), Pika ($10) and Pollo ($15) bundle several models; check credits per second before committing. |
+
+**Verdict:** If you need frame-level editing and a multi-model bill, Runway stays worth $15/mo. If you generate at volume on one model, go direct: Kling 4.5 Preview 480p ($0.065/s), Seedance 2.6 Flash 720p (~$0.102/s), HappyWan ($0.05–$0.20/s) and MAGI-2 (~$0.075/s) all beat Runway's routed credit rates.
 
 ## Related
 
-[Runway detail](https://aividcost.com/en/tools/runway/) [Kling detail](https://aividcost.com/en/tools/kling-ai/) [Pricing](https://aividcost.com/en/pricing) [Seedance hub](https://aividcost.com/en/seedance/)
+[Runway detail →](https://aividcost.com/en/tools/runway/) [Kling 4.5 Preview pricing →](https://aividcost.com/en/tools/kling-ai/) [Wan 3.0 & HappyWan pricing →](https://aividcost.com/en/tools/tongyi-wanxiang/) [Full pricing table →](https://aividcost.com/en/pricing) [Seedance 2.6 pricing →](https://aividcost.com/en/seedance/2-6/)
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.
@@ -947,7 +990,7 @@ End-to-end workspaces from script to finished episode. **19** tools in this laye
 - Site Perk: Daily check-in credits
 - Tags: Free tier
 - Strength: Long scripts to episodes, character sheets and smart previz
-- Watch out: ¥39 first month, then ¥79/mo; limited customisation
+- Watch out: ~$5.8 first month, then ~$11.8/mo; limited customisation
 - Pricing: ~$5.8 first mo. Full plan list on the vendor site.
 - Free tier: 每日签到赠积分（约 66/日）
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [xiaoyunque.com](https://www.xiaoyunque.com)
@@ -1019,10 +1062,10 @@ End-to-end workspaces from script to finished episode. **19** tools in this laye
 - Free tier: 无需注册，本地工作区
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [beeftv.app](https://beeftv.app)
 
-### 奇叙TV — Chengdu Yanjing Heyi · From ~$0.027/s
+### 奇叙TV — Chengdu Yanjing Heyi · From $0.03/s
 - Strength: World-model camera capture and branching drama
-- Pricing: ¥1 = 10 credits, minimum top-up ¥9.9, credits never expire, no membership. HappyWan from ¥0.18/s (720P ~¥0.35, 1080P ~¥0.7); MAGI-2 1080P from ¥0.27/s; Seedance from ¥0.28/s (480P)
-- Free tier: No membership; minimum top-up ¥9.9 (99 credits)
+- Pricing: $0.15 = 10 credits, minimum top-up ~$1.5, credits never expire, no membership. HappyWan from $0.03/s (720P ~$0.05, 1080P ~$0.10); MAGI-2 1080P from $0.04/s; Seedance from $0.04/s (480P)
+- Free tier: No membership; minimum top-up ~$1.5 (99 credits)
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [qixu.tv](https://qixu.tv)
 
 ### StoryForge — Independent · Free
@@ -1111,7 +1154,7 @@ Low-barrier tools for a first finished clip. **9** tools in this layer.
 
 ### 灵绘 AI — China indie team · From ~$14.8/mo
 - Strength: Comic-drama workbench for individual creators
-- Pricing: Starter ¥99/mo (~100 standard images / 30s standard video) · Plus ¥199/mo (200 / 60s) · Pro ¥399/mo (400 / 150s); 5 standard images = 1s standard video
+- Pricing: Starter ~$14.8/mo (~100 standard images / 30s standard video) · Plus ~$29.7/mo (200 / 60s) · Pro ~$59.6/mo (400 / 150s); 5 standard images = 1s standard video
 - Free tier: No free tier; extra credits purchasable
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [linghuiai.net](https://linghuiai.net)
 
@@ -1172,7 +1215,7 @@ Foundation engines that generate footage; they do not assemble a drama. **28** t
 - Tags: Kling 4.5 Preview / Free tier
 - Strength: Large motion, stable long takes and native 4K realism
 - Watch out: Peak-hour queues; high-quality modes burn credits fast
-- Pricing: Gold ¥58 · Platinum ¥234 · Diamond ¥586 · Black Diamond ¥4,049 per month
+- Pricing: Gold ~$8.7 · Platinum ~$34.9 · Diamond ~$87.5 · Black Diamond ~$604 per month
 - Free tier: Daily credits for non-members
 - Recent update: 12-14 Kling 4.5 Preview released
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/kling-ai/) · [klingai.com](https://klingai.com)
@@ -1182,7 +1225,7 @@ Foundation engines that generate footage; they do not assemble a drama. **28** t
 - Tags: H3 / Free tier
 - Strength: High-motion action and native stereo audio
 - Watch out: Audio is a relative weak spot; dub separately
-- Pricing: Global: Standard $9.99 · Pro $34.99 · Master $79.99 · Ultra $124.99 · Max $199.99 per month (China app bills in shells from ¥105/mo)
+- Pricing: Global: Standard $9.99 · Pro $34.99 · Master $79.99 · Ultra $124.99 · Max $199.99 per month (China app bills in shells from ~$15.7/mo list)
 - Free tier: Daily free quota; starter credit pack
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/hailuo-ai/) · [hailuoai.com](https://hailuoai.com)
 
@@ -1191,7 +1234,7 @@ Foundation engines that generate footage; they do not assemble a drama. **28** t
 - Tags: Seedance / Free tier
 - Strength: Multi-shot narrative and anime-grade visuals, tied into CapCut
 - Watch out: Seedance queues run long at peak; free tier is watermarked
-- Pricing: Basic ¥69/mo (725 credits) · Standard ¥199/mo (2,210) · Advanced ¥998/mo (12,320) · Super ¥4,299/mo (54,600)
+- Pricing: Basic ~$10.3/mo (725 credits) · Standard ~$29.7/mo (2,210) · Advanced ~$149/mo (12,320) · Super ~$642/mo (54,600)
 - Free tier: Sign-up credits; unlimited Seedance 2.0 Fast / Mini on Basic and Standard
 - Recent update: 12-18 Seedance 2.6 now available
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/jimeng/) · [jimeng.jianying.com](https://jimeng.jianying.com)
@@ -1311,11 +1354,11 @@ Foundation engines that generate footage; they do not assemble a drama. **28** t
 - Free tier: Free: 20 credits
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [pollo.ai](https://pollo.ai)
 
-### 通义万相 — Alibaba · API from ~$0.045/s
+### 通义万相 — Alibaba · API from $0.05/s
 - Tags: Wan 3.0 / API
 - Strength: Open API and private deployment, long-form value
 - Watch out: Balanced but not best-in-class on any one axis
-- Pricing: HappyWan API: ¥0.3 (480p) / ¥0.6 (720p) / ¥1.2 (1080p) per second
+- Pricing: Wan 3.0 / HappyWan API: $0.05 (480p) / $0.10 (720p) / $0.20 (1080p) per second (Singapore standard)
 - Free tier: Trial credits
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/tongyi-wanxiang/) · [tongyi.aliyun.com](https://tongyi.aliyun.com)
 
@@ -1668,7 +1711,9 @@ checked: 2026-12-19
 
 - **MAGI-2** $0.07/s × 450s → $33.6（Lowest） https://aividcost.com/en/pricing
 - **Kling API** $0.09–0.18/s × 450s → $40.3–80.6（+$6.7） https://aividcost.com/en/pricing
-- **Seedance 2.6 Flash** $0.18/s × 450s → $80.6（+$47.0） https://aividcost.com/en/seedance/2-6
+- **Seedance 2.6 Flash** $0.18/s × 450s → $80.6（+$47.0） https://aividcost.com/en/seedance/2-6/
+
+Lowest per-second rate: HappyWan 480p from $0.05/s (1080p floor: MAGI-2 about $0.075/s). A 3-minute (180s) clip costs about $9.00 on the cheapest route, or about $13.50 at MAGI-2 1080p — $22.50 and $33.75 with 2.5× retries. [**Full pricing table and calculator →**](https://aividcost.com/en/pricing)
 
 7-day updates
 
@@ -1694,7 +1739,7 @@ _Foundation engines that generate footage; they do not assemble a drama_
 - Tags: Kling 4.5 Preview / Free tier
 - Strength: Large motion, stable long takes and native 4K realism
 - Watch out: Peak-hour queues; high-quality modes burn credits fast
-- Pricing: Gold ¥58 · Platinum ¥234 · Diamond ¥586 · Black Diamond ¥4,049 per month
+- Pricing: Gold ~$8.7 · Platinum ~$34.9 · Diamond ~$87.5 · Black Diamond ~$604 per month
 - Free tier: Daily credits for non-members
 - Recent update: 12-14 Kling 4.5 Preview released
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/kling-ai/) · [klingai.com](https://klingai.com)
@@ -1704,7 +1749,7 @@ _Foundation engines that generate footage; they do not assemble a drama_
 - Tags: H3 / Free tier
 - Strength: High-motion action and native stereo audio
 - Watch out: Audio is a relative weak spot; dub separately
-- Pricing: Global: Standard $9.99 · Pro $34.99 · Master $79.99 · Ultra $124.99 · Max $199.99 per month (China app bills in shells from ¥105/mo)
+- Pricing: Global: Standard $9.99 · Pro $34.99 · Master $79.99 · Ultra $124.99 · Max $199.99 per month (China app bills in shells from ~$15.7/mo list)
 - Free tier: Daily free quota; starter credit pack
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/hailuo-ai/) · [hailuoai.com](https://hailuoai.com)
 
@@ -1713,7 +1758,7 @@ _Foundation engines that generate footage; they do not assemble a drama_
 - Tags: Seedance / Free tier
 - Strength: Multi-shot narrative and anime-grade visuals, tied into CapCut
 - Watch out: Seedance queues run long at peak; free tier is watermarked
-- Pricing: Basic ¥69/mo (725 credits) · Standard ¥199/mo (2,210) · Advanced ¥998/mo (12,320) · Super ¥4,299/mo (54,600)
+- Pricing: Basic ~$10.3/mo (725 credits) · Standard ~$29.7/mo (2,210) · Advanced ~$149/mo (12,320) · Super ~$642/mo (54,600)
 - Free tier: Sign-up credits; unlimited Seedance 2.0 Fast / Mini on Basic and Standard
 - Recent update: 12-18 Seedance 2.6 now available
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/jimeng/) · [jimeng.jianying.com](https://jimeng.jianying.com)
@@ -1833,11 +1878,11 @@ _Foundation engines that generate footage; they do not assemble a drama_
 - Free tier: Free: 20 credits
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [pollo.ai](https://pollo.ai)
 
-### 通义万相 — Alibaba · API from ~$0.045/s
+### 通义万相 — Alibaba · API from $0.05/s
 - Tags: Wan 3.0 / API
 - Strength: Open API and private deployment, long-form value
 - Watch out: Balanced but not best-in-class on any one axis
-- Pricing: HappyWan API: ¥0.3 (480p) / ¥0.6 (720p) / ¥1.2 (1080p) per second
+- Pricing: Wan 3.0 / HappyWan API: $0.05 (480p) / $0.10 (720p) / $0.20 (1080p) per second (Singapore standard)
 - Free tier: Trial credits
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/tongyi-wanxiang/) · [tongyi.aliyun.com](https://tongyi.aliyun.com)
 
@@ -1952,7 +1997,7 @@ _End-to-end workspaces from script to finished episode_
 - Site Perk: Daily check-in credits
 - Tags: Free tier
 - Strength: Long scripts to episodes, character sheets and smart previz
-- Watch out: ¥39 first month, then ¥79/mo; limited customisation
+- Watch out: ~$5.8 first month, then ~$11.8/mo; limited customisation
 - Pricing: ~$5.8 first mo. Full plan list on the vendor site.
 - Free tier: 每日签到赠积分（约 66/日）
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [xiaoyunque.com](https://www.xiaoyunque.com)
@@ -2024,10 +2069,10 @@ _End-to-end workspaces from script to finished episode_
 - Free tier: 无需注册，本地工作区
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [beeftv.app](https://beeftv.app)
 
-### 奇叙TV — Chengdu Yanjing Heyi · From ~$0.027/s
+### 奇叙TV — Chengdu Yanjing Heyi · From $0.03/s
 - Strength: World-model camera capture and branching drama
-- Pricing: ¥1 = 10 credits, minimum top-up ¥9.9, credits never expire, no membership. HappyWan from ¥0.18/s (720P ~¥0.35, 1080P ~¥0.7); MAGI-2 1080P from ¥0.27/s; Seedance from ¥0.28/s (480P)
-- Free tier: No membership; minimum top-up ¥9.9 (99 credits)
+- Pricing: $0.15 = 10 credits, minimum top-up ~$1.5, credits never expire, no membership. HappyWan from $0.03/s (720P ~$0.05, 1080P ~$0.10); MAGI-2 1080P from $0.04/s; Seedance from $0.04/s (480P)
+- Free tier: No membership; minimum top-up ~$1.5 (99 credits)
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [qixu.tv](https://qixu.tv)
 
 ### StoryForge — Independent · Free
@@ -2124,7 +2169,7 @@ _Low-barrier tools for a first finished clip_
 
 ### 灵绘 AI — China indie team · From ~$14.8/mo
 - Strength: Comic-drama workbench for individual creators
-- Pricing: Starter ¥99/mo (~100 standard images / 30s standard video) · Plus ¥199/mo (200 / 60s) · Pro ¥399/mo (400 / 150s); 5 standard images = 1s standard video
+- Pricing: Starter ~$14.8/mo (~100 standard images / 30s standard video) · Plus ~$29.7/mo (200 / 60s) · Pro ~$59.6/mo (400 / 150s); 5 standard images = 1s standard video
 - Free tier: No free tier; extra credits purchasable
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [linghuiai.net](https://linghuiai.net)
 
@@ -2330,69 +2375,100 @@ Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividco
 <!-- page: /en/pricing -->
 
 ---
-title: "AI Video Pricing 2026: Per-Second Cost of Kling, Runway, Veo, Seedance | aividcost"
+title: "AI Video Pricing 2026: Cost to Make an AI Video (10s, 30s, 3-min) | aividcost"
 canonical: https://aividcost.com/en/pricing
 lang: en
 checked: 2026-12-19
 ---
 
-# AI video pricing, per second
+# How much does it cost to make an AI video? (2026 pricing)
 
-Same clip, different channel: buying Kling direct costs about $0.098/sec, the same model through Runway costs $0.136–$0.17/sec. Tables below convert everything to cost per second and per 3-minute episode. FX baseline 1 USD = 6.7 CNY, checked 2026-12-19.
+Short answer: at published 2026 rates a 10-second AI video costs about $0.50–$10, 30 seconds about $1.50–$30 and a 3-minute episode about $9–$182 at 1× ideal length. Real budgets need a 2.5× retry multiplier. This page separates official per-second API rates, third-party router markups and monthly subscription credits so the numbers are not mixed.
 
-## Model cost per second
+2026 pricing · USD · FX 1 USD = 6.7 CNY · Checked 2026-12-19
 
-| Model | Direct / official | Via Runway | ≈ CNY/sec |
+## Direct answer: cost by clip length
+
+| Length | Cheapest route (1× ideal) | Typical route (1× ideal) | Premium route (1× ideal) | Realistic with 2.5× retries |
+| --- | --- | --- | --- | --- |
+| **10 seconds** | $0.50 (HappyWan 480p, $0.05/s) | $1.00–$2.50 (Flash 720p → flagship 720p) | $6.20–$10.10 (flagship 1080p → 4K) | $1.25–$25.25 |
+| **30 seconds** | $1.50 | $3.00–$7.50 | $18.70–$30.30 | $3.75–$75.75 |
+| **3 minutes (180s)** | $9.00 | $18.00–$45.50 | $112.00–$182.00 | $22.50–$455.00 |
+
+**1× ideal** = one successful generation of the full clip. **2.5× retries** = the realistic budget multiplier (180s ideal → 450s billed). Ranges combine the cheapest and most expensive routes in the tables below.
+
+### The 4 variables that move the total
+
+- **Resolution:** 480p to 4K can move the per-second rate 10–20×: HappyWan is $0.05/s at 480p and $0.20/s at 1080p; Seedance 2.6 Flash 720p is ~$0.102/s while the flagship 4K tier is ~$1.011/s.
+- **Native audio:** Models that generate synchronized audio in the same pass price it in (HappyWan, Seedance 2.6, Kling 4.5 Preview). Silent pipelines can use cheaper tiers and add TTS separately.
+- **API per second vs subscription credits:** Pay-as-you-go APIs bill output seconds only. Subscriptions meter credits (Runway Gen-4.5 = 12 credits/s; Kling 4.5 Preview = 4 credits/s at 480p, 15 credits/s at 1080p) and leftover credits usually reset each cycle.
+- **Retry multiplier:** Generation is stochastic. Budget 2.5× the ideal length: a 3-minute episode is 180s ideal but 450s billed at 2.5×, and the same multiplier applies to every route below.
+
+## 1. Official direct API rates (per second, USD)
+
+| Model | Official route | Resolution & rate (USD/s) | Notes · checked |
 | --- | --- | --- | --- |
-| **Kling 3.0 Pro (1080p, with audio)** | $0.098 | $0.136 (Runway Max yearly) | ¥0.66 – 1.14 |
-| **Kling 3.0 Standard (720p)** | — | $0.09 no audio / $0.13 with audio | ¥0.60 – 0.87 |
-| **Runway Gen-4.5** | $0.096 (Max yearly) | $0.288 (Standard monthly) | ¥0.64 – 1.93 |
-| **Runway Aleph 2.0 (editing)** | $0.224 (Max yearly) | $0.672 (Standard monthly) | ¥1.50 – 4.50 |
-| **Veo 3.1 with audio** | $0.40 (API) | $0.96 (Standard monthly) | ¥2.68 – 6.43 |
-| **Wan 3.0 (1080p)** | $0.20 (API) | $0.48 (Standard monthly) | ¥1.34 – 3.22 |
-| **Seedance 2.5 (720p)** | $0.30 (API) | $0.72 (Standard monthly) | ¥2.01 – 4.82 |
-| **Seedance 2.6 (720p / 1080p / 4K)** | ¥1.5 / 3.7 / 6.0 per sec | — | ¥1.50 – 6.00 |
-| **Seedance 2.6 Flash (720p / 1080p)** | ¥0.6 / 1.2 per sec | — | ¥0.60 – 1.20 |
-| **Muse Video 2 (720p, native audio)** | $0.08 (API) | — | ¥0.54 |
-| **HappyWan (1080p, official API)** | ¥1.2/sec | — | ¥1.20 |
-| **MAGI-2 (1080p)** | ¥0.5/sec | — | ¥0.50 |
-| **Kling API (reported range)** | ¥0.6 – 1.2/sec | — | ¥0.60 – 1.20 |
+| **Wan 3.0 (Alibaba Model Studio)** | Singapore — Standard | $0.05 / $0.10 / $0.20 (480p / 720p / 1080p) | Hosted API, not open weights; input video billed; Prime tier $0.068 / $0.14 / $0.28; US East and Beijing lower · 2026-12-19 |
+| **HappyWan (Alibaba)** | Singapore — Standard | $0.05 / $0.10 / $0.20 (480p / 720p / 1080p) | Launched 2026-12-07; up to 45s clips; input video billed · 2026-12-19 |
+| **Seedance 2.6 flagship (BytePlus ModelArk)** | Global API | ~$0.253 (720p) / ~$0.622 (1080p) / ~$1.011 (4K) | 480p removed; 4–30s with native audio · 2026-12-19 |
+| **Seedance 2.6 Flash (BytePlus ModelArk)** | Global API | ~$0.102 (720p) / ~$0.204 (1080p) | Flash 1080p costs less than flagship 720p · 2026-12-19 |
+| **Kling 4.5 Preview (official Kling API)** | Units per second | 480p 0.42 Units/s ≈ $0.065 · 1080p 1.57 Units/s ≈ $0.242 | Package 1: $500 / 3,250 Units ≈ $0.15386/Unit; no input video · 2026-12-19 |
+| **Runway Gen-4.5 (Runway Dev API)** | $0.01 per credit | $0.12 (12 credits/s) | 60 credits per 5s; same credit rate as the Standard plan · 2026-12-19 |
+| **Veo 3.1 with audio (Gemini API)** | Pay-as-you-go | $0.40 | Audio-native model; confirm tier pricing in Google AI Studio · 2026-12-19 |
+| **MAGI-2 (Sand.ai API)** | 1080p flat | ~$0.075 (converted at 1 USD = 6.7 CNY) | 30s 1080p with audio; open weights planned · 2026-12-19 |
+| **Muse Video 2 (Meta API)** | Pay-as-you-go | $0.08 (720p, native audio) | 4–30s; input video is billed too · 2026-12-19 |
 
-**How to read it:** the direct column is the model maker's own price; the Runway column is the same model billed through Runway credits. If you use one model, direct is always cheaper. Aggregators pay off only when you need 5+ models on one bill.
+Direct from the model owner's API: no router markup. Where a model supports edit or extend, input video is billed on top of output.
 
-## Episode cost
+## 2. Third-party routers and aggregators
 
-Episode length Retry multiplier Change either control and the two cost columns below recalculate. Amounts are in CNY because the Chinese API routes are quoted only in CNY.
+| Platform | Model | Price | Versus official | Checked |
+| --- | --- | --- | --- | --- |
+| **Runway (credit routing, Standard plan)** | Kling 4.5 Preview 1080p | 123 credits/5s = 24.6 credits/s → $0.590/s at $0.024/credit | ~2.4× the $0.242/s direct API | 2026-12-19 |
+| **Runway (credit routing, Standard plan)** | Seedance 2.6 720p | 128 credits/4s = 32 credits/s → $0.768/s | ~3.0× the ~$0.253/s BytePlus rate | 2026-12-19 |
+| **WaveSpeedAI (API aggregator)** | Seedance 2.6 Flash / Seedance 2.6 | $0.144/s (Flash) · $0.342/s (flagship) | Flash +41% · flagship +35% vs official | 2026-12-19 |
+| **Pollo AI (subscription aggregator)** | Seedance 2.6, HappyWan, Kling (promo pricing) | Lite $15/mo (annual $12) for 400 credits · Pro $29/mo 800 · Ultra $129/mo 5,000 | Credits reset each cycle and do not roll over | 2026-12-19 |
+| **Krea (subscription units)** | Seedance 2.6, Kling 4.5 Preview | Basic $9/mo 5,000 units · Pro $42/mo 20,000 units | Unit-based; per-second cost varies by model | 2026-12-19 |
 
-| Route | Per second | Episode, 180s | With 2.5x retries |
-| --- | --- | --- | --- |
-| Kling API | ¥0.6 – 1.2/sec | ¥108 – 216 | ¥270 – 540 |
-| Kling 3.0 Pro direct (yearly) | ¥0.66/sec | ¥119 | ¥297 |
-| Runway Gen-4.5 (Max yearly) | ¥0.64/sec | ¥116 | ¥290 |
-| Runway Gen-4.5 (Standard monthly) | ¥1.93/sec | ¥347 | ¥868 |
-| Kling 4.0 via Runway Standard | ¥3.86/sec | ¥695 | ¥1,737 |
-| Veo 3.1 (Standard monthly) | ¥6.43/sec | ¥1,157 | ¥2,893 |
-| Seedance 2.6 (1080p, official API) | ¥3.7/sec | ¥666 | ¥1,665 |
-| Seedance 2.6 Flash (1080p, official API) | ¥1.2/sec | ¥216 | ¥540 |
-| Muse Video 2 (API, 720p) | ¥0.54/sec | ¥97 | ¥243 |
+**Markup vs discount:** credit routers such as Runway resell the same model at their own credit price and usually cost more than buying direct. API aggregators and subscription platforms only get cheaper when a promo or plan credit is used efficiently — always compare against the official per-second rate above.
 
-## Subscription entry points
+## 3. Monthly subscription credits converted to cost per 10s
 
-| Tool | Entry price | Free tier |
-| --- | --- | --- |
-| Runway | $15/mo (625 credits) | 125 credits once, never expire |
-| LTX Studio | $35/mo (28k credits) | 800 credits once, personal use |
-| Higgsfield | $9–45/mo (yearly) | 120 / 1,000 / 3,000 credits |
-| ElevenLabs | $22/mo (121k credits) | 10,000 credits/mo |
-| HeyGen | $29/mo | 3 watermarked videos/mo |
-| CapCut | $19.99/mo | 1,200 AI credits; Ultra $79/mo (8,645) |
-| Kling AI | ~$8.7/mo (¥58, 660 credits) | daily credits |
-| Synthesia | $29/mo (yearly $18) | Basic: 500 credits/mo, watermarked |
-| Descript | $16/mo | 10 media hours; Creator $24 (30 h) |
-| Jimeng | ~$10.3/mo (¥69, 725 credits) | Standard ¥199 (2,210) · Advanced ¥998 (12,320) |
-| Muse (Meta) | $0 / 20 / 100 | Free tier, limits unpublished; API $0.08/sec |
+| Plan | Monthly price | Credits included | Output at that rate | Cost per 10s | Commercial use | Rollover |
+| --- | --- | --- | --- | --- | --- | --- |
+| **Runway Standard** | $15 | 625 credits | ~52s Gen-4.5 (12 credits/s) | $2.88 | Yes | No rollover |
+| **Runway Pro** | $35 | 2,250 credits | ~187s Gen-4.5 | $1.56 | Yes | No rollover; Max rolls 1 month |
+| **Runway Max** | $95 ($76 annual) | 9,500 credits | ~791s Gen-4.5 | $1.20 monthly · $0.96 annual | Yes | Unused credits roll 1 month |
+| **Kling 4.5 Preview — Global Pro (kling.ai)** | $37 | 3,000 credits | 480p 4 credits/s → 750s · 1080p 15 credits/s → 200s | 480p $0.49 · 1080p $1.85 | Yes | Resets each cycle |
+| **Pika Starter** | $10 (annual $8) | 600 credits | ~5 Seedance clips (~25s) | ~$4.00 | Yes on paid plans | Resets each cycle |
 
-[Kling AI detail →](https://aividcost.com/en/tools/kling-ai/) [Runway detail →](https://aividcost.com/en/tools/runway/) [Seedance hub →](https://aividcost.com/en/seedance/)
+Kling 4.5 Preview on the global site starts at the Standard plan ($10/mo); Pro is $37/mo for 3,000 credits. Subscription cost per 10s is computed from the plan's effective price per credit; actual credit burn varies by model and resolution.
+
+## The 3 cheapest ways to make AI video
+
+1. **Draft cheap, finish expensive:** Lock prompt, camera and character at 720p on Seedance 2.6 Flash (~$0.102/s) or HappyWan 480p ($0.05/s), then render only the approved shots at 1080p or 4K. A 3-minute draft at $0.102/s costs ≈$18.36 versus ≈$112 on the flagship 1080p tier.
+2. **Find the API versus subscription crossover:** Runway Standard is $15 for 625 credits ≈ 52s of Gen-4.5 ($0.288/s). Below roughly 52s a month, pay-as-you-go beats it: the Runway Dev API at $0.12/s buys ~125s for $15. At volume, subscriptions win: Runway Max annual works out to $0.096/s and Kling 4.5 Preview Global Pro to $0.049/s at 480p.
+3. **Stop paying for retries:** At 2.5× retries a $9 3-minute clip becomes $22.50 and a $112 clip becomes $280. Lock camera moves, references and first/last frames before 1080p or 4K renders, prefer Flash tiers for exploratory shots, and avoid re-rolling the whole clip when one shot is wrong.
+
+## FAQ
+
+#### How much does it cost to make an AI video?
+
+At 2026 published rates a 10-second AI video costs about $0.50–$10, 30 seconds about $1.50–$30 and a 3-minute (180s) episode about $9–$182 at 1× ideal length. With a 2.5× retry multiplier the ranges become roughly $1.25–$25, $3.75–$76 and $22.50–$455.
+
+#### What is the cheapest AI video API?
+
+At standard published rates, Alibaba's HappyWan 480p and Wan 3.0 480p at $0.05/s (Singapore) are the lowest. MAGI-2 1080p is about $0.075/s and Seedance 2.6 Flash 720p about $0.102/s.
+
+#### What is the cheapest way to make AI videos?
+
+Draft at 480p or 720p on the cheapest model, keep retries low, and pay for 1080p or 4K only on final shots. Under roughly one minute of output a month, pay-as-you-go APIs beat subscriptions; above that, subscription credit plans reduce the per-second cost.
+
+#### What is the best low-cost AI video generator?
+
+For the lowest per-second API rate, HappyWan / Wan 3.0 at $0.05/s (480p) and MAGI-2 at ~$0.075/s (1080p). For quality per dollar with native audio, Seedance 2.6 Flash at ~$0.102/s (720p). If you need frame-level editing, Runway Standard at $15/mo is the cheapest entry.
+
+[Kling 4.5 Preview pricing →](https://aividcost.com/en/tools/kling-ai/) [Wan 3.0 & HappyWan pricing →](https://aividcost.com/en/tools/tongyi-wanxiang/) [Seedance 2.6 pricing →](https://aividcost.com/en/seedance/2-6/) [Runway alternatives →](https://aividcost.com/en/alternatives/runway-alternatives)
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.
@@ -2447,16 +2523,16 @@ Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividco
 
 ---
 
-<!-- page: /en/seedance/2-0 -->
+<!-- page: /en/seedance/2-0/ -->
 
 ---
 title: "Seedance 2.0 specs and version note (previous) | aividcost"
-canonical: https://aividcost.com/en/seedance/2-0
+canonical: https://aividcost.com/en/seedance/2-0/
 lang: en
 checked: 2026-12-19
 ---
 
-**Note:** 2.6 is out (released Dec 16, API live Dec 18) and is the current version. [**See Seedance 2.6 →**](https://aividcost.com/en/seedance/2-6)
+**Note:** 2.6 is out (released Dec 16, API live Dec 18) and is the current version. [**See Seedance 2.6 →**](https://aividcost.com/en/seedance/2-6/)
 
 # Seedance 2.0: the previous version, kept for reference
 
@@ -2466,7 +2542,7 @@ Released Feb 12, 2026 with a unified multimodal audio-video architecture: 15s mu
 
 Users still look up Seedance 2.0 specifications and earlier pricing. Original information is kept here for version comparison; new projects should use 2.6.
 
-[→ Seedance 2.6](https://aividcost.com/en/seedance/2-6) [Seedance 2.5](https://aividcost.com/en/seedance/2-5) [Seedance hub](https://aividcost.com/en/seedance/)
+[→ Seedance 2.6](https://aividcost.com/en/seedance/2-6/) [Seedance 2.5](https://aividcost.com/en/seedance/2-5/) [Seedance hub](https://aividcost.com/en/seedance/)
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.
@@ -2483,20 +2559,20 @@ Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividco
 
 ---
 
-<!-- page: /en/seedance/2-5 -->
+<!-- page: /en/seedance/2-5/ -->
 
 ---
-title: "Seedance 2.5: price (~¥3.74/sec), 2.0 and 2.6 comparison | aividcost"
-canonical: https://aividcost.com/en/seedance/2-5
+title: "Seedance 2.5: Price (~$0.56/s), API Access & 2.6 Comparison | aividcost"
+canonical: https://aividcost.com/en/seedance/2-5/
 lang: en
 checked: 2026-12-19
 ---
 
-**2.6 is out:** Released Dec 16, 2026 with a flagship and 2.6 Flash; 480p is dropped and the flagship adds native 4K; China list prices match 2.5. [**See Seedance 2.6 →**](https://aividcost.com/en/seedance/2-6)
+**2.6 is out:** Released Dec 16, 2026 with a flagship and 2.6 Flash; 480p is dropped and the flagship adds native 4K; the 480p-free lineup is priced from ~$0.102/s (Flash 720p) to ~$1.011/s (flagship 4K). [**See Seedance 2.6 →**](https://aividcost.com/en/seedance/2-6/)
 
-# Seedance 2.5: what it is, price, access and 2.0 comparison
+# Seedance 2.5: price, API access and 2.6 comparison
 
-Seedance 2.5 is ByteDance Seed's video-generation model, released in July 2026 with up to 30 seconds per generation, multi-shot storytelling and native synchronized audio. It was the mainstream Seedance version until 2.6 arrived.
+Seedance 2.5 is ByteDance Seed's video model released Jul 31, 2026: up to 30s per generation, up to 50 references and native synchronized audio. After Seedance 2.6 launched on Dec 16 it became the previous generation, but it remains callable through official APIs and some partner canvases.
 
 Available · 30s output · Token-billed · Previous version
 
@@ -2506,16 +2582,32 @@ Available · 30s output · Token-billed · Previous version
 - **Clip length**: 30 seconds
 - **Inputs**: Text, image, up to 50 references
 - **Audio**: Native synchronized audio, dialogue supported
-- **Price**: Token-billed, ~¥3.74/sec (about ¥37 for 30s)
-- **Where**: Jimeng, Volcengine Ark, LibTV
+- **Price**: Token-billed, about $0.56/sec (converted from ~CNY 3.74/s at 6.7; legacy snapshot); 30s ≈ $17
+- **Where**: Jimeng, BytePlus ModelArk / Volcengine Ark, LibTV
+
+## API access
+
+API access: BytePlus ModelArk globally and Volcengine Ark in China — the same consoles that now serve 2.6, so existing accounts and billing can be reused where 2.5 is still exposed (confirm the model ID in your console). Consumer access is through Jimeng; third-party canvases such as LibTV also call it.
+
+## Same-condition supplier comparison (720p text-to-video with audio)
+
+| Supplier / route | Model & setting | Price at 720p T2V + audio | Verified | Note |
+| --- | --- | --- | --- | --- |
+| **ByteDance official (Volcengine Ark / BytePlus ModelArk)** | Seedance 2.5, 720p text-to-video, native audio | ~$0.56/s (token-billed; converted from ~CNY 3.74/s at 6.7) | Legacy snapshot 2026-08-20 · pending re-check | Legacy list price; 2.6 went live Dec 18 and 2.5 is now the previous generation |
+| **Jimeng (consumer app)** | Seedance 2.5, 720p | Credit membership (from ~$10.3/mo for 725 credits) | 2026-12-19 | No public per-second API rate |
+| **Runway (subscription credits)** | Seedance 2.5, 720p | Included on Pro / Max; per-clip credit rate not published on the pricing page | 2026-12-19 | Billed in 5s increments in-app |
+| **WaveSpeedAI (API aggregator)** | Seedance 2.5 family | Not listed; current listings are Seedance 2.6 Flash $0.144/s and Seedance 2.6 $0.342/s | 2026-12-19 | 2.5 delisted or renamed |
+| **LibTV (third-party canvas)** | Seedance 2.5 | Promo from about $0.03/s (converted from CNY 0.2/s at 6.7) | 2026-12-19 | Consumer canvas, not an API |
+
+Only confirmed sources are listed. Where a supplier does not publish a 720p-with-audio per-second rate it is marked as not published instead of estimated. For current multi-channel 2.6 rates see the Seedance 2.6 page.
 
 ## What a 3-minute episode costs
 
-At ¥3.74/sec a 3-minute (180s) episode costs about ¥673; with 2.5x retries about ¥1,683. For comparison: Seedance 2.6 flagship 1080p is ¥3.7/sec (~¥666 per 3 minutes), 2.6 Flash 1080p is ¥1.2/sec (~¥216), HappyWan ¥216 and MAGI-2 ¥90.
+At about $0.56/s (legacy snapshot, converted from CNY at 6.7) a 3-minute (180s) episode costs about $101; with 2.5× retries about $252. For comparison: Seedance 2.6 Flash 1080p is ~$0.204/s (~$37 per 3 minutes), the 2.6 flagship 1080p is ~$0.622/s (~$112), HappyWan starts at $0.05/s (480p) and MAGI-2 is ~$0.075/s at 1080p.
 
 ## Best for / not for
 
-**Best for:**multi-shot storytelling, short scenes with dialogue, previz before final renders. **Not for:**native 4K and video editing (use Seedance 2.6 flagship); long single-take action (use Kling 4.5 Preview); the tightest budgets (HappyWan ¥1.2/sec or MAGI-2 ¥0.5/sec cost less).
+**Best for:**multi-shot storytelling, short scenes with dialogue, previz before final renders. **Not for:**native 4K and video editing (use Seedance 2.6 flagship); long single-take action (use Kling 4.5 Preview); the tightest budgets (HappyWan from $0.05/s at 480p or MAGI-2 at ~$0.075/s at 1080p cost less).
 
 ## Main differences vs 2.0
 
@@ -2530,7 +2622,7 @@ At ¥3.74/sec a 3-minute (180s) episode costs about ¥673; with 2.5x retries abo
 
 #### Is Seedance 2.6 out, and what does it cost?
 
-Yes. Released Dec 16, 2026 at the Volcengine FORCE conference; API live Dec 18. Flagship 720p ¥1.5/s, 1080p ¥3.7/s, 4K ¥6.0/s; Flash 720p ¥0.6/s, 1080p ¥1.2/s; 480p removed.
+Yes. Released Dec 16, 2026 at the Volcengine FORCE conference; API live Dec 18. BytePlus rates: flagship ~$0.253/s (720p), ~$0.622/s (1080p), ~$1.011/s (4K); Flash ~$0.102/s (720p), ~$0.204/s (1080p); 480p removed.
 
 #### When will Seedance 3.0 be released?
 
@@ -2540,7 +2632,7 @@ No official date. Volcengine president Tan Dai said 3.0 is still in development 
 
 Simplest is Jimeng (jimeng.jianying.com): sign-up credits, consumed per generation. 2.6 is rolling out there.
 
-[← Seedance hub](https://aividcost.com/en/seedance/) [Seedance 2.6](https://aividcost.com/en/seedance/2-6) [Seedance 2.0](https://aividcost.com/en/seedance/2-0) [Pricing](https://aividcost.com/en/pricing)
+[← Seedance hub](https://aividcost.com/en/seedance/) [Seedance 2.6](https://aividcost.com/en/seedance/2-6/) [Seedance 2.0](https://aividcost.com/en/seedance/2-0/) [Pricing](https://aividcost.com/en/pricing)
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.
@@ -2557,11 +2649,11 @@ Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividco
 
 ---
 
-<!-- page: /en/seedance/2-6 -->
+<!-- page: /en/seedance/2-6/ -->
 
 ---
-title: "Seedance 2.6 pricing and specs: ¥1.5–6.0/sec flagship, Flash ¥0.6–1.2 | aividcost"
-canonical: https://aividcost.com/en/seedance/2-6
+title: "Seedance 2.6 Pricing & Specs (2026): Flagship vs Flash Cost per Second | aividcost"
+canonical: https://aividcost.com/en/seedance/2-6/
 lang: en
 checked: 2026-12-19
 ---
@@ -2580,8 +2672,7 @@ Verified · released 12-16 · API live 12-18 · 4–30s with native audio · Che
 | **Resolution** | 720p / 1080p / native 4K (24fps; 10-bit at 1080p and 4K) | 720p / 1080p |
 | **Clip length** | 4–30s, native synchronized audio | 4–30s, native synchronized audio |
 | **Multimodal references** | Up to 50 (30 images + 10 videos + 10 audios) | Up to 20 (10 images + 5 videos + 5 audios) |
-| **China API (Volcengine)** | 720p ¥1.5/s · 1080p ¥3.7/s · 4K ¥6.0/s | 720p ¥0.6/s · 1080p ¥1.2/s |
-| **Global API (BytePlus)** | $0.244 / $0.603 / $0.972 per sec (720p / 1080p / 4K) | $0.097 / $0.194 per sec (720p / 1080p) |
+| **Official API (BytePlus ModelArk)** | ~$0.253 / $0.622 / $1.011 per sec (720p / 1080p / 4K) | ~$0.102 / $0.204 per sec (720p / 1080p) |
 | **480p** | Removed | Removed |
 | **Edit & Extend** | Video editing (Edit) and continuation (Extend) | Video editing (Edit) and continuation (Extend) |
 
@@ -2591,17 +2682,29 @@ Prices: Volcengine Ark and BytePlus ModelArk public list prices, checked 2026-12
 
 - Official line: better instruction following, long-take consistency, high-motion scenes and multimodal editing than 2.5.
 - 480p removed: the flagship covers 720p / 1080p / 4K, Flash covers 720p / 1080p.
-- China list prices match the 2.5 series; Flash costs about one-third to one-sixth of the flagship.
+- Flash costs about one-third to one-sixth of the flagship. Flash at 1080p (~$0.204/s) is cheaper than the flagship at 720p (~$0.253/s).
 - Tasks with video input (edit, extend) add input-video billing on top of the output, so those bills run higher than text-to-video.
 - Official demos focus on character performance and complex action transfer, plus large-scale scene staging.
 
 ## What a 3-minute episode costs
 
-At 1080p list prices: the flagship at ¥3.7/sec means a 3-minute (180s) episode costs about ¥666, or about ¥1,665 with 2.5x retries; Flash at ¥1.2/sec costs about ¥216 per 3-minute episode, or about ¥540 with 2.5x retries. A 30s clip: about ¥111 on the flagship, about ¥36 on Flash.
+At 1080p official rates: the flagship at ~$0.622/s costs about $111.96 for a 3-minute (180s) episode, or about $279.90 with 2.5× retries; Flash at ~$0.204/s costs about $36.72 per 3-minute episode, or about $91.80 with 2.5× retries. A 30s clip: about $18.66 on the flagship, about $6.12 on Flash. At 720p, Flash is ~$0.102/s (3-min ≈ $18.36) and the flagship ~$0.253/s (3-min ≈ $45.54).
 
 **Workflow tips:** Draft and test with 720p Flash, then finish in 1080p or 4K on the flagship. Text or image generation is billed on output length; edit and extend include video input and cost more. Pick the flagship for 4K, heavy reference use or video editing; pick Flash for batch drafts and social content.
 
-[Full pricing table and calculator →](https://aividcost.com/en/pricing) [Compare Seedance 2.5](https://aividcost.com/en/seedance/2-5)
+[Full pricing table and calculator →](https://aividcost.com/en/pricing) [Compare Seedance 2.5](https://aividcost.com/en/seedance/2-5/)
+
+## Verified sources & channel rates
+
+| Source / channel | Rate (720p / 1080p / 4K or per second) | Checked |
+| --- | --- | --- |
+| **BytePlus ModelArk (official)** | Flagship ~$0.253 / $0.622 / $1.011 per sec (720p / 1080p / 4K); Flash ~$0.102 / $0.204 per sec | 2026-12-19 |
+| **WaveSpeedAI (API aggregator)** | Seedance 2.6 Flash $0.144/s; Seedance 2.6 $0.342/s | 2026-12-19 |
+| **OpenRouter** | Route listed; per-second rate not captured in the 2026-12-19 snapshot — verify at checkout | 2026-12-19 |
+| **Yotta** | Route listed; per-second rate not captured in the 2026-12-19 snapshot — verify at checkout | 2026-12-19 |
+| **Revana** | Route listed; per-second rate not captured in the 2026-12-19 snapshot — verify at checkout | 2026-12-19 |
+
+Official rates follow the BytePlus ModelArk list price; WaveSpeedAI is a live aggregator price. OpenRouter, Yotta and Revana were confirmed as routing options in the 2026-12-19 snapshot, but their per-second rates were not captured — check at checkout rather than trusting an estimate.
 
 ## FAQ
 
@@ -2611,7 +2714,7 @@ Announced Dec 16, 2026 at the Volcengine FORCE conference; the API opened Dec 18
 
 #### How much does Seedance 2.6 cost?
 
-China Volcengine list price: flagship 720p ¥1.5/s, 1080p ¥3.7/s, 4K ¥6.0/s; 2.6 Flash 720p ¥0.6/s, 1080p ¥1.2/s; 480p removed. BytePlus: flagship $0.244 / $0.603 / $0.972 per sec, Flash $0.097 / $0.194 per sec. Checked 2026-12-19.
+BytePlus official rates: flagship ~$0.253/s (720p), ~$0.622/s (1080p), ~$1.011/s (4K); 2.6 Flash ~$0.102/s (720p), ~$0.204/s (1080p); 480p removed. Flash 1080p (~$0.204/s) is cheaper than flagship 720p (~$0.253/s). WaveSpeedAI lists Flash at $0.144/s and flagship at $0.342/s. Checked 2026-12-19.
 
 #### Seedance 2.6 or 2.6 Flash?
 
@@ -2621,7 +2724,7 @@ Pick the flagship for native 4K, up to 50 references or frequent video editing; 
 
 Officially: better instruction following, long-take consistency, high-motion scenes and multimodal editing. China list prices are unchanged from the 2.5 series and the 480p tier is removed.
 
-[← Seedance hub](https://aividcost.com/en/seedance/) [Seedance 2.5](https://aividcost.com/en/seedance/2-5) [Seedance 3.0](https://aividcost.com/en/seedance/3-0) [Pricing](https://aividcost.com/en/pricing)
+[← Seedance hub](https://aividcost.com/en/seedance/) [Seedance 2.5](https://aividcost.com/en/seedance/2-5/) [Seedance 3.0](https://aividcost.com/en/seedance/3-0/) [Pricing](https://aividcost.com/en/pricing)
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.
@@ -2638,11 +2741,11 @@ Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividco
 
 ---
 
-<!-- page: /en/seedance/3-0 -->
+<!-- page: /en/seedance/3-0/ -->
 
 ---
 title: "Seedance 3.0 release date: confirmed facts and rumours | aividcost"
-canonical: https://aividcost.com/en/seedance/3-0
+canonical: https://aividcost.com/en/seedance/3-0/
 lang: en
 checked: 2026-12-19
 ---
@@ -2668,7 +2771,7 @@ Announced · not released · Expected early 2027 · No official specs or pricing
 
 Until Seedance 3.0 ships, the available versions are Seedance 2.6 and 2.6 Flash (released Dec 16, 2026; API live Dec 18). Prompts, reference images and workflows built now carry over when 3.0 arrives, so there is no reason to stop production while waiting.
 
-[Seedance 2.6 (latest version) →](https://aividcost.com/en/seedance/2-6) [Per-second costs and 3-minute budget →](https://aividcost.com/en/pricing) [Seedance version history →](https://aividcost.com/en/seedance/)
+[Seedance 2.6 (latest version) →](https://aividcost.com/en/seedance/2-6/) [Per-second costs and 3-minute budget →](https://aividcost.com/en/pricing) [Seedance version history →](https://aividcost.com/en/seedance/)
 
 ## FAQ
 
@@ -2718,7 +2821,7 @@ Seedance is ByteDance Seed's video-generation model family: text or image in, mu
 
 ByteDance Seed · Latest 2.6 · 3.0 announced · Checked 2026-12-19
 
-**Current version:** Seedance 2.6 was released on Dec 16, 2026 and its API went live on Dec 18 (flagship and Flash). 3.0 is still in development, officially expected in early 2027. [**Seedance 2.6 details →**](https://aividcost.com/en/seedance/2-6) · [Seedance 3.0 status →](https://aividcost.com/en/seedance/3-0)
+**Current version:** Seedance 2.6 was released on Dec 16, 2026 and its API went live on Dec 18 (flagship and Flash). 3.0 is still in development, officially expected in early 2027. [**Seedance 2.6 details →**](https://aividcost.com/en/seedance/2-6/) · [Seedance 3.0 status →](https://aividcost.com/en/seedance/3-0/)
 
 ## Version history
 
@@ -2732,9 +2835,9 @@ ByteDance Seed · Latest 2.6 · 3.0 announced · Checked 2026-12-19
 
 ## Price: cost per second
 
-Seedance 2.6 (released Dec 16, API live Dec 18) China Volcengine list price: flagship 720p ¥1.5/s, 1080p ¥3.7/s, 4K ¥6.0/s; 2.6 Flash 720p ¥0.6/s, 1080p ¥1.2/s; 480p removed. The previous 2.5 is publicly cited at about ¥3.74/sec; HappyWan 1080p is ¥1.2/sec and MAGI-2 is ¥0.5/sec.
+Seedance 2.6 (released Dec 16, API live Dec 18) is billed per second: flagship ~$0.253/s at 720p, ~$0.622/s at 1080p and ~$1.011/s at 4K; 2.6 Flash ~$0.102/s at 720p and ~$0.204/s at 1080p. The 480p tier is gone. On BytePlus ModelArk these rates approximate the China Volcengine list after conversion. Seedance 2.5 was publicly cited at about $0.56/s; HappyWan starts at $0.05/s (480p) and MAGI-2 is about $0.075/s at 1080p. Checked 2026-12-19.
 
-[Seedance 2.6 details →](https://aividcost.com/en/seedance/2-6) [Full pricing table →](https://aividcost.com/en/pricing)
+[Seedance 2.6 details →](https://aividcost.com/en/seedance/2-6/) [Full pricing table →](https://aividcost.com/en/pricing)
 
 ## Where to use it
 
@@ -2747,15 +2850,15 @@ Seedance 2.6 (released Dec 16, API live Dec 18) China Volcengine list price: fla
 
 ## Same-budget alternatives
 
-Same-budget options: Kling 4.5 Preview (subscription from ¥58/mo), Veo 3.1 (overseas, ~¥6.43/sec), HappyWan (1080p ¥1.2/sec, level with 2.6 Flash), MAGI-2 (¥0.5/sec).
+Same-budget options: Kling 4.5 Preview (official API from about $0.065/s at 480p; global subscription from $10/mo), Veo 3.1 with audio (~$0.40/s API), HappyWan (from $0.05/s at 480p, $0.20/s at 1080p), MAGI-2 (~$0.075/s at 1080p).
 
-[Kling 4.5 Preview](https://aividcost.com/en/tools/kling-ai/) [Runway](https://aividcost.com/en/tools/runway/) [Jimeng](https://aividcost.com/en/tools/jimeng/) [Seedance 2.0](https://aividcost.com/en/seedance/2-0)
+[Kling 4.5 Preview](https://aividcost.com/en/tools/kling-ai/) [Runway](https://aividcost.com/en/tools/runway/) [Jimeng](https://aividcost.com/en/tools/jimeng/) [Seedance 2.0](https://aividcost.com/en/seedance/2-0/)
 
 ## FAQ
 
 #### Is Seedance 2.6 out, and what does it cost?
 
-Yes. Released Dec 16, 2026 at the Volcengine FORCE conference; API live Dec 18. Flagship 720p ¥1.5/s, 1080p ¥3.7/s, 4K ¥6.0/s; Flash 720p ¥0.6/s, 1080p ¥1.2/s; 480p removed.
+Yes. Released Dec 16, 2026 at the Volcengine FORCE conference; API live Dec 18. BytePlus rates: flagship ~$0.253/s (720p), ~$0.622/s (1080p), ~$1.011/s (4K); Flash ~$0.102/s (720p), ~$0.204/s (1080p); 480p removed.
 
 #### When will Seedance 3.0 be released?
 
@@ -3078,7 +3181,7 @@ Hailuo AI sits in the "Video Generation Models" layer: Dialogue, voice and lip-s
 - **Models / capability**: MiniMax H3 (open-sourced)
 - **Length / cap**: 4–15s / 24fps
 - **Consistency / control**: 12 references · native dual-channel stereo · lip-sync
-- **Pricing**: Global: Standard $9.99 · Pro $34.99 · Master $79.99 · Ultra $124.99 · Max $199.99 per month (China app bills in shells from ¥105/mo)
+- **Pricing**: Global: Standard $9.99 · Pro $34.99 · Master $79.99 · Ultra $124.99 · Max $199.99 per month (China app bills in shells from ~$15.7/mo list)
 - **Free tier**: Daily free quota; starter credit pack
 - **Best for**: Dialogue, voice and lip-sync together; stylized mood pieces
 - **Not for**: Projects needing a longer single take
@@ -3095,7 +3198,7 @@ Hailuo AI sits in the "Video Generation Models" layer: Dialogue, voice and lip-s
 
 #### How much does Hailuo AI cost?
 
-Global: Standard $9.99 · Pro $34.99 · Master $79.99 · Ultra $124.99 · Max $199.99 per month (China app bills in shells from ¥105/mo). Free tier: Daily free quota; starter credit pack.
+Global: Standard $9.99 · Pro $34.99 · Master $79.99 · Ultra $124.99 · Max $199.99 per month (China app bills in shells from ~$15.7/mo list). Free tier: Daily free quota; starter credit pack.
 
 #### What is Hailuo AI best for?
 
@@ -3277,11 +3380,11 @@ checked: 2026-12-19
 
 # What is Jimeng (Dreamina)?
 
-ByteDance's flagship generator: Seedance 2.6 video plus Seedream images, wired into CapCut; from ¥69/mo.
+ByteDance's flagship generator: Seedance 2.6 video plus Seedream images, wired into CapCut; from ~$10.3/mo.
 
-Video Generation Models · ByteDance · Price From ¥69/mo · Verified · Checked 2026-12-18
+Video Generation Models · ByteDance · Price From ~$10.3/mo · Verified · Checked 2026-12-18
 
-- **Pricing**: From ¥69/mo
+- **Pricing**: From ~$10.3/mo
 - **Free tier**: Sign-up credits; unlimited Seedance 2.0 Fast / Mini on Basic and Standard
 - **Best for**: Cinematic shorts
 - **Not for**: Season-long serials (quota is tight)
@@ -3300,7 +3403,7 @@ Jimeng (Dreamina) sits in the "Video Generation Models" layer: Cinematic shorts,
 - **Models / capability**: Seedance 2.6 / Seedream (images)
 - **Length / cap**: 30s per generation
 - **Consistency / control**: Strong character consistency · smart canvas · native CapCut handoff
-- **Pricing**: Basic ¥69/mo (725 credits) · Standard ¥199/mo (2,210) · Advanced ¥998/mo (12,320) · Super ¥4,299/mo (54,600)
+- **Pricing**: Basic ~$10.3/mo (725 credits) · Standard ~$29.7/mo (2,210) · Advanced ~$149/mo (12,320) · Super ~$642/mo (54,600)
 - **Free tier**: Sign-up credits; unlimited Seedance 2.0 Fast / Mini on Basic and Standard
 - **Best for**: Cinematic shorts, multi-shot stories, storyboard previz, short-form social video
 - **Not for**: Season-long serials (quota is tight); teams needing cross-episode asset management
@@ -3317,7 +3420,7 @@ Jimeng (Dreamina) sits in the "Video Generation Models" layer: Cinematic shorts,
 
 #### How much does Jimeng (Dreamina) cost?
 
-Basic ¥69/mo (725 credits) · Standard ¥199/mo (2,210) · Advanced ¥998/mo (12,320) · Super ¥4,299/mo (54,600). Free tier: Sign-up credits; unlimited Seedance 2.0 Fast / Mini on Basic and Standard.
+Basic ~$10.3/mo (725 credits) · Standard ~$29.7/mo (2,210) · Advanced ~$149/mo (12,320) · Super ~$642/mo (54,600). Free tier: Sign-up credits; unlimited Seedance 2.0 Fast / Mini on Basic and Standard.
 
 #### What is Jimeng (Dreamina) best for?
 
@@ -3343,22 +3446,45 @@ Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividco
 <!-- page: /en/tools/kling-ai/ -->
 
 ---
-title: "Kling AI: pricing, free tier and who it is (not) for - aividcost"
+title: "Kling 4.5 Preview Pricing (2026): API Units, Credits & Cost per Clip | aividcost"
 canonical: https://aividcost.com/en/tools/kling-ai/
 lang: en
 checked: 2026-12-19
 ---
 
-# What is Kling AI?
+# Kling 4.5 Preview Pricing (2026): API Units, Credits & Cost per Clip
 
-Kling 4.5 Preview: 45s single-shot generation, dozens of languages, strong camera control.
+The official Kling API bills 4.5 Preview (no input video) in Units: 0.42 Units/s at 480p and 1.57 Units/s at 1080p. At Package 1 pricing of $500 for 3,250 Units (about $0.15386 per Unit) that works out to roughly $0.065/s and $0.242/s. On the global subscription (kling.ai), Pro at $37/mo includes 3,000 credits — 4 credits/s at 480p (about $0.049/s) and 15 credits/s at 1080p (about $0.185/s); Standard starts at $10/mo. The China site (klingai.com) bills in CNY membership tiers with different plans. Note: Preview has no Reference-to-Video and no 720p or 4K tier.
 
-Video Generation Models · Kuaishou · Price From ¥58/mo · Verified · Checked 2026-12-18
+Video Generation Models · Kuaishou · Price From ~$8.7/mo · Verified · Checked 2026-12-18
 
-- **Pricing**: From ¥58/mo
+- **Pricing**: From ~$8.7/mo
 - **Free tier**: Daily credits for non-members
 - **Best for**: Long takes
 - **Not for**: Cross-episode project management
+
+## Kling 4.5 Preview pricing breakdown (no input video)
+
+| Route | 480p | 1080p | Notes |
+| --- | --- | --- | --- |
+| **Official Kling API (Units/s)** | 0.42 Units/s / ≈ $0.065/s | 1.57 Units/s / ≈ $0.242/s | Package 1: $500 / 3,250 Units ≈ $0.15386 per Unit |
+| **Global subscription (kling.ai) — Pro $37/mo** | 4 credits/s / ≈ $0.049/s | 15 credits/s / ≈ $0.185/s | 3,000 credits/mo; Standard starts at $10/mo |
+| **10-second clip** | API $0.65 · sub $0.49 | API $2.42 · sub $1.85 | Output only, 1× ideal |
+| **30-second clip** | API $1.95 · sub $1.47 | API $7.26 · sub $5.55 | Multiply by 2.5 for retries |
+
+Checked 2026-12-19. Subscription cost per second = monthly price ÷ credits × credits per second: $37 ÷ 3,000 = $0.01233 per credit; 4 credits/s → $0.049/s, 15 credits/s → $0.185/s. API cost = Units/s × $0.15386.
+
+## Global (kling.ai) vs China (klingai.com)
+
+|   | Global — kling.ai | China — klingai.com |
+| --- | --- | --- |
+| **Currency & tiers** | USD: Standard from $10/mo; Pro $37/mo for 3,000 credits | CNY: Gold ¥58 (660 credits), Platinum ¥234 (3,000), Diamond ¥586 (8,000), Black Diamond ¥4,049 (57,000) per month |
+| **4.5 Preview credits** | 480p 4 credits/s; 1080p 15 credits/s | Deducted from CNY membership credits; per-second rates can differ from the global plan |
+| **API billing** | Official API bills Units/s: 480p 0.42, 1080p 1.57 | Same Units-based API; settlement currency follows the account region |
+
+**Missing in Preview** No Reference-to-Video, and no 720p or 4K tier — Preview offers 480p and 1080p only. Use Kling 4.0 or another model for those.
+
+China tiers are quoted in CNY (¥) and global tiers in USD ($); do not mix them when comparing costs.
 
 ## Kling AI in detail
 
@@ -3374,7 +3500,7 @@ Kling AI sits in the "Video Generation Models" layer: Long takes, follow/orbit s
 - **Models / capability**: Kling 4.5 Preview / Kling 4.0 / Kling Image 4.0
 - **Length / cap**: 45s single shot (4.5 Preview); 30s native with extension (4.0)
 - **Consistency / control**: 15 multimodal references · 10 keyframes · lip-sync · 16k-token prompts
-- **Pricing**: Gold ¥58 · Platinum ¥234 · Diamond ¥586 · Black Diamond ¥4,049 per month
+- **Pricing**: Gold ~$8.7 · Platinum ~$34.9 · Diamond ~$87.5 · Black Diamond ~$604 per month
 - **Free tier**: Daily credits for non-members
 - **Best for**: Long takes, follow/orbit shots, action scenes, ads, multilingual dialogue for short-drama export
 - **Not for**: Cross-episode project management; purely local deployment
@@ -3389,9 +3515,21 @@ Kling AI sits in the "Video Generation Models" layer: Long takes, follow/orbit s
 
 ## FAQ
 
-#### How much does Kling AI cost?
+#### How much does Kling 4.5 Preview cost?
 
-Gold ¥58 · Platinum ¥234 · Diamond ¥586 · Black Diamond ¥4,049 per month. Free tier: Daily credits for non-members.
+Official API with no input video: 480p 0.42 Units/s (about $0.065/s at $500/3,250 Units) and 1080p 1.57 Units/s (about $0.242/s). Global Pro at $37/mo includes 3,000 credits: 480p 4 credits/s (about $0.049/s), 1080p 15 credits/s (about $0.185/s). Checked 2026-12-19.
+
+#### Does Kling 4.5 Preview have a free tier?
+
+Non-members get daily credits for basic generations; regular use needs a subscription or API top-up.
+
+#### Which resolutions and features does Kling 4.5 Preview support?
+
+Only 480p and 1080p with 45s single takes; there is no Reference-to-Video and no 720p or 4K tier.
+
+#### What is the difference between Kling global and China?
+
+Global kling.ai bills in USD (Standard from $10/mo, Pro $37/mo for 3,000 credits); China klingai.com bills in CNY membership credits (Gold from ¥58/mo). The API bills in Units on both.
 
 #### What is Kling AI best for?
 
@@ -3713,22 +3851,42 @@ Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividco
 <!-- page: /en/tools/tongyi-wanxiang/ -->
 
 ---
-title: "Tongyi Wanxiang: pricing, free tier and who it is (not) for - aividcost"
+title: "Wan 3.0 & HappyWan API Pricing (2026): Cost per Second & Region Rates | aividcost"
 canonical: https://aividcost.com/en/tools/tongyi-wanxiang/
 lang: en
 checked: 2026-12-19
 ---
 
-# What is Tongyi Wanxiang?
+# Wan 3.0 & HappyWan API Pricing (2026): Cost per Second & Region Rates
 
-Alibaba Wan 3.0 and HappyWan; open API, private deployment, 45s output.
+Wan 3.0 is Alibaba's hosted video API on Model Studio — not open weights. In Singapore the standard price is $0.05 / $0.10 / $0.20 per second (480p / 720p / 1080p), and the Prime tier is $0.068 / $0.14 / $0.28. US East and Beijing regions cost less, input video is billed at the same per-second rate, and new accounts get 30 seconds free for 90 days. HappyWan (launched Dec 7, 2026) uses the same Singapore standard rates — $0.05 / $0.10 / $0.20 per second — and differs in maximum clip length (45s) and API surface.
 
-Video Generation Models · Alibaba · Price API from ¥0.3/s · Verified · Checked 2026-12-18
+Video Generation Models · Alibaba · Price API from $0.05/s · Verified · Checked 2026-12-18
 
-- **Pricing**: API from ¥0.3/s
+- **Pricing**: API from $0.05/s
 - **Free tier**: Trial credits
 - **Best for**: E-commerce
 - **Not for**: Non-technical users who want one-click finished clips
+
+## Wan 3.0 vs HappyWan API pricing (USD per second)
+
+| Model | Region / tier | 480p | 720p | 1080p | Notes |
+| --- | --- | --- | --- | --- | --- |
+| **Wan 3.0** | Singapore — Standard | $0.05 | $0.10 | $0.20 | Hosted API, not open weights; input video billed like output |
+| **Wan 3.0** | Singapore — Prime | $0.068 | $0.14 | $0.28 | Priority capacity tier |
+| **HappyWan** | Singapore — Standard | $0.05 | $0.10 | $0.20 | Launched 2026-12-07; up to 45s per clip |
+
+**Wan 3.0** US East / Beijing Lower than Singapore — check the live regional rate in the Model Studio console Region-specific billing
+
+Checked 2026-12-19. Prices are USD on Alibaba Cloud Model Studio. New accounts get 30 seconds of free generation for 90 days. Tasks with video input (edit or extend) add input-video billing on top at the same per-second rate.
+
+## Wan 3.0 vs HappyWan: what is different
+
+- ****What it is****: Wan 3.0 is Alibaba's managed video API on Model Studio; it is **not** an open-weights download. HappyWan is a separate API model aimed at longer single takes and heavy reference use.
+- ****Launch****: HappyWan went live on 2026-12-07; Wan 3.0 is the preceding flagship line.
+- ****Max clip length****: Wan 3.0 up to 30s; HappyWan up to 45s per generation.
+- ****References****: HappyWan accepts up to 70 multimodal references; Wan 3.0 centres on text, image and video editing workflows.
+- ****Billing****: Identical Singapore standard rate ($0.05 / $0.10 / $0.20 per second); input video is billed on both. The Prime tier is listed for Wan 3.0; HappyWan bills at the standard rate.
 
 ## Tongyi Wanxiang in detail
 
@@ -3744,7 +3902,7 @@ Tongyi Wanxiang sits in the "Video Generation Models" layer: E-commerce, enterpr
 - **Models / capability**: Wan 3.0 / HappyWan
 - **Length / cap**: 30s (Wan 3.0); 45s (HappyWan)
 - **Consistency / control**: All-round reference · motion transfer · video editing · private deployment
-- **Pricing**: HappyWan API: ¥0.3 (480p) / ¥0.6 (720p) / ¥1.2 (1080p) per second
+- **Pricing**: Wan 3.0 / HappyWan API: $0.05 (480p) / $0.10 (720p) / $0.20 (1080p) per second (Singapore standard)
 - **Free tier**: Trial credits
 - **Best for**: E-commerce, enterprise marketing, teams needing API or on-prem deployment
 - **Not for**: Non-technical users who want one-click finished clips
@@ -3759,9 +3917,21 @@ Tongyi Wanxiang sits in the "Video Generation Models" layer: E-commerce, enterpr
 
 ## FAQ
 
-#### How much does Tongyi Wanxiang cost?
+#### How much does the Wan 3.0 API cost?
 
-HappyWan API: ¥0.3 (480p) / ¥0.6 (720p) / ¥1.2 (1080p) per second. Free tier: Trial credits.
+In Singapore the standard rate is $0.05 / $0.10 / $0.20 per second (480p / 720p / 1080p) and Prime is $0.068 / $0.14 / $0.28; US East and Beijing cost less. Input video is billed too. Checked 2026-12-19.
+
+#### Is Wan 3.0 open source?
+
+No. Wan 3.0 is offered as a hosted, pay-as-you-go API on Alibaba Cloud Model Studio; there is no open-weights download.
+
+#### What is the difference between HappyWan and Wan 3.0?
+
+HappyWan launched on 2026-12-07 at the same Singapore standard rates ($0.05 / $0.10 / $0.20 per second) but supports up to 45s per clip and up to 70 multimodal references; Wan 3.0 tops out at 30s.
+
+#### Is there a free tier for Wan 3.0 or HappyWan?
+
+Yes: new accounts get 30 seconds of free generation valid for 90 days.
 
 #### What is Tongyi Wanxiang best for?
 
@@ -4031,7 +4201,7 @@ Seedance 2.5 and Kling 4.5 Preview are the two strongest Chinese video models ri
 
 ## Related
 
-[Seedance hub](https://aividcost.com/en/seedance/) [Seedance 2.5](https://aividcost.com/en/seedance/2-5) [Kling detail](https://aividcost.com/en/tools/kling-ai/) [Pricing](https://aividcost.com/en/pricing)
+[Seedance hub](https://aividcost.com/en/seedance/) [Seedance 2.5](https://aividcost.com/en/seedance/2-5/) [Kling detail](https://aividcost.com/en/tools/kling-ai/) [Pricing](https://aividcost.com/en/pricing)
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.
@@ -4082,7 +4252,7 @@ First clip at $0 · ¥0 per episode (within free tiers) · First clip: 1–2 hou
 - Tags: Seedance / Free tier
 - Strength: Multi-shot narrative and anime-grade visuals, tied into CapCut
 - Watch out: Seedance queues run long at peak; free tier is watermarked
-- Pricing: Basic ¥69/mo (725 credits) · Standard ¥199/mo (2,210) · Advanced ¥998/mo (12,320) · Super ¥4,299/mo (54,600)
+- Pricing: Basic ~$10.3/mo (725 credits) · Standard ~$29.7/mo (2,210) · Advanced ~$149/mo (12,320) · Super ~$642/mo (54,600)
 - Free tier: Sign-up credits; unlimited Seedance 2.0 Fast / Mini on Basic and Standard
 - Recent update: 12-18 Seedance 2.6 now available
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/jimeng/) · [jimeng.jianying.com](https://jimeng.jianying.com)
@@ -4101,7 +4271,7 @@ First clip at $0 · ¥0 per episode (within free tiers) · First clip: 1–2 hou
 - Tags: H3 / Free tier
 - Strength: High-motion action and native stereo audio
 - Watch out: Audio is a relative weak spot; dub separately
-- Pricing: Global: Standard $9.99 · Pro $34.99 · Master $79.99 · Ultra $124.99 · Max $199.99 per month (China app bills in shells from ¥105/mo)
+- Pricing: Global: Standard $9.99 · Pro $34.99 · Master $79.99 · Ultra $124.99 · Max $199.99 per month (China app bills in shells from ~$15.7/mo list)
 - Free tier: Daily free quota; starter credit pack
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/hailuo-ai/) · [hailuoai.com](https://hailuoai.com)
 
@@ -4173,7 +4343,7 @@ One or two people paying subscriptions for reliable output: Kling for hero shots
 - Site Perk: Daily check-in credits
 - Tags: Free tier
 - Strength: Long scripts to episodes, character sheets and smart previz
-- Watch out: ¥39 first month, then ¥79/mo; limited customisation
+- Watch out: ~$5.8 first month, then ~$11.8/mo; limited customisation
 - Pricing: ~$5.8 first mo. Full plan list on the vendor site.
 - Free tier: 每日签到赠积分（约 66/日）
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [xiaoyunque.com](https://www.xiaoyunque.com)
@@ -4192,7 +4362,7 @@ One or two people paying subscriptions for reliable output: Kling for hero shots
 - Tags: Kling 4.5 Preview / Free tier
 - Strength: Large motion, stable long takes and native 4K realism
 - Watch out: Peak-hour queues; high-quality modes burn credits fast
-- Pricing: Gold ¥58 · Platinum ¥234 · Diamond ¥586 · Black Diamond ¥4,049 per month
+- Pricing: Gold ~$8.7 · Platinum ~$34.9 · Diamond ~$87.5 · Black Diamond ~$604 per month
 - Free tier: Daily credits for non-members
 - Recent update: 12-14 Kling 4.5 Preview released
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/kling-ai/) · [klingai.com](https://klingai.com)
@@ -4202,7 +4372,7 @@ One or two people paying subscriptions for reliable output: Kling for hero shots
 - Tags: H3 / Free tier
 - Strength: High-motion action and native stereo audio
 - Watch out: Audio is a relative weak spot; dub separately
-- Pricing: Global: Standard $9.99 · Pro $34.99 · Master $79.99 · Ultra $124.99 · Max $199.99 per month (China app bills in shells from ¥105/mo)
+- Pricing: Global: Standard $9.99 · Pro $34.99 · Master $79.99 · Ultra $124.99 · Max $199.99 per month (China app bills in shells from ~$15.7/mo list)
 - Free tier: Daily free quota; starter credit pack
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/hailuo-ai/) · [hailuoai.com](https://hailuoai.com)
 
@@ -4310,7 +4480,9 @@ checked: 2026-12-19
 
 - **MAGI-2** ¥0.5/秒 × 450 秒 → ¥225（最低） https://aividcost.com/pricing
 - **可灵 API** ¥0.6–1.2/秒 × 450 秒 → ¥270–540（+¥45） https://aividcost.com/pricing
-- **Seedance 2.6 Flash** ¥1.2/秒 × 450 秒 → ¥540（+¥315） https://aividcost.com/seedance/2-6
+- **Seedance 2.6 Flash** ¥1.2/秒 × 450 秒 → ¥540（+¥315） https://aividcost.com/seedance/2-6/
+
+当前最低单秒价：HappyWan 480p ¥0.3/秒起（1080p 最低 MAGI-2 ¥0.5/秒）。3 分钟（180 秒）成片：最低档 1× 约 ¥54、2.5× 重试约 ¥135；1080p 最低档 1× 约 ¥90、2.5× 重试约 ¥225。[**查看完整价格对照与测算 →**](https://aividcost.com/pricing)
 
 7 日更新
 
@@ -5164,16 +5336,16 @@ checked: 2026-12-19
 
 ---
 
-<!-- page: /seedance/2-0 -->
+<!-- page: /seedance/2-0/ -->
 
 ---
 title: "Seedance 2.0 参数与版本说明（旧版）｜aividcost"
-canonical: https://aividcost.com/seedance/2-0
+canonical: https://aividcost.com/seedance/2-0/
 lang: zh-CN
 checked: 2026-12-19
 ---
 
-**注意：** 2.6 已发布（12-16 发布、12-18 上线 API），当前最新版本。 [**查看 Seedance 2.6 →**](https://aividcost.com/seedance/2-6)
+**注意：** 2.6 已发布（12-16 发布、12-18 上线 API），当前最新版本。 [**查看 Seedance 2.6 →**](https://aividcost.com/seedance/2-6/)
 
 # Seedance 2.0：已进入维护期的旧版本
 
@@ -5183,7 +5355,7 @@ checked: 2026-12-19
 
 仍有用户查询 Seedance 2.0 的参数与历史价格。本页保留原始信息以便对照版本差异；新项目建议使用 2.6。
 
-[→ Seedance 2.6](https://aividcost.com/seedance/2-6) [Seedance 2.5](https://aividcost.com/seedance/2-5) [Seedance 总览](https://aividcost.com/seedance/)
+[→ Seedance 2.6](https://aividcost.com/seedance/2-6/) [Seedance 2.5](https://aividcost.com/seedance/2-5/) [Seedance 总览](https://aividcost.com/seedance/)
 
 - **独立人工核验**: 价格与免费额度按官网公开页逐项核对，链接分「已核验 / 未检测 / 待核验」三态，不售卖排名。
 - **更新节奏**: Seedance 2.6 / 3.0 等版本变动 24 小时内更新；价格核对日期标注在每张卡片与价格页。
@@ -5200,20 +5372,20 @@ checked: 2026-12-19
 
 ---
 
-<!-- page: /seedance/2-5 -->
+<!-- page: /seedance/2-5/ -->
 
 ---
 title: "Seedance 2.5 是什么？价格（¥3.74/秒）与 2.0、2.6 对比｜aividcost"
-canonical: https://aividcost.com/seedance/2-5
+canonical: https://aividcost.com/seedance/2-5/
 lang: zh-CN
 checked: 2026-12-19
 ---
 
-**2.6 已发布：** 2026-12-16 发布旗舰版与 2.6 Flash，取消 480p，旗舰版支持原生 4K；国内刊例价与 2.5 持平。 [**查看 Seedance 2.6 →**](https://aividcost.com/seedance/2-6)
+**2.6 已发布：** 2026-12-16 发布旗舰版与 2.6 Flash，取消 480p，旗舰版支持原生 4K；国内刊例价与 2.5 持平。 [**查看 Seedance 2.6 →**](https://aividcost.com/seedance/2-6/)
 
 # Seedance 2.5 是什么？价格、入口与 2.0 对比
 
-Seedance 2.5 是字节跳动 Seed 的视频生成模型，2026 年 7 月上线，单次最长 30 秒，支持多镜头叙事与原生音画同步。2.6 发布前它是 Seedance 系列的主力版本。
+Seedance 2.5 是字节跳动 Seed 于 2026-07-31 发布的视频模型：单次最长 30 秒、最多 50 个参考、原生音画同步。2026-12-16 发布 2.6 后它退居上一代，但仍可通过官方 API 与部分第三方工作台调用。
 
 在运行 · 30 秒直出 · 按 token 计费 · 上一代版本
 
@@ -5224,15 +5396,31 @@ Seedance 2.5 是字节跳动 Seed 的视频生成模型，2026 年 7 月上线�
 - **输入**: 文本、图片、参考素材（最多 50 个）
 - **音画**: 原生音画同步，支持对白
 - **价格**: 按 token 计费，约 ¥3.74/秒（30 秒约 ¥37.4）
-- **可用入口**: 即梦、火山引擎方舟、LibTV
+- **可用入口**: 即梦、火山引擎方舟（BytePlus ModelArk）、LibTV
+
+## API 接入入口
+
+API 接入：全球走 BytePlus ModelArk、国内走火山引擎方舟——与现在提供 2.6 的是同一套控制台，老项目可沿用既有模型 ID 与计费账号（以控制台是否仍开放 2.5 为准）。个人入口为即梦，第三方画布如 LibTV 也可调用。
+
+## 同条件供应商对比（720p 文生视频 + 音频）
+
+| 供应商 / 渠道 | 模型与条件 | 720p 文生视频 + 音频单价 | 核验日期 | 说明 |
+| --- | --- | --- | --- | --- |
+| **字节官方（火山引擎方舟 / BytePlus ModelArk）** | Seedance 2.5，720p 文生视频，原生音频 | 约 $0.56/秒（按 token 计费，约 ¥3.74/秒换算） | 旧快照 2026-08-20 · 待复核 | 旧刊例；2.6 已于 12-18 上线，2.5 退居上一代 |
+| **即梦（个人入口）** | Seedance 2.5，720p | 订阅积分制（约 $10.3/月起，725 积分） | 2026-12-19 | 不公开 API 单秒价 |
+| **Runway（订阅积分）** | Seedance 2.5，720p | 含在 Pro / Max 套餐内，价格页未公开单条积分 | 2026-12-19 | 站内按 5 秒扣积分口径执行 |
+| **WaveSpeedAI（API 聚合）** | Seedance 2.5 系列 | 未列出；当前在售 2.6 Flash $0.144/秒、2.6 $0.342/秒 | 2026-12-19 | 2.5 已下架或改名 |
+| **LibTV（第三方画布）** | Seedance 2.5 | 促销期低至约 $0.03/秒（¥0.2/秒） | 2026-12-19 | 面向个人画布，不是 API |
+
+只列已确认来源；未公开 720p 音频单秒价的渠道如实标注，不做估算。2.6 的最新多渠道报价见 Seedance 2.6 页面。
 
 ## 一集 3 分钟要多少钱
 
-按 ¥3.74/秒算，3 分钟（180 秒）约 ¥673；按 2.5 次重试约 ¥1,683。作为对比：Seedance 2.6 旗舰版 1080p ¥3.7/秒（3 分钟约 ¥666），2.6 Flash 1080p ¥1.2/秒（约 ¥216），HappyWan ¥216、MAGI-2 ¥90。
+按约 ¥3.74/秒（旧快照）算，3 分钟（180 秒）约 ¥673；按 2.5 次重试约 ¥1,683。作为对比：Seedance 2.6 Flash 1080p ¥1.2/秒（3 分钟约 ¥216），2.6 旗舰版 1080p ¥3.7/秒（约 ¥666），HappyWan 480p 起 ¥0.3/秒，MAGI-2 1080p ¥0.5/秒。
 
 ## 适合 / 不适合
 
-**适合：**多镜头叙事、带对白剧情短片、先做分镜预演再生成。 **不适合：**原生 4K 与视频编辑（改选 Seedance 2.6 旗舰版）；长单镜动作戏（改选 Kling 4.5 Preview）；预算极紧的批量铺量（HappyWan ¥1.2/秒、MAGI-2 ¥0.5/秒更省）。
+**适合：**多镜头叙事、带对白剧情短片、先做分镜预演再生成。 **不适合：**原生 4K 与视频编辑（改选 Seedance 2.6 旗舰版）；长单镜动作戏（改选 Kling 4.5 Preview）；预算极紧的批量铺量（HappyWan 480p 起 ¥0.3/秒、MAGI-2 1080p ¥0.5/秒更省）。
 
 ## 与 2.0 的主要差别
 
@@ -5247,7 +5435,7 @@ Seedance 2.5 是字节跳动 Seed 的视频生成模型，2026 年 7 月上线�
 
 #### Seedance 2.6 发布了吗？多少钱？
 
-已发布：2026-12-16 在火山引擎 FORCE 大会发布，12-18 上线 API。旗舰版 720p ¥1.5/秒、1080p ¥3.7/秒、4K ¥6.0/秒；Flash 720p ¥0.6/秒、1080p ¥1.2/秒，取消 480p。
+已发布：2026-12-16 在火山引擎 FORCE 大会发布，12-18 上线 API。海外 BytePlus 口径：旗舰版 720p 约 $0.253/秒、1080p 约 $0.622/秒、4K 约 $1.011/秒；Flash 720p 约 $0.102/秒、1080p 约 $0.204/秒，取消 480p。国内火山引擎固定刊例为旗舰版 ¥1.5 / ¥3.7 / ¥6.0 每秒，Flash ¥0.6 / ¥1.2 每秒。
 
 #### Seedance 3.0 什么时候发布？
 
@@ -5257,7 +5445,7 @@ Seedance 2.5 是字节跳动 Seed 的视频生成模型，2026 年 7 月上线�
 
 最直接是即梦（jimeng.jianying.com），注册送积分，按积分消耗；2.6 已陆续上架。
 
-[← Seedance 总览](https://aividcost.com/seedance/) [Seedance 2.6](https://aividcost.com/seedance/2-6) [Seedance 2.0](https://aividcost.com/seedance/2-0) [价格对照](https://aividcost.com/pricing)
+[← Seedance 总览](https://aividcost.com/seedance/) [Seedance 2.6](https://aividcost.com/seedance/2-6/) [Seedance 2.0](https://aividcost.com/seedance/2-0/) [价格对照](https://aividcost.com/pricing)
 
 - **独立人工核验**: 价格与免费额度按官网公开页逐项核对，链接分「已核验 / 未检测 / 待核验」三态，不售卖排名。
 - **更新节奏**: Seedance 2.6 / 3.0 等版本变动 24 小时内更新；价格核对日期标注在每张卡片与价格页。
@@ -5274,11 +5462,11 @@ Seedance 2.5 是字节跳动 Seed 的视频生成模型，2026 年 7 月上线�
 
 ---
 
-<!-- page: /seedance/2-6 -->
+<!-- page: /seedance/2-6/ -->
 
 ---
 title: "Seedance 2.6 价格与参数：旗舰版 ¥1.5–6.0/秒，Flash ¥0.6/1.2｜aividcost"
-canonical: https://aividcost.com/seedance/2-6
+canonical: https://aividcost.com/seedance/2-6/
 lang: zh-CN
 checked: 2026-12-19
 ---
@@ -5298,7 +5486,7 @@ Seedance 2.6 是字节跳动 Seed 于 2026 年 12 月 16 日在火山引擎 FORC
 | **单次时长** | 4–30 秒，原生音画同步 | 4–30 秒，原生音画同步 |
 | **多模态参考** | 最多 50 个（30 图 + 10 视频 + 10 音频） | 最多 20 个（10 图 + 5 视频 + 5 音频） |
 | **国内 API（火山引擎）** | 720p ¥1.5/秒 · 1080p ¥3.7/秒 · 4K ¥6.0/秒 | 720p ¥0.6/秒 · 1080p ¥1.2/秒 |
-| **海外 API（BytePlus）** | $0.244 / $0.603 / $0.972 每秒（720p / 1080p / 4K） | $0.097 / $0.194 每秒（720p / 1080p） |
+| **海外 API（BytePlus / OpenRouter / Yotta / WaveSpeedAI / Revana 等渠道）** | 约 $0.253 / $0.622 / $1.011 每秒（720p / 1080p / 4K） | 约 $0.102 / $0.204 每秒（720p / 1080p） |
 | **480p** | 已取消 | 已取消 |
 | **编辑与续写** | 支持视频编辑（Edit）与续写（Extend） | 支持视频编辑（Edit）与续写（Extend） |
 
@@ -5308,7 +5496,7 @@ Seedance 2.6 是字节跳动 Seed 于 2026 年 12 月 16 日在火山引擎 FORC
 
 - 官方口径：指令遵循、长镜头一致性、高动态画面与多模态编辑较 2.5 全面提升。
 - 取消 480p：旗舰版 720p / 1080p / 4K，Flash 720p / 1080p。
-- 国内 API 刊例价与 2.5 系列持平；Flash 约为旗舰版的三分之一到六分之一。
+- 国内 API 刊例价与 2.5 系列持平；Flash 约为旗舰版的三分之一到六分之一。Flash 1080p（约 $0.204/秒）比旗舰版 720p（约 $0.253/秒）更便宜。
 - 含视频输入（编辑、续写）的任务会叠加输入视频的计费，账单高于纯文生视频。
 - 官方演示与媒体实测集中在人物情绪表演、复杂动作迁移与大规模场面调度。
 
@@ -5318,7 +5506,19 @@ Seedance 2.6 是字节跳动 Seed 于 2026 年 12 月 16 日在火山引擎 FORC
 
 **工作流建议：** 先用 720p Flash 试镜与抽卡，定稿后再用旗舰版出 1080p 或 4K。 纯生成任务按输出时长计费；编辑与续写含视频输入，费用更高。 需要 4K、复杂参考或视频编辑选旗舰版；批量出稿、社交内容选 Flash。
 
-[完整价格对照与测算 →](https://aividcost.com/pricing) [对比 Seedance 2.5](https://aividcost.com/seedance/2-5)
+[完整价格对照与测算 →](https://aividcost.com/pricing) [对比 Seedance 2.5](https://aividcost.com/seedance/2-5/)
+
+## 已核验来源与各渠道报价
+
+| 来源 / 渠道 | 报价（每 720p / 1080p / 4K 或单秒） | 核验日期 |
+| --- | --- | --- |
+| **BytePlus ModelArk（官方）** | 旗舰版约 $0.253 / $0.622 / $1.011 每秒（720p / 1080p / 4K）；Flash 约 $0.102 / $0.204 每秒 | 2026-12-19 |
+| **WaveSpeedAI（API 聚合）** | Seedance 2.6 Flash $0.144/秒；Seedance 2.6 $0.342/秒 | 2026-12-19 |
+| **OpenRouter** | 已列出路由；单秒价未在 2026-12-19 快照中抓到，结算页为准 | 2026-12-19 |
+| **Yotta** | 已列出路由；单秒价未在 2026-12-19 快照中抓到，结算页为准 | 2026-12-19 |
+| **Revana** | 已列出路由；单秒价未在 2026-12-19 快照中抓到，结算页为准 | 2026-12-19 |
+
+官方价以 BytePlus ModelArk 刊例为基准；WaveSpeedAI 为聚合渠道实价；OpenRouter / Yotta / Revana 在 2026-12-19 快照中只确认了路由，未抓到单秒价，按结账页为准，不做估算。
 
 ## FAQ
 
@@ -5328,7 +5528,7 @@ Seedance 2.6 是字节跳动 Seed 于 2026 年 12 月 16 日在火山引擎 FORC
 
 #### Seedance 2.6 多少钱？
 
-国内火山引擎刊例：旗舰版 720p ¥1.5/秒、1080p ¥3.7/秒、4K ¥6.0/秒；2.6 Flash 720p ¥0.6/秒、1080p ¥1.2/秒，取消 480p。海外 BytePlus：旗舰版 $0.244 / $0.603 / $0.972 每秒，Flash $0.097 / $0.194 每秒。核对于 2026-12-19。
+海外 BytePlus 口径：旗舰版 720p 约 $0.253/秒、1080p 约 $0.622/秒、4K 约 $1.011/秒；2.6 Flash 720p 约 $0.102/秒、1080p 约 $0.204/秒，取消 480p。国内火山引擎固定刊例：旗舰版 ¥1.5 / ¥3.7 / ¥6.0 每秒，Flash ¥0.6 / ¥1.2 每秒。核对于 2026-12-19。
 
 #### Seedance 2.6 和 2.6 Flash 怎么选？
 
@@ -5338,7 +5538,7 @@ Seedance 2.6 是字节跳动 Seed 于 2026 年 12 月 16 日在火山引擎 FORC
 
 官方口径为指令遵循、长镜头一致性、高动态画面与多模态编辑的提升；国内刊例价与 2.5 系列持平，并取消 480p 档位。
 
-[← Seedance 总览](https://aividcost.com/seedance/) [Seedance 2.5](https://aividcost.com/seedance/2-5) [Seedance 3.0](https://aividcost.com/seedance/3-0) [价格对照](https://aividcost.com/pricing)
+[← Seedance 总览](https://aividcost.com/seedance/) [Seedance 2.5](https://aividcost.com/seedance/2-5/) [Seedance 3.0](https://aividcost.com/seedance/3-0/) [价格对照](https://aividcost.com/pricing)
 
 - **独立人工核验**: 价格与免费额度按官网公开页逐项核对，链接分「已核验 / 未检测 / 待核验」三态，不售卖排名。
 - **更新节奏**: Seedance 2.6 / 3.0 等版本变动 24 小时内更新；价格核对日期标注在每张卡片与价格页。
@@ -5355,11 +5555,11 @@ Seedance 2.6 是字节跳动 Seed 于 2026 年 12 月 16 日在火山引擎 FORC
 
 ---
 
-<!-- page: /seedance/3-0 -->
+<!-- page: /seedance/3-0/ -->
 
 ---
 title: "Seedance 3.0 什么时候发布？已确认信息与传闻核对｜aividcost"
-canonical: https://aividcost.com/seedance/3-0
+canonical: https://aividcost.com/seedance/3-0/
 lang: zh-CN
 checked: 2026-12-19
 ---
@@ -5385,7 +5585,7 @@ checked: 2026-12-19
 
 Seedance 3.0 发布前，可用版本为 Seedance 2.6 与 2.6 Flash（2026-12-16 发布，12-18 上线 API）。现在积累的提示词、参考图与工作流在 3.0 发布后仍可复用，不必为等待新版本停工。
 
-[Seedance 2.6（最新版本）→](https://aividcost.com/seedance/2-6) [单秒成本与 3 分钟测算 →](https://aividcost.com/pricing) [Seedance 版本总览 →](https://aividcost.com/seedance/)
+[Seedance 2.6（最新版本）→](https://aividcost.com/seedance/2-6/) [单秒成本与 3 分钟测算 →](https://aividcost.com/pricing) [Seedance 版本总览 →](https://aividcost.com/seedance/)
 
 ## FAQ
 
@@ -5435,7 +5635,7 @@ Seedance 是字节跳动 Seed 团队的视频生成模型系列：从文字或�
 
 字节跳动 Seed · 最新 2.6 · 3.0 预告 · 核对 2026-12-19
 
-**当前版本：** Seedance 2.6 已于 2026-12-16 发布、12-18 上线 API（旗舰版与 Flash 两档）。3.0 仍处于开发中，官方口径为 2027 年初。 [**查看 Seedance 2.6 →**](https://aividcost.com/seedance/2-6) · [查看 Seedance 3.0 进展 →](https://aividcost.com/seedance/3-0)
+**当前版本：** Seedance 2.6 已于 2026-12-16 发布、12-18 上线 API（旗舰版与 Flash 两档）。3.0 仍处于开发中，官方口径为 2027 年初。 [**查看 Seedance 2.6 →**](https://aividcost.com/seedance/2-6/) · [查看 Seedance 3.0 进展 →](https://aividcost.com/seedance/3-0/)
 
 ## 版本演进
 
@@ -5449,9 +5649,9 @@ Seedance 是字节跳动 Seed 团队的视频生成模型系列：从文字或�
 
 ## 价格：每秒多少钱
 
-Seedance 2.6（12-16 发布，12-18 上线 API）火山引擎国内刊例：旗舰版 720p ¥1.5/秒、1080p ¥3.7/秒、4K ¥6.0/秒；2.6 Flash 720p ¥0.6/秒、1080p ¥1.2/秒；取消 480p。上一代 2.5 的公开口径约 ¥3.74/秒，HappyWan 1080p 为 ¥1.2/秒，MAGI-2 为 ¥0.5/秒。
+Seedance 2.6（12-16 发布，12-18 上线 API）官方按秒计费：旗舰版 720p 约 $0.253/秒、1080p 约 $0.622/秒、4K 约 $1.011/秒；2.6 Flash 720p 约 $0.102/秒、1080p 约 $0.204/秒。海外 BytePlus 与国内火山引擎刊例换算后接近（国内固定刊例：旗舰版 ¥1.5 / ¥3.7 / ¥6.0 每秒，Flash ¥0.6 / ¥1.2 每秒），取消 480p。上一代 2.5 的公开口径约 $0.56/秒（¥3.74/秒）；HappyWan 480p 起 $0.05/秒，MAGI-2 1080p 约 $0.075/秒。核对于 2026-12-19。
 
-[查看 Seedance 2.6 →](https://aividcost.com/seedance/2-6) [完整价格对照 →](https://aividcost.com/pricing)
+[查看 Seedance 2.6 →](https://aividcost.com/seedance/2-6/) [完整价格对照 →](https://aividcost.com/pricing)
 
 ## 在哪里用
 
@@ -5464,15 +5664,15 @@ Seedance 2.6（12-16 发布，12-18 上线 API）火山引擎国内刊例：旗�
 
 ## 同价位替代
 
-同价位对比：Kling 4.5 Preview（订阅制，黄金会员 ¥58/月）、Veo 3.1（海外，约 ¥6.43/秒）、HappyWan（1080p ¥1.2/秒，与 2.6 Flash 持平）、MAGI-2（¥0.5/秒）。
+同价位对比：Kling 4.5 Preview（官方 API 480p 约 $0.065/秒起；全球订阅 $10/月起）、Veo 3.1（带音频 API 约 $0.40/秒）、HappyWan（480p 起 $0.05/秒，1080p $0.20/秒）、MAGI-2（1080p 约 $0.075/秒）。
 
-[Kling 4.5 Preview](https://aividcost.com/tools/kling-ai/) [Runway](https://aividcost.com/tools/runway/) [即梦](https://aividcost.com/tools/jimeng/) [Seedance 2.0](https://aividcost.com/seedance/2-0)
+[Kling 4.5 Preview](https://aividcost.com/tools/kling-ai/) [Runway](https://aividcost.com/tools/runway/) [即梦](https://aividcost.com/tools/jimeng/) [Seedance 2.0](https://aividcost.com/seedance/2-0/)
 
 ## FAQ
 
 #### Seedance 2.6 发布了吗？多少钱？
 
-已发布：2026-12-16 在火山引擎 FORCE 大会发布，12-18 上线 API。旗舰版 720p ¥1.5/秒、1080p ¥3.7/秒、4K ¥6.0/秒；Flash 720p ¥0.6/秒、1080p ¥1.2/秒，取消 480p。
+已发布：2026-12-16 在火山引擎 FORCE 大会发布，12-18 上线 API。海外 BytePlus 口径：旗舰版 720p 约 $0.253/秒、1080p 约 $0.622/秒、4K 约 $1.011/秒；Flash 720p 约 $0.102/秒、1080p 约 $0.204/秒，取消 480p。国内火山引擎固定刊例为旗舰版 ¥1.5 / ¥3.7 / ¥6.0 每秒，Flash ¥0.6 / ¥1.2 每秒。
 
 #### Seedance 3.0 什么时候发布？
 
@@ -6060,15 +6260,15 @@ jimeng.jianying.com。2026 年一季度月活 1352.5 万、下载量 558.9 万�
 <!-- page: /tools/kling-ai/ -->
 
 ---
-title: "可灵 AI 是什么？价格、免费额度与适用场景 - aividcost"
+title: "可灵 AI Kling 4.5 Preview 价格（2026）：API Units、积分与单条成本｜aividcost"
 canonical: https://aividcost.com/tools/kling-ai/
 lang: zh-CN
 checked: 2026-12-19
 ---
 
-# 可灵 AI 是什么？
+# Kling 4.5 Preview 价格（2026）：API Units、订阅积分与单条成本
 
-2026-12-14 发布 4.5 Preview：单次直出 45 秒，支持 16000 token 的复杂提示词与数十种方言、口音，提供样片模式（先以 480p 验证创意，再输出 1080p）。全球用户超过 4500 万。
+官方 Kling API 对 4.5 Preview（无输入视频）按 Units 计费：480p 0.42 Units/s、1080p 1.57 Units/s。按 Package 1 的 $500 / 3,250 Units（约 $0.15386/Unit）折算，约 $0.065/s 与 $0.242/s。海外订阅（kling.ai）Pro 档 $37/月含 3,000 积分：480p 4 积分/s（约 $0.049/s）、1080p 15 积分/s（约 $0.185/s），Standard $10/月起。国内站（klingai.com）以人民币会员与灵感值计费，档位不同。注意：Preview 不含 Reference-to-Video，也没有 720p 与 4K 档位。
 
 视频生成模型 · 快手 · 定价 ¥58/月起 · 已核验 · 最后核对 2026-12-18
 
@@ -6076,6 +6276,29 @@ checked: 2026-12-19
 - **免费额度**: 非会员每日赠送灵感值
 - **最适合**: 长镜头
 - **不适合**: 需要跨集成片管理
+
+## Kling 4.5 Preview 价格拆解（无输入视频）
+
+| 渠道 | 480p | 1080p | 说明 |
+| --- | --- | --- | --- |
+| **官方 Kling API（Units/s）** | 0.42 Units/s / 约 $0.065/s | 1.57 Units/s / 约 $0.242/s | Package 1：$500 / 3,250 Units ≈ $0.15386/Unit |
+| **海外订阅（kling.ai）Pro $37/月** | 4 积分/s / 约 $0.049/s | 15 积分/s / 约 $0.185/s | 3,000 积分/月；Standard $10/月起 |
+| **10 秒单条** | API $0.65 · 订阅 $0.49 | API $2.42 · 订阅 $1.85 | 仅输出，1× 理想值 |
+| **30 秒单条** | API $1.95 · 订阅 $1.47 | API $7.26 · 订阅 $5.55 | 重试预算按 2.5× 估算 |
+
+核对于 2026-12-19。订阅单秒成本 = 月费 ÷ 积分数 × 每秒积分：$37 ÷ 3,000 = $0.01233/积分；4 积分/s → $0.049/s，15 积分/s → $0.185/s。API 成本 = Units/s × $0.15386。
+
+## 海外（kling.ai）与国内（klingai.com）差异
+
+|   | 海外 — kling.ai | 国内 — klingai.com |
+| --- | --- | --- |
+| **币种与档位** | 美元：Standard $10/月起；Pro $37/月含 3,000 积分 | 人民币：黄金 ¥58（660 灵感值）、铂金 ¥234（3,000）、钻石 ¥586（8,000）、黑钻 ¥4,049（57,000）每月 |
+| **4.5 Preview 积分** | 480p 4 积分/s；1080p 15 积分/s | 按人民币会员灵感值扣，单价可能与海外方案不同 |
+| **API 计费** | 官方 API 按 Units/s：480p 0.42、1080p 1.57 | 同一套 Units API，结算币种随账号区域 |
+
+**Preview 缺失能力** 不含 Reference-to-Video，也没有 720p 与 4K 档位（仅 480p / 1080p）；需要这些能力请用 Kling 4.0 或其他模型。
+
+国内档位以人民币（¥）计，海外档位以美元（$）计，比较时不要混用。
 
 ## 可灵 AI 详细介绍
 
@@ -6106,9 +6329,21 @@ klingai.com。4.5 Preview 于 2026-12-14 发布：45 秒直出、数十种语言
 
 ## 常见问题
 
-#### 可灵 AI 多少钱？
+#### Kling 4.5 Preview 多少钱？
 
-黄金 ¥58（660 灵感值） · 铂金 ¥234（3,000） 钻石 ¥586（8,000） · 黑钻 ¥4,049（57,000） 首购首月 7 折；新客 7 天试用 ¥5.99 起。免费额度：非会员每日赠送灵感值。
+官方 API（无输入视频）：480p 0.42 Units/s（按 $500/3,250 Units 折算约 $0.065/s），1080p 1.57 Units/s（约 $0.242/s）。海外订阅 Pro $37/月含 3,000 积分：480p 4 积分/s（约 $0.049/s）、1080p 15 积分/s（约 $0.185/s）。核对于 2026-12-19。
+
+#### Kling 4.5 Preview 有免费额度吗？
+
+非会员每日赠送灵感值，可体验基础生成；高频使用需要订阅或 API 充值。
+
+#### Kling 4.5 Preview 支持哪些分辨率与能力？
+
+只提供 480p 与 1080p 两档，单次 45 秒；不含 Reference-to-Video，也没有 720p / 4K 档位。
+
+#### Kling 海外版和国内版有什么区别？
+
+海外站 kling.ai 以美元计费（Standard $10/月起、Pro $37/月 3,000 积分）；国内站 klingai.com 以人民币会员灵感值计费（黄金 ¥58/月起）。API 均按 Units 计费。
 
 #### 可灵 AI 适合做什么，不适合什么？
 
@@ -6430,15 +6665,15 @@ SkyReels 属于「视频生成模型」一类，适合：专业团队、画质�
 <!-- page: /tools/tongyi-wanxiang/ -->
 
 ---
-title: "通义万相 是什么？价格、免费额度与适用场景 - aividcost"
+title: "通义万相 Wan 3.0 & HappyWan API 价格（2026）：单秒成本与区域差价｜aividcost"
 canonical: https://aividcost.com/tools/tongyi-wanxiang/
 lang: zh-CN
 checked: 2026-12-19
 ---
 
-# 通义万相 是什么？
+# Wan 3.0 & HappyWan API 价格（2026）：每秒成本与区域费率
 
-接口开放并支持私有化部署，是国内少数适合接入自有生产系统的视频模型。
+Wan 3.0 是阿里云百炼（Model Studio）上的托管视频 API，不是开源权重：新加坡标准价 $0.05 / $0.10 / $0.20 每秒（480p / 720p / 1080p），Prime 档 $0.068 / $0.14 / $0.28；美东与北京区更便宜；输入视频同样按秒计费；新账号可领 30 秒免费额度（有效期 90 天）。HappyWan 于 2026-12-07 上线，新加坡标准价同为 $0.05 / $0.10 / $0.20 每秒，区别在单条最长时长（45 秒）与接口能力。
 
 视频生成模型 · 阿里巴巴 · 定价 按量 · 已核验 · 最后核对 2026-12-18
 
@@ -6446,6 +6681,26 @@ checked: 2026-12-19
 - **免费额度**: 免费体验额度
 - **最适合**: 电商
 - **不适合**: 希望点击即出片的零基础用户
+
+## Wan 3.0 与 HappyWan API 价格（美元 / 秒）
+
+| 模型 | 区域 / 档位 | 480p | 720p | 1080p | 说明 |
+| --- | --- | --- | --- | --- | --- |
+| **Wan 3.0** | 新加坡 — 标准价 | $0.05 | $0.10 | $0.20 | 托管 API，非开源权重；输入视频同样计费 |
+| **Wan 3.0** | 新加坡 — Prime | $0.068 | $0.14 | $0.28 | 优先容量档 |
+| **HappyWan** | 新加坡 — 标准价 | $0.05 | $0.10 | $0.20 | 2026-12-07 上线；单条最长 45 秒 |
+
+**Wan 3.0** 美东 / 北京 低于新加坡价 — 以 Model Studio 控制台实时区域价为准 按区域计费
+
+核对于 2026-12-19。价格为阿里云百炼（Model Studio）美元价；新用户赠 30 秒免费额度，有效期 90 天；带视频输入（编辑 / 续写）的任务按相同单秒价叠加输入视频费用。
+
+## Wan 3.0 与 HappyWan 的区别
+
+- ****是什么****: Wan 3.0 是阿里云百炼上的托管视频 API， **不是** 开源权重下载；HappyWan 是独立 API 模型，面向更长单条与大量参考素材。
+- ****上线时间****: HappyWan 于 2026-12-07 上线；Wan 3.0 是上一代旗舰线。
+- ****单条最长****: Wan 3.0 最长 30 秒；HappyWan 单次最长 45 秒。
+- ****参考素材****: HappyWan 支持最多 70 组全模态参考；Wan 3.0 以文本、图片与视频编辑工作流为主。
+- ****计费****: 新加坡标准价相同（$0.05 / $0.10 / $0.20 每秒），输入视频都计费；Prime 档在 Wan 3.0 价格表列出，HappyWan 按标准价计。
 
 ## 通义万相 详细介绍
 
@@ -6476,9 +6731,21 @@ tongyi.aliyun.com。接口开放，支持私有化部署。HappyWan（2026-12-08
 
 ## 常见问题
 
-#### 通义万相 多少钱？
+#### Wan 3.0 API 多少钱？
 
-API 按量计费，支持私有化部署。免费额度：免费体验额度。
+新加坡标准价 $0.05 / $0.10 / $0.20 每秒（480p / 720p / 1080p），Prime 档 $0.068 / $0.14 / $0.28；美东与北京区更低。输入视频同样计费。核对于 2026-12-19。
+
+#### Wan 3.0 是开源模型吗？
+
+不是。Wan 3.0 通过阿里云百炼托管 API 提供，需要按量付费，不提供开源权重下载。
+
+#### HappyWan 和 Wan 3.0 有什么区别？
+
+HappyWan 于 2026-12-07 上线，新加坡标准价与 Wan 3.0 相同（$0.05 / $0.10 / $0.20 每秒），但单条最长 45 秒、支持最多 70 组全模态参考；Wan 3.0 最长 30 秒。
+
+#### Wan 3.0 / HappyWan 有免费额度吗？
+
+有：新用户 30 秒免费生成额度，有效期 90 天。
 
 #### 通义万相 适合做什么，不适合什么？
 

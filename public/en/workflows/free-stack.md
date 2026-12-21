@@ -30,7 +30,7 @@ First clip at $0 · ¥0 per episode (within free tiers) · First clip: 1–2 hou
 - Tags: Seedance / Free tier
 - Strength: Multi-shot narrative and anime-grade visuals, tied into CapCut
 - Watch out: Seedance queues run long at peak; free tier is watermarked
-- Pricing: Basic ¥69/mo (725 credits) · Standard ¥199/mo (2,210) · Advanced ¥998/mo (12,320) · Super ¥4,299/mo (54,600)
+- Pricing: Basic ~$10.3/mo (725 credits) · Standard ~$29.7/mo (2,210) · Advanced ~$149/mo (12,320) · Super ~$642/mo (54,600)
 - Free tier: Sign-up credits; unlimited Seedance 2.0 Fast / Mini on Basic and Standard
 - Recent update: 12-18 Seedance 2.6 now available
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/jimeng/) · [jimeng.jianying.com](https://jimeng.jianying.com)
@@ -49,7 +49,7 @@ First clip at $0 · ¥0 per episode (within free tiers) · First clip: 1–2 hou
 - Tags: H3 / Free tier
 - Strength: High-motion action and native stereo audio
 - Watch out: Audio is a relative weak spot; dub separately
-- Pricing: Global: Standard $9.99 · Pro $34.99 · Master $79.99 · Ultra $124.99 · Max $199.99 per month (China app bills in shells from ¥105/mo)
+- Pricing: Global: Standard $9.99 · Pro $34.99 · Master $79.99 · Ultra $124.99 · Max $199.99 per month (China app bills in shells from ~$15.7/mo list)
 - Free tier: Daily free quota; starter credit pack
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/hailuo-ai/) · [hailuoai.com](https://hailuoai.com)
 

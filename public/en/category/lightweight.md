@@ -57,7 +57,7 @@ Low-barrier tools for a first finished clip. **9** tools in this layer.
 
 ### 灵绘 AI — China indie team · From ~$14.8/mo
 - Strength: Comic-drama workbench for individual creators
-- Pricing: Starter ¥99/mo (~100 standard images / 30s standard video) · Plus ¥199/mo (200 / 60s) · Pro ¥399/mo (400 / 150s); 5 standard images = 1s standard video
+- Pricing: Starter ~$14.8/mo (~100 standard images / 30s standard video) · Plus ~$29.7/mo (200 / 60s) · Pro ~$59.6/mo (400 / 150s); 5 standard images = 1s standard video
 - Free tier: No free tier; extra credits purchasable
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [linghuiai.net](https://linghuiai.net)
 

@@ -259,11 +259,11 @@ for (const sUrl of sitemapUrls) {
 // 2. 必备页面（Seedance 2.6 / 3.0 双语）
 const requiredUrls = [
   `${DOMAIN}/seedance/`,
-  `${DOMAIN}/seedance/2-6`,
-  `${DOMAIN}/seedance/3-0`,
+  `${DOMAIN}/seedance/2-6/`,
+  `${DOMAIN}/seedance/3-0/`,
   `${DOMAIN}/en/seedance/`,
-  `${DOMAIN}/en/seedance/2-6`,
-  `${DOMAIN}/en/seedance/3-0`
+  `${DOMAIN}/en/seedance/2-6/`,
+  `${DOMAIN}/en/seedance/3-0/`
 ];
 for (const reqUrl of requiredUrls) {
   if (!allPageUrls.has(reqUrl)) fixes.push(`[FIX] 缺少目标页面: ${reqUrl}`);

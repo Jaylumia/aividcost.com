@@ -28,7 +28,7 @@ One or two people paying subscriptions for reliable output: Kling for hero shots
 - Site Perk: Daily check-in credits
 - Tags: Free tier
 - Strength: Long scripts to episodes, character sheets and smart previz
-- Watch out: ¥39 first month, then ¥79/mo; limited customisation
+- Watch out: ~$5.8 first month, then ~$11.8/mo; limited customisation
 - Pricing: ~$5.8 first mo. Full plan list on the vendor site.
 - Free tier: 每日签到赠积分（约 66/日）
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [xiaoyunque.com](https://www.xiaoyunque.com)
@@ -47,7 +47,7 @@ One or two people paying subscriptions for reliable output: Kling for hero shots
 - Tags: Kling 4.5 Preview / Free tier
 - Strength: Large motion, stable long takes and native 4K realism
 - Watch out: Peak-hour queues; high-quality modes burn credits fast
-- Pricing: Gold ¥58 · Platinum ¥234 · Diamond ¥586 · Black Diamond ¥4,049 per month
+- Pricing: Gold ~$8.7 · Platinum ~$34.9 · Diamond ~$87.5 · Black Diamond ~$604 per month
 - Free tier: Daily credits for non-members
 - Recent update: 12-14 Kling 4.5 Preview released
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/kling-ai/) · [klingai.com](https://klingai.com)
@@ -57,7 +57,7 @@ One or two people paying subscriptions for reliable output: Kling for hero shots
 - Tags: H3 / Free tier
 - Strength: High-motion action and native stereo audio
 - Watch out: Audio is a relative weak spot; dub separately
-- Pricing: Global: Standard $9.99 · Pro $34.99 · Master $79.99 · Ultra $124.99 · Max $199.99 per month (China app bills in shells from ¥105/mo)
+- Pricing: Global: Standard $9.99 · Pro $34.99 · Master $79.99 · Ultra $124.99 · Max $199.99 per month (China app bills in shells from ~$15.7/mo list)
 - Free tier: Daily free quota; starter credit pack
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/hailuo-ai/) · [hailuoai.com](https://hailuoai.com)
 

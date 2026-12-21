@@ -11,7 +11,7 @@ Seedance 是字节跳动 Seed 团队的视频生成模型系列：从文字或�
 
 字节跳动 Seed · 最新 2.6 · 3.0 预告 · 核对 2026-12-19
 
-**当前版本：** Seedance 2.6 已于 2026-12-16 发布、12-18 上线 API（旗舰版与 Flash 两档）。3.0 仍处于开发中，官方口径为 2027 年初。 [**查看 Seedance 2.6 →**](https://aividcost.com/seedance/2-6) · [查看 Seedance 3.0 进展 →](https://aividcost.com/seedance/3-0)
+**当前版本：** Seedance 2.6 已于 2026-12-16 发布、12-18 上线 API（旗舰版与 Flash 两档）。3.0 仍处于开发中，官方口径为 2027 年初。 [**查看 Seedance 2.6 →**](https://aividcost.com/seedance/2-6/) · [查看 Seedance 3.0 进展 →](https://aividcost.com/seedance/3-0/)
 
 ## 版本演进
 
@@ -25,9 +25,9 @@ Seedance 是字节跳动 Seed 团队的视频生成模型系列：从文字或�
 
 ## 价格：每秒多少钱
 
-Seedance 2.6（12-16 发布，12-18 上线 API）火山引擎国内刊例：旗舰版 720p ¥1.5/秒、1080p ¥3.7/秒、4K ¥6.0/秒；2.6 Flash 720p ¥0.6/秒、1080p ¥1.2/秒；取消 480p。上一代 2.5 的公开口径约 ¥3.74/秒，HappyWan 1080p 为 ¥1.2/秒，MAGI-2 为 ¥0.5/秒。
+Seedance 2.6（12-16 发布，12-18 上线 API）官方按秒计费：旗舰版 720p 约 $0.253/秒、1080p 约 $0.622/秒、4K 约 $1.011/秒；2.6 Flash 720p 约 $0.102/秒、1080p 约 $0.204/秒。海外 BytePlus 与国内火山引擎刊例换算后接近（国内固定刊例：旗舰版 ¥1.5 / ¥3.7 / ¥6.0 每秒，Flash ¥0.6 / ¥1.2 每秒），取消 480p。上一代 2.5 的公开口径约 $0.56/秒（¥3.74/秒）；HappyWan 480p 起 $0.05/秒，MAGI-2 1080p 约 $0.075/秒。核对于 2026-12-19。
 
-[查看 Seedance 2.6 →](https://aividcost.com/seedance/2-6) [完整价格对照 →](https://aividcost.com/pricing)
+[查看 Seedance 2.6 →](https://aividcost.com/seedance/2-6/) [完整价格对照 →](https://aividcost.com/pricing)
 
 ## 在哪里用
 
@@ -40,15 +40,15 @@ Seedance 2.6（12-16 发布，12-18 上线 API）火山引擎国内刊例：旗�
 
 ## 同价位替代
 
-同价位对比：Kling 4.5 Preview（订阅制，黄金会员 ¥58/月）、Veo 3.1（海外，约 ¥6.43/秒）、HappyWan（1080p ¥1.2/秒，与 2.6 Flash 持平）、MAGI-2（¥0.5/秒）。
+同价位对比：Kling 4.5 Preview（官方 API 480p 约 $0.065/秒起；全球订阅 $10/月起）、Veo 3.1（带音频 API 约 $0.40/秒）、HappyWan（480p 起 $0.05/秒，1080p $0.20/秒）、MAGI-2（1080p 约 $0.075/秒）。
 
-[Kling 4.5 Preview](https://aividcost.com/tools/kling-ai/) [Runway](https://aividcost.com/tools/runway/) [即梦](https://aividcost.com/tools/jimeng/) [Seedance 2.0](https://aividcost.com/seedance/2-0)
+[Kling 4.5 Preview](https://aividcost.com/tools/kling-ai/) [Runway](https://aividcost.com/tools/runway/) [即梦](https://aividcost.com/tools/jimeng/) [Seedance 2.0](https://aividcost.com/seedance/2-0/)
 
 ## FAQ
 
 #### Seedance 2.6 发布了吗？多少钱？
 
-已发布：2026-12-16 在火山引擎 FORCE 大会发布，12-18 上线 API。旗舰版 720p ¥1.5/秒、1080p ¥3.7/秒、4K ¥6.0/秒；Flash 720p ¥0.6/秒、1080p ¥1.2/秒，取消 480p。
+已发布：2026-12-16 在火山引擎 FORCE 大会发布，12-18 上线 API。海外 BytePlus 口径：旗舰版 720p 约 $0.253/秒、1080p 约 $0.622/秒、4K 约 $1.011/秒；Flash 720p 约 $0.102/秒、1080p 约 $0.204/秒，取消 480p。国内火山引擎固定刊例为旗舰版 ¥1.5 / ¥3.7 / ¥6.0 每秒，Flash ¥0.6 / ¥1.2 每秒。
 
 #### Seedance 3.0 什么时候发布？
 

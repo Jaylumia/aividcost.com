@@ -46,7 +46,7 @@ End-to-end workspaces from script to finished episode. **19** tools in this laye
 - Site Perk: Daily check-in credits
 - Tags: Free tier
 - Strength: Long scripts to episodes, character sheets and smart previz
-- Watch out: ¥39 first month, then ¥79/mo; limited customisation
+- Watch out: ~$5.8 first month, then ~$11.8/mo; limited customisation
 - Pricing: ~$5.8 first mo. Full plan list on the vendor site.
 - Free tier: 每日签到赠积分（约 66/日）
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [xiaoyunque.com](https://www.xiaoyunque.com)
@@ -118,10 +118,10 @@ End-to-end workspaces from script to finished episode. **19** tools in this laye
 - Free tier: 无需注册，本地工作区
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [beeftv.app](https://beeftv.app)
 
-### 奇叙TV — Chengdu Yanjing Heyi · From ~$0.027/s
+### 奇叙TV — Chengdu Yanjing Heyi · From $0.03/s
 - Strength: World-model camera capture and branching drama
-- Pricing: ¥1 = 10 credits, minimum top-up ¥9.9, credits never expire, no membership. HappyWan from ¥0.18/s (720P ~¥0.35, 1080P ~¥0.7); MAGI-2 1080P from ¥0.27/s; Seedance from ¥0.28/s (480P)
-- Free tier: No membership; minimum top-up ¥9.9 (99 credits)
+- Pricing: $0.15 = 10 credits, minimum top-up ~$1.5, credits never expire, no membership. HappyWan from $0.03/s (720P ~$0.05, 1080P ~$0.10); MAGI-2 1080P from $0.04/s; Seedance from $0.04/s (480P)
+- Free tier: No membership; minimum top-up ~$1.5 (99 credits)
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [qixu.tv](https://qixu.tv)
 
 ### StoryForge — Independent · Free

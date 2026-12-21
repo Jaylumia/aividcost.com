@@ -11,7 +11,7 @@ Seedance is ByteDance Seed's video-generation model family: text or image in, mu
 
 ByteDance Seed · Latest 2.6 · 3.0 announced · Checked 2026-12-19
 
-**Current version:** Seedance 2.6 was released on Dec 16, 2026 and its API went live on Dec 18 (flagship and Flash). 3.0 is still in development, officially expected in early 2027. [**Seedance 2.6 details →**](https://aividcost.com/en/seedance/2-6) · [Seedance 3.0 status →](https://aividcost.com/en/seedance/3-0)
+**Current version:** Seedance 2.6 was released on Dec 16, 2026 and its API went live on Dec 18 (flagship and Flash). 3.0 is still in development, officially expected in early 2027. [**Seedance 2.6 details →**](https://aividcost.com/en/seedance/2-6/) · [Seedance 3.0 status →](https://aividcost.com/en/seedance/3-0/)
 
 ## Version history
 
@@ -25,9 +25,9 @@ ByteDance Seed · Latest 2.6 · 3.0 announced · Checked 2026-12-19
 
 ## Price: cost per second
 
-Seedance 2.6 (released Dec 16, API live Dec 18) China Volcengine list price: flagship 720p ¥1.5/s, 1080p ¥3.7/s, 4K ¥6.0/s; 2.6 Flash 720p ¥0.6/s, 1080p ¥1.2/s; 480p removed. The previous 2.5 is publicly cited at about ¥3.74/sec; HappyWan 1080p is ¥1.2/sec and MAGI-2 is ¥0.5/sec.
+Seedance 2.6 (released Dec 16, API live Dec 18) is billed per second: flagship ~$0.253/s at 720p, ~$0.622/s at 1080p and ~$1.011/s at 4K; 2.6 Flash ~$0.102/s at 720p and ~$0.204/s at 1080p. The 480p tier is gone. On BytePlus ModelArk these rates approximate the China Volcengine list after conversion. Seedance 2.5 was publicly cited at about $0.56/s; HappyWan starts at $0.05/s (480p) and MAGI-2 is about $0.075/s at 1080p. Checked 2026-12-19.
 
-[Seedance 2.6 details →](https://aividcost.com/en/seedance/2-6) [Full pricing table →](https://aividcost.com/en/pricing)
+[Seedance 2.6 details →](https://aividcost.com/en/seedance/2-6/) [Full pricing table →](https://aividcost.com/en/pricing)
 
 ## Where to use it
 
@@ -40,15 +40,15 @@ Seedance 2.6 (released Dec 16, API live Dec 18) China Volcengine list price: fla
 
 ## Same-budget alternatives
 
-Same-budget options: Kling 4.5 Preview (subscription from ¥58/mo), Veo 3.1 (overseas, ~¥6.43/sec), HappyWan (1080p ¥1.2/sec, level with 2.6 Flash), MAGI-2 (¥0.5/sec).
+Same-budget options: Kling 4.5 Preview (official API from about $0.065/s at 480p; global subscription from $10/mo), Veo 3.1 with audio (~$0.40/s API), HappyWan (from $0.05/s at 480p, $0.20/s at 1080p), MAGI-2 (~$0.075/s at 1080p).
 
-[Kling 4.5 Preview](https://aividcost.com/en/tools/kling-ai/) [Runway](https://aividcost.com/en/tools/runway/) [Jimeng](https://aividcost.com/en/tools/jimeng/) [Seedance 2.0](https://aividcost.com/en/seedance/2-0)
+[Kling 4.5 Preview](https://aividcost.com/en/tools/kling-ai/) [Runway](https://aividcost.com/en/tools/runway/) [Jimeng](https://aividcost.com/en/tools/jimeng/) [Seedance 2.0](https://aividcost.com/en/seedance/2-0/)
 
 ## FAQ
 
 #### Is Seedance 2.6 out, and what does it cost?
 
-Yes. Released Dec 16, 2026 at the Volcengine FORCE conference; API live Dec 18. Flagship 720p ¥1.5/s, 1080p ¥3.7/s, 4K ¥6.0/s; Flash 720p ¥0.6/s, 1080p ¥1.2/s; 480p removed.
+Yes. Released Dec 16, 2026 at the Volcengine FORCE conference; API live Dec 18. BytePlus rates: flagship ~$0.253/s (720p), ~$0.622/s (1080p), ~$1.011/s (4K); Flash ~$0.102/s (720p), ~$0.204/s (1080p); 480p removed.
 
 #### When will Seedance 3.0 be released?
 

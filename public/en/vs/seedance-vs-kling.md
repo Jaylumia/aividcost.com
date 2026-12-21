@@ -21,7 +21,7 @@ Seedance 2.5 and Kling 4.5 Preview are the two strongest Chinese video models ri
 
 ## Related
 
-[Seedance hub](https://aividcost.com/en/seedance/) [Seedance 2.5](https://aividcost.com/en/seedance/2-5) [Kling detail](https://aividcost.com/en/tools/kling-ai/) [Pricing](https://aividcost.com/en/pricing)
+[Seedance hub](https://aividcost.com/en/seedance/) [Seedance 2.5](https://aividcost.com/en/seedance/2-5/) [Kling detail](https://aividcost.com/en/tools/kling-ai/) [Pricing](https://aividcost.com/en/pricing)
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.

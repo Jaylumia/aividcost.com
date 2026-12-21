@@ -7,11 +7,11 @@ checked: 2026-12-19
 
 # What is Jimeng (Dreamina)?
 
-ByteDance's flagship generator: Seedance 2.6 video plus Seedream images, wired into CapCut; from ¥69/mo.
+ByteDance's flagship generator: Seedance 2.6 video plus Seedream images, wired into CapCut; from ~$10.3/mo.
 
-Video Generation Models · ByteDance · Price From ¥69/mo · Verified · Checked 2026-12-18
+Video Generation Models · ByteDance · Price From ~$10.3/mo · Verified · Checked 2026-12-18
 
-- **Pricing**: From ¥69/mo
+- **Pricing**: From ~$10.3/mo
 - **Free tier**: Sign-up credits; unlimited Seedance 2.0 Fast / Mini on Basic and Standard
 - **Best for**: Cinematic shorts
 - **Not for**: Season-long serials (quota is tight)
@@ -30,7 +30,7 @@ Jimeng (Dreamina) sits in the "Video Generation Models" layer: Cinematic shorts,
 - **Models / capability**: Seedance 2.6 / Seedream (images)
 - **Length / cap**: 30s per generation
 - **Consistency / control**: Strong character consistency · smart canvas · native CapCut handoff
-- **Pricing**: Basic ¥69/mo (725 credits) · Standard ¥199/mo (2,210) · Advanced ¥998/mo (12,320) · Super ¥4,299/mo (54,600)
+- **Pricing**: Basic ~$10.3/mo (725 credits) · Standard ~$29.7/mo (2,210) · Advanced ~$149/mo (12,320) · Super ~$642/mo (54,600)
 - **Free tier**: Sign-up credits; unlimited Seedance 2.0 Fast / Mini on Basic and Standard
 - **Best for**: Cinematic shorts, multi-shot stories, storyboard previz, short-form social video
 - **Not for**: Season-long serials (quota is tight); teams needing cross-episode asset management
@@ -47,7 +47,7 @@ Jimeng (Dreamina) sits in the "Video Generation Models" layer: Cinematic shorts,
 
 #### How much does Jimeng (Dreamina) cost?
 
-Basic ¥69/mo (725 credits) · Standard ¥199/mo (2,210) · Advanced ¥998/mo (12,320) · Super ¥4,299/mo (54,600). Free tier: Sign-up credits; unlimited Seedance 2.0 Fast / Mini on Basic and Standard.
+Basic ~$10.3/mo (725 credits) · Standard ~$29.7/mo (2,210) · Advanced ~$149/mo (12,320) · Super ~$642/mo (54,600). Free tier: Sign-up credits; unlimited Seedance 2.0 Fast / Mini on Basic and Standard.
 
 #### What is Jimeng (Dreamina) best for?
 

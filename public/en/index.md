@@ -11,7 +11,9 @@ checked: 2026-12-19
 
 - **MAGI-2** $0.07/s × 450s → $33.6（Lowest） https://aividcost.com/en/pricing
 - **Kling API** $0.09–0.18/s × 450s → $40.3–80.6（+$6.7） https://aividcost.com/en/pricing
-- **Seedance 2.6 Flash** $0.18/s × 450s → $80.6（+$47.0） https://aividcost.com/en/seedance/2-6
+- **Seedance 2.6 Flash** $0.18/s × 450s → $80.6（+$47.0） https://aividcost.com/en/seedance/2-6/
+
+Lowest per-second rate: HappyWan 480p from $0.05/s (1080p floor: MAGI-2 about $0.075/s). A 3-minute (180s) clip costs about $9.00 on the cheapest route, or about $13.50 at MAGI-2 1080p — $22.50 and $33.75 with 2.5× retries. [**Full pricing table and calculator →**](https://aividcost.com/en/pricing)
 
 7-day updates
 
@@ -37,7 +39,7 @@ _Foundation engines that generate footage; they do not assemble a drama_
 - Tags: Kling 4.5 Preview / Free tier
 - Strength: Large motion, stable long takes and native 4K realism
 - Watch out: Peak-hour queues; high-quality modes burn credits fast
-- Pricing: Gold ¥58 · Platinum ¥234 · Diamond ¥586 · Black Diamond ¥4,049 per month
+- Pricing: Gold ~$8.7 · Platinum ~$34.9 · Diamond ~$87.5 · Black Diamond ~$604 per month
 - Free tier: Daily credits for non-members
 - Recent update: 12-14 Kling 4.5 Preview released
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/kling-ai/) · [klingai.com](https://klingai.com)
@@ -47,7 +49,7 @@ _Foundation engines that generate footage; they do not assemble a drama_
 - Tags: H3 / Free tier
 - Strength: High-motion action and native stereo audio
 - Watch out: Audio is a relative weak spot; dub separately
-- Pricing: Global: Standard $9.99 · Pro $34.99 · Master $79.99 · Ultra $124.99 · Max $199.99 per month (China app bills in shells from ¥105/mo)
+- Pricing: Global: Standard $9.99 · Pro $34.99 · Master $79.99 · Ultra $124.99 · Max $199.99 per month (China app bills in shells from ~$15.7/mo list)
 - Free tier: Daily free quota; starter credit pack
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/hailuo-ai/) · [hailuoai.com](https://hailuoai.com)
 
@@ -56,7 +58,7 @@ _Foundation engines that generate footage; they do not assemble a drama_
 - Tags: Seedance / Free tier
 - Strength: Multi-shot narrative and anime-grade visuals, tied into CapCut
 - Watch out: Seedance queues run long at peak; free tier is watermarked
-- Pricing: Basic ¥69/mo (725 credits) · Standard ¥199/mo (2,210) · Advanced ¥998/mo (12,320) · Super ¥4,299/mo (54,600)
+- Pricing: Basic ~$10.3/mo (725 credits) · Standard ~$29.7/mo (2,210) · Advanced ~$149/mo (12,320) · Super ~$642/mo (54,600)
 - Free tier: Sign-up credits; unlimited Seedance 2.0 Fast / Mini on Basic and Standard
 - Recent update: 12-18 Seedance 2.6 now available
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/jimeng/) · [jimeng.jianying.com](https://jimeng.jianying.com)
@@ -176,11 +178,11 @@ _Foundation engines that generate footage; they do not assemble a drama_
 - Free tier: Free: 20 credits
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [pollo.ai](https://pollo.ai)
 
-### 通义万相 — Alibaba · API from ~$0.045/s
+### 通义万相 — Alibaba · API from $0.05/s
 - Tags: Wan 3.0 / API
 - Strength: Open API and private deployment, long-form value
 - Watch out: Balanced but not best-in-class on any one axis
-- Pricing: HappyWan API: ¥0.3 (480p) / ¥0.6 (720p) / ¥1.2 (1080p) per second
+- Pricing: Wan 3.0 / HappyWan API: $0.05 (480p) / $0.10 (720p) / $0.20 (1080p) per second (Singapore standard)
 - Free tier: Trial credits
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/tongyi-wanxiang/) · [tongyi.aliyun.com](https://tongyi.aliyun.com)
 
@@ -295,7 +297,7 @@ _End-to-end workspaces from script to finished episode_
 - Site Perk: Daily check-in credits
 - Tags: Free tier
 - Strength: Long scripts to episodes, character sheets and smart previz
-- Watch out: ¥39 first month, then ¥79/mo; limited customisation
+- Watch out: ~$5.8 first month, then ~$11.8/mo; limited customisation
 - Pricing: ~$5.8 first mo. Full plan list on the vendor site.
 - Free tier: 每日签到赠积分（约 66/日）
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [xiaoyunque.com](https://www.xiaoyunque.com)
@@ -367,10 +369,10 @@ _End-to-end workspaces from script to finished episode_
 - Free tier: 无需注册，本地工作区
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [beeftv.app](https://beeftv.app)
 
-### 奇叙TV — Chengdu Yanjing Heyi · From ~$0.027/s
+### 奇叙TV — Chengdu Yanjing Heyi · From $0.03/s
 - Strength: World-model camera capture and branching drama
-- Pricing: ¥1 = 10 credits, minimum top-up ¥9.9, credits never expire, no membership. HappyWan from ¥0.18/s (720P ~¥0.35, 1080P ~¥0.7); MAGI-2 1080P from ¥0.27/s; Seedance from ¥0.28/s (480P)
-- Free tier: No membership; minimum top-up ¥9.9 (99 credits)
+- Pricing: $0.15 = 10 credits, minimum top-up ~$1.5, credits never expire, no membership. HappyWan from $0.03/s (720P ~$0.05, 1080P ~$0.10); MAGI-2 1080P from $0.04/s; Seedance from $0.04/s (480P)
+- Free tier: No membership; minimum top-up ~$1.5 (99 credits)
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [qixu.tv](https://qixu.tv)
 
 ### StoryForge — Independent · Free
@@ -467,7 +469,7 @@ _Low-barrier tools for a first finished clip_
 
 ### 灵绘 AI — China indie team · From ~$14.8/mo
 - Strength: Comic-drama workbench for individual creators
-- Pricing: Starter ¥99/mo (~100 standard images / 30s standard video) · Plus ¥199/mo (200 / 60s) · Pro ¥399/mo (400 / 150s); 5 standard images = 1s standard video
+- Pricing: Starter ~$14.8/mo (~100 standard images / 30s standard video) · Plus ~$29.7/mo (200 / 60s) · Pro ~$59.6/mo (400 / 150s); 5 standard images = 1s standard video
 - Free tier: No free tier; extra credits purchasable
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [linghuiai.net](https://linghuiai.net)
 

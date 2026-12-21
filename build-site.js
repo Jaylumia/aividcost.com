@@ -229,7 +229,9 @@ CATS.forEach(c => {
 
 /* ---------------- seedance cluster ---------------- */
 function sLink(lang, pre, file) {
-  return pre + (lang === "zh" ? "seedance/" + file : "en/seedance/" + file);
+  const base = lang === "zh" ? "seedance/" : "en/seedance/";
+  if (!file || file === "index.html") return pre + base;
+  return pre + base + file.replace(/\.html$/, "") + "/";
 }
 function seedanceHub(lang, pre) {
   const T = PAGES.seedance[lang];
@@ -274,6 +276,11 @@ ${T.rows.map(r => `<tr><td><b>${esc(r[0])}</b></td><td>${esc(r[1])}</td><td>${es
 <section><h2>${isZh ? "一集 3 分钟要多少钱" : "What a 3-minute episode costs"}</h2><p>${esc(T.episode)}</p>
 <div class="note"><b>${isZh ? "工作流建议：" : "Workflow tips:"}</b> ${T.tips.map(esc).join(isZh ? " " : " ")}</div>
 <div class="cta"><a class="btn" href="${pre}${isZh ? "pricing.html" : "en/pricing.html"}">${isZh ? "完整价格对照与测算 →" : "Full pricing table and calculator →"}</a><a class="btn ghost" href="${sLink(lang, pre, "2-5.html")}">${isZh ? "对比 Seedance 2.5" : "Compare Seedance 2.5"}</a></div></section>
+<section id="sources"><h2>${isZh ? "已核验来源与各渠道报价" : "Verified sources & channel rates"}</h2>
+<div style="overflow-x:auto"><table><thead><tr><th>${isZh ? "来源 / 渠道" : "Source / channel"}</th><th>${isZh ? "报价（每 720p / 1080p / 4K 或单秒）" : "Rate (720p / 1080p / 4K or per second)"}</th><th class="num">${isZh ? "核验日期" : "Checked"}</th></tr></thead><tbody>
+${T.sources.map(r => `<tr><td><b>${esc(r[0])}</b></td><td>${esc(r[1])}</td><td class="num">${esc(r[2])}</td></tr>`).join("")}
+</tbody></table></div>
+<div class="note">${isZh ? "官方价以 BytePlus ModelArk 刊例为基准；WaveSpeedAI 为聚合渠道实价；OpenRouter / Yotta / Revana 在 2026-12-19 快照中只确认了路由，未抓到单秒价，按结账页为准，不做估算。" : "Official rates follow the BytePlus ModelArk list price; WaveSpeedAI is a live aggregator price. OpenRouter, Yotta and Revana were confirmed as routing options in the 2026-12-19 snapshot, but their per-second rates were not captured — check at checkout rather than trusting an estimate."}</div></section>
 <section><h2>FAQ</h2><div class="faq">${T.faq.map(q => `<details${1 ? " open" : ""}><summary>${esc(q[0])}</summary><p>${esc(q[1])}</p></details>`).join("")}</div></section>
 <section><div class="rel"><a href="${sLink(lang, pre, "index.html")}">← ${isZh ? "Seedance 总览" : "Seedance hub"}</a><a href="${sLink(lang, pre, "2-5.html")}">Seedance 2.5</a><a href="${sLink(lang, pre, "3-0.html")}">Seedance 3.0</a><a href="${pre}${isZh ? "pricing.html" : "en/pricing.html"}">${isZh ? "价格对照" : "Pricing"}</a></div></section>`;
 }
@@ -298,29 +305,40 @@ function seedanceVersion(lang, pre, ver) {
   const isZh = lang === "zh";
   const T = PAGES.seedance[lang];
   if (ver === "2-5") {
-    const ep = isZh ? "按 ¥3.74/秒算，3 分钟（180 秒）约 ¥673；按 2.5 次重试约 ¥1,683。作为对比：Seedance 2.6 旗舰版 1080p ¥3.7/秒（3 分钟约 ¥666），2.6 Flash 1080p ¥1.2/秒（约 ¥216），HappyWan ¥216、MAGI-2 ¥90。" : "At ¥3.74/sec a 3-minute (180s) episode costs about ¥673; with 2.5x retries about ¥1,683. For comparison: Seedance 2.6 flagship 1080p is ¥3.7/sec (~¥666 per 3 minutes), 2.6 Flash 1080p is ¥1.2/sec (~¥216), HappyWan ¥216 and MAGI-2 ¥90.";
+    const S = T.s25;
+    const ep = isZh
+      ? "按约 ¥3.74/秒（旧快照）算，3 分钟（180 秒）约 ¥673；按 2.5 次重试约 ¥1,683。作为对比：Seedance 2.6 Flash 1080p ¥1.2/秒（3 分钟约 ¥216），2.6 旗舰版 1080p ¥3.7/秒（约 ¥666），HappyWan 480p 起 ¥0.3/秒，MAGI-2 1080p ¥0.5/秒。"
+      : "At about $0.56/s (legacy snapshot, converted from CNY at 6.7) a 3-minute (180s) episode costs about $101; with 2.5× retries about $252. For comparison: Seedance 2.6 Flash 1080p is ~$0.204/s (~$37 per 3 minutes), the 2.6 flagship 1080p is ~$0.622/s (~$112), HappyWan starts at $0.05/s (480p) and MAGI-2 is ~$0.075/s at 1080p.";
+    const priceLine = isZh ? "按 token 计费，约 ¥3.74/秒（30 秒约 ¥37.4）" : "Token-billed, about $0.56/sec (converted from ~CNY 3.74/s at 6.7; legacy snapshot); 30s ≈ $17";
+    const whereLine = isZh ? "即梦、火山引擎方舟（BytePlus ModelArk）、LibTV" : "Jimeng, BytePlus ModelArk / Volcengine Ark, LibTV";
     return `
 <nav class="crumb"><a href="${pre}${isZh ? "index.html" : "en/index.html"}">${isZh ? "首页" : "Home"}</a> / <a href="${sLink(lang, pre, "index.html")}">Seedance</a> / <span>2.5</span></nav>
-<header class="hero"><div class="note" style="margin-top:0"><b>${isZh ? "2.6 已发布：" : "2.6 is out:"}</b> ${isZh ? "2026-12-16 发布旗舰版与 2.6 Flash，取消 480p，旗舰版支持原生 4K；国内刊例价与 2.5 持平。" : "Released Dec 16, 2026 with a flagship and 2.6 Flash; 480p is dropped and the flagship adds native 4K; China list prices match 2.5."} <a href="${sLink(lang, pre, "2-6.html")}"><b>${isZh ? "查看 Seedance 2.6 →" : "See Seedance 2.6 →"}</b></a></div>
-<h1>${isZh ? "Seedance 2.5 是什么？价格、入口与 2.0 对比" : "Seedance 2.5: what it is, price, access and 2.0 comparison"}</h1>
-<p class="lead">${isZh ? "Seedance 2.5 是字节跳动 Seed 的视频生成模型，2026 年 7 月上线，单次最长 30 秒，支持多镜头叙事与原生音画同步。2.6 发布前它是 Seedance 系列的主力版本。" : "Seedance 2.5 is ByteDance Seed's video-generation model, released in July 2026 with up to 30 seconds per generation, multi-shot storytelling and native synchronized audio. It was the mainstream Seedance version until 2.6 arrived."}</p>
+<header class="hero"><div class="note" style="margin-top:0"><b>${isZh ? "2.6 已发布：" : "2.6 is out:"}</b> ${isZh ? "2026-12-16 发布旗舰版与 2.6 Flash，取消 480p，旗舰版支持原生 4K；国内刊例价与 2.5 持平。" : "Released Dec 16, 2026 with a flagship and 2.6 Flash; 480p is dropped and the flagship adds native 4K; the 480p-free lineup is priced from ~$0.102/s (Flash 720p) to ~$1.011/s (flagship 4K)."} <a href="${sLink(lang, pre, "2-6.html")}"><b>${isZh ? "查看 Seedance 2.6 →" : "See Seedance 2.6 →"}</b></a></div>
+<h1>${isZh ? "Seedance 2.5 是什么？价格、入口与 2.0 对比" : "Seedance 2.5: price, API access and 2.6 comparison"}</h1>
+<p class="lead">${esc(S.lead)}</p>
 <div class="meta"><span class="tag ok">${isZh ? "在运行" : "Available"}</span><span class="tag">${isZh ? "30 秒直出" : "30s output"}</span><span class="tag">${isZh ? "按 token 计费" : "Token-billed"}</span><span class="tag">${isZh ? "上一代版本" : "Previous version"}</span></div></header>
 <section><h2>${isZh ? "关键参数" : "Key facts"}</h2>
 <div style="overflow-x:auto"><table><tr><td>${isZh ? "厂商" : "Vendor"}</td><td><b>${isZh ? "字节跳动 Seed" : "ByteDance Seed"}</b></td></tr>
 <tr><td>${isZh ? "单次时长" : "Clip length"}</td><td>30 ${isZh ? "秒" : "seconds"}</td></tr>
 <tr><td>${isZh ? "输入" : "Inputs"}</td><td>${isZh ? "文本、图片、参考素材（最多 50 个）" : "Text, image, up to 50 references"}</td></tr>
 <tr><td>${isZh ? "音画" : "Audio"}</td><td>${isZh ? "原生音画同步，支持对白" : "Native synchronized audio, dialogue supported"}</td></tr>
-<tr><td>${isZh ? "价格" : "Price"}</td><td>${isZh ? "按 token 计费，约 ¥3.74/秒（30 秒约 ¥37.4）" : "Token-billed, ~¥3.74/sec (about ¥37 for 30s)"}</td></tr>
-<tr><td>${isZh ? "可用入口" : "Where"}</td><td>${isZh ? "即梦、火山引擎方舟、LibTV" : "Jimeng, Volcengine Ark, LibTV"}</td></tr></table></div></section>
+<tr><td>${isZh ? "价格" : "Price"}</td><td>${esc(priceLine)}</td></tr>
+<tr><td>${isZh ? "可用入口" : "Where"}</td><td>${esc(whereLine)}</td></tr></table></div></section>
+<section><h2>${isZh ? "API 接入入口" : "API access"}</h2><p>${esc(S.apiNote)}</p></section>
+<section><h2>${isZh ? "同条件供应商对比（720p 文生视频 + 音频）" : "Same-condition supplier comparison (720p text-to-video with audio)"}</h2>
+<div style="overflow-x:auto"><table><thead><tr>${S.tableHead.map((h, i) => `<th${i === 2 || i === 3 ? ' class="num"' : ""}>${esc(h)}</th>`).join("")}</tr></thead><tbody>
+${S.tableRows.map(r => `<tr><td><b>${esc(r[0])}</b></td><td>${esc(r[1])}</td><td class="num">${esc(r[2])}</td><td class="num">${esc(r[3])}</td><td>${esc(r[4])}</td></tr>`).join("")}
+</tbody></table></div>
+<div class="note">${esc(S.tableNote)}</div></section>
 <section><h2>${isZh ? "一集 3 分钟要多少钱" : "What a 3-minute episode costs"}</h2><p>${esc(ep)}</p></section>
 <section><h2>${isZh ? "适合 / 不适合" : "Best for / not for"}</h2>
-<p><b>${isZh ? "适合：" : "Best for:"}</b>${isZh ? "多镜头叙事、带对白剧情短片、先做分镜预演再生成。" : "multi-shot storytelling, short scenes with dialogue, previz before final renders."}<br><b>${isZh ? "不适合：" : "Not for:"}</b>${isZh ? "原生 4K 与视频编辑（改选 Seedance 2.6 旗舰版）；长单镜动作戏（改选 Kling 4.5 Preview）；预算极紧的批量铺量（HappyWan ¥1.2/秒、MAGI-2 ¥0.5/秒更省）。" : "native 4K and video editing (use Seedance 2.6 flagship); long single-take action (use Kling 4.5 Preview); the tightest budgets (HappyWan ¥1.2/sec or MAGI-2 ¥0.5/sec cost less)."}</p></section>
+<p><b>${isZh ? "适合：" : "Best for:"}</b>${isZh ? "多镜头叙事、带对白剧情短片、先做分镜预演再生成。" : "multi-shot storytelling, short scenes with dialogue, previz before final renders."}<br><b>${isZh ? "不适合：" : "Not for:"}</b>${isZh ? "原生 4K 与视频编辑（改选 Seedance 2.6 旗舰版）；长单镜动作戏（改选 Kling 4.5 Preview）；预算极紧的批量铺量（HappyWan 480p 起 ¥0.3/秒、MAGI-2 1080p ¥0.5/秒更省）。" : "native 4K and video editing (use Seedance 2.6 flagship); long single-take action (use Kling 4.5 Preview); the tightest budgets (HappyWan from $0.05/s at 480p or MAGI-2 at ~$0.075/s at 1080p cost less)."}</p></section>
 <section><h2>${isZh ? "与 2.0 的主要差别" : "Main differences vs 2.0"}</h2>
 <div style="overflow-x:auto"><table><thead><tr><th></th><th>2.0</th><th>2.5</th><th>2.6</th></tr></thead><tbody>
 <tr><td>${isZh ? "发布时间" : "Release"}</td><td>2026-02-12</td><td>2026-07</td><td>2026-12-16</td></tr>
 <tr><td>${isZh ? "单次时长" : "Clip length"}</td><td>15 ${isZh ? "秒" : "s"}</td><td>30 ${isZh ? "秒" : "s"}</td><td>4–30 ${isZh ? "秒" : "s"}</td></tr>
 <tr><td>${isZh ? "参考素材" : "References"}</td><td>${isZh ? "9 图 + 3 视频 + 3 音频" : "9 img + 3 vid + 3 aud"}</td><td>${isZh ? "最多 50 个" : "up to 50"}</td><td>${isZh ? "最多 50（Flash 20）" : "up to 50 (Flash 20)"}</td></tr>
-<tr><td>${isZh ? "480p" : "480p"}</td><td>${isZh ? "支持" : "Yes"}</td><td>${isZh ? "支持" : "Yes"}</td><td>${isZh ? "取消" : "Removed"}</td></tr></tbody></table></div></section>
+<tr><td>480p</td><td>${isZh ? "支持" : "Yes"}</td><td>${isZh ? "支持" : "Yes"}</td><td>${isZh ? "取消" : "Removed"}</td></tr></tbody></table></div></section>
 <section><h2>FAQ</h2><div class="faq">${T.faq.slice(0, 3).map(q => `<details><summary>${esc(q[0])}</summary><p>${esc(q[1])}</p></details>`).join("")}</div></section>
 <section><div class="rel"><a href="${sLink(lang, pre, "index.html")}">← ${isZh ? "Seedance 总览" : "Seedance hub"}</a><a href="${sLink(lang, pre, "2-6.html")}">Seedance 2.6</a><a href="${sLink(lang, pre, "2-0.html")}">Seedance 2.0</a><a href="${pre}${isZh ? "pricing.html" : "en/pricing.html"}">${isZh ? "价格对照" : "Pricing"}</a></div></section>`;
   }
@@ -337,31 +355,36 @@ function seedanceVersion(lang, pre, ver) {
   const pre = "../".repeat(depth);
   build({ lang, path: pth, og: "seedance", alt: { zh: "seedance/index.html", en: "en/seedance/index.html" },
     title: lang === "zh" ? "Seedance 是什么？2.6 / 3.0 版本、价格与入口（2026）｜aividcost" : "Seedance: 2.6, 3.0 and version pricing (2026) | aividcost",
-    desc: lang === "zh" ? "Seedance 是字节跳动 Seed 的视频模型：1.0→2.0→2.5→2.6，3.0 预计 2027 年初。2.6 旗舰版 720p ¥1.5/秒、1080p ¥3.7/秒、4K ¥6.0/秒；Flash ¥0.6/¥1.2，含入口与替代。" : "Seedance by ByteDance Seed: 1.0 to 2.6, with 3.0 expected in early 2027. 2.6 flagship ¥1.5–6.0/sec, Flash ¥0.6–1.2/sec; access routes and alternatives.",
+    desc: lang === "zh" ? "Seedance 是字节跳动 Seed 的视频模型：1.0→2.0→2.5→2.6，3.0 预计 2027 年初。2.6 旗舰版 720p ¥1.5/秒、1080p ¥3.7/秒、4K ¥6.0/秒；Flash ¥0.6/¥1.2，含入口与替代。" : "Seedance by ByteDance Seed: 1.0 to 2.6, with 3.0 expected in early 2027. Seedance 2.6 Flash from about $0.102/s (720p) and flagship 720p ~$0.253/s, 1080p ~$0.622/s, 4K ~$1.011/s; access routes and alternatives.",
     jsonld: [{ "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": PAGES.seedance[lang].faq.map(f => ({ "@type": "Question", "name": f[0], "acceptedAnswer": { "@type": "Answer", "text": f[1] } })) }],
     body: () => seedanceHub(lang, pre) });
-  build({ lang, path: pth.replace("index.html", "2-6.html"), og: "seedance", alt: { zh: "seedance/2-6.html", en: "en/seedance/2-6.html" },
-    title: lang === "zh" ? "Seedance 2.6 价格与参数：旗舰版 ¥1.5–6.0/秒，Flash ¥0.6/1.2｜aividcost" : "Seedance 2.6 pricing and specs: ¥1.5–6.0/sec flagship, Flash ¥0.6–1.2 | aividcost",
-    desc: lang === "zh" ? "Seedance 2.6 于 2026-12-16 发布、12-18 上线 API：旗舰版 720p ¥1.5/秒、1080p ¥3.7/秒、4K ¥6.0/秒；2.6 Flash 720p ¥0.6/秒、1080p ¥1.2/秒。4–30 秒带原生音频，取消 480p。" : "Seedance 2.6 (Dec 16, 2026; API Dec 18): flagship 720p ¥1.5/s, 1080p ¥3.7/s, 4K ¥6.0/s; 2.6 Flash ¥0.6/s, ¥1.2/s. 4–30s with native audio, 480p removed.",
-    jsonld: [
+
+  const vpre = "../".repeat(depth + 1);
+  // Seedance 版本页为目录首页：/seedance/2-6/、/en/seedance/2-6/（唯一规范 URL 带尾斜杠）
+  function verBuild(ver, title, desc, jsonld, fn) {
+    const zhPath = `seedance/${ver}/index.html`, enPath = `en/seedance/${ver}/index.html`;
+    build({ lang, path: lang === "zh" ? zhPath : enPath, og: "seedance", alt: { zh: zhPath, en: enPath }, title, desc, jsonld, body: () => fn(lang, vpre) });
+  }
+  verBuild("2-6",
+    lang === "zh" ? "Seedance 2.6 价格与参数：旗舰版 ¥1.5–6.0/秒，Flash ¥0.6/1.2｜aividcost" : "Seedance 2.6 Pricing & Specs (2026): Flagship vs Flash Cost per Second | aividcost",
+    lang === "zh" ? "Seedance 2.6 于 2026-12-16 发布、12-18 上线 API：旗舰版 720p ¥1.5/秒、1080p ¥3.7/秒、4K ¥6.0/秒；2.6 Flash 720p ¥0.6/秒、1080p ¥1.2/秒。4–30 秒带原生音频，取消 480p。" : "Seedance 2.6 (Dec 16, 2026; API Dec 18): flagship 720p ~$0.253/s, 1080p ~$0.622/s, 4K ~$1.011/s; Flash 720p ~$0.102/s, 1080p ~$0.204/s. 4–30s with native audio; 480p removed. Flash 1080p costs less than flagship 720p.",
+    [
       { "@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Seedance 2.6", "applicationCategory": "MultimediaApplication", "operatingSystem": "Web", "description": PAGES.seedance[lang].s26.lead },
       { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": PAGES.seedance[lang].s26.faq.map(f => ({ "@type": "Question", "name": f[0], "acceptedAnswer": { "@type": "Answer", "text": f[1] } })) }
-    ],
-    body: () => seedance26(lang, pre) });
-  build({ lang, path: pth.replace("index.html", "3-0.html"), og: "seedance", alt: { zh: "seedance/3-0.html", en: "en/seedance/3-0.html" },
-    title: lang === "zh" ? "Seedance 3.0 什么时候发布？已确认信息与传闻核对｜aividcost" : "Seedance 3.0 release date: confirmed facts and rumours | aividcost",
-    desc: lang === "zh" ? "Seedance 3.0 尚未发布。2026-12-16 发布的是 Seedance 2.6 与 2.6 Flash；官方称 3.0 仍在开发中，或于 2027 年春节前后推出，规格与定价未公布。" : "Seedance 3.0 is not out yet. The Dec 16, 2026 launch was Seedance 2.6 and 2.6 Flash; the official line is 3.0 is still in development, expected around early 2027, with no specs or pricing.",
-    jsonld: [{ "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": PAGES.seedance[lang].s30.faq.map(f => ({ "@type": "Question", "name": f[0], "acceptedAnswer": { "@type": "Answer", "text": f[1] } })) }],
-    body: () => seedance30(lang, pre) });
-  build({ lang, path: pth.replace("index.html", "2-5.html"), og: "seedance", alt: { zh: "seedance/2-5.html", en: "en/seedance/2-5.html" },
-    title: lang === "zh" ? "Seedance 2.5 是什么？价格（¥3.74/秒）与 2.0、2.6 对比｜aividcost" : "Seedance 2.5: price (~¥3.74/sec), 2.0 and 2.6 comparison | aividcost",
-    desc: lang === "zh" ? "Seedance 2.5：30 秒直出、多镜头、原生音画同步，按 token 计费约 ¥3.74/秒。3 分钟成本约 ¥673；附与 2.6、2.0 的差别与替代。" : "Seedance 2.5: 30s output, multi-shot, native audio, ~¥3.74/sec token-billed. A 3-min episode costs ~¥673; differences vs 2.6 and 2.0, plus alternatives.",
-    jsonld: [{ "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": PAGES.seedance[lang].faq.slice(0, 3).map(f => ({ "@type": "Question", "name": f[0], "acceptedAnswer": { "@type": "Answer", "text": f[1] } })) }],
-    body: () => seedanceVersion(lang, pre, "2-5") });
-  build({ lang, path: pth.replace("index.html", "2-0.html"), og: "seedance", alt: { zh: "seedance/2-0.html", en: "en/seedance/2-0.html" },
-    title: lang === "zh" ? "Seedance 2.0 参数与版本说明（旧版）｜aividcost" : "Seedance 2.0 specs and version note (previous) | aividcost",
-    desc: lang === "zh" ? "Seedance 2.0（2026-02-12）参数：15 秒、多镜头音画同步、最多 9 图 3 视频 3 音频参考。旧版本页面，最新版本见 2.6。" : "Seedance 2.0 (Feb 12, 2026): 15s, multi-shot with audio, up to 9 images / 3 videos / 3 audios. Previous-version page; see 2.6 for the latest.",
-    body: () => seedanceVersion(lang, pre, "2-0") });
+    ], seedance26);
+  verBuild("3-0",
+    lang === "zh" ? "Seedance 3.0 什么时候发布？已确认信息与传闻核对｜aividcost" : "Seedance 3.0 release date: confirmed facts and rumours | aividcost",
+    lang === "zh" ? "Seedance 3.0 尚未发布。2026-12-16 发布的是 Seedance 2.6 与 2.6 Flash；官方称 3.0 仍在开发中，或于 2027 年春节前后推出，规格与定价未公布。" : "Seedance 3.0 is not out yet. The Dec 16, 2026 launch was Seedance 2.6 and 2.6 Flash; the official line is 3.0 is still in development, expected around early 2027, with no specs or pricing.",
+    [{ "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": PAGES.seedance[lang].s30.faq.map(f => ({ "@type": "Question", "name": f[0], "acceptedAnswer": { "@type": "Answer", "text": f[1] } })) }], seedance30);
+  verBuild("2-5",
+    lang === "zh" ? "Seedance 2.5 是什么？价格（¥3.74/秒）与 2.0、2.6 对比｜aividcost" : "Seedance 2.5: Price (~$0.56/s), API Access & 2.6 Comparison | aividcost",
+    lang === "zh" ? "Seedance 2.5：30 秒直出、多镜头、原生音画同步，按 token 计费约 ¥3.74/秒。3 分钟成本约 ¥673；附与 2.6、2.0 的差别与替代。" : "Seedance 2.5: 30s output, multi-shot, native audio, token-billed at about $0.56/s (legacy snapshot). Same-condition supplier comparison, API access and differences vs 2.6 and 2.0.",
+    [{ "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": PAGES.seedance[lang].faq.slice(0, 3).map(f => ({ "@type": "Question", "name": f[0], "acceptedAnswer": { "@type": "Answer", "text": f[1] } })) }],
+    (l, p) => seedanceVersion(l, p, "2-5"));
+  verBuild("2-0",
+    lang === "zh" ? "Seedance 2.0 参数与版本说明（旧版）｜aividcost" : "Seedance 2.0 specs and version note (previous) | aividcost",
+    lang === "zh" ? "Seedance 2.0（2026-02-12）参数：15 秒、多镜头音画同步、最多 9 图 3 视频 3 音频参考。旧版本页面，最新版本见 2.6。" : "Seedance 2.0 (Feb 12, 2026): 15s, multi-shot with audio, up to 9 images / 3 videos / 3 audios. Previous-version page; see 2.6 for the latest.",
+    [], (l, p) => seedanceVersion(l, p, "2-0"));
 });
 
 /* ---------------- workflows ---------------- */
@@ -578,6 +601,7 @@ function enHome() {
 </header>
 
 <div class="calc-hero" id="heroCalc" data-hero-calc aria-label="Instant scene cost">${enCalcHTML()}</div>
+<p class="note" data-calc-summary>Lowest per-second rate: HappyWan 480p from $0.05/s (1080p floor: MAGI-2 about $0.075/s). A 3-minute (180s) clip costs about $9.00 on the cheapest route, or about $13.50 at MAGI-2 1080p — $22.50 and $33.75 with 2.5× retries. <a href="${R}en/pricing"><b>Full pricing table and calculator →</b></a></p>
 
 <div class="radar-wrap" data-radar>
   <div class="radar radar-row" data-radar-list><span class="rl"><span class="rd-dot"></span>7-day updates</span>${radarItems}</div>
@@ -633,63 +657,53 @@ const EP_NUM = [
 function enPricing() {
   const T = PAGES.pricingEn;
   const R = "../";
-  return `<nav class="crumb"><a href="${R}en/index.html">Home</a> / <span>Pricing</span></nav>
-<header class="hero"><h1>AI video pricing, per second</h1>
-<p class="lead">Same clip, different channel: buying Kling direct costs about $0.098/sec, the same model through Runway costs $0.136–$0.17/sec. Tables below convert everything to cost per second and per 3-minute episode. FX baseline 1 USD = 6.7 CNY, checked 2026-12-19.</p></header>
-<section><h2>Model cost per second</h2>
-<div style="overflow-x:auto"><table><thead><tr><th>Model</th><th>Direct / official</th><th>Via Runway</th><th>≈ CNY/sec</th></tr></thead><tbody>
-${T.perSec.map(r => `<tr><td><b>${esc(r[0])}</b></td><td class="num">${esc(r[1])}</td><td class="num">${esc(r[2])}</td><td class="num">${esc(r[3])}</td></tr>`).join("")}
-</tbody></table></div>
-<div class="note"><b>How to read it:</b> the direct column is the model maker's own price; the Runway column is the same model billed through Runway credits. If you use one model, direct is always cheaper. Aggregators pay off only when you need 5+ models on one bill.</div></section>
-<section>
-<h2>Episode cost</h2>
-<div class="calc" data-calc data-ep-tpl="Episode, {s}s" data-ret-tpl="With {r}x retries">
-  <label>Episode length
-    <select id="calcSec">
-      <option value="60">60s (1 min)</option>
-      <option value="120">120s (2 min)</option>
-      <option value="180" selected>180s (3 min)</option>
-      <option value="300">300s (5 min)</option>
-    </select>
-  </label>
-  <label>Retry multiplier
-    <select id="calcRet">
-      <option value="1">1x ideal</option>
-      <option value="2">2x typical</option>
-      <option value="2.5" selected>2.5x drama benchmark</option>
-      <option value="3">3x safe estimate</option>
-      <option value="5">5x polished</option>
-    </select>
-  </label>
-  <span class="calc-hint">Change either control and the two cost columns below recalculate. Amounts are in CNY because the Chinese API routes are quoted only in CNY.</span>
-</div>
-<div style="overflow-x:auto"><table><thead><tr><th>Route</th><th>Per second</th><th class="num calc-ep">Episode, 180s</th><th class="num calc-ret">With 2.5x retries</th></tr></thead><tbody>
-${T.episode.map((r, i) => {
-  const n = EP_NUM[i] || [null, null];
-  const attr = n[0] === null ? "" : ` data-smin="${n[0]}"` + (n[1] ? ` data-smax="${n[1]}"` : "");
-  return `<tr><td>${esc(r[0])}</td><td class="num">${esc(r[1])}</td><td class="num calc-ep"${attr}>${esc(r[2])}</td><td class="num calc-ret"${attr}>${esc(r[3])}</td></tr>`;
-}).join("")}
-</tbody></table></div>
+  const tbl = (head, rows, firstNum) => `<div style="overflow-x:auto"><table><thead><tr>${head.map((h, i) => `<th${i > 0 && !firstNum ? ' class="num"' : ""}>${esc(h)}</th>`).join("")}</tr></thead><tbody>
+${rows.map(r => `<tr>${r.map((c, i) => i === 0 ? `<td><b>${esc(c)}</b></td>` : `<td${!firstNum ? ' class="num"' : ""}>${esc(c)}</td>`).join("")}</tr>`).join("\n")}
+</tbody></table></div>`;
+  return `<nav class="crumb"><a href="${R}en/">Home</a> / <span>Pricing</span></nav>
+<header class="hero"><h1>${esc(T.h1)}</h1>
+<p class="lead">${esc(T.lead)}</p>
+<div class="meta"><span class="tag ac">2026 pricing</span><span class="tag">USD · FX 1 USD = 6.7 CNY</span><span class="tag">Checked 2026-12-19</span></div></header>
+
+<section id="direct-answer">
+<h2>Direct answer: cost by clip length</h2>
+${tbl(T.answerHead, T.answerRows, true)}
+<div class="note"><b>1× ideal</b> = one successful generation of the full clip. <b>2.5× retries</b> = the realistic budget multiplier (180s ideal → 450s billed). Ranges combine the cheapest and most expensive routes in the tables below.</div>
+<h3>The 4 variables that move the total</h3>
+<ul style="margin:8px 0;padding-left:18px;color:var(--tx-2);line-height:1.85">${T.variables.map(v => `<li><b>${esc(v[0])}:</b> ${esc(v[1])}</li>`).join("")}</ul>
 </section>
-<section><h2>Subscription entry points</h2>
-<table><thead><tr><th>Tool</th><th>Entry price</th><th>Free tier</th></tr></thead><tbody>
-<tr><td>Runway</td><td class="num">$15/mo (625 credits)</td><td>125 credits once, never expire</td></tr>
-<tr><td>LTX Studio</td><td class="num">$35/mo (28k credits)</td><td>800 credits once, personal use</td></tr>
-<tr><td>Higgsfield</td><td class="num">$9–45/mo (yearly)</td><td>120 / 1,000 / 3,000 credits</td></tr>
-<tr><td>ElevenLabs</td><td class="num">$22/mo (121k credits)</td><td>10,000 credits/mo</td></tr>
-<tr><td>HeyGen</td><td class="num">$29/mo</td><td>3 watermarked videos/mo</td></tr>
-<tr><td>CapCut</td><td class="num">$19.99/mo</td><td>1,200 AI credits; Ultra $79/mo (8,645)</td></tr>
-<tr><td>Kling AI</td><td class="num">~$8.7/mo (¥58, 660 credits)</td><td>daily credits</td></tr>
-<tr><td>Synthesia</td><td class="num">$29/mo (yearly $18)</td><td>Basic: 500 credits/mo, watermarked</td></tr>
-<tr><td>Descript</td><td class="num">$16/mo</td><td>10 media hours; Creator $24 (30 h)</td></tr>
-<tr><td>Jimeng</td><td class="num">~$10.3/mo (¥69, 725 credits)</td><td>Standard ¥199 (2,210) · Advanced ¥998 (12,320)</td></tr>
-<tr><td>Muse (Meta)</td><td class="num">$0 / 20 / 100</td><td>Free tier, limits unpublished; API $0.08/sec</td></tr>
-</tbody></table></section>
-<section><div class="rel"><a href="${R}en/tools/kling-ai/">Kling AI detail →</a><a href="${R}en/tools/runway/">Runway detail →</a><a href="${R}en/seedance/index.html">Seedance hub →</a></div></section>`;
+
+<section id="official-api">
+<h2>1. Official direct API rates (per second, USD)</h2>
+${tbl(T.officialHead, T.officialRows, true)}
+<div class="note">Direct from the model owner's API: no router markup. Where a model supports edit or extend, input video is billed on top of output.</div>
+</section>
+
+<section id="routers">
+<h2>2. Third-party routers and aggregators</h2>
+${tbl(T.routerHead, T.routerRows, true)}
+<div class="note"><b>Markup vs discount:</b> credit routers such as Runway resell the same model at their own credit price and usually cost more than buying direct. API aggregators and subscription platforms only get cheaper when a promo or plan credit is used efficiently — always compare against the official per-second rate above.</div>
+</section>
+
+<section id="subscriptions">
+<h2>3. Monthly subscription credits converted to cost per 10s</h2>
+${tbl(T.subHead, T.subRows, true)}
+<div class="note">${esc(T.subNote)}</div>
+</section>
+
+<section id="cheapest-ways">
+<h2>The 3 cheapest ways to make AI video</h2>
+<ol style="margin:8px 0;padding-left:18px;color:var(--tx-2);line-height:1.85">${T.ways.map(v => `<li><b>${esc(v[0])}:</b> ${esc(v[1])}</li>`).join("")}</ol>
+</section>
+
+<section id="faq"><h2>FAQ</h2><div class="faq">${T.faq.map(q => `<details><summary>${esc(q[0])}</summary><p>${esc(q[1])}</p></details>`).join("")}</div></section>
+<section><div class="rel"><a href="${R}en/tools/kling-ai/">Kling 4.5 Preview pricing →</a><a href="${R}en/tools/tongyi-wanxiang/">Wan 3.0 &amp; HappyWan pricing →</a><a href="${R}en/seedance/2-6/">Seedance 2.6 pricing →</a><a href="${R}en/alternatives/runway-alternatives">Runway alternatives →</a></div></section>`;
 }
+
 build({ lang: "en", path: "en/pricing.html", og: "pricing", alt: { zh: "pricing.html", en: "en/pricing.html" },
-  title: "AI Video Pricing 2026: Per-Second Cost of Kling, Runway, Veo, Seedance | aividcost",
-  desc: "Per-second pricing for 20+ AI video models: Seedance 2.6 (¥1.5–6.0/s; Flash ¥0.6–1.2), Kling, Runway, Veo 3.1, HappyWan, MAGI-2, plus 3-minute episode budgets.",
+  title: "AI Video Pricing 2026: Cost to Make an AI Video (10s, 30s, 3-min) | aividcost",
+  desc: "What AI video costs in 2026: 10-second, 30-second and 3-minute budgets at 1× and 2.5× retries, official API per-second rates, router markups and subscription credits, all in USD.",
+  jsonld: [{ "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": PAGES.pricingEn.faq.map(f => ({ "@type": "Question", "name": f[0], "acceptedAnswer": { "@type": "Answer", "text": f[1] } })) }],
   body: () => enPricing() });
 
 /* ---------------- vs / alternatives (EN) ---------------- */
@@ -710,12 +724,52 @@ build({ lang: "en", path: "en/vs/seedance-vs-kling.html", og: "seedance", alt: {
   body: () => vsPage({ pre: "../../", crumb: "Seedance vs Kling", title: vs.title, intro: vs.intro, head: ["", "Seedance 2.5", "Kling 4.5 Preview"], rows: vs.rows, verdict: vs.verdict,
     rel: [["Seedance hub", "seedance/index.html"], ["Seedance 2.5", "seedance/2-5.html"], ["Kling detail", "tools/kling-ai/"], ["Pricing", "pricing.html"]] }) });
 
+function runwayAltPage() {
+  const A = PAGES.vs.runwayAlternatives.en;
+  const pre = "../../";
+  const tblAll = (head, rows) => `<div style="overflow-x:auto"><table><thead><tr>${head.map(h => `<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>
+${rows.map(r => `<tr>${r.map((c, i) => i === 0 ? `<td><b>${esc(c)}</b></td>` : `<td>${esc(c)}</td>`).join("")}</tr>`).join("\n")}
+</tbody></table></div>`;
+  const tblNum = (head, rows) => `<div style="overflow-x:auto"><table><thead><tr>${head.map((h, i) => `<th${i ? ' class="num"' : ""}>${esc(h)}</th>`).join("")}</tr></thead><tbody>
+${rows.map(r => `<tr>${r.map((c, i) => i === 0 ? `<td><b>${esc(c)}</b></td>` : `<td class="num">${esc(c)}</td>`).join("")}</tr>`).join("\n")}
+</tbody></table></div>`;
+  return `<nav class="crumb"><a href="${pre}en/">Home</a> / <span>Runway alternatives</span></nav>
+<header class="hero"><h1>${esc(A.h1)}</h1>
+<p class="lead">${esc(A.lead)}</p>
+<div class="meta"><span class="tag ac">Cost comparison</span><span class="tag">10s · 30s · 180s</span><span class="tag">Checked 2026-12-19</span></div></header>
+
+<section id="same-condition-cost">
+<h2>(a) Same-condition cost: 10s, 30s and 180s</h2>
+${tblNum(A.costHead, A.costRows)}
+<div class="note">${esc(A.costNote)}</div>
+</section>
+
+<section id="quality-stability">
+<h2>(b) Output quality and stability</h2>
+${tblAll(A.qualityHead, A.qualityRows)}
+<div class="note">${esc(A.qualityNote)}</div>
+</section>
+
+<section id="editing">
+<h2>(c) Editing capabilities</h2>
+${tblAll(A.editHead, A.editRows)}
+<div class="note">${esc(A.editNote)}</div>
+</section>
+
+<section id="who-should-switch">
+<h2>(d) Who should stay, and who should switch</h2>
+${tblAll(A.scenarioHead, A.scenarioRows)}
+<div class="note"><b>Verdict:</b> ${esc(A.verdict)}</div></section>
+
+<section><h2>Related</h2><div class="rel"><a href="${pre}en/tools/runway/">Runway detail →</a><a href="${pre}en/tools/kling-ai/">Kling 4.5 Preview pricing →</a><a href="${pre}en/tools/tongyi-wanxiang/">Wan 3.0 &amp; HappyWan pricing →</a><a href="${pre}en/pricing">Full pricing table →</a><a href="${pre}en/seedance/2-6/">Seedance 2.6 pricing →</a></div></section>`;
+}
+
 const alt = PAGES.vs.runwayAlternatives.en;
 build({ lang: "en", path: "en/alternatives/runway-alternatives.html", og: "pricing", alt: { en: "en/alternatives/runway-alternatives.html" },
-  title: alt.title + " | aividcost", desc: alt.intro,
-  jsonld: [{ "@context": "https://schema.org", "@type": "Article", "headline": alt.title, "inLanguage": "en", "dateModified": "2026-12-18" }],
-  body: () => vsPage({ pre: "../../", crumb: "Runway alternatives", title: alt.title, intro: alt.intro, head: ["", "USD/sec", "CNY/sec", "Notes"], rows: alt.rows, verdict: alt.verdict,
-    rel: [["Runway detail", "tools/runway/"], ["Kling detail", "tools/kling-ai/"], ["Pricing", "pricing.html"], ["Seedance hub", "seedance/index.html"]] }) });
+  title: "Cheaper Runway Alternatives 2026: Cost at 10s, 30s & 3-Min | aividcost",
+  desc: "Runway Gen-4.5 costs $0.288/s on Standard, $0.096/s on Max annual and $0.12/s on the Dev API. Compare 10s, 30s and 3-minute costs against Kling 4.5, Seedance 2.6, HappyWan and MAGI-2, plus editing and quality trade-offs.",
+  jsonld: [{ "@context": "https://schema.org", "@type": "Article", "headline": alt.h1, "inLanguage": "en", "dateModified": "2026-12-19" }],
+  body: () => runwayAltPage() });
 
 /* ---------------- sitemap ---------------- */
 const allPages = out.slice();
@@ -737,7 +791,7 @@ addSm("index.html", "en/index.html", "2026-12-19");
 addSm("pricing.html", "en/pricing.html", "2026-12-19");
 DETAILS.forEach(n => addSm(`tools/${DETAIL[n].slug}/index.html`, `en/tools/${DETAIL[n].slug}/index.html`, "2026-12-19"));
 CATS.forEach(c => addSm(`category/${CAT_SLUG[c.id]}.html`, `en/category/${CAT_SLUG[c.id]}.html`, "2026-12-19"));
-["index.html", "2-6.html", "3-0.html", "2-5.html", "2-0.html"].forEach(f => addSm("seedance/" + f, "en/seedance/" + f, "2026-12-19"));
+["index.html", "2-6/index.html", "3-0/index.html", "2-5/index.html", "2-0/index.html"].forEach(f => addSm("seedance/" + f, "en/seedance/" + f, "2026-12-19"));
 PAGES.workflows.zh.forEach(w => addSm("workflows/" + w.id + ".html", "en/workflows/" + w.id + ".html", "2026-12-19"));
 ["about.html", "privacy.html", "disclaimer.html", "contact.html", "submit.html", "media-kit.html"].forEach(f => addSm(f, "en/" + f, "2026-12-19"));
 addSm(null, "en/vs/seedance-vs-kling.html", "2026-12-19");

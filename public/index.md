@@ -11,7 +11,9 @@ checked: 2026-12-19
 
 - **MAGI-2** ¥0.5/秒 × 450 秒 → ¥225（最低） https://aividcost.com/pricing
 - **可灵 API** ¥0.6–1.2/秒 × 450 秒 → ¥270–540（+¥45） https://aividcost.com/pricing
-- **Seedance 2.6 Flash** ¥1.2/秒 × 450 秒 → ¥540（+¥315） https://aividcost.com/seedance/2-6
+- **Seedance 2.6 Flash** ¥1.2/秒 × 450 秒 → ¥540（+¥315） https://aividcost.com/seedance/2-6/
+
+当前最低单秒价：HappyWan 480p ¥0.3/秒起（1080p 最低 MAGI-2 ¥0.5/秒）。3 分钟（180 秒）成片：最低档 1× 约 ¥54、2.5× 重试约 ¥135；1080p 最低档 1× 约 ¥90、2.5× 重试约 ¥225。[**查看完整价格对照与测算 →**](https://aividcost.com/pricing)
 
 7 日更新
 

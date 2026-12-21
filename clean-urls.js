@@ -1,19 +1,25 @@
 /**
- * Clean URL 归一（零依赖）：把站点内 *.html 链接统一成服务端 200 直出的规范 URL。
- * 规则（与 Cloudflare Static Assets html_handling 一致）：
- *   /index.html            -> /
- *   /en/index.html         -> /en/
- *   ../index.html          -> ../
- *   任意 foo/bar.html      -> foo/bar（无尾斜杠）
+ * Clean URL 归一（零依赖）：把站点内 *.html 链接统一成服务端 200 直出的唯一规范 URL。
+ * 规则（与 Cloudflare Static Assets html_handling = auto-trailing-slash 一致）：
+ *   /index.html                -> /
+ *   /en/index.html             -> /en/
+ *   ../index.html              -> ../
+ *   /seedance/2-6.html         -> /seedance/2-6/   （Seedance 版本页为目录首页，带尾斜杠）
+ *   任意其它 foo/bar.html       -> foo/bar（无尾斜杠）
  * 只改写相对路径与 https://aividcost.com 自身链接，外链 / mailto / hash 原样保留。
  */
 const ORIGIN = "https://aividcost.com";
+const SEEDANCE_DIR = /^(?:\/|(?:\.\.\/)*)?(?:en\/)?seedance\/(?:2-0|2-5|2-6|3-0)$/;
+
+function withSeedanceSlash(p) {
+  return SEEDANCE_DIR.test(p) ? p + "/" : p;
+}
 
 function cleanAbsPath(pathname) {
   if (!/\.html$/i.test(pathname)) return pathname;
   if (pathname === "/index.html") return "/";
   if (/\/index\.html$/i.test(pathname)) return pathname.slice(0, -10);
-  return pathname.slice(0, -5);
+  return withSeedanceSlash(pathname.slice(0, -5));
 }
 
 function cleanHref(raw) {
@@ -40,7 +46,7 @@ function cleanHref(raw) {
   let np;
   if (pathPart === "/index.html" || pathPart === "index.html") np = origin ? "/" : "./";
   else if (/\/index\.html$/i.test(pathPart)) np = pathPart.slice(0, -10);
-  else np = pathPart.slice(0, -5);
+  else np = withSeedanceSlash(pathPart.slice(0, -5));
   if (!np) return raw;
   return lead + (origin ? origin + np : np) + suffix + trail;
 }
@@ -62,4 +68,4 @@ function cleanText(text) {
   return String(text || "").replace(/https:\/\/aividcost\.com\/[^\s"'<>)]*?\.html(?=[?#\s"'<>),]|$)/g, (m) => cleanHref(m));
 }
 
-module.exports = { cleanHref, cleanHtml, cleanText, cleanAbsPath, ORIGIN };
+module.exports = { cleanHref, cleanHtml, cleanText, cleanAbsPath, withSeedanceSlash, SEEDANCE_DIR, ORIGIN };

@@ -68,8 +68,8 @@
      "free": "注册赠送积分；基础与标准档含 Seedance 2.0 Fast / Mini 限时无限生成"
     },
     "en": {
-     "from": "From ¥69/mo",
-     "plans": "Basic ¥69/mo (725 credits) · Standard ¥199/mo (2,210) · Advanced ¥998/mo (12,320) · Super ¥4,299/mo (54,600)",
+     "from": "From ~$10.3/mo",
+     "plans": "Basic ~$10.3/mo (725 credits) · Standard ~$29.7/mo (2,210) · Advanced ~$149/mo (12,320) · Super ~$642/mo (54,600)",
      "free": "Sign-up credits; unlimited Seedance 2.0 Fast / Mini on Basic and Standard"
     }
    },
@@ -119,8 +119,8 @@
      "free": "免费：非会员每日赠送灵感值"
     },
     "en": {
-     "from": "From ¥58/mo",
-     "plans": "Gold ¥58 · Platinum ¥234 · Diamond ¥586 · Black Diamond ¥4,049 per month",
+     "from": "From ~$8.7/mo",
+     "plans": "Gold ~$8.7 · Platinum ~$34.9 · Diamond ~$87.5 · Black Diamond ~$604 per month",
      "free": "Daily credits for non-members"
     }
    },
@@ -171,7 +171,7 @@
     },
     "en": {
      "from": "From $9.99/mo",
-     "plans": "Global: Standard $9.99 · Pro $34.99 · Master $79.99 · Ultra $124.99 · Max $199.99 per month (China app bills in shells from ¥105/mo)",
+     "plans": "Global: Standard $9.99 · Pro $34.99 · Master $79.99 · Ultra $124.99 · Max $199.99 per month (China app bills in shells from ~$15.7/mo list)",
      "free": "Daily free quota; starter credit pack"
     }
    },
@@ -258,8 +258,8 @@
      "free": "免费体验额度"
     },
     "en": {
-     "from": "API from ¥0.3/s",
-     "plans": "HappyWan API: ¥0.3 (480p) / ¥0.6 (720p) / ¥1.2 (1080p) per second",
+     "from": "API from $0.05/s",
+     "plans": "Wan 3.0 / HappyWan API: $0.05 (480p) / $0.10 (720p) / $0.20 (1080p) per second (Singapore standard)",
      "free": "Trial credits"
     }
    },
@@ -648,7 +648,7 @@
    },
    "caveat": {
     "zh": "首月 39 元后恢复 79 元/月，自定义能力偏弱",
-    "en": "¥39 first month, then ¥79/mo; limited customisation"
+    "en": "~$5.8 first month, then ~$11.8/mo; limited customisation"
    },
    "officialOffer": {
     "tier": "official-free",
@@ -1074,9 +1074,9 @@
      "free": "无需会员订阅；最低充值 9.9 元（99 积分）"
     },
     "en": {
-     "from": "From ¥0.18/s",
-     "plans": "¥1 = 10 credits, minimum top-up ¥9.9, credits never expire, no membership. HappyWan from ¥0.18/s (720P ~¥0.35, 1080P ~¥0.7); MAGI-2 1080P from ¥0.27/s; Seedance from ¥0.28/s (480P)",
-     "free": "No membership; minimum top-up ¥9.9 (99 credits)"
+     "from": "From $0.03/s",
+     "plans": "$0.15 = 10 credits, minimum top-up ~$1.5, credits never expire, no membership. HappyWan from $0.03/s (720P ~$0.05, 1080P ~$0.10); MAGI-2 1080P from $0.04/s; Seedance from $0.04/s (480P)",
+     "free": "No membership; minimum top-up ~$1.5 (99 credits)"
     }
    },
    "latestUpdate": null,
@@ -1424,8 +1424,8 @@
      "free": "无免费档；积分可另购"
     },
     "en": {
-     "from": "From ¥99/mo",
-     "plans": "Starter ¥99/mo (~100 standard images / 30s standard video) · Plus ¥199/mo (200 / 60s) · Pro ¥399/mo (400 / 150s); 5 standard images = 1s standard video",
+     "from": "From ~$14.8/mo",
+     "plans": "Starter ~$14.8/mo (~100 standard images / 30s standard video) · Plus ~$29.7/mo (200 / 60s) · Pro ~$59.6/mo (400 / 150s); 5 standard images = 1s standard video",
      "free": "No free tier; extra credits purchasable"
     }
    },

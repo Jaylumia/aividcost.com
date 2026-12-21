@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI Video Pricing 2026: Per-Second Cost of Kling, Runway, Veo, Seedance | aividcost</title>
-<meta name="description" content="Per-second pricing for 20+ AI video models: Seedance 2.6 (¥1.5–6.0/s; Flash ¥0.6–1.2), Kling, Runway, Veo 3.1, HappyWan, MAGI-2, plus 3-minute episode budgets.">
+<title>AI Video Pricing 2026: Cost to Make an AI Video (10s, 30s, 3-min) | aividcost</title>
+<meta name="description" content="What AI video costs in 2026: 10-second, 30-second and 3-minute budgets at 1× and 2.5× retries, official API per-second rates, router markups and subscription credits, all in USD.">
 <link rel="canonical" href="https://aividcost.com/en/pricing">
 <link rel="alternate" hreflang="zh-CN" href="https://aividcost.com/pricing">
 <link rel="alternate" hreflang="en" href="https://aividcost.com/en/pricing">
@@ -15,17 +15,56 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="aividcost">
 <meta property="og:locale" content="en_US">
-<meta property="og:title" content="AI Video Pricing 2026: Per-Second Cost of Kling, Runway, Veo, Seedance | aividcost">
-<meta property="og:description" content="Per-second pricing for 20+ AI video models: Seedance 2.6 (¥1.5–6.0/s; Flash ¥0.6–1.2), Kling, Runway, Veo 3.1, HappyWan, MAGI-2, plus 3-minute episode budgets.">
+<meta property="og:title" content="AI Video Pricing 2026: Cost to Make an AI Video (10s, 30s, 3-min) | aividcost">
+<meta property="og:description" content="What AI video costs in 2026: 10-second, 30-second and 3-minute budgets at 1× and 2.5× retries, official API per-second rates, router markups and subscription credits, all in USD.">
 <meta property="og:url" content="https://aividcost.com/en/pricing">
 <meta property="og:image" content="https://aividcost.com/assets/og/pricing-en.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="AI Video Pricing 2026: Per-Second Cost of Kling, Runway, Veo, Seedance | aividcost">
-<meta name="twitter:description" content="Per-second pricing for 20+ AI video models: Seedance 2.6 (¥1.5–6.0/s; Flash ¥0.6–1.2), Kling, Runway, Veo 3.1, HappyWan, MAGI-2, plus 3-minute episode budgets.">
+<meta name="twitter:title" content="AI Video Pricing 2026: Cost to Make an AI Video (10s, 30s, 3-min) | aividcost">
+<meta name="twitter:description" content="What AI video costs in 2026: 10-second, 30-second and 3-minute budgets at 1× and 2.5× retries, official API per-second rates, router markups and subscription credits, all in USD.">
 <meta name="twitter:image" content="https://aividcost.com/assets/og/pricing-en.png">
-
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "How much does it cost to make an AI video?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "At 2026 published rates a 10-second AI video costs about $0.50–$10, 30 seconds about $1.50–$30 and a 3-minute (180s) episode about $9–$182 at 1× ideal length. With a 2.5× retry multiplier the ranges become roughly $1.25–$25, $3.75–$76 and $22.50–$455."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What is the cheapest AI video API?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "At standard published rates, Alibaba's HappyWan 480p and Wan 3.0 480p at $0.05/s (Singapore) are the lowest. MAGI-2 1080p is about $0.075/s and Seedance 2.6 Flash 720p about $0.102/s."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What is the cheapest way to make AI videos?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Draft at 480p or 720p on the cheapest model, keep retries low, and pay for 1080p or 4K only on final shots. Under roughly one minute of output a month, pay-as-you-go APIs beat subscriptions; above that, subscription credit plans reduce the per-second cost."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What is the best low-cost AI video generator?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "For the lowest per-second API rate, HappyWan / Wan 3.0 at $0.05/s (480p) and MAGI-2 at ~$0.075/s (1080p). For quality per dollar with native audio, Seedance 2.6 Flash at ~$0.102/s (720p). If you need frame-level editing, Runway Standard at $15/mo is the cheapest entry."
+   }
+  }
+ ]
+}
+</script>
 <link rel="stylesheet" href="/assets/css/ds.css?v=9">
 </head>
 <body>
@@ -41,54 +80,69 @@
 </div></header>
 <main class="wrap">
 <nav class="crumb"><a href="../en/">Home</a> / <span>Pricing</span></nav>
-<header class="hero"><h1>AI video pricing, per second</h1>
-<p class="lead">Same clip, different channel: buying Kling direct costs about $0.098/sec, the same model through Runway costs $0.136–$0.17/sec. Tables below convert everything to cost per second and per 3-minute episode. FX baseline 1 USD = 6.7 CNY, checked 2026-12-19.</p></header>
-<section><h2>Model cost per second</h2>
-<div style="overflow-x:auto"><table><thead><tr><th>Model</th><th>Direct / official</th><th>Via Runway</th><th>≈ CNY/sec</th></tr></thead><tbody>
-<tr><td><b>Kling 3.0 Pro (1080p, with audio)</b></td><td class="num">$0.098</td><td class="num">$0.136 (Runway Max yearly)</td><td class="num">¥0.66 – 1.14</td></tr><tr><td><b>Kling 3.0 Standard (720p)</b></td><td class="num">—</td><td class="num">$0.09 no audio / $0.13 with audio</td><td class="num">¥0.60 – 0.87</td></tr><tr><td><b>Runway Gen-4.5</b></td><td class="num">$0.096 (Max yearly)</td><td class="num">$0.288 (Standard monthly)</td><td class="num">¥0.64 – 1.93</td></tr><tr><td><b>Runway Aleph 2.0 (editing)</b></td><td class="num">$0.224 (Max yearly)</td><td class="num">$0.672 (Standard monthly)</td><td class="num">¥1.50 – 4.50</td></tr><tr><td><b>Veo 3.1 with audio</b></td><td class="num">$0.40 (API)</td><td class="num">$0.96 (Standard monthly)</td><td class="num">¥2.68 – 6.43</td></tr><tr><td><b>Wan 3.0 (1080p)</b></td><td class="num">$0.20 (API)</td><td class="num">$0.48 (Standard monthly)</td><td class="num">¥1.34 – 3.22</td></tr><tr><td><b>Seedance 2.5 (720p)</b></td><td class="num">$0.30 (API)</td><td class="num">$0.72 (Standard monthly)</td><td class="num">¥2.01 – 4.82</td></tr><tr><td><b>Seedance 2.6 (720p / 1080p / 4K)</b></td><td class="num">¥1.5 / 3.7 / 6.0 per sec</td><td class="num">—</td><td class="num">¥1.50 – 6.00</td></tr><tr><td><b>Seedance 2.6 Flash (720p / 1080p)</b></td><td class="num">¥0.6 / 1.2 per sec</td><td class="num">—</td><td class="num">¥0.60 – 1.20</td></tr><tr><td><b>Muse Video 2 (720p, native audio)</b></td><td class="num">$0.08 (API)</td><td class="num">—</td><td class="num">¥0.54</td></tr><tr><td><b>HappyWan (1080p, official API)</b></td><td class="num">¥1.2/sec</td><td class="num">—</td><td class="num">¥1.20</td></tr><tr><td><b>MAGI-2 (1080p)</b></td><td class="num">¥0.5/sec</td><td class="num">—</td><td class="num">¥0.50</td></tr><tr><td><b>Kling API (reported range)</b></td><td class="num">¥0.6 – 1.2/sec</td><td class="num">—</td><td class="num">¥0.60 – 1.20</td></tr>
+<header class="hero"><h1>How much does it cost to make an AI video? (2026 pricing)</h1>
+<p class="lead">Short answer: at published 2026 rates a 10-second AI video costs about $0.50–$10, 30 seconds about $1.50–$30 and a 3-minute episode about $9–$182 at 1× ideal length. Real budgets need a 2.5× retry multiplier. This page separates official per-second API rates, third-party router markups and monthly subscription credits so the numbers are not mixed.</p>
+<div class="meta"><span class="tag ac">2026 pricing</span><span class="tag">USD · FX 1 USD = 6.7 CNY</span><span class="tag">Checked 2026-12-19</span></div></header>
+
+<section id="direct-answer">
+<h2>Direct answer: cost by clip length</h2>
+<div style="overflow-x:auto"><table><thead><tr><th>Length</th><th>Cheapest route (1× ideal)</th><th>Typical route (1× ideal)</th><th>Premium route (1× ideal)</th><th>Realistic with 2.5× retries</th></tr></thead><tbody>
+<tr><td><b>10 seconds</b></td><td>$0.50 (HappyWan 480p, $0.05/s)</td><td>$1.00–$2.50 (Flash 720p → flagship 720p)</td><td>$6.20–$10.10 (flagship 1080p → 4K)</td><td>$1.25–$25.25</td></tr>
+<tr><td><b>30 seconds</b></td><td>$1.50</td><td>$3.00–$7.50</td><td>$18.70–$30.30</td><td>$3.75–$75.75</td></tr>
+<tr><td><b>3 minutes (180s)</b></td><td>$9.00</td><td>$18.00–$45.50</td><td>$112.00–$182.00</td><td>$22.50–$455.00</td></tr>
 </tbody></table></div>
-<div class="note"><b>How to read it:</b> the direct column is the model maker's own price; the Runway column is the same model billed through Runway credits. If you use one model, direct is always cheaper. Aggregators pay off only when you need 5+ models on one bill.</div></section>
-<section>
-<h2>Episode cost</h2>
-<div class="calc" data-calc data-ep-tpl="Episode, {s}s" data-ret-tpl="With {r}x retries">
-  <label>Episode length
-    <select id="calcSec">
-      <option value="60">60s (1 min)</option>
-      <option value="120">120s (2 min)</option>
-      <option value="180" selected>180s (3 min)</option>
-      <option value="300">300s (5 min)</option>
-    </select>
-  </label>
-  <label>Retry multiplier
-    <select id="calcRet">
-      <option value="1">1x ideal</option>
-      <option value="2">2x typical</option>
-      <option value="2.5" selected>2.5x drama benchmark</option>
-      <option value="3">3x safe estimate</option>
-      <option value="5">5x polished</option>
-    </select>
-  </label>
-  <span class="calc-hint">Change either control and the two cost columns below recalculate. Amounts are in CNY because the Chinese API routes are quoted only in CNY.</span>
-</div>
-<div style="overflow-x:auto"><table><thead><tr><th>Route</th><th>Per second</th><th class="num calc-ep">Episode, 180s</th><th class="num calc-ret">With 2.5x retries</th></tr></thead><tbody>
-<tr><td>Kling API</td><td class="num">¥0.6 – 1.2/sec</td><td class="num calc-ep" data-smin="0.6" data-smax="1.2">¥108 – 216</td><td class="num calc-ret" data-smin="0.6" data-smax="1.2">¥270 – 540</td></tr><tr><td>Kling 3.0 Pro direct (yearly)</td><td class="num">¥0.66/sec</td><td class="num calc-ep" data-smin="0.66">¥119</td><td class="num calc-ret" data-smin="0.66">¥297</td></tr><tr><td>Runway Gen-4.5 (Max yearly)</td><td class="num">¥0.64/sec</td><td class="num calc-ep" data-smin="0.644">¥116</td><td class="num calc-ret" data-smin="0.644">¥290</td></tr><tr><td>Runway Gen-4.5 (Standard monthly)</td><td class="num">¥1.93/sec</td><td class="num calc-ep" data-smin="1.9296">¥347</td><td class="num calc-ret" data-smin="1.9296">¥868</td></tr><tr><td>Kling 4.0 via Runway Standard</td><td class="num">¥3.86/sec</td><td class="num calc-ep" data-smin="3.86">¥695</td><td class="num calc-ret" data-smin="3.86">¥1,737</td></tr><tr><td>Veo 3.1 (Standard monthly)</td><td class="num">¥6.43/sec</td><td class="num calc-ep" data-smin="6.428">¥1,157</td><td class="num calc-ret" data-smin="6.428">¥2,893</td></tr><tr><td>Seedance 2.6 (1080p, official API)</td><td class="num">¥3.7/sec</td><td class="num calc-ep" data-smin="3.7">¥666</td><td class="num calc-ret" data-smin="3.7">¥1,665</td></tr><tr><td>Seedance 2.6 Flash (1080p, official API)</td><td class="num">¥1.2/sec</td><td class="num calc-ep" data-smin="1.2">¥216</td><td class="num calc-ret" data-smin="1.2">¥540</td></tr><tr><td>Muse Video 2 (API, 720p)</td><td class="num">¥0.54/sec</td><td class="num calc-ep" data-smin="0.54">¥97</td><td class="num calc-ret" data-smin="0.54">¥243</td></tr>
-</tbody></table></div>
+<div class="note"><b>1× ideal</b> = one successful generation of the full clip. <b>2.5× retries</b> = the realistic budget multiplier (180s ideal → 450s billed). Ranges combine the cheapest and most expensive routes in the tables below.</div>
+<h3>The 4 variables that move the total</h3>
+<ul style="margin:8px 0;padding-left:18px;color:var(--tx-2);line-height:1.85"><li><b>Resolution:</b> 480p to 4K can move the per-second rate 10–20×: HappyWan is $0.05/s at 480p and $0.20/s at 1080p; Seedance 2.6 Flash 720p is ~$0.102/s while the flagship 4K tier is ~$1.011/s.</li><li><b>Native audio:</b> Models that generate synchronized audio in the same pass price it in (HappyWan, Seedance 2.6, Kling 4.5 Preview). Silent pipelines can use cheaper tiers and add TTS separately.</li><li><b>API per second vs subscription credits:</b> Pay-as-you-go APIs bill output seconds only. Subscriptions meter credits (Runway Gen-4.5 = 12 credits/s; Kling 4.5 Preview = 4 credits/s at 480p, 15 credits/s at 1080p) and leftover credits usually reset each cycle.</li><li><b>Retry multiplier:</b> Generation is stochastic. Budget 2.5× the ideal length: a 3-minute episode is 180s ideal but 450s billed at 2.5×, and the same multiplier applies to every route below.</li></ul>
 </section>
-<section><h2>Subscription entry points</h2>
-<table><thead><tr><th>Tool</th><th>Entry price</th><th>Free tier</th></tr></thead><tbody>
-<tr><td>Runway</td><td class="num">$15/mo (625 credits)</td><td>125 credits once, never expire</td></tr>
-<tr><td>LTX Studio</td><td class="num">$35/mo (28k credits)</td><td>800 credits once, personal use</td></tr>
-<tr><td>Higgsfield</td><td class="num">$9–45/mo (yearly)</td><td>120 / 1,000 / 3,000 credits</td></tr>
-<tr><td>ElevenLabs</td><td class="num">$22/mo (121k credits)</td><td>10,000 credits/mo</td></tr>
-<tr><td>HeyGen</td><td class="num">$29/mo</td><td>3 watermarked videos/mo</td></tr>
-<tr><td>CapCut</td><td class="num">$19.99/mo</td><td>1,200 AI credits; Ultra $79/mo (8,645)</td></tr>
-<tr><td>Kling AI</td><td class="num">~$8.7/mo (¥58, 660 credits)</td><td>daily credits</td></tr>
-<tr><td>Synthesia</td><td class="num">$29/mo (yearly $18)</td><td>Basic: 500 credits/mo, watermarked</td></tr>
-<tr><td>Descript</td><td class="num">$16/mo</td><td>10 media hours; Creator $24 (30 h)</td></tr>
-<tr><td>Jimeng</td><td class="num">~$10.3/mo (¥69, 725 credits)</td><td>Standard ¥199 (2,210) · Advanced ¥998 (12,320)</td></tr>
-<tr><td>Muse (Meta)</td><td class="num">$0 / 20 / 100</td><td>Free tier, limits unpublished; API $0.08/sec</td></tr>
-</tbody></table></section>
-<section><div class="rel"><a href="../en/tools/kling-ai/">Kling AI detail →</a><a href="../en/tools/runway/">Runway detail →</a><a href="../en/seedance/">Seedance hub →</a></div></section>
+
+<section id="official-api">
+<h2>1. Official direct API rates (per second, USD)</h2>
+<div style="overflow-x:auto"><table><thead><tr><th>Model</th><th>Official route</th><th>Resolution &amp; rate (USD/s)</th><th>Notes · checked</th></tr></thead><tbody>
+<tr><td><b>Wan 3.0 (Alibaba Model Studio)</b></td><td>Singapore — Standard</td><td>$0.05 / $0.10 / $0.20 (480p / 720p / 1080p)</td><td>Hosted API, not open weights; input video billed; Prime tier $0.068 / $0.14 / $0.28; US East and Beijing lower · 2026-12-19</td></tr>
+<tr><td><b>HappyWan (Alibaba)</b></td><td>Singapore — Standard</td><td>$0.05 / $0.10 / $0.20 (480p / 720p / 1080p)</td><td>Launched 2026-12-07; up to 45s clips; input video billed · 2026-12-19</td></tr>
+<tr><td><b>Seedance 2.6 flagship (BytePlus ModelArk)</b></td><td>Global API</td><td>~$0.253 (720p) / ~$0.622 (1080p) / ~$1.011 (4K)</td><td>480p removed; 4–30s with native audio · 2026-12-19</td></tr>
+<tr><td><b>Seedance 2.6 Flash (BytePlus ModelArk)</b></td><td>Global API</td><td>~$0.102 (720p) / ~$0.204 (1080p)</td><td>Flash 1080p costs less than flagship 720p · 2026-12-19</td></tr>
+<tr><td><b>Kling 4.5 Preview (official Kling API)</b></td><td>Units per second</td><td>480p 0.42 Units/s ≈ $0.065 · 1080p 1.57 Units/s ≈ $0.242</td><td>Package 1: $500 / 3,250 Units ≈ $0.15386/Unit; no input video · 2026-12-19</td></tr>
+<tr><td><b>Runway Gen-4.5 (Runway Dev API)</b></td><td>$0.01 per credit</td><td>$0.12 (12 credits/s)</td><td>60 credits per 5s; same credit rate as the Standard plan · 2026-12-19</td></tr>
+<tr><td><b>Veo 3.1 with audio (Gemini API)</b></td><td>Pay-as-you-go</td><td>$0.40</td><td>Audio-native model; confirm tier pricing in Google AI Studio · 2026-12-19</td></tr>
+<tr><td><b>MAGI-2 (Sand.ai API)</b></td><td>1080p flat</td><td>~$0.075 (converted at 1 USD = 6.7 CNY)</td><td>30s 1080p with audio; open weights planned · 2026-12-19</td></tr>
+<tr><td><b>Muse Video 2 (Meta API)</b></td><td>Pay-as-you-go</td><td>$0.08 (720p, native audio)</td><td>4–30s; input video is billed too · 2026-12-19</td></tr>
+</tbody></table></div>
+<div class="note">Direct from the model owner's API: no router markup. Where a model supports edit or extend, input video is billed on top of output.</div>
+</section>
+
+<section id="routers">
+<h2>2. Third-party routers and aggregators</h2>
+<div style="overflow-x:auto"><table><thead><tr><th>Platform</th><th>Model</th><th>Price</th><th>Versus official</th><th>Checked</th></tr></thead><tbody>
+<tr><td><b>Runway (credit routing, Standard plan)</b></td><td>Kling 4.5 Preview 1080p</td><td>123 credits/5s = 24.6 credits/s → $0.590/s at $0.024/credit</td><td>~2.4× the $0.242/s direct API</td><td>2026-12-19</td></tr>
+<tr><td><b>Runway (credit routing, Standard plan)</b></td><td>Seedance 2.6 720p</td><td>128 credits/4s = 32 credits/s → $0.768/s</td><td>~3.0× the ~$0.253/s BytePlus rate</td><td>2026-12-19</td></tr>
+<tr><td><b>WaveSpeedAI (API aggregator)</b></td><td>Seedance 2.6 Flash / Seedance 2.6</td><td>$0.144/s (Flash) · $0.342/s (flagship)</td><td>Flash +41% · flagship +35% vs official</td><td>2026-12-19</td></tr>
+<tr><td><b>Pollo AI (subscription aggregator)</b></td><td>Seedance 2.6, HappyWan, Kling (promo pricing)</td><td>Lite $15/mo (annual $12) for 400 credits · Pro $29/mo 800 · Ultra $129/mo 5,000</td><td>Credits reset each cycle and do not roll over</td><td>2026-12-19</td></tr>
+<tr><td><b>Krea (subscription units)</b></td><td>Seedance 2.6, Kling 4.5 Preview</td><td>Basic $9/mo 5,000 units · Pro $42/mo 20,000 units</td><td>Unit-based; per-second cost varies by model</td><td>2026-12-19</td></tr>
+</tbody></table></div>
+<div class="note"><b>Markup vs discount:</b> credit routers such as Runway resell the same model at their own credit price and usually cost more than buying direct. API aggregators and subscription platforms only get cheaper when a promo or plan credit is used efficiently — always compare against the official per-second rate above.</div>
+</section>
+
+<section id="subscriptions">
+<h2>3. Monthly subscription credits converted to cost per 10s</h2>
+<div style="overflow-x:auto"><table><thead><tr><th>Plan</th><th>Monthly price</th><th>Credits included</th><th>Output at that rate</th><th>Cost per 10s</th><th>Commercial use</th><th>Rollover</th></tr></thead><tbody>
+<tr><td><b>Runway Standard</b></td><td>$15</td><td>625 credits</td><td>~52s Gen-4.5 (12 credits/s)</td><td>$2.88</td><td>Yes</td><td>No rollover</td></tr>
+<tr><td><b>Runway Pro</b></td><td>$35</td><td>2,250 credits</td><td>~187s Gen-4.5</td><td>$1.56</td><td>Yes</td><td>No rollover; Max rolls 1 month</td></tr>
+<tr><td><b>Runway Max</b></td><td>$95 ($76 annual)</td><td>9,500 credits</td><td>~791s Gen-4.5</td><td>$1.20 monthly · $0.96 annual</td><td>Yes</td><td>Unused credits roll 1 month</td></tr>
+<tr><td><b>Kling 4.5 Preview — Global Pro (kling.ai)</b></td><td>$37</td><td>3,000 credits</td><td>480p 4 credits/s → 750s · 1080p 15 credits/s → 200s</td><td>480p $0.49 · 1080p $1.85</td><td>Yes</td><td>Resets each cycle</td></tr>
+<tr><td><b>Pika Starter</b></td><td>$10 (annual $8)</td><td>600 credits</td><td>~5 Seedance clips (~25s)</td><td>~$4.00</td><td>Yes on paid plans</td><td>Resets each cycle</td></tr>
+</tbody></table></div>
+<div class="note">Kling 4.5 Preview on the global site starts at the Standard plan ($10/mo); Pro is $37/mo for 3,000 credits. Subscription cost per 10s is computed from the plan's effective price per credit; actual credit burn varies by model and resolution.</div>
+</section>
+
+<section id="cheapest-ways">
+<h2>The 3 cheapest ways to make AI video</h2>
+<ol style="margin:8px 0;padding-left:18px;color:var(--tx-2);line-height:1.85"><li><b>Draft cheap, finish expensive:</b> Lock prompt, camera and character at 720p on Seedance 2.6 Flash (~$0.102/s) or HappyWan 480p ($0.05/s), then render only the approved shots at 1080p or 4K. A 3-minute draft at $0.102/s costs ≈$18.36 versus ≈$112 on the flagship 1080p tier.</li><li><b>Find the API versus subscription crossover:</b> Runway Standard is $15 for 625 credits ≈ 52s of Gen-4.5 ($0.288/s). Below roughly 52s a month, pay-as-you-go beats it: the Runway Dev API at $0.12/s buys ~125s for $15. At volume, subscriptions win: Runway Max annual works out to $0.096/s and Kling 4.5 Preview Global Pro to $0.049/s at 480p.</li><li><b>Stop paying for retries:</b> At 2.5× retries a $9 3-minute clip becomes $22.50 and a $112 clip becomes $280. Lock camera moves, references and first/last frames before 1080p or 4K renders, prefer Flash tiers for exploratory shots, and avoid re-rolling the whole clip when one shot is wrong.</li></ol>
+</section>
+
+<section id="faq"><h2>FAQ</h2><div class="faq"><details><summary>How much does it cost to make an AI video?</summary><p>At 2026 published rates a 10-second AI video costs about $0.50–$10, 30 seconds about $1.50–$30 and a 3-minute (180s) episode about $9–$182 at 1× ideal length. With a 2.5× retry multiplier the ranges become roughly $1.25–$25, $3.75–$76 and $22.50–$455.</p></details><details><summary>What is the cheapest AI video API?</summary><p>At standard published rates, Alibaba's HappyWan 480p and Wan 3.0 480p at $0.05/s (Singapore) are the lowest. MAGI-2 1080p is about $0.075/s and Seedance 2.6 Flash 720p about $0.102/s.</p></details><details><summary>What is the cheapest way to make AI videos?</summary><p>Draft at 480p or 720p on the cheapest model, keep retries low, and pay for 1080p or 4K only on final shots. Under roughly one minute of output a month, pay-as-you-go APIs beat subscriptions; above that, subscription credit plans reduce the per-second cost.</p></details><details><summary>What is the best low-cost AI video generator?</summary><p>For the lowest per-second API rate, HappyWan / Wan 3.0 at $0.05/s (480p) and MAGI-2 at ~$0.075/s (1080p). For quality per dollar with native audio, Seedance 2.6 Flash at ~$0.102/s (720p). If you need frame-level editing, Runway Standard at $15/mo is the cheapest entry.</p></details></div></section>
+<section><div class="rel"><a href="../en/tools/kling-ai/">Kling 4.5 Preview pricing →</a><a href="../en/tools/tongyi-wanxiang/">Wan 3.0 &amp; HappyWan pricing →</a><a href="../en/seedance/2-6/">Seedance 2.6 pricing →</a><a href="../en/alternatives/runway-alternatives">Runway alternatives →</a></div></section>
 <footer class="ft">
   <div class="ft-note"><div class="fn"><b>Independent checks</b><span>Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.</span></div><div class="fn"><b>Update cadence</b><span>Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.</span></div><div class="fn"><b>No fake codes</b><span>No invented discount codes or fake countdowns. Every signup perk points to the destination's own official page.</span></div></div>
   <p class="ft-disc"><b>Affiliate disclosure (FTC):</b>Some outbound links on this site are affiliate links. If you sign up or purchase through them we may earn a commission, at no extra cost to you. It does not affect listing order, verification or the Watch out notes.</p>

@@ -75,6 +75,28 @@ function mdHrefFor(pathname) {
   return p + ".md";
 }
 
+// 唯一规范 URL 规则（与 html_handling = "auto-trailing-slash" 对齐）：
+// 目录首页带尾斜杠（/、/en/、/seedance/、/seedance/2-6/、/tools/<slug>/），独立页面无 .html 无尾斜杠（/pricing）。
+function isDirCanonical(p) {
+  if (p === "/" || p === "/en/" || p === "/seedance/" || p === "/en/seedance/") return true;
+  if (/^\/tools\/[a-z0-9-]+\/$/.test(p) || /^\/en\/tools\/[a-z0-9-]+\/$/.test(p)) return true;
+  if (/^\/(?:en\/)?seedance\/(?:2-0|2-5|2-6|3-0)\/$/.test(p)) return true;
+  return false;
+}
+function canonicalPath(pathname) {
+  let p = pathname;
+  if (p === "/index.html") return "/";
+  if (/\/index\.html$/i.test(p)) return p.slice(0, -10);
+  if (/\.html?$/i.test(p)) {
+    p = p.replace(/\.html?$/i, "") || "/";
+    if (!p.startsWith("/")) p = "/" + p;
+    return isDirCanonical(p + "/") ? p + "/" : p;
+  }
+  if (p.length > 1 && p.endsWith("/")) return isDirCanonical(p) ? p : p.replace(/\/+$/, "");
+  if (isDirCanonical(p + "/")) return p + "/";
+  return p;
+}
+
 function applySecurity(headers, url) {
   headers.set("X-Content-Type-Options", "nosniff");
   headers.set("Referrer-Policy", "strict-origin-when-cross-origin");
@@ -176,7 +198,16 @@ export default {
       return new Response(res.body, { status: res.status, statusText: res.statusText, headers });
     }
 
-    // 3) 内容协商：Accept 显式偏好 text/markdown → 返回同名 .md；找不到则回退 HTML
+    // 3) 规范 URL：旧 .html、/index.html 与错位尾斜杠一律 301 到唯一规范地址；查询参数（如 /?q=）原样保留
+    const canon = canonicalPath(pathname);
+    if (canon !== pathname) {
+      return new Response(null, {
+        status: 301,
+        headers: { Location: canon + url.search, "Cache-Control": "public, max-age=3600" }
+      });
+    }
+
+    // 4) 内容协商：Accept 显式偏好 text/markdown → 返回同名 .md；找不到则回退 HTML
     if (wantsMarkdown(request.headers.get("Accept") || "")) {
       for (const cand of mdCandidates(pathname)) {
         const md = await serveMarkdown(request, env, url, cand);
@@ -184,7 +215,7 @@ export default {
       }
     }
 
-    // 4) 普通 HTML 请求（含 404 页面）
+    // 5) 普通 HTML 请求（含 404 页面）
     return htmlResponse(request, env, url, { geo: true });
   }
 };
