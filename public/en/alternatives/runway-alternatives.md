@@ -1,6 +1,6 @@
 ---
 title: "Cheaper Runway alternatives in 2026: per-second cost comparison | aividcost"
-canonical: https://aividcost.com/en/alternatives/runway-alternatives.html
+canonical: https://aividcost.com/en/alternatives/runway-alternatives
 lang: en
 checked: 2026-12-19
 ---
@@ -22,7 +22,7 @@ Runway's value is its editing suite (Aleph 2.0 frame-level edits, Act-Two perfor
 
 ## Related
 
-[Runway detail](https://aividcost.com/en/tools/runway/) [Kling detail](https://aividcost.com/en/tools/kling-ai/) [Pricing](https://aividcost.com/en/pricing.html) [Seedance hub](https://aividcost.com/en/seedance/index.html)
+[Runway detail](https://aividcost.com/en/tools/runway/) [Kling detail](https://aividcost.com/en/tools/kling-ai/) [Pricing](https://aividcost.com/en/pricing) [Seedance hub](https://aividcost.com/en/seedance/)
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.
@@ -32,6 +32,6 @@ Runway's value is its editing suite (Aleph 2.0 frame-level edits, Act-Two perfor
 
 Prices checked 2026-12-19 · Links checked 2026-12-19 · FX baseline 1 USD = 6.7 CNY · Listing is not an endorsement.
 
-[About](https://aividcost.com/en/about.html) [Privacy](https://aividcost.com/en/privacy.html) [Disclaimer](https://aividcost.com/en/disclaimer.html) [Contact](https://aividcost.com/en/contact.html) [Submit](https://aividcost.com/en/submit.html) [Partnership](https://aividcost.com/en/media-kit.html)
+[About](https://aividcost.com/en/about) [Privacy](https://aividcost.com/en/privacy) [Disclaimer](https://aividcost.com/en/disclaimer) [Contact](https://aividcost.com/en/contact) [Submit](https://aividcost.com/en/submit) [Partnership](https://aividcost.com/en/media-kit)
 
 Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com)

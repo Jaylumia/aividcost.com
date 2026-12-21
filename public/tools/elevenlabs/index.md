@@ -37,11 +37,11 @@ ElevenLabs 属于「单点补位工具」一类，适合：配音、多语言本
 - **官网**: elevenlabs.io
 - **最后核对**: 2026-12-18
 
-[访问官网 ↗](https://elevenlabs.io) [看单价对照 →](https://aividcost.com/pricing.html)
+[访问官网 ↗](https://elevenlabs.io) [看单价对照 →](https://aividcost.com/pricing)
 
 ## 同类对比
 
-[HeyGen](https://aividcost.com/tools/heygen/) [全部单点补位工具 →](https://aividcost.com/category/specialized.html)
+[HeyGen](https://aividcost.com/tools/heygen/) [全部单点补位工具 →](https://aividcost.com/category/specialized)
 
 ## 常见问题
 
@@ -63,6 +63,6 @@ Starter $6（30k） · Creator $22（121k） · Pro $99（600k） Scale $299（1
 
 **联盟披露（FTC）：**本站部分外链为联盟推广链接。您通过链接注册或购买，我们可能获得佣金，不影响您的支付价格，也不影响收录顺序、核验结论与「避坑」内容。
 
-数据整理自官方发布、公开报道与第三方评测，最后核对 2026-12-18。报价与权益随时会变，以官网为准。收录不等于推荐。 [隐私政策](https://aividcost.com/privacy.html) · [免责声明](https://aividcost.com/disclaimer.html)
+数据整理自官方发布、公开报道与第三方评测，最后核对 2026-12-18。报价与权益随时会变，以官网为准。收录不等于推荐。 [隐私政策](https://aividcost.com/privacy) · [免责声明](https://aividcost.com/disclaimer)
 
-联络：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com) · [模型与价格](https://aividcost.com/pricing.html)
+联络：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com) · [模型与价格](https://aividcost.com/pricing)

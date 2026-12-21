@@ -1,6 +1,6 @@
 ---
 title: "隐私政策：数据收集、Cookie 与本地存储说明｜aividcost"
-canonical: https://aividcost.com/privacy.html
+canonical: https://aividcost.com/privacy
 lang: zh-CN
 checked: 2026-12-19
 ---
@@ -27,6 +27,6 @@ checked: 2026-12-19
 
 价格核对 2026-12-19 · 链接巡检 2026-12-19 · 汇率基准 1 USD = 6.7 CNY · 收录不等于推荐。
 
-[关于](https://aividcost.com/about.html) [隐私](https://aividcost.com/privacy.html) [免责声明](https://aividcost.com/disclaimer.html) [联系](https://aividcost.com/contact.html) [提交工具](https://aividcost.com/submit.html) [商务合作](https://aividcost.com/media-kit.html)
+[关于](https://aividcost.com/about) [隐私](https://aividcost.com/privacy) [免责声明](https://aividcost.com/disclaimer) [联系](https://aividcost.com/contact) [提交工具](https://aividcost.com/submit) [商务合作](https://aividcost.com/media-kit)
 
 联络：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com)

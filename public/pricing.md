@@ -1,6 +1,6 @@
 ---
 title: "AI 视频模型价格对照 2026｜Seedance 2.6、可灵、即梦、Runway、Veo 每秒成本 - aividcost"
-canonical: https://aividcost.com/pricing.html
+canonical: https://aividcost.com/pricing
 lang: zh-CN
 checked: 2026-12-19
 ---
@@ -114,8 +114,8 @@ _180 秒，按 2.5 次重试_
 
 **汇率说明**：1 USD = 6.7 CNY 为固定折算值，仅用于横向比较，不作为结算依据。
 
-[← 回到站点收录](https://aividcost.com/index.html)
+[← 回到站点收录](https://aividcost.com/)
 
 联络：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com)
 
-[Seedance 专题](https://aividcost.com/seedance/index.html) · [提交工具](https://aividcost.com/submit.html) · [商务合作](https://aividcost.com/media-kit.html) · [关于](https://aividcost.com/about.html) · [隐私](https://aividcost.com/privacy.html) · [免责](https://aividcost.com/disclaimer.html) · [联系](https://aividcost.com/contact.html)
+[Seedance 专题](https://aividcost.com/seedance/) · [提交工具](https://aividcost.com/submit) · [商务合作](https://aividcost.com/media-kit) · [关于](https://aividcost.com/about) · [隐私](https://aividcost.com/privacy) · [免责](https://aividcost.com/disclaimer) · [联系](https://aividcost.com/contact)

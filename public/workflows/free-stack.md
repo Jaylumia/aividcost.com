@@ -1,6 +1,6 @@
 ---
 title: "零成本流：¥0 出第一条的 AI 视频制作流程｜aividcost"
-canonical: https://aividcost.com/workflows/free-stack.html
+canonical: https://aividcost.com/workflows/free-stack
 lang: zh-CN
 checked: 2026-12-19
 ---
@@ -70,9 +70,9 @@ checked: 2026-12-19
 - 定价: Pro $19.99（1,200 积分，年付 $179.99） / Ultra $79（8,645 积分） · Teams 约 $12.49/席
 - 免费额度: Free：基础剪辑与模板，注册送 200 积分
 - 近期更新: 12-18 Seedance 2.6 入口上线
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [capcut.com](https://capcut.com)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [capcut.com](https://capcut.com)
 
-[零成本流](https://aividcost.com/workflows/free-stack.html) [独立性价比流](https://aividcost.com/workflows/indie-budget.html) [工作室批量流](https://aividcost.com/workflows/studio-pipeline.html) [价格对照 →](https://aividcost.com/pricing.html)
+[零成本流](https://aividcost.com/workflows/free-stack) [独立性价比流](https://aividcost.com/workflows/indie-budget) [工作室批量流](https://aividcost.com/workflows/studio-pipeline) [价格对照 →](https://aividcost.com/pricing)
 
 - **独立人工核验**: 价格与免费额度按官网公开页逐项核对，链接分「已核验 / 未检测 / 待核验」三态，不售卖排名。
 - **更新节奏**: Seedance 2.6 / 3.0 等版本变动 24 小时内更新；价格核对日期标注在每张卡片与价格页。
@@ -82,6 +82,6 @@ checked: 2026-12-19
 
 价格核对 2026-12-19 · 链接巡检 2026-12-19 · 汇率基准 1 USD = 6.7 CNY · 收录不等于推荐。
 
-[关于](https://aividcost.com/about.html) [隐私](https://aividcost.com/privacy.html) [免责声明](https://aividcost.com/disclaimer.html) [联系](https://aividcost.com/contact.html) [提交工具](https://aividcost.com/submit.html) [商务合作](https://aividcost.com/media-kit.html)
+[关于](https://aividcost.com/about) [隐私](https://aividcost.com/privacy) [免责声明](https://aividcost.com/disclaimer) [联系](https://aividcost.com/contact) [提交工具](https://aividcost.com/submit) [商务合作](https://aividcost.com/media-kit)
 
 联络：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com)

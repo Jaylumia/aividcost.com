@@ -1,6 +1,6 @@
 ---
 title: "Submit a tool or claim a listing: free queue and fast-track | aividcost"
-canonical: https://aividcost.com/en/submit.html
+canonical: https://aividcost.com/en/submit
 lang: en
 checked: 2026-12-19
 ---
@@ -13,7 +13,7 @@ Expedited review: $29 one-off (about ¥199), checked and published within 48 hou
 
 Claim an existing listing: request data corrections or removal, free of charge.
 
-[hello@aividcost.com](mailto:hello@aividcost.com) [Sponsorship & media kit →](https://aividcost.com/en/media-kit.html)
+[hello@aividcost.com](mailto:hello@aividcost.com) [Sponsorship & media kit →](https://aividcost.com/en/media-kit)
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.
@@ -23,6 +23,6 @@ Claim an existing listing: request data corrections or removal, free of charge.
 
 Prices checked 2026-12-19 · Links checked 2026-12-19 · FX baseline 1 USD = 6.7 CNY · Listing is not an endorsement.
 
-[About](https://aividcost.com/en/about.html) [Privacy](https://aividcost.com/en/privacy.html) [Disclaimer](https://aividcost.com/en/disclaimer.html) [Contact](https://aividcost.com/en/contact.html) [Submit](https://aividcost.com/en/submit.html) [Partnership](https://aividcost.com/en/media-kit.html)
+[About](https://aividcost.com/en/about) [Privacy](https://aividcost.com/en/privacy) [Disclaimer](https://aividcost.com/en/disclaimer) [Contact](https://aividcost.com/en/contact) [Submit](https://aividcost.com/en/submit) [Partnership](https://aividcost.com/en/media-kit)
 
 Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com)

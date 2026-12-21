@@ -1,6 +1,6 @@
 ---
 title: "Zero-budget stack: AI video production stack (First clip at $0) | aividcost"
-canonical: https://aividcost.com/en/workflows/free-stack.html
+canonical: https://aividcost.com/en/workflows/free-stack
 lang: en
 checked: 2026-12-19
 ---
@@ -70,9 +70,9 @@ First clip at $0 · ¥0 per episode (within free tiers) · First clip: 1–2 hou
 - Pricing: $19.99/mo. Full plan list on the vendor site.
 - Free tier: Free：基础剪辑与模板，注册送 200 积分
 - Recent update: 12-18 Seedance 2.6 entry added
-- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [capcut.com](https://capcut.com)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [capcut.com](https://capcut.com)
 
-[Zero-budget](https://aividcost.com/en/workflows/free-stack.html) [Indie budget](https://aividcost.com/en/workflows/indie-budget.html) [Studio pipeline](https://aividcost.com/en/workflows/studio-pipeline.html) [Pricing →](https://aividcost.com/en/pricing.html)
+[Zero-budget](https://aividcost.com/en/workflows/free-stack) [Indie budget](https://aividcost.com/en/workflows/indie-budget) [Studio pipeline](https://aividcost.com/en/workflows/studio-pipeline) [Pricing →](https://aividcost.com/en/pricing)
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.
@@ -82,6 +82,6 @@ First clip at $0 · ¥0 per episode (within free tiers) · First clip: 1–2 hou
 
 Prices checked 2026-12-19 · Links checked 2026-12-19 · FX baseline 1 USD = 6.7 CNY · Listing is not an endorsement.
 
-[About](https://aividcost.com/en/about.html) [Privacy](https://aividcost.com/en/privacy.html) [Disclaimer](https://aividcost.com/en/disclaimer.html) [Contact](https://aividcost.com/en/contact.html) [Submit](https://aividcost.com/en/submit.html) [Partnership](https://aividcost.com/en/media-kit.html)
+[About](https://aividcost.com/en/about) [Privacy](https://aividcost.com/en/privacy) [Disclaimer](https://aividcost.com/en/disclaimer) [Contact](https://aividcost.com/en/contact) [Submit](https://aividcost.com/en/submit) [Partnership](https://aividcost.com/en/media-kit)
 
 Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com)

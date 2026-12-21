@@ -11,7 +11,7 @@ Seedance 是字节跳动 Seed 团队的视频生成模型系列：从文字或�
 
 字节跳动 Seed · 最新 2.6 · 3.0 预告 · 核对 2026-12-19
 
-**当前版本：** Seedance 2.6 已于 2026-12-16 发布、12-18 上线 API（旗舰版与 Flash 两档）。3.0 仍处于开发中，官方口径为 2027 年初。 [**查看 Seedance 2.6 →**](https://aividcost.com/seedance/2-6.html) · [查看 Seedance 3.0 进展 →](https://aividcost.com/seedance/3-0.html)
+**当前版本：** Seedance 2.6 已于 2026-12-16 发布、12-18 上线 API（旗舰版与 Flash 两档）。3.0 仍处于开发中，官方口径为 2027 年初。 [**查看 Seedance 2.6 →**](https://aividcost.com/seedance/2-6) · [查看 Seedance 3.0 进展 →](https://aividcost.com/seedance/3-0)
 
 ## 版本演进
 
@@ -27,7 +27,7 @@ Seedance 是字节跳动 Seed 团队的视频生成模型系列：从文字或�
 
 Seedance 2.6（12-16 发布，12-18 上线 API）火山引擎国内刊例：旗舰版 720p ¥1.5/秒、1080p ¥3.7/秒、4K ¥6.0/秒；2.6 Flash 720p ¥0.6/秒、1080p ¥1.2/秒；取消 480p。上一代 2.5 的公开口径约 ¥3.74/秒，HappyWan 1080p 为 ¥1.2/秒，MAGI-2 为 ¥0.5/秒。
 
-[查看 Seedance 2.6 →](https://aividcost.com/seedance/2-6.html) [完整价格对照 →](https://aividcost.com/pricing.html)
+[查看 Seedance 2.6 →](https://aividcost.com/seedance/2-6) [完整价格对照 →](https://aividcost.com/pricing)
 
 ## 在哪里用
 
@@ -42,7 +42,7 @@ Seedance 2.6（12-16 发布，12-18 上线 API）火山引擎国内刊例：旗�
 
 同价位对比：Kling 4.5 Preview（订阅制，黄金会员 ¥58/月）、Veo 3.1（海外，约 ¥6.43/秒）、HappyWan（1080p ¥1.2/秒，与 2.6 Flash 持平）、MAGI-2（¥0.5/秒）。
 
-[Kling 4.5 Preview](https://aividcost.com/tools/kling-ai/) [Runway](https://aividcost.com/tools/runway/) [即梦](https://aividcost.com/tools/jimeng/) [Seedance 2.0](https://aividcost.com/seedance/2-0.html)
+[Kling 4.5 Preview](https://aividcost.com/tools/kling-ai/) [Runway](https://aividcost.com/tools/runway/) [即梦](https://aividcost.com/tools/jimeng/) [Seedance 2.0](https://aividcost.com/seedance/2-0)
 
 ## FAQ
 
@@ -74,6 +74,6 @@ Seedance 2.6（12-16 发布，12-18 上线 API）火山引擎国内刊例：旗�
 
 价格核对 2026-12-19 · 链接巡检 2026-12-19 · 汇率基准 1 USD = 6.7 CNY · 收录不等于推荐。
 
-[关于](https://aividcost.com/about.html) [隐私](https://aividcost.com/privacy.html) [免责声明](https://aividcost.com/disclaimer.html) [联系](https://aividcost.com/contact.html) [提交工具](https://aividcost.com/submit.html) [商务合作](https://aividcost.com/media-kit.html)
+[关于](https://aividcost.com/about) [隐私](https://aividcost.com/privacy) [免责声明](https://aividcost.com/disclaimer) [联系](https://aividcost.com/contact) [提交工具](https://aividcost.com/submit) [商务合作](https://aividcost.com/media-kit)
 
 联络：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com)

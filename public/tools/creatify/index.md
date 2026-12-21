@@ -37,11 +37,11 @@ Creatify 属于「轻量一键成片」一类，适合：电商投放、效果�
 - **官网**: creatify.ai
 - **最后核对**: 2026-12-18
 
-[访问官网 ↗](https://creatify.ai) [看单价对照 →](https://aividcost.com/pricing.html)
+[访问官网 ↗](https://creatify.ai) [看单价对照 →](https://aividcost.com/pricing)
 
 ## 同类对比
 
-[全部轻量一键成片 →](https://aividcost.com/category/lightweight.html)
+[全部轻量一键成片 →](https://aividcost.com/category/lightweight)
 
 ## 常见问题
 
@@ -63,6 +63,6 @@ Free 10 积分/月 · Starter $15/月 · Pro $55/月 Ultra $95/月 · Business $
 
 **联盟披露（FTC）：**本站部分外链为联盟推广链接。您通过链接注册或购买，我们可能获得佣金，不影响您的支付价格，也不影响收录顺序、核验结论与「避坑」内容。
 
-数据整理自官方发布、公开报道与第三方评测，最后核对 2026-12-18。报价与权益随时会变，以官网为准。收录不等于推荐。 [隐私政策](https://aividcost.com/privacy.html) · [免责声明](https://aividcost.com/disclaimer.html)
+数据整理自官方发布、公开报道与第三方评测，最后核对 2026-12-18。报价与权益随时会变，以官网为准。收录不等于推荐。 [隐私政策](https://aividcost.com/privacy) · [免责声明](https://aividcost.com/disclaimer)
 
-联络：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com) · [模型与价格](https://aividcost.com/pricing.html)
+联络：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com) · [模型与价格](https://aividcost.com/pricing)

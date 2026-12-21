@@ -1,6 +1,6 @@
 ---
 title: "Video Generation Models: 28 video generation models compared"
-canonical: https://aividcost.com/en/category/models.html
+canonical: https://aividcost.com/en/category/models
 lang: en
 checked: 2026-12-19
 ---
@@ -61,7 +61,7 @@ Foundation engines that generate footage; they do not assemble a drama. **28** t
 - Strength: Up to 16 keyframes in image-to-video, 16-bit colour, strong atmosphere
 - Pricing: Plus $30/mo (10,000 credits) · Pro $90/mo (40,000) · Ultra $300/mo (150,000); Ray 3.2 5s 720p ≈ $0.30 / 1080p ≈ $1.20; HDR 2x / HDR+EXR 3x
 - Free tier: No free tier listed on the pricing page
-- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [lumalabs.ai](https://lumalabs.ai)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [lumalabs.ai](https://lumalabs.ai)
 
 ### Pika — Pika Labs · From $10/mo
 - Site Perk: Free tier, all models, non-commercial
@@ -70,14 +70,14 @@ Foundation engines that generate footage; they do not assemble a drama. **28** t
 - Watch out: No commercial licence on Free/Starter; 30s clip cap
 - Pricing: Starter $10/mo (600 credits; annual $8) · Creator $35/mo (2,600; annual $28) · Fancy $95/mo (8,550; annual $76); Seedance, HappyWan, Kling Image 4.0
 - Free tier: Free: all models, no watermark, no commercial licence
-- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [pika.art](https://pika.art)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [pika.art](https://pika.art)
 
 ### Google Veo 3.1 / Flow — Google · $19.99/mo
 - Tags: Veo 3.1 / 4K
 - Strength: Most realistic physics and native audio, with Flow for shot-by-shot planning
 - Pricing: $19.99/mo. Full plan list on the vendor site.
 - Free tier: 有限体验额度
-- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [labs.google](https://labs.google)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [labs.google](https://labs.google)
 
 ### Muse — Meta · $0.08/s
 - Site Perk: Free tier available (limits unpublished)
@@ -87,7 +87,7 @@ Foundation engines that generate footage; they do not assemble a drama. **28** t
 - Pricing: Free in Muse app & Meta AI (limits unpublished) · Power $20/mo · Maximum $100/mo · API: Muse Video 2 $0.08/sec (input + output video billed), Muse Image 2 $0.01/image
 - Free tier: Free tier available, usage limits unpublished
 - Recent update: 12-16 Muse Video 2 and Muse Image 2 launched
-- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [muse.ai](https://muse.ai)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [muse.ai](https://muse.ai)
 
 ### Higgsfield — Higgsfield AI · $9/mo
 - Tags: Soul ID
@@ -103,7 +103,7 @@ Foundation engines that generate footage; they do not assemble a drama. **28** t
 - Watch out: All video models need Pro ($42/mo)
 - Pricing: Basic $9/mo (5,000 units; annual $5.25) · Pro $42/mo (20,000; annual $21) · Max $140/mo (60,000; annual $42) · Business $200/mo (80,000; annual $96); Seedance 2.6, Kling 4.5 Preview and MiniMax H3 included
 - Free tier: Free: 100 units/day
-- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [krea.ai](https://krea.ai)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [krea.ai](https://krea.ai)
 
 ### Kavel AI — Kavel · From $8.33/mo
 - Site Perk: 20 sign-in credits + daily check-in (~100/week); free engine without an account
@@ -112,7 +112,7 @@ Foundation engines that generate footage; they do not assemble a drama. **28** t
 - Watch out: Free tier is watermarked with no commercial licence; credits pricing hides the real per-second cost
 - Pricing: Starter $8.33/mo (billed $100/yr, 23,100 credits/yr) · Creator $24/mo yearly / $29.90 monthly · Pro $30/mo yearly / $49.90 monthly · One-time packs from $19.90 (2,800 credits, never expire)
 - Free tier: 20 sign-in credits + daily check-in (up to ~100/week); free engine without an account (watermarked)
-- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [kavel.ai](https://www.kavel.ai)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [kavel.ai](https://www.kavel.ai)
 
 ### WaveSpeedAI — WaveSpeedAI · From $0.045/s
 - Site Perk: Free tools without sign-up
@@ -145,13 +145,13 @@ Foundation engines that generate footage; they do not assemble a drama. **28** t
 - Strength: Licensed-data training for commercial safety, runs inside Premiere
 - Pricing: Credit-based. Full plan list on the vendor site.
 - Free tier: 每月赠送生成积分
-- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [firefly.adobe.com](https://firefly.adobe.com)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [firefly.adobe.com](https://firefly.adobe.com)
 
 ### Magnific（Freepik） — Freepik · From $20/mo
 - Strength: Widest model roster, 250M licensed assets and Spaces node canvas
 - Pricing: Premium $20/mo · Premium+ $45/mo · Pro $110/mo
 - Free tier: Credits valid for 1 year, no monthly reset
-- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [magnific.ai](https://magnific.ai)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [magnific.ai](https://magnific.ai)
 
 ### Pollo AI — Pollo · From $15/mo
 - Site Perk: Free credits available
@@ -160,7 +160,7 @@ Foundation engines that generate footage; they do not assemble a drama. **28** t
 - Watch out: Aggregator pricing runs above direct and promos fluctuate; subscription credits do not roll over
 - Pricing: Lite $15/mo (annual $12, 400 credits) · Pro $29/mo (800) · Ultra $129/mo (5,000); Seedance 2.6 and Kling 4.5 Preview live; subscription credits do not roll over. EU checkout bills in EUR at local equivalent rates
 - Free tier: Free: 20 credits
-- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [pollo.ai](https://pollo.ai)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [pollo.ai](https://pollo.ai)
 
 ### 通义万相 — Alibaba · API from ~$0.045/s
 - Tags: Wan 3.0 / API
@@ -175,7 +175,7 @@ Foundation engines that generate footage; they do not assemble a drama. **28** t
 - Strength: Open weights for local runs, 8.3B lightweight
 - Pricing: Free. Full plan list on the vendor site.
 - Free tier: GitHub / HuggingFace 免费下载
-- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [hunyuan.tencent.com](https://hunyuan.tencent.com)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [hunyuan.tencent.com](https://hunyuan.tencent.com)
 
 ### 智谱清影 — Zhipu AI · Free tier
 - Site Perk: Basic generation open for free
@@ -212,35 +212,35 @@ Foundation engines that generate footage; they do not assemble a drama. **28** t
 - Pricing: Usage-based. Full plan list on the vendor site.
 - Free tier: 新账号试用额度
 - Recent update: 12-18 Seedance 2.6 API live
-- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [volcengine.com](https://volcengine.com)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [volcengine.com](https://volcengine.com)
 
 ### 百度蒸汽机 MuseSteamer — Baidu · Usage-based / quote
 - Strength: Multi-speaker dialogue and Chinese voice detail
 - Pricing: Enterprise video generation and API billed by usage; pricing on request. Qianfan API docs: <a href="https://cloud.baidu.com/doc/qianfan/index.html" target="_blank" rel="noopener nofollow">cloud.baidu.com/doc/qianfan</a>
 - Free tier: Check the site for current offers
-- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [huixiang.baidu.com](https://huixiang.baidu.com)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [huixiang.baidu.com](https://huixiang.baidu.com)
 
 ### 讯飞绘镜 — iFlytek · Check site
 - Strength: PPT-to-video and explainer content
 - Pricing: Check site. Full plan list on the vendor site.
 - Free tier: 免费档可用
-- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [typemovie.art](https://typemovie.art)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [typemovie.art](https://typemovie.art)
 
 ### HappyWan — Alibaba · ~$0.18/s
 - Strength: 45s single pass, 70 references, lowest 1080p API tier
 - Pricing: ~$0.18/s. Full plan list on the vendor site.
 - Free tier: 千问创作首次生成限时免费
-- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [qianwen.com](https://qianwen.com)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [qianwen.com](https://qianwen.com)
 
 ### MAGI-2 — Sand.ai · ~$0.075/s
 - Strength: Open-weights 480B model at about $0.07/sec for 1080p
 - Pricing: ~$0.075/s. Full plan list on the vendor site.
 - Free tier: API 已开放申请；个人可在 LibTV 体验
-- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing.html) · [sand.ai](https://sand.ai)
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [sand.ai](https://sand.ai)
 
 ## Keep reading
 
-[All 72 tools →](https://aividcost.com/en/index.html) [Pricing comparison →](https://aividcost.com/en/pricing.html) [Seedance hub →](https://aividcost.com/en/seedance/index.html) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack.html)
+[All 72 tools →](https://aividcost.com/en/) [Pricing comparison →](https://aividcost.com/en/pricing) [Seedance hub →](https://aividcost.com/en/seedance/) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack)
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.
@@ -250,6 +250,6 @@ Foundation engines that generate footage; they do not assemble a drama. **28** t
 
 Prices checked 2026-12-19 · Links checked 2026-12-19 · FX baseline 1 USD = 6.7 CNY · Listing is not an endorsement.
 
-[About](https://aividcost.com/en/about.html) [Privacy](https://aividcost.com/en/privacy.html) [Disclaimer](https://aividcost.com/en/disclaimer.html) [Contact](https://aividcost.com/en/contact.html) [Submit](https://aividcost.com/en/submit.html) [Partnership](https://aividcost.com/en/media-kit.html)
+[About](https://aividcost.com/en/about) [Privacy](https://aividcost.com/en/privacy) [Disclaimer](https://aividcost.com/en/disclaimer) [Contact](https://aividcost.com/en/contact) [Submit](https://aividcost.com/en/submit) [Partnership](https://aividcost.com/en/media-kit)
 
 Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com)

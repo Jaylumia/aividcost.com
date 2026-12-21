@@ -1,6 +1,6 @@
 ---
 title: "Disclaimer and affiliate disclosure: pricing accuracy and rights | aividcost"
-canonical: https://aividcost.com/en/disclaimer.html
+canonical: https://aividcost.com/en/disclaimer
 lang: en
 checked: 2026-12-19
 ---
@@ -25,6 +25,6 @@ We do not generate AI content. Any AI-generated sample imagery, if shown, will c
 
 Prices checked 2026-12-19 · Links checked 2026-12-19 · FX baseline 1 USD = 6.7 CNY · Listing is not an endorsement.
 
-[About](https://aividcost.com/en/about.html) [Privacy](https://aividcost.com/en/privacy.html) [Disclaimer](https://aividcost.com/en/disclaimer.html) [Contact](https://aividcost.com/en/contact.html) [Submit](https://aividcost.com/en/submit.html) [Partnership](https://aividcost.com/en/media-kit.html)
+[About](https://aividcost.com/en/about) [Privacy](https://aividcost.com/en/privacy) [Disclaimer](https://aividcost.com/en/disclaimer) [Contact](https://aividcost.com/en/contact) [Submit](https://aividcost.com/en/submit) [Partnership](https://aividcost.com/en/media-kit)
 
 Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com)

@@ -422,7 +422,8 @@ for (const f of files) {
   const out = f.replace(/\.html$/, ".md");
   fs.writeFileSync(out, md, "utf8");
   written++; totalBytes += Buffer.byteLength(md);
-  fullParts.push("<!-- page: /" + rel + " -->\n\n" + md);
+  const cleanRel = rel === "index.html" ? "" : rel.endsWith("/index.html") ? rel.slice(0, -10) : rel.replace(/\.html$/, "");
+  fullParts.push("<!-- page: /" + cleanRel + " -->\n\n" + md);
 }
 fs.writeFileSync(path.join(PUB, "llms-full.txt"), "# aividcost — full Markdown bundle\n\nAll " + files.length + " pages. Canonical HTML stays at the same paths without the .md suffix; send Accept: text/markdown to any page URL for its mirror.\n\n" + fullParts.join("\n\n---\n\n"), "utf8");
 
@@ -448,13 +449,13 @@ const llms = `# aividcost
 
 ## Key pages
 
-- [价格对照 / Pricing](${DOM}/pricing.html): 21+ AI video models per-second cost, subscription tiers, episode calculator. Markdown: ${DOM}/pricing.md
-- [English pricing](${DOM}/en/pricing.html): same tables in English. Markdown: ${DOM}/en/pricing.md
+- [价格对照 / Pricing](${DOM}/pricing): 21+ AI video models per-second cost, subscription tiers, episode calculator. Markdown: ${DOM}/pricing.md
+- [English pricing](${DOM}/en/pricing): same tables in English. Markdown: ${DOM}/en/pricing.md
 - [Seedance 专题](${DOM}/seedance/): Seedance 2.6 / 3.0 / 2.5 versions, specs and prices. Markdown: ${DOM}/seedance/index.md
-- [Seedance 2.6](${DOM}/seedance/2-6.html): flagship ¥1.5–6.0/sec, Flash ¥0.6–1.2/sec, native audio. Markdown: ${DOM}/seedance/2-6.md
-- [Seedance 3.0](${DOM}/seedance/3-0.html): not released; confirmed vs unannounced. Markdown: ${DOM}/seedance/3-0.md
-- [AI 短剧工作流](${DOM}/workflows/free-stack.html): zero-budget / indie / studio stacks. Markdown: ${DOM}/workflows/free-stack.md
-- [关于 / About](${DOM}/about.html): scope, three-state link verification, pricing check dates. Markdown: ${DOM}/about.md
+- [Seedance 2.6](${DOM}/seedance/2-6): flagship ¥1.5–6.0/sec, Flash ¥0.6–1.2/sec, native audio. Markdown: ${DOM}/seedance/2-6.md
+- [Seedance 3.0](${DOM}/seedance/3-0): not released; confirmed vs unannounced. Markdown: ${DOM}/seedance/3-0.md
+- [AI 短剧工作流](${DOM}/workflows/free-stack): zero-budget / indie / studio stacks. Markdown: ${DOM}/workflows/free-stack.md
+- [关于 / About](${DOM}/about): scope, three-state link verification, pricing check dates. Markdown: ${DOM}/about.md
 - [English home](${DOM}/en/): all ${sites.length} tools in English. Markdown: ${DOM}/en/index.md
 
 ## Notes
@@ -475,7 +476,7 @@ const catalog = {
   resources: [
     { type: "website", url: DOM + "/", markdown: DOM + "/index.md", languages: ["zh-CN"] },
     { type: "website", url: DOM + "/en/", markdown: DOM + "/en/index.md", languages: ["en"] },
-    { type: "pricing", url: DOM + "/pricing.html", markdown: DOM + "/pricing.md" },
+    { type: "pricing", url: DOM + "/pricing", markdown: DOM + "/pricing.md" },
     { type: "sitemap", url: DOM + "/sitemap.xml", mediaType: "application/xml" },
     { type: "llms-txt", url: DOM + "/llms.txt", mediaType: "text/plain" },
     { type: "llms-full-txt", url: DOM + "/llms-full.txt", mediaType: "text/plain" },

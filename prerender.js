@@ -13,6 +13,7 @@ require(path.join(dir, "detail-data.js"));
 require(path.join(dir, "content-en.js"));
 require(path.join(dir, "data", "sponsors.js"));
 const wb = require(path.join(dir, "workbench-lib.js"));
+const { cleanHtml } = require(path.join(dir, "clean-urls.js"));
 const SITES = window.SITES;
 const CATS = window.CATS;
 const SCENES = window.SCENES || [];
@@ -138,7 +139,7 @@ html = html.replace(/(<script type="application\/ld\+json">)([\s\S]*?)(<\/script
   return open + "\n" + JSON.stringify(graph, null, 1) + "\n" + close;
 });
 
-fs.writeFileSync(path.join(dir, "public", "index.html"), html, "utf8");
+fs.writeFileSync(path.join(dir, "public", "index.html"), cleanHtml(html), "utf8");
 // 同步一份 data.js 到站点根，供首页脚本与 ⌘K 读取（源文件在仓库根，public/ 才是部署目录）
 fs.copyFileSync(path.join(dir, "data.js"), path.join(dir, "public", "data.js"));
 console.log("prerendered:", SITES.length, "sites;", html.length, "bytes");

@@ -32,6 +32,7 @@ function fileToUrl(filePath) {
   let rel = path.relative(SITE_ROOT, filePath).replace(/\\/g, "/");
   if (rel === "index.html") return `${DOMAIN}/`;
   if (rel.endsWith("/index.html")) return `${DOMAIN}/${rel.slice(0, -10)}`;
+  if (rel.endsWith(".html")) return `${DOMAIN}/${rel.slice(0, -5)}`;
   return `${DOMAIN}/${rel}`;
 }
 
@@ -258,11 +259,11 @@ for (const sUrl of sitemapUrls) {
 // 2. 必备页面（Seedance 2.6 / 3.0 双语）
 const requiredUrls = [
   `${DOMAIN}/seedance/`,
-  `${DOMAIN}/seedance/2-6.html`,
-  `${DOMAIN}/seedance/3-0.html`,
+  `${DOMAIN}/seedance/2-6`,
+  `${DOMAIN}/seedance/3-0`,
   `${DOMAIN}/en/seedance/`,
-  `${DOMAIN}/en/seedance/2-6.html`,
-  `${DOMAIN}/en/seedance/3-0.html`
+  `${DOMAIN}/en/seedance/2-6`,
+  `${DOMAIN}/en/seedance/3-0`
 ];
 for (const reqUrl of requiredUrls) {
   if (!allPageUrls.has(reqUrl)) fixes.push(`[FIX] 缺少目标页面: ${reqUrl}`);

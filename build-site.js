@@ -20,6 +20,7 @@ const DOM = "https://aividcost.com";
 const PRICE = require(path.join(dir, "price-data.js"));
 const makeCard = require(path.join(dir, "card-lib.js"));
 const wb = require(path.join(dir, "workbench-lib.js"));
+const { cleanHtml } = require(path.join(dir, "clean-urls.js"));
 
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const S = SITES;
@@ -47,7 +48,7 @@ function orderEn(list) {
 }
 
 
-const pageUrlPath = (p) => (p === "index.html" ? "" : p.endsWith("/index.html") ? p.slice(0, -10) : p);
+const pageUrlPath = (p) => (p === "index.html" ? "" : p.endsWith("/index.html") ? p.slice(0, -10) : p.replace(/\.html$/, ""));
 const absUrl = (p) => `${DOM}/${pageUrlPath(p)}`;
 
 const LOGO_SVG = `<svg class="brand-icon" width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="8" fill="#111113" stroke="rgba(255,255,255,0.14)" stroke-width="1"/><path d="M11.2 8.4C11.2 7.3 12.4 6.6 13.3 7.2L23.2 13.4C24.1 14 24.1 15.2 23.2 15.8L13.3 22C12.4 22.6 11.2 21.9 11.2 20.8V8.4Z" fill="#FAFAFA"/><rect x="6.5" y="17" width="19" height="5" rx="1" fill="#111113"/><rect x="7.5" y="18" width="17" height="3.2" rx="0.8" fill="#10B981"/><path d="M10 18V19.5M12.5 18V19M15 18V19.7M17.5 18V19M20 18V19.5M22.5 18V19" stroke="#111113" stroke-width="1.1" stroke-linecap="square"/></svg>`;
@@ -189,7 +190,7 @@ ${p.noFooter ? "" : footBlock(p.lang, pre)}
 }
 
 
-function write(p, html) { fs.mkdirSync(path.dirname(path.join(dir, "public", p)), { recursive: true }); fs.writeFileSync(path.join(dir, "public", p), html, "utf8"); out.push(p); }
+function write(p, html) { fs.mkdirSync(path.dirname(path.join(dir, "public", p)), { recursive: true }); fs.writeFileSync(path.join(dir, "public", p), cleanHtml(html), "utf8"); out.push(p); }
 const out = [];
 function build(p) { write(p.path, shell(p, p.body(p.pre || "../".repeat(p.path.split("/").length - 1)), p.pre || "../".repeat(p.path.split("/").length - 1))); }
 

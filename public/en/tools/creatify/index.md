@@ -37,11 +37,11 @@ Creatify sits in the "Lightweight One-click" layer: E-commerce performance ads a
 - **Official site**: creatify.ai
 - **Last checked**: 2026-12-18
 
-[Visit official site ↗](https://creatify.ai) [Compare per-second cost →](https://aividcost.com/en/pricing.html)
+[Visit official site ↗](https://creatify.ai) [Compare per-second cost →](https://aividcost.com/en/pricing)
 
 ## Same category
 
-[All Lightweight One-click →](https://aividcost.com/en/category/lightweight.html)
+[All Lightweight One-click →](https://aividcost.com/en/category/lightweight)
 
 ## FAQ
 
@@ -63,6 +63,6 @@ creatify.ai. Link tested reachable.
 
 **Affiliate disclosure (FTC):**Some outbound links on this site are affiliate links. If you sign up or purchase through them we may earn a commission, at no extra cost to you. It does not affect listing order, verification or the Watch out notes.
 
-Compiled from official announcements, public reporting and third-party reviews; last checked 2026-12-18. Prices change — verify on the official site. Listing is not endorsement. [Privacy](https://aividcost.com/en/privacy.html) · [Disclaimer](https://aividcost.com/en/disclaimer.html)
+Compiled from official announcements, public reporting and third-party reviews; last checked 2026-12-18. Prices change — verify on the official site. Listing is not endorsement. [Privacy](https://aividcost.com/en/privacy) · [Disclaimer](https://aividcost.com/en/disclaimer)
 
-Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com) · [Pricing](https://aividcost.com/en/pricing.html)
+Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com) · [Pricing](https://aividcost.com/en/pricing)

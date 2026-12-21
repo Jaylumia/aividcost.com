@@ -14,6 +14,7 @@ const SITES = window.SITES, CATS = window.CATS, DETAIL = window.DETAIL, EN = win
 const DOM = "https://aividcost.com";
 
 const PRICE = require(path.join(dir, "price-data.js"));
+const { cleanHtml } = require(path.join(dir, "clean-urls.js"));
 
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const catName = Object.fromEntries(CATS.map(c => [c.id, c.name]));
@@ -245,9 +246,9 @@ for (const nm of NAMES) {
   const s = byName[nm];
   const d = DETAIL[nm];
   fs.mkdirSync(path.join(dir, "public", "tools", d.slug), { recursive: true });
-  fs.writeFileSync(path.join(dir, "public", "tools", d.slug, "index.html"), buildPage(s, d, "zh"), "utf8");
+  fs.writeFileSync(path.join(dir, "public", "tools", d.slug, "index.html"), cleanHtml(buildPage(s, d, "zh")), "utf8");
   fs.mkdirSync(path.join(dir, "public", "en", "tools", d.slug), { recursive: true });
-  fs.writeFileSync(path.join(dir, "public", "en", "tools", d.slug, "index.html"), buildPage(s, d, "en"), "utf8");
+  fs.writeFileSync(path.join(dir, "public", "en", "tools", d.slug, "index.html"), cleanHtml(buildPage(s, d, "en")), "utf8");
   n += 2;
 }
 console.log("detail pages:", n);

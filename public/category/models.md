@@ -1,6 +1,6 @@
 ---
 title: "视频生成模型：28 个平台收录与选型｜aividcost"
-canonical: https://aividcost.com/category/models.html
+canonical: https://aividcost.com/category/models
 lang: zh-CN
 checked: 2026-12-19
 ---
@@ -60,7 +60,7 @@ checked: 2026-12-19
 - 擅长: 开源可本地部署，8.3B 轻量
 - 定价: 开源 8.3B，本地只花硬件钱
 - 免费额度: GitHub / HuggingFace 免费下载
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [hunyuan.tencent.com](https://hunyuan.tencent.com)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [hunyuan.tencent.com](https://hunyuan.tencent.com)
 
 ### 智谱清影 — 智谱 AI · 免费
 - 官网新人: 基础视频生成免费开放
@@ -97,35 +97,35 @@ checked: 2026-12-19
 - 定价: Seedance 2.6：720p ¥1.5 / 1080p ¥3.7 / 4K ¥6.0 每秒；Flash ¥0.6 / ¥1.2。Seedream 同按量计费
 - 免费额度: 新账号试用额度
 - 近期更新: 12-18 Seedance 2.6 API 上线
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [volcengine.com](https://volcengine.com)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [volcengine.com](https://volcengine.com)
 
 ### 百度蒸汽机 MuseSteamer — 百度 · 按量 / 询价
 - 能力标签: 多人对话 / 中文语料
 - 擅长: 多人对话与中文语音还原
 - 定价: 企业级视频生成与 API 按量计费，具体价格需商务询价 / 千帆 API 文档：<a href="https://cloud.baidu.com/doc/qianfan/index.html" target="_blank" rel="noopener nofollow">cloud.baidu.com/doc/qianfan</a>
 - 免费额度: 以官网活动为准
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [huixiang.baidu.com](https://huixiang.baidu.com)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [huixiang.baidu.com](https://huixiang.baidu.com)
 
 ### 讯飞绘镜 — 科大讯飞 · 未公开
 - 能力标签: PPT 成片 / 科普
 - 擅长: PPT 转视频与知识类配音
 - 定价: 按套餐，PPT 成片与配音有免费档
 - 免费额度: 免费档可用
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [typemovie.art](https://typemovie.art)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [typemovie.art](https://typemovie.art)
 
 ### HappyWan — 阿里巴巴 · ¥1.2/秒
 - 能力标签: 45 秒直出 / 70 组参考
 - 擅长: 45 秒直出、70 组参考，1080p 单价最低档
 - 定价: API 按秒：480p ¥0.3 · 720p ¥0.6 · 1080p ¥1.2
 - 免费额度: 千问创作首次生成限时免费
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [qianwen.com](https://qianwen.com)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [qianwen.com](https://qianwen.com)
 
 ### MAGI-2 — Sand.ai · ¥0.5/秒
 - 能力标签: 30 秒 1080p / 将开源
 - 擅长: 开源 480B 大模型，1080p 约 ¥0.5/秒
 - 定价: 1080p 每秒 ¥0.5，30 秒成片约 ¥15
 - 免费额度: API 已开放申请；个人可在 LibTV 体验
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [sand.ai](https://sand.ai)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [sand.ai](https://sand.ai)
 
 ### Runway — Runway AI · $15/月
 - 官网新人: 免费档一次性 125 积分
@@ -144,21 +144,21 @@ checked: 2026-12-19
 - 定价: 消费端：Muse App / muse.ai 免费档（用量限额未公开） / Power $20/月 · Maximum $100/月（Muse 订阅） / API：Muse Video 2 $0.08/秒（≈¥0.54，输入视频也计费）· Muse Image 2 $0.01/张
 - 免费额度: 免费档可用，限额未公开
 - 近期更新: 12-16 Muse Video 2 / Muse Image 2 发布
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [muse.ai](https://muse.ai)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [muse.ai](https://muse.ai)
 
 ### Google Veo 3.1 / Flow — Google · $19.99/月
 - 能力标签: Veo 3.1 / 原生音频
 - 擅长: 物理材质最真实、原生音画同步，Flow 按镜头编排
 - 定价: 随 Google 订阅：AI Plus $4.99（200 积分） / AI Pro $19.99（1,000 积分）
 - 免费额度: 有限体验额度
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [labs.google](https://labs.google)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [labs.google](https://labs.google)
 
 ### Luma Dream Machine — Luma AI · $30/月
 - 能力标签: Ray 3.2 / 关键帧
 - 擅长: 图生视频最多 16 个关键帧、16 位色彩，氛围感强
 - 定价: Plus $30/月（10,000 积分） · Pro $90/月（40,000） / Ultra $300/月（150,000）；Ray 3.2 5 秒 720p 约 $0.30 / 1080p 约 $1.20；HDR 2× / HDR+EXR 3×
 - 免费额度: 定价页未列出免费档
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [lumalabs.ai](https://lumalabs.ai)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [lumalabs.ai](https://lumalabs.ai)
 
 ### Pika — Pika Labs · $10/月起
 - 官网新人: 免费档可用全部模型（不含商用）
@@ -167,14 +167,14 @@ checked: 2026-12-19
 - 避坑: 免费与 Starter 档不支持商用，单条上限 30 秒
 - 定价: Starter $10（600 积分，年付 $8） · Creator $35（2,600，年付 $28） / Fancy $95（8,550，年付 $76）；接入 Seedance 2.5、HappyWan、Kling Image 4.0 等
 - 免费额度: Free：全部模型、无水印，但不含商用授权
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [pika.art](https://pika.art)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [pika.art](https://pika.art)
 
 ### Adobe Firefly Video — Adobe · 按积分
 - 能力标签: 商用安全 / Adobe 生态
 - 擅长: 授权素材训练、商用最稳妥，Premiere 内直接生成
 - 定价: 含在 Creative Cloud 订阅内，按生成积分扣
 - 免费额度: 每月赠送生成积分
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [firefly.adobe.com](https://firefly.adobe.com)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [firefly.adobe.com](https://firefly.adobe.com)
 
 ### Higgsfield — Higgsfield AI · $9/月起
 - 能力标签: 30+ 模型 / Soul ID
@@ -190,14 +190,14 @@ checked: 2026-12-19
 - 避坑: 全量视频模型需 Pro 档（$42/月）
 - 定价: Basic $9（5,000 单元，年付 $5.25） · Pro $42（20,000，年付 $21） / Max $140（60,000，年付 $42） · Business $200（80,000，年付 $96） / 已接入 Seedance 2.6 / Kling 4.5 Preview / MiniMax H3
 - 免费额度: Free：每日 100 计算单元
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [krea.ai](https://krea.ai)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [krea.ai](https://krea.ai)
 
 ### Magnific（Freepik） — Freepik · $20/月起
 - 能力标签: 模型最全 / 节点画布
 - 擅长: 模型覆盖最广，2.5 亿版权素材与 Spaces 节点画布
 - 定价: Premium $20/月 · Premium+ $45/月 · Pro $110/月
 - 免费额度: 积分有效期 1 年，不清零
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [magnific.ai](https://magnific.ai)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [magnific.ai](https://magnific.ai)
 
 ### Pollo AI — Pollo · $15/月起
 - 官网新人: 提供免费额度
@@ -206,7 +206,7 @@ checked: 2026-12-19
 - 避坑: 聚合平台单价高于直购，促销价波动大；订阅积分不结转
 - 定价: Lite $15/月（年付 $12，400 积分） · Pro $29/月（800） / Ultra $129/月（5,000）；已上线 Seedance 2.6 与 Kling 4.5 Preview，订阅积分不结转 / 欧洲区结算显示 €13 / €25 / €116（年付）
 - 免费额度: Free：20 积分
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [pollo.ai](https://pollo.ai)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [pollo.ai](https://pollo.ai)
 
 ### Kavel AI — Kavel · $8.33/月起
 - 官网新人: 20 注册积分 + 每日签到（约 100/周）；免登录可用免费引擎
@@ -215,7 +215,7 @@ checked: 2026-12-19
 - 避坑: 免费档带水印、无商用授权；按积分计价，单秒成本要自己折算
 - 定价: Starter $8.33/月（年付 $100，23,100 积分/年） / Creator $24/月（年付 $288；月付 $29.9，75,000 积分/年） / Pro $30/月（年付 $360；月付 $49.9，94,500 积分/年） / 一次性积分包 $19.90 起（2,800 积分，永不过期）
 - 免费额度: 免费：20 注册积分 + 每日签到（约 100/周）；免登录可用免费引擎（带水印）
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [kavel.ai](https://www.kavel.ai)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [kavel.ai](https://www.kavel.ai)
 
 ### WaveSpeedAI — WaveSpeedAI · 按秒 $0.045 起
 - 官网新人: 免注册可用免费工具
@@ -246,7 +246,7 @@ checked: 2026-12-19
 
 ## 相关阅读
 
-[全部 72 个平台 →](https://aividcost.com/index.html) [价格对照 →](https://aividcost.com/pricing.html) [Seedance 专题 →](https://aividcost.com/seedance/index.html) [三套工作流 →](https://aividcost.com/workflows/free-stack.html)
+[全部 72 个平台 →](https://aividcost.com/) [价格对照 →](https://aividcost.com/pricing) [Seedance 专题 →](https://aividcost.com/seedance/) [三套工作流 →](https://aividcost.com/workflows/free-stack)
 
 - **独立人工核验**: 价格与免费额度按官网公开页逐项核对，链接分「已核验 / 未检测 / 待核验」三态，不售卖排名。
 - **更新节奏**: Seedance 2.6 / 3.0 等版本变动 24 小时内更新；价格核对日期标注在每张卡片与价格页。
@@ -256,6 +256,6 @@ checked: 2026-12-19
 
 价格核对 2026-12-19 · 链接巡检 2026-12-19 · 汇率基准 1 USD = 6.7 CNY · 收录不等于推荐。
 
-[关于](https://aividcost.com/about.html) [隐私](https://aividcost.com/privacy.html) [免责声明](https://aividcost.com/disclaimer.html) [联系](https://aividcost.com/contact.html) [提交工具](https://aividcost.com/submit.html) [商务合作](https://aividcost.com/media-kit.html)
+[关于](https://aividcost.com/about) [隐私](https://aividcost.com/privacy) [免责声明](https://aividcost.com/disclaimer) [联系](https://aividcost.com/contact) [提交工具](https://aividcost.com/submit) [商务合作](https://aividcost.com/media-kit)
 
 联络：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com)

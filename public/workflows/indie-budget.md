@@ -1,6 +1,6 @@
 ---
 title: "独立性价比流：¥100–200 / 月的 AI 视频制作流程｜aividcost"
-canonical: https://aividcost.com/workflows/indie-budget.html
+canonical: https://aividcost.com/workflows/indie-budget
 lang: zh-CN
 checked: 2026-12-19
 ---
@@ -31,7 +31,7 @@ checked: 2026-12-19
 - 避坑: 首月 39 元后恢复 79 元/月，自定义能力偏弱
 - 定价: 首月 ¥39（1,200 积分），次月起 ¥79/月 / 年付约 ¥759/年；超出积分可另购 500 积分/¥50
 - 免费额度: 每日签到赠积分（约 66/日）
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [xiaoyunque.com](https://www.xiaoyunque.com)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [xiaoyunque.com](https://www.xiaoyunque.com)
 
 ### 白日梦 — 创业团队 · ¥29/月
 - 官网新人: 注册一次性送 500 梦币
@@ -40,7 +40,7 @@ checked: 2026-12-19
 - 避坑: 偏入门性价比，专业控制能力有限
 - 定价: 白银 ¥29/月（年付 ¥299，5,000 梦币） / 黄金 ¥89/月（年付 ¥899，25,000 梦币） · 钻石 ¥269/月（年付 ¥2,699，90,000 梦币）
 - 免费额度: 免费：一次性 500 梦币
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [aibrm.com](https://aibrm.com)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [aibrm.com](https://aibrm.com)
 
 ### 可灵 AI — 快手 · ¥58/月起
 - 官网新人: 非会员每日赠送灵感值
@@ -61,7 +61,7 @@ checked: 2026-12-19
 - 免费额度: 每日免费额度；新人注册有积分礼包
 - 链接: [完整评测与算账](https://aividcost.com/tools/hailuo-ai/) · [hailuoai.com](https://hailuoai.com)
 
-[零成本流](https://aividcost.com/workflows/free-stack.html) [独立性价比流](https://aividcost.com/workflows/indie-budget.html) [工作室批量流](https://aividcost.com/workflows/studio-pipeline.html) [价格对照 →](https://aividcost.com/pricing.html)
+[零成本流](https://aividcost.com/workflows/free-stack) [独立性价比流](https://aividcost.com/workflows/indie-budget) [工作室批量流](https://aividcost.com/workflows/studio-pipeline) [价格对照 →](https://aividcost.com/pricing)
 
 - **独立人工核验**: 价格与免费额度按官网公开页逐项核对，链接分「已核验 / 未检测 / 待核验」三态，不售卖排名。
 - **更新节奏**: Seedance 2.6 / 3.0 等版本变动 24 小时内更新；价格核对日期标注在每张卡片与价格页。
@@ -71,6 +71,6 @@ checked: 2026-12-19
 
 价格核对 2026-12-19 · 链接巡检 2026-12-19 · 汇率基准 1 USD = 6.7 CNY · 收录不等于推荐。
 
-[关于](https://aividcost.com/about.html) [隐私](https://aividcost.com/privacy.html) [免责声明](https://aividcost.com/disclaimer.html) [联系](https://aividcost.com/contact.html) [提交工具](https://aividcost.com/submit.html) [商务合作](https://aividcost.com/media-kit.html)
+[关于](https://aividcost.com/about) [隐私](https://aividcost.com/privacy) [免责声明](https://aividcost.com/disclaimer) [联系](https://aividcost.com/contact) [提交工具](https://aividcost.com/submit) [商务合作](https://aividcost.com/media-kit)
 
 联络：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com)

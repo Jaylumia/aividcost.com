@@ -1,6 +1,6 @@
 ---
 title: "AI Video Pricing 2026: Per-Second Cost of Kling, Runway, Veo, Seedance | aividcost"
-canonical: https://aividcost.com/en/pricing.html
+canonical: https://aividcost.com/en/pricing
 lang: en
 checked: 2026-12-19
 ---
@@ -61,7 +61,7 @@ Episode length Retry multiplier Change either control and the two cost columns b
 | Jimeng | ~$10.3/mo (¥69, 725 credits) | Standard ¥199 (2,210) · Advanced ¥998 (12,320) |
 | Muse (Meta) | $0 / 20 / 100 | Free tier, limits unpublished; API $0.08/sec |
 
-[Kling AI detail →](https://aividcost.com/en/tools/kling-ai/) [Runway detail →](https://aividcost.com/en/tools/runway/) [Seedance hub →](https://aividcost.com/en/seedance/index.html)
+[Kling AI detail →](https://aividcost.com/en/tools/kling-ai/) [Runway detail →](https://aividcost.com/en/tools/runway/) [Seedance hub →](https://aividcost.com/en/seedance/)
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.
@@ -71,6 +71,6 @@ Episode length Retry multiplier Change either control and the two cost columns b
 
 Prices checked 2026-12-19 · Links checked 2026-12-19 · FX baseline 1 USD = 6.7 CNY · Listing is not an endorsement.
 
-[About](https://aividcost.com/en/about.html) [Privacy](https://aividcost.com/en/privacy.html) [Disclaimer](https://aividcost.com/en/disclaimer.html) [Contact](https://aividcost.com/en/contact.html) [Submit](https://aividcost.com/en/submit.html) [Partnership](https://aividcost.com/en/media-kit.html)
+[About](https://aividcost.com/en/about) [Privacy](https://aividcost.com/en/privacy) [Disclaimer](https://aividcost.com/en/disclaimer) [Contact](https://aividcost.com/en/contact) [Submit](https://aividcost.com/en/submit) [Partnership](https://aividcost.com/en/media-kit)
 
 Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com)

@@ -11,7 +11,7 @@ Seedance is ByteDance Seed's video-generation model family: text or image in, mu
 
 ByteDance Seed · Latest 2.6 · 3.0 announced · Checked 2026-12-19
 
-**Current version:** Seedance 2.6 was released on Dec 16, 2026 and its API went live on Dec 18 (flagship and Flash). 3.0 is still in development, officially expected in early 2027. [**Seedance 2.6 details →**](https://aividcost.com/en/seedance/2-6.html) · [Seedance 3.0 status →](https://aividcost.com/en/seedance/3-0.html)
+**Current version:** Seedance 2.6 was released on Dec 16, 2026 and its API went live on Dec 18 (flagship and Flash). 3.0 is still in development, officially expected in early 2027. [**Seedance 2.6 details →**](https://aividcost.com/en/seedance/2-6) · [Seedance 3.0 status →](https://aividcost.com/en/seedance/3-0)
 
 ## Version history
 
@@ -27,7 +27,7 @@ ByteDance Seed · Latest 2.6 · 3.0 announced · Checked 2026-12-19
 
 Seedance 2.6 (released Dec 16, API live Dec 18) China Volcengine list price: flagship 720p ¥1.5/s, 1080p ¥3.7/s, 4K ¥6.0/s; 2.6 Flash 720p ¥0.6/s, 1080p ¥1.2/s; 480p removed. The previous 2.5 is publicly cited at about ¥3.74/sec; HappyWan 1080p is ¥1.2/sec and MAGI-2 is ¥0.5/sec.
 
-[Seedance 2.6 details →](https://aividcost.com/en/seedance/2-6.html) [Full pricing table →](https://aividcost.com/en/pricing.html)
+[Seedance 2.6 details →](https://aividcost.com/en/seedance/2-6) [Full pricing table →](https://aividcost.com/en/pricing)
 
 ## Where to use it
 
@@ -42,7 +42,7 @@ Seedance 2.6 (released Dec 16, API live Dec 18) China Volcengine list price: fla
 
 Same-budget options: Kling 4.5 Preview (subscription from ¥58/mo), Veo 3.1 (overseas, ~¥6.43/sec), HappyWan (1080p ¥1.2/sec, level with 2.6 Flash), MAGI-2 (¥0.5/sec).
 
-[Kling 4.5 Preview](https://aividcost.com/en/tools/kling-ai/) [Runway](https://aividcost.com/en/tools/runway/) [Jimeng](https://aividcost.com/en/tools/jimeng/) [Seedance 2.0](https://aividcost.com/en/seedance/2-0.html)
+[Kling 4.5 Preview](https://aividcost.com/en/tools/kling-ai/) [Runway](https://aividcost.com/en/tools/runway/) [Jimeng](https://aividcost.com/en/tools/jimeng/) [Seedance 2.0](https://aividcost.com/en/seedance/2-0)
 
 ## FAQ
 
@@ -74,6 +74,6 @@ Officially: better instruction following, long-take consistency, high-motion sce
 
 Prices checked 2026-12-19 · Links checked 2026-12-19 · FX baseline 1 USD = 6.7 CNY · Listing is not an endorsement.
 
-[About](https://aividcost.com/en/about.html) [Privacy](https://aividcost.com/en/privacy.html) [Disclaimer](https://aividcost.com/en/disclaimer.html) [Contact](https://aividcost.com/en/contact.html) [Submit](https://aividcost.com/en/submit.html) [Partnership](https://aividcost.com/en/media-kit.html)
+[About](https://aividcost.com/en/about) [Privacy](https://aividcost.com/en/privacy) [Disclaimer](https://aividcost.com/en/disclaimer) [Contact](https://aividcost.com/en/contact) [Submit](https://aividcost.com/en/submit) [Partnership](https://aividcost.com/en/media-kit)
 
 Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com)

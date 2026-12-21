@@ -9,9 +9,9 @@ checked: 2026-12-19
 
 **72** 个工具 · 单秒价核验 · 悬停查看完整定价与避坑
 
-- **MAGI-2** ¥0.5/秒 × 450 秒 → ¥225（最低） https://aividcost.com/pricing.html
-- **可灵 API** ¥0.6–1.2/秒 × 450 秒 → ¥270–540（+¥45） https://aividcost.com/pricing.html
-- **Seedance 2.6 Flash** ¥1.2/秒 × 450 秒 → ¥540（+¥315） https://aividcost.com/seedance/2-6.html
+- **MAGI-2** ¥0.5/秒 × 450 秒 → ¥225（最低） https://aividcost.com/pricing
+- **可灵 API** ¥0.6–1.2/秒 × 450 秒 → ¥270–540（+¥45） https://aividcost.com/pricing
+- **Seedance 2.6 Flash** ¥1.2/秒 × 450 秒 → ¥540（+¥315） https://aividcost.com/seedance/2-6
 
 7 日更新
 
@@ -74,7 +74,7 @@ _底层生成引擎，输出画面，不含剧集组装能力_
 - 擅长: 开源可本地部署，8.3B 轻量
 - 定价: 开源 8.3B，本地只花硬件钱
 - 免费额度: GitHub / HuggingFace 免费下载
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [hunyuan.tencent.com](https://hunyuan.tencent.com)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [hunyuan.tencent.com](https://hunyuan.tencent.com)
 
 ### 智谱清影 — 智谱 AI · 免费
 - 官网新人: 基础视频生成免费开放
@@ -111,35 +111,35 @@ _底层生成引擎，输出画面，不含剧集组装能力_
 - 定价: Seedance 2.6：720p ¥1.5 / 1080p ¥3.7 / 4K ¥6.0 每秒；Flash ¥0.6 / ¥1.2。Seedream 同按量计费
 - 免费额度: 新账号试用额度
 - 近期更新: 12-18 Seedance 2.6 API 上线
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [volcengine.com](https://volcengine.com)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [volcengine.com](https://volcengine.com)
 
 ### 百度蒸汽机 MuseSteamer — 百度 · 按量 / 询价
 - 能力标签: 多人对话 / 中文语料
 - 擅长: 多人对话与中文语音还原
 - 定价: 企业级视频生成与 API 按量计费，具体价格需商务询价 / 千帆 API 文档：<a href="https://cloud.baidu.com/doc/qianfan/index.html" target="_blank" rel="noopener nofollow">cloud.baidu.com/doc/qianfan</a>
 - 免费额度: 以官网活动为准
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [huixiang.baidu.com](https://huixiang.baidu.com)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [huixiang.baidu.com](https://huixiang.baidu.com)
 
 ### 讯飞绘镜 — 科大讯飞 · 未公开
 - 能力标签: PPT 成片 / 科普
 - 擅长: PPT 转视频与知识类配音
 - 定价: 按套餐，PPT 成片与配音有免费档
 - 免费额度: 免费档可用
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [typemovie.art](https://typemovie.art)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [typemovie.art](https://typemovie.art)
 
 ### HappyWan — 阿里巴巴 · ¥1.2/秒
 - 能力标签: 45 秒直出 / 70 组参考
 - 擅长: 45 秒直出、70 组参考，1080p 单价最低档
 - 定价: API 按秒：480p ¥0.3 · 720p ¥0.6 · 1080p ¥1.2
 - 免费额度: 千问创作首次生成限时免费
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [qianwen.com](https://qianwen.com)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [qianwen.com](https://qianwen.com)
 
 ### MAGI-2 — Sand.ai · ¥0.5/秒
 - 能力标签: 30 秒 1080p / 将开源
 - 擅长: 开源 480B 大模型，1080p 约 ¥0.5/秒
 - 定价: 1080p 每秒 ¥0.5，30 秒成片约 ¥15
 - 免费额度: API 已开放申请；个人可在 LibTV 体验
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [sand.ai](https://sand.ai)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [sand.ai](https://sand.ai)
 
 ### Runway — Runway AI · $15/月
 - 官网新人: 免费档一次性 125 积分
@@ -158,21 +158,21 @@ _底层生成引擎，输出画面，不含剧集组装能力_
 - 定价: 消费端：Muse App / muse.ai 免费档（用量限额未公开） / Power $20/月 · Maximum $100/月（Muse 订阅） / API：Muse Video 2 $0.08/秒（≈¥0.54，输入视频也计费）· Muse Image 2 $0.01/张
 - 免费额度: 免费档可用，限额未公开
 - 近期更新: 12-16 Muse Video 2 / Muse Image 2 发布
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [muse.ai](https://muse.ai)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [muse.ai](https://muse.ai)
 
 ### Google Veo 3.1 / Flow — Google · $19.99/月
 - 能力标签: Veo 3.1 / 原生音频
 - 擅长: 物理材质最真实、原生音画同步，Flow 按镜头编排
 - 定价: 随 Google 订阅：AI Plus $4.99（200 积分） / AI Pro $19.99（1,000 积分）
 - 免费额度: 有限体验额度
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [labs.google](https://labs.google)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [labs.google](https://labs.google)
 
 ### Luma Dream Machine — Luma AI · $30/月
 - 能力标签: Ray 3.2 / 关键帧
 - 擅长: 图生视频最多 16 个关键帧、16 位色彩，氛围感强
 - 定价: Plus $30/月（10,000 积分） · Pro $90/月（40,000） / Ultra $300/月（150,000）；Ray 3.2 5 秒 720p 约 $0.30 / 1080p 约 $1.20；HDR 2× / HDR+EXR 3×
 - 免费额度: 定价页未列出免费档
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [lumalabs.ai](https://lumalabs.ai)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [lumalabs.ai](https://lumalabs.ai)
 
 ### Pika — Pika Labs · $10/月起
 - 官网新人: 免费档可用全部模型（不含商用）
@@ -181,14 +181,14 @@ _底层生成引擎，输出画面，不含剧集组装能力_
 - 避坑: 免费与 Starter 档不支持商用，单条上限 30 秒
 - 定价: Starter $10（600 积分，年付 $8） · Creator $35（2,600，年付 $28） / Fancy $95（8,550，年付 $76）；接入 Seedance 2.5、HappyWan、Kling Image 4.0 等
 - 免费额度: Free：全部模型、无水印，但不含商用授权
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [pika.art](https://pika.art)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [pika.art](https://pika.art)
 
 ### Adobe Firefly Video — Adobe · 按积分
 - 能力标签: 商用安全 / Adobe 生态
 - 擅长: 授权素材训练、商用最稳妥，Premiere 内直接生成
 - 定价: 含在 Creative Cloud 订阅内，按生成积分扣
 - 免费额度: 每月赠送生成积分
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [firefly.adobe.com](https://firefly.adobe.com)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [firefly.adobe.com](https://firefly.adobe.com)
 
 ### Higgsfield — Higgsfield AI · $9/月起
 - 能力标签: 30+ 模型 / Soul ID
@@ -204,14 +204,14 @@ _底层生成引擎，输出画面，不含剧集组装能力_
 - 避坑: 全量视频模型需 Pro 档（$42/月）
 - 定价: Basic $9（5,000 单元，年付 $5.25） · Pro $42（20,000，年付 $21） / Max $140（60,000，年付 $42） · Business $200（80,000，年付 $96） / 已接入 Seedance 2.6 / Kling 4.5 Preview / MiniMax H3
 - 免费额度: Free：每日 100 计算单元
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [krea.ai](https://krea.ai)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [krea.ai](https://krea.ai)
 
 ### Magnific（Freepik） — Freepik · $20/月起
 - 能力标签: 模型最全 / 节点画布
 - 擅长: 模型覆盖最广，2.5 亿版权素材与 Spaces 节点画布
 - 定价: Premium $20/月 · Premium+ $45/月 · Pro $110/月
 - 免费额度: 积分有效期 1 年，不清零
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [magnific.ai](https://magnific.ai)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [magnific.ai](https://magnific.ai)
 
 ### Pollo AI — Pollo · $15/月起
 - 官网新人: 提供免费额度
@@ -220,7 +220,7 @@ _底层生成引擎，输出画面，不含剧集组装能力_
 - 避坑: 聚合平台单价高于直购，促销价波动大；订阅积分不结转
 - 定价: Lite $15/月（年付 $12，400 积分） · Pro $29/月（800） / Ultra $129/月（5,000）；已上线 Seedance 2.6 与 Kling 4.5 Preview，订阅积分不结转 / 欧洲区结算显示 €13 / €25 / €116（年付）
 - 免费额度: Free：20 积分
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [pollo.ai](https://pollo.ai)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [pollo.ai](https://pollo.ai)
 
 ### Kavel AI — Kavel · $8.33/月起
 - 官网新人: 20 注册积分 + 每日签到（约 100/周）；免登录可用免费引擎
@@ -229,7 +229,7 @@ _底层生成引擎，输出画面，不含剧集组装能力_
 - 避坑: 免费档带水印、无商用授权；按积分计价，单秒成本要自己折算
 - 定价: Starter $8.33/月（年付 $100，23,100 积分/年） / Creator $24/月（年付 $288；月付 $29.9，75,000 积分/年） / Pro $30/月（年付 $360；月付 $49.9，94,500 积分/年） / 一次性积分包 $19.90 起（2,800 积分，永不过期）
 - 免费额度: 免费：20 注册积分 + 每日签到（约 100/周）；免登录可用免费引擎（带水印）
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [kavel.ai](https://www.kavel.ai)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [kavel.ai](https://www.kavel.ai)
 
 ### WaveSpeedAI — WaveSpeedAI · 按秒 $0.045 起
 - 官网新人: 免注册可用免费工具
@@ -269,13 +269,13 @@ _从剧本到成片的完整工作台_
 - 避坑: 首月 39 元后恢复 79 元/月，自定义能力偏弱
 - 定价: 首月 ¥39（1,200 积分），次月起 ¥79/月 / 年付约 ¥759/年；超出积分可另购 500 积分/¥50
 - 免费额度: 每日签到赠积分（约 66/日）
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [xiaoyunque.com](https://www.xiaoyunque.com)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [xiaoyunque.com](https://www.xiaoyunque.com)
 
 ### 纳逗 Pro — 爱奇艺 · 按项目
 - 能力标签: 影视级 / 分镜
 - 擅长: 影视级分镜与视效分工，成片质感
 - 定价: 按项目议价，偏影视级交付
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [nadoupro.iqiyi.com](https://nadoupro.iqiyi.com)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [nadoupro.iqiyi.com](https://nadoupro.iqiyi.com)
 
 ### Seko — 商汤科技 · ¥576/年
 - 官网新人: 免费会员每日赠积分（30 分镜）
@@ -284,81 +284,81 @@ _从剧本到成片的完整工作台_
 - 避坑: 长文本解析偏弱，高阶档价格较高
 - 定价: 标准 ¥576/年（6,000 积分，50 分镜/10 集） / 高级 ¥2,880/年（36,000 积分，80 分镜/50 集） · 至尊 ¥8,400/年 / 团队版 ¥7,200 起/年（4 席位起）
 - 免费额度: 免费会员：每日赠积分，最多 30 分镜、1 集
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [seko.sensetime.com](https://seko.sensetime.com)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [seko.sensetime.com](https://seko.sensetime.com)
 
 ### 天工短剧工作台 — 昆仑万维 · 按积分
 - 能力标签: 多 Agent / 资产库
 - 擅长: 多 Agent 拆解流程、资产提取，偏出海
 - 定价: 积分制，按生成时长与模型扣
 - 免费额度: 有免费体验额度
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [skyproduction.cn](https://skyproduction.cn)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [skyproduction.cn](https://skyproduction.cn)
 
 ### 万镜一刻 — 阿里云 · 按量
 - 能力标签: 短漫剧 / API
 - 擅长: 阿里云生态 API 与企业套件
 - 定价: API 计费 + 企业套件
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [aliyun.com](https://www.aliyun.com/product/wonderclip)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [aliyun.com](https://www.aliyun.com/product/wonderclip)
 
 ### LibTV — LiblibAI · 按积分
 - 能力标签: 节点画布 / 720 全景
 - 擅长: 节点画布与 720° 全景，细粒度可控
 - 定价: 会员 + 积分，促销期低至约 ¥0.2 / 秒
 - 免费额度: 注册赠送积分
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [libtv.com](https://www.libtv.com)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [libtv.com](https://www.libtv.com)
 
 ### 跳跃视界 — 创业团队 · 按积分
 - 能力标签: 按集制作 / 转绘出海
 - 擅长: 按集制作、转绘出海与接单广场
 - 定价: 积分消耗 + 会员套餐，常有季度优惠
 - 免费额度: 注册后可用
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [tiaoyue.com](https://tiaoyue.com)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [tiaoyue.com](https://tiaoyue.com)
 
 ### 有戏 AI — 风平智能 · 商务定制
 - 能力标签: 出海 / 内容测试
 - 擅长: 短剧内容测试与运营闭环，算力不清零
 - 定价: 商务定制报价，按项目与出海需求谈
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [youxi.fullpeace.net](https://youxi.fullpeace.net)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [youxi.fullpeace.net](https://youxi.fullpeace.net)
 
 ### 巨日禄 AI — 智绘星辰 · 按积分
 - 能力标签: 动漫视频 / 早期产品
 - 擅长: 产能型漫剧流水线，老牌动漫视频工具
 - 定价: 按积分计费
 - 免费额度: 有免费体验
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [video.jurilu.com](https://video.jurilu.com)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [video.jurilu.com](https://video.jurilu.com)
 
 ### Aniv AI — 创业团队 · 免费起
 - 能力标签: 零基础 / 剧本端
 - 擅长: 剧本到合成一体化，对新手友好
 - 定价: 免费档 + 会员档
 - 免费额度: 免费档可用
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [aniv.ai](https://aniv.ai)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [aniv.ai](https://aniv.ai)
 
 ### 泡漫 — 掌阅科技 · 按积分
 - 能力标签: IP 改编 / 掌阅
 - 擅长: 掌阅网文 IP 改编全流程
 - 定价: 按积分计费，绑定掌阅 IP 体系
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [popreels.cn](https://www.popreels.cn)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [popreels.cn](https://www.popreels.cn)
 
 ### BeefTV — BeefTV（开源） · 开源免费
 - 能力标签: 开源 / 本地优先
 - 擅长: 开源本地优先，Agent + MCP 可编程画布
 - 定价: 开源免费，云端模型按你自己的渠道付费
 - 免费额度: 无需注册，本地工作区
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [beeftv.app](https://beeftv.app)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [beeftv.app](https://beeftv.app)
 
 ### 奇叙TV — 成都衍境合一 · ¥0.18/秒起
 - 能力标签: 世界模型 / 互动影游
 - 擅长: 世界模型录运镜与互动分支剧
 - 定价: 1 元 = 10 积分，最少充 9.9 元，积分不过期，无会员订阅 / HappyWan ¥0.18/秒起（720P 约 ¥0.35 / 1080P 约 ¥0.7） / MAGI-2 1080P ¥0.27/秒起 · Seedance 2.5 ¥0.28/秒起（480P）
 - 免费额度: 无需会员订阅；最低充值 9.9 元（99 积分）
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [qixu.tv](https://qixu.tv)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [qixu.tv](https://qixu.tv)
 
 ### StoryForge — 独立工具 · 免费
 - 能力标签: 本地优先 / 桌面端
 - 擅长: 桌面端本地运行，小说与漫剧一条龙
 - 定价: 免费使用，功能全开，本地运行
 - 免费额度: 全部功能免费，稿件存本机
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [baogengtu.cn](https://baogengtu.cn)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [baogengtu.cn](https://baogengtu.cn)
 
 ### LTX Studio — Lightricks · $35/月
 - 官网新人: 一次性 800 积分（个人使用）
@@ -367,35 +367,35 @@ _从剧本到成片的完整工作台_
 - 避坑: 学习曲线较陡，Lite 档不含商用授权
 - 定价: Lite $15（8k 积分） · Standard $35（28k） / Pro $125（110k）；Standard 起含 Kling 3.0、Seedance 2.0、Nano Banana 2
 - 免费额度: Free：800 积分，仅个人使用
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [ltx.io](https://ltx.io)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [ltx.io](https://ltx.io)
 
 ### Morphic — Morphic · 订阅制
 - 能力标签: Agent 编排 / 实时画布
 - 擅长: Agent 自动编排多模型并行生成，实时画布
 - 定价: 订阅制，团队按席位与额度上限
 - 免费额度: 有试用
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [morphic.today](https://morphic.today)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [morphic.today](https://morphic.today)
 
 ### Soup.video — Soup · 按次计费
 - 能力标签: AI 导演 / 按次付费
 - 擅长: AI 导演式规划分镜与节奏，按次付费
 - 定价: 不订阅，1 积分 = $0.01，充值 $5 起 / 视频 From ✦2/秒（PixVerse V6 From ✦3/秒、MiniMax H3 From ✦8/秒）
 - 免费额度: 充值即用，积分不过期
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [soup.video](https://soup.video)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [soup.video](https://soup.video)
 
 ### Sky Studio — Sky Studio · 积分包 $5 起
 - 能力标签: 角色四视图 / 积分不过期
 - 擅长: 角色四视图与对话式分镜，积分不过期
 - 定价: 一次性积分包，无订阅、积分不过期 / 500 积分 $5 · 1,000 积分 $10 · 2,200 积分 $20 / 5,750 积分 $50 · 12,000 积分 $100
 - 免费额度: 无订阅，按量付费；积分永不过期
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [skystudioai.com](https://skystudioai.com)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [skystudioai.com](https://skystudioai.com)
 
 ### HypeStudio — Supercent（韩） · 待人工复核
 - 能力标签: 一句话成剧 / 封闭测试
 - 擅长: 一句话生成整部短剧（封闭测试）
 - 定价: 订阅 + 积分；官网未公开价格页，2026-12-19 快照未抓到具体数字
 - 免费额度: 以官网 / 应用内结算为准
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [hypestudio.ai](https://hypestudio.ai)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [hypestudio.ai](https://hypestudio.ai)
 
 ## 工业级流水线（5 个站点）
 
@@ -406,33 +406,33 @@ _按产量计费的批量生产线_
 - 擅长: 工业级批量，30–60 分钟一集，模板与资产多
 - 定价: 企业定制，按集数 / 席位数 / 算力包谈
 - 免费额度: 公测期邀请码
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [namistory.com](https://namistory.com)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [namistory.com](https://namistory.com)
 
 ### WorkRally 我可接力 — 腾讯视频 · 企业定制
 - 能力标签: 流水线 / 版权存证
 - 擅长: 腾讯视频 Auto 分镜调度与版权存证
 - 定价: 企业定制，未公开价目表
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [workrally.qq.com](https://workrally.qq.com)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [workrally.qq.com](https://workrally.qq.com)
 
 ### 万兴剧厂 — 万兴科技 300624 · 商务定制
 - 能力标签: 多模型 / 后剪辑闭环
 - 擅长: 万兴喵影后剪辑闭环，质量与量产平衡
 - 定价: 商务定制，按团队规模与产能档
 - 免费额度: 白名单版限量体验
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [reelmate.cn](https://reelmate.cn)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [reelmate.cn](https://reelmate.cn)
 
 ### 橙星梦工厂 — 风行在线 · 企业定制
 - 能力标签: 八大智能体 / IP 池
 - 擅长: 八大智能体与剧本广场，一键分发变现
 - 定价: 企业定制，含分发与达人资源
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [mgc.funshion.com](https://mgc.funshion.com)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [mgc.funshion.com](https://mgc.funshion.com)
 
 ### AniShort — 八点八数字科技 · ¥78/月起
 - 能力标签: 团队协同
 - 擅长: 节点化双轨流水线与团队协作、帧级审片
 - 定价: 个人版 ¥89 起/月（首月 ¥78，780 积分） · 旗舰 ¥668/月（5,880 积分） / 团队版 ¥888 / 2,888 / 5,888 / 8,888 每年（5–50 席位）
 - 免费额度: 提供免费体验入口
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [anishort.ai](https://anishort.ai)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [anishort.ai](https://anishort.ai)
 
 ## 轻量一键成片（9 个站点）
 
@@ -445,41 +445,41 @@ _低门槛的快速成片工具_
 - 避坑: 偏入门性价比，专业控制能力有限
 - 定价: 白银 ¥29/月（年付 ¥299，5,000 梦币） / 黄金 ¥89/月（年付 ¥899，25,000 梦币） · 钻石 ¥269/月（年付 ¥2,699，90,000 梦币）
 - 免费额度: 免费：一次性 500 梦币
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [aibrm.com](https://aibrm.com)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [aibrm.com](https://aibrm.com)
 
 ### 来画 — 来画科技 · 免费起
 - 能力标签: 数字人 / 模板化
 - 擅长: 模板化动画与数字人，多形态覆盖
 - 定价: 免费档 + 会员档
 - 免费额度: 免费档可用
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [laihua.com](https://laihua.com)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [laihua.com](https://laihua.com)
 
 ### 知漫剧 — 创业团队 · 免费起
 - 能力标签: 漫画转动态 / 零基础
 - 擅长: 静态漫画一键转动态漫剧
 - 定价: 免费档 + 付费档
 - 免费额度: 免费档可用
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [tt.jiaxunai.cn](https://tt.jiaxunai.cn)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [tt.jiaxunai.cn](https://tt.jiaxunai.cn)
 
 ### 灵绘 AI — 国内团队 · ¥99/月起
 - 能力标签: 短漫剧 / 工作台
 - 擅长: 短漫剧工作台，适合自媒体
 - 定价: Starter ¥99/月（约 100 张标准图 / 30 秒标准视频） / Plus ¥199/月（200 图 / 60 秒） · Pro ¥399/月（400 图 / 150 秒） / 5 张标准图 = 1 秒标准视频；额度不足可按积分充值
 - 免费额度: 无免费档；积分可另购
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [linghuiai.net](https://linghuiai.net)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [linghuiai.net](https://linghuiai.net)
 
 ### 悠悠漫 — 国内团队 · 未公开
 - 能力标签: 漫剧 / 短剧
 - 擅长: 低门槛漫剧短剧，快速出样
 - 定价: 未公开价目表
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [youyouman.com](https://youyouman.com)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [youyouman.com](https://youyouman.com)
 
 ### 快出片 — 快歌智能 · 免费+内购
 - 能力标签: 一键成片 / 新手
 - 擅长: 一键剧本到成片，新手跑通流程
 - 定价: 免费 + 内购解锁高清与去水印
 - 免费额度: 免费档可用
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [kuaichupian.cn](http://www.kuaichupian.cn/)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [kuaichupian.cn](http://www.kuaichupian.cn/)
 
 ### CapCut — 字节跳动 · $19.99/月
 - 官网新人: 免费档可用，注册送 200 积分
@@ -489,14 +489,14 @@ _低门槛的快速成片工具_
 - 定价: Pro $19.99（1,200 积分，年付 $179.99） / Ultra $79（8,645 积分） · Teams 约 $12.49/席
 - 免费额度: Free：基础剪辑与模板，注册送 200 积分
 - 近期更新: 12-18 Seedance 2.6 入口上线
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [capcut.com](https://capcut.com)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [capcut.com](https://capcut.com)
 
 ### Captions — Captions · 订阅制
 - 能力标签: 移动端 / 自动字幕
 - 擅长: 移动端口播、自动字幕与眼神校正，30+ 语言配音
 - 定价: 订阅制，按功能档位
 - 免费额度: 有免费档
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [captions.ai](https://captions.ai)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [captions.ai](https://captions.ai)
 
 ### Creatify — Creatify · Starter $15/月起
 - 官网新人: Free：每月 10 积分
@@ -518,7 +518,7 @@ _解决单一环节的补位工具_
 - 避坑: 节点式工作流学习成本最高
 - 定价: 按算力时长计费，节点自由组合
 - 免费额度: 注册赠送算力
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [runninghub.cn](https://runninghub.cn)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [runninghub.cn](https://runninghub.cn)
 
 ### LiblibAI — 哩布哩布 · 免费+会员
 - 官网新人: 模型免费下载
@@ -527,27 +527,27 @@ _解决单一环节的补位工具_
 - 避坑: 偏素材与模型库，不是成片工具
 - 定价: 模型免费下载，会员解锁算力与商用
 - 免费额度: 免费可下载模型
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [liblib.art](https://liblib.art)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [liblib.art](https://liblib.art)
 
 ### 蝉镜 — 蝉妈妈 · 按套餐
 - 能力标签: 数字人 / 口播
 - 擅长: 数字人口播与直播克隆，模板多
 - 定价: 套餐订阅，按数字人与时长
 - 免费额度: 有试用
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [chanjing.cc](https://www.chanjing.cc)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [chanjing.cc](https://www.chanjing.cc)
 
 ### 有言 AI — 魔珐科技 · 按套餐
 - 能力标签: 3D 数字人 / 企业宣传
 - 擅长: 3D 数字人口播与企业宣传
 - 定价: 套餐订阅，按 3D 形象与时长
 - 免费额度: 有试用
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [youyan3d.com](https://www.youyan3d.com)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [youyan3d.com](https://www.youyan3d.com)
 
 ### 摄图 AI — 摄图网 · 按会员
 - 能力标签: 素材 / 可商用
 - 擅长: 封面海报与可商用素材
 - 定价: 会员 / 按张计费，含可商用授权
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [699pic.com](https://699pic.com)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [699pic.com](https://699pic.com)
 
 ### Synthesia — Synthesia · $29/月起
 - 官网新人: Basic 免费约 10 分钟/月（带水印）
@@ -556,7 +556,7 @@ _解决单一环节的补位工具_
 - 避坑: 数字人仍有 AI 感，只适合口播类内容
 - 定价: Basic $0（500 积分/月，带水印） / Starter $29（年付 $18） · Pro $89（年付 $48）；140+ 语言
 - 免费额度: Basic：每月 500 积分、约 10 分钟，带水印
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [synthesia.io](https://synthesia.io)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [synthesia.io](https://synthesia.io)
 
 ### HeyGen — HeyGen · $29/月
 - 官网新人: 每月 3 条带水印视频
@@ -574,7 +574,7 @@ _解决单一环节的补位工具_
 - 避坑: 只做说话头，功能较单一
 - 定价: API 按次计费，适合嵌入自有系统
 - 免费额度: 有试用额度
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [d-id.com](https://d-id.com)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [d-id.com](https://d-id.com)
 
 ### ElevenLabs — ElevenLabs · $22/月
 - 官网新人: 每月 10,000 积分
@@ -590,14 +590,14 @@ _解决单一环节的补位工具_
 - 擅长: 改文字即改视频，声音克隆与长内容剪辑
 - 定价: Hobbyist $16（10 小时媒体） · Creator $24（30 小时） / Business $50（40 小时，1,500 AI 积分）
 - 免费额度: Free：60 分钟媒体时长/月
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [descript.com](https://descript.com)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [descript.com](https://descript.com)
 
 ### Domo AI — Domo AI · $9/月起
 - 能力标签: 视频转绘 / 真人转动漫
 - 擅长: 实拍整段转绘为动画，真人转动漫
 - 定价: Basic $9/月（年付，600 积分） · Standard $29/月（年付，2,200 积分） / 约 $0.013–0.015/积分；覆盖 DomoAI 2.6 / Seedance 2.6 / Kling 4.5 Preview / MiniMax H3
 - 免费额度: 快照未见明确免费档；积分可随时加购
-- 链接: [完整评测与算账](https://aividcost.com/pricing.html) · [domoai.app](https://domoai.app)
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [domoai.app](https://domoai.app)
 
 没有匹配的站点。换个筛选条件或关键词试试。
 
@@ -637,6 +637,6 @@ _选平台前最常问的四件事_
 
 **不构成推荐**：收录不等于推荐。该领域平台迭代较快，支持模型、集数上限与报价可能随时调整，使用前请以官网为准。制作只是起点：行业数据显示约 98.7% 的 AI 漫剧上线半年内无法回本，工具解决的是产能问题，不替代选题与发行判断。
 
-联络：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com) · [模型与价格](https://aividcost.com/pricing.html) · [llms.txt](https://aividcost.com/llms.txt)
+联络：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com) · [模型与价格](https://aividcost.com/pricing) · [llms.txt](https://aividcost.com/llms.txt)
 
-[关于我们](https://aividcost.com/about.html) [价格对照](https://aividcost.com/pricing.html) [提交工具](https://aividcost.com/submit.html) [商务合作](https://aividcost.com/media-kit.html) [隐私政策](https://aividcost.com/privacy.html) [免责声明](https://aividcost.com/disclaimer.html) [联系](https://aividcost.com/contact.html)
+[关于我们](https://aividcost.com/about) [价格对照](https://aividcost.com/pricing) [提交工具](https://aividcost.com/submit) [商务合作](https://aividcost.com/media-kit) [隐私政策](https://aividcost.com/privacy) [免责声明](https://aividcost.com/disclaimer) [联系](https://aividcost.com/contact)
