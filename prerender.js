@@ -1,5 +1,5 @@
 /**
- * 预渲染（中文首页）：把侧边栏、移动端控件、全部 76 条列表行、7 日更新条、横向算账条写进 index.html 静态源码，
+ * 预渲染（中文首页）：把侧边栏、移动端控件、全部工具列表行、7 日更新条、横向算账条写进 index.html 静态源码，
  * 让不执行 JS 的爬虫也能读到完整内容；JS 只做显示/隐藏与交互增强。
  * 用法：node prerender.js（改完 data.js / 价格后重跑；随后跑 build-detail.js、build-site.js、scripts/build-md.mjs）
  */
@@ -74,8 +74,11 @@ const radarHtml =
 </div>`;
 
 const PINNED_ZH = (SPONSORS.zh || {}).pinned || [];
+const affActive = s => !!(s.affApproved || (s.affUrl && String(s.affUrl).trim()) || (s.a && String(s.a).trim()));
 function pinFirst(list, pins) {
   return list.map((s, i) => ({ s, i })).sort((a, b) => {
+    const aa = affActive(a.s) ? 1 : 0, ab = affActive(b.s) ? 1 : 0;
+    if (aa !== ab) return ab - aa;
     const pa = (a.s.sponsored || pins.indexOf(a.s.n) !== -1) ? 1 : 0, pb = (b.s.sponsored || pins.indexOf(b.s.n) !== -1) ? 1 : 0;
     return pb - pa || a.i - b.i;
   }).map(x => x.s);
@@ -109,7 +112,12 @@ html = wrap("SPONSOR", wb.sponsorBarHTML("zh"));
 html = wrap("TOOLBAR", wb.toolbarHTML("zh"));
 html = wrap("MOBILE", wb.mobileControlsHTML("zh"));
 html = wrap("SUB", `<p class="wh-sub" id="sub">${sub}</p>`);
-html = wrap("HERO", `<div class="calc-hero" id="heroCalc" data-hero-calc aria-label="3 秒场景算账">${calcHTML()}</div><p class="note" data-calc-summary>当前最低单秒价：HappyWan 480p ¥0.3/秒起（1080p 最低 MAGI-2 ¥0.5/秒）。3 分钟（180 秒）成片：最低档 1× 约 ¥54、2.5× 重试约 ¥135；1080p 最低档 1× 约 ¥90、2.5× 重试约 ¥225。<a href="pricing"><b>查看完整价格对照与测算 →</b></a></p>`);
+const FX_RATE = 6.7, LOW_480 = 0.3, LOW_1080 = 0.5, HERO_MULT = 2.5;
+const heroSec = (SCENES[0] && SCENES[0].sec) || 180;
+const yuan = v => "¥" + Math.round(v).toLocaleString("en-US");
+const yuanRate = v => "¥" + (Math.abs(v - Math.round(v)) < 1e-9 ? String(v) : v.toFixed(1));
+const heroSummary = `当前最低单秒价：HappyWan 480p ${yuanRate(LOW_480)}/秒起（1080p 最低 MAGI-2 ${yuanRate(LOW_1080)}/秒）。3 分钟（${heroSec} 秒）成片：最低档 1× 约 ${yuan(LOW_480 * heroSec)}、${HERO_MULT}× 重试约 ${yuan(LOW_480 * heroSec * HERO_MULT)}；1080p 最低档 1× 约 ${yuan(LOW_1080 * heroSec)}、${HERO_MULT}× 重试约 ${yuan(LOW_1080 * heroSec * HERO_MULT)}。`;
+html = wrap("HERO", `<div class="calc-hero" id="heroCalc" data-hero-calc aria-label="3 秒场景算账">${calcHTML()}</div><p class="note" data-calc-summary>${heroSummary}<a href="pricing"><b>查看完整价格对照与测算 →</b></a></p>`);
 html = wrap("RADAR", radarHtml);
 html = wrap("SECTIONS", `<div id="sections">${sections}</div>`);
 

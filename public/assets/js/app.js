@@ -128,7 +128,7 @@
   }
 
   /* ---------- 4. 首页筛选 + 排序（纯 DOM 显隐与重排；侧边栏 + 移动端控件共享同一状态） ---------- */
-  var state = { cat: "model", rg: "all", gift: false, ok: false, q: "", sort: "rec" };
+  var state = { cat: "all", rg: "all", gift: false, ok: false, q: "", sort: "rec" };
   function rowShown(el) {
     if (state.cat !== "all" && el.getAttribute("data-c") !== state.cat) return false;
     if (state.rg !== "all" && el.getAttribute("data-rg") !== state.rg) return false;
@@ -138,15 +138,18 @@
     return true;
   }
   function numOf(v, d) { var n = parseFloat(v); return isNaN(n) ? d : n; }
-  /* 排序：置顶推荐永远第 1 格；默认推荐按原 DOM 顺序，单价最低按 data-sp，最近更新按 data-lu */
+  /* 排序：默认推荐 = 已启用联盟工具前置 + 置顶推荐，其余按原顺序；单价最低按 data-sp、最近更新按 data-lu（均严格按数据，不受联盟状态影响） */
   function applySort() {
     $$("#sections .grid").forEach(function (grid) {
       var cards = Array.prototype.slice.call(grid.children).filter(function (n) { return n.classList && n.classList.contains("card"); });
       if (!cards.length) return;
       cards.sort(function (a, b) {
-        var pa = a.getAttribute("data-sponsored") === "1" ? 0 : 1, pb = b.getAttribute("data-sponsored") === "1" ? 0 : 1;
-        if (pa !== pb) return pa - pb;
-        if (state.sort === "price") {
+        if (state.sort === "rec") {
+          var aa = a.getAttribute("data-aff") === "1" ? 0 : 1, ab = b.getAttribute("data-aff") === "1" ? 0 : 1;
+          if (aa !== ab) return aa - ab;
+          var pa = a.getAttribute("data-sponsored") === "1" ? 0 : 1, pb = b.getAttribute("data-sponsored") === "1" ? 0 : 1;
+          if (pa !== pb) return pa - pb;
+        } else if (state.sort === "price") {
           var d = numOf(a.getAttribute("data-sp"), 9999) - numOf(b.getAttribute("data-sp"), 9999);
           if (d) return d;
         } else if (state.sort === "recent") {
@@ -254,7 +257,7 @@
     $$("#sections .card").forEach(function (c, i) { if (!c.hasAttribute("data-ord")) c.setAttribute("data-ord", i); });
     syncSortUI();
     applySort();
-    // URL 参数：?q= 与 ?gift=1 时切到"全部工具"；否则默认激活第一项"视频生成模型"
+    // URL 参数：?q= 与 ?gift=1 时仍切到"全部工具"；默认即激活第一项"全部工具"
     try {
       var sp = new URLSearchParams(location.search);
       var q = sp.get("q");

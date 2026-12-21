@@ -25,7 +25,7 @@ Quoted in USD; at 1 USD = 6.7 CNY that is roughly ¥199 / ¥529 / ¥1,333 / ¥2,
 ## Rules of engagement
 
 - Every paid placement carries a visible Sponsored label and rel="sponsored" on the outbound link. Nothing paid is dressed up as editorial.
-- Rankings and figures are not for sale. Sponsorship never changes category order, per-second cost calculation, or whether a limitations note is included.
+- Figures and assessments are not for sale. Partner tools may appear first under the Recommended sort, but verification status, per-second cost calculations and limitations notes stay independent; the Lowest price / Recently updated sorts follow the data strictly.
 - Relevant products only. No lending, gambling, engagement farming, or anything unrelated to video creation.
 - Corrections are always free. Sponsors and non-sponsors alike can ask us to fix pricing, quotas or API status, or to remove a listing.
 
@@ -41,7 +41,7 @@ Please include the product name, official URL, the package (or CPS intent) and y
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.
 - **No fake codes**: No invented discount codes or fake countdowns. Every signup perk points to the destination's own official page.
 
-**Affiliate disclosure (FTC):**Some outbound links on this site are affiliate links. If you sign up or purchase through them we may earn a commission, at no extra cost to you. It does not affect listing order, verification or the Watch out notes.
+**Affiliate disclosure (FTC):** Some outbound links on this site are affiliate links. If you sign up or purchase through them we may earn a commission, at no extra cost to you. The Recommended sort may place partner tools first; the Lowest price / Recently updated sorts, verification status, rates and Watch out notes stay independent.
 
 Prices checked 2026-12-19 · Links checked 2026-12-19 · FX baseline 1 USD = 6.7 CNY · Listing is not an endorsement.
 

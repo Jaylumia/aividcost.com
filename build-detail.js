@@ -161,7 +161,7 @@ function buildPage(s, d, lang) {
 <script type="application/ld+json">
 ${JSON.stringify(ld, null, 1)}
 </script>
-<link rel="stylesheet" href="/assets/css/ds.css?v=9">
+<link rel="stylesheet" href="/assets/css/ds.css?v=10">
 </head>
 <body>
 <header class="hd"><div class="wrap hd-in">
@@ -233,7 +233,7 @@ ${JSON.stringify(ld, null, 1)}
       <div class="fn"><b>${isZh ? "更新节奏" : "Update cadence"}</b><span>${isZh ? "Seedance 2.6 / 3.0 等版本变动 24 小时内更新；价格核对日期标注在每张卡片与价格页。" : "Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table."}</span></div>
       <div class="fn"><b>${isZh ? "零折扣码" : "No fake codes"}</b><span>${isZh ? "本站不放任何伪造折扣码或倒计时，所有新人福利均指向目标官网官方活动页。" : "No invented discount codes or fake countdowns. Every signup perk points to the destination's own official page."}</span></div>
     </div>
-    <p class="ft-disc">${isZh ? "<b>联盟披露（FTC）：</b>本站部分外链为联盟推广链接。您通过链接注册或购买，我们可能获得佣金，不影响您的支付价格，也不影响收录顺序、核验结论与「避坑」内容。" : "<b>Affiliate disclosure (FTC):</b>Some outbound links on this site are affiliate links. If you sign up or purchase through them we may earn a commission, at no extra cost to you. It does not affect listing order, verification or the Watch out notes."}</p>
+    <p class="ft-disc">${isZh ? "<b>联盟披露（FTC）：</b>本站部分外链为联盟推广链接。您通过链接注册或购买，我们可能获得佣金，不影响您的支付价格；「推荐」排序会优先展示已合作工具，「最低价 / 最近更新」排序、核验状态、单价与「避坑」说明保持独立。" : "<b>Affiliate disclosure (FTC):</b> Some outbound links on this site are affiliate links. If you sign up or purchase through them we may earn a commission, at no extra cost to you. The Recommended sort may place partner tools first; the Lowest price / Recently updated sorts, verification status, rates and Watch out notes stay independent."}</p>
     <p>${esc(L.foot)} <a href="${pre}${isZh ? "privacy.html" : "en/privacy.html"}">${L.priv}</a> · <a href="${pre}${isZh ? "disclaimer.html" : "en/disclaimer.html"}">${L.disc}</a></p>
     <p class="ft-mail"><span>${isZh ? "联络" : "Contact"}：</span><a href="mailto:hello@aividcost.com">hello@aividcost.com</a><span>·</span><a href="mailto:partners@aividcost.com">partners@aividcost.com</a><span>·</span><a href="${pre}${isZh ? "pricing.html" : "en/pricing.html"}">${isZh ? "模型与价格" : "Pricing"}</a></p>
   </footer>

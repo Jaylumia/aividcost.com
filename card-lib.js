@@ -168,6 +168,7 @@ module.exports = function makeCard(cfg) {
       : '<span class="ico ico-fb"><b class="ico-b">' + esc(initial) + "</b></span>";
 
     var hasOf = !!s.of;
+    var affActive = !!(s.affApproved || (s.affUrl && String(s.affUrl).trim()) || (s.a && String(s.a).trim()));
     var ok = !!s.u && s.v !== "unchecked";
     var vState = s.v === "unchecked" ? "unchecked" : (s.u ? "verified" : "pending");
     var pinList = isZh ? (PINNED.zh || []) : (PINNED.en || []);
@@ -224,6 +225,7 @@ module.exports = function makeCard(cfg) {
       'data-exp="' + esc(s.of && s.of.expiresAt ? s.of.expiresAt : "") + '"',
       'data-sp="' + priceKey(zpr) + '"', 'data-lu="' + esc(luDate) + '"',
       isPinned ? 'data-sponsored="1"' : "",
+      affActive ? 'data-aff="1"' : "",
       'data-q="' + esc(q) + '"'
     ].filter(Boolean).join(" ");
 

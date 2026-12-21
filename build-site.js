@@ -33,8 +33,11 @@ const intlN = SITES.filter(s => s.rg === "intl").length;
 const SPONSORS = window.SPONSORS || {};
 const cardHTML = makeCard({ PRICE, EN, DETAIL, pinned: { zh: ((SPONSORS.zh || {}).pinned || []), en: ((SPONSORS.en || {}).pinned || []) } });
 const PINNED_EN = (SPONSORS.en || {}).pinned || [];
+const affActive = s => !!(s.affApproved || (s.affUrl && String(s.affUrl).trim()) || (s.a && String(s.a).trim()));
 function pinFirstEn(list) {
   return list.map((s, i) => ({ s, i })).sort((a, b) => {
+    const aa = affActive(a.s) ? 1 : 0, ab = affActive(b.s) ? 1 : 0;
+    if (aa !== ab) return ab - aa;
     const pa = (a.s.sponsored || PINNED_EN.indexOf(a.s.n) !== -1) ? 1 : 0, pb = (b.s.sponsored || PINNED_EN.indexOf(b.s.n) !== -1) ? 1 : 0;
     return pb - pa || a.i - b.i;
   }).map(x => x.s);
@@ -83,8 +86,8 @@ function footBlock(lang, pre) {
     ["No fake codes", "No invented discount codes or fake countdowns. Every signup perk points to the destination's own official page."]
   ];
   const disc = t
-    ? "<b>联盟披露（FTC）：</b>本站部分外链为联盟推广链接。您通过链接注册或购买，我们可能获得佣金，不影响您的支付价格，也不影响收录顺序、核验结论与「避坑」内容。"
-    : "<b>Affiliate disclosure (FTC):</b>Some outbound links on this site are affiliate links. If you sign up or purchase through them we may earn a commission, at no extra cost to you. It does not affect listing order, verification or the Watch out notes.";
+    ? "<b>联盟披露（FTC）：</b>本站部分外链为联盟推广链接。您通过链接注册或购买，我们可能获得佣金，不影响您的支付价格；「推荐」排序会优先展示已合作工具，「最低价 / 最近更新」排序、核验状态、单价与「避坑」说明保持独立。"
+    : "<b>Affiliate disclosure (FTC):</b> Some outbound links on this site are affiliate links. If you sign up or purchase through them we may earn a commission, at no extra cost to you. The Recommended sort may place partner tools first; the Lowest price / Recently updated sorts, verification status, rates and Watch out notes stay independent.";
   const links = (t
     ? [["关于", "about.html"], ["隐私", "privacy.html"], ["免责声明", "disclaimer.html"], ["联系", "contact.html"], ["提交工具", "submit.html"], ["商务合作", "media-kit.html"]]
     : [["About", "en/about.html"], ["Privacy", "en/privacy.html"], ["Disclaimer", "en/disclaimer.html"], ["Contact", "en/contact.html"], ["Submit", "en/submit.html"], ["Partnership", "en/media-kit.html"]]
@@ -145,7 +148,7 @@ function shell(p, body, pre) {
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 ${headMeta(p)}
-<link rel="stylesheet" href="/assets/css/ds.css?v=9">
+<link rel="stylesheet" href="/assets/css/ds.css?v=10">
 </head>
 <body class="app-body">
 <div class="shell" id="shell">
@@ -172,7 +175,7 @@ ${body}
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 ${headMeta(p)}
-<link rel="stylesheet" href="/assets/css/ds.css?v=9">
+<link rel="stylesheet" href="/assets/css/ds.css?v=10">
 </head>
 <body>
 ${topbar(p.lang, pre, p.active || "", otherHref, SITES.length)}
@@ -493,13 +496,13 @@ LEGAL.forEach(([file, key, zhT, enT, zhD, enD, zhTitle, zhDesc, enTitle, enDesc]
   const rules = isZh
     ? [
         "<b>所有付费位均标注 Sponsored</b>，外链统一加 rel=\"sponsored\"，不伪装为编辑内容。",
-        "<b>不售卖排名，也不修改数据。</b>赞助不改变分类顺序，不影响单秒成本测算，也不影响「不适合谁」栏目的内容与呈现。",
+        "<b>不修改数据与结论。</b>合作工具可在「推荐」排序中优先展示，但不影响核验状态、单秒成本测算与「不适合谁」栏目内容；「最低价 / 最近更新」排序严格按数据排列。",
         "<b>只接同类产品。</b>借贷、博彩、刷量、与视频创作无关的投放一律不接。",
         "<b>信息纠错始终免费。</b>无论是否合作，平台方均可要求修正价格、额度、API 状态或删除收录。"
       ]
     : [
         "Every paid placement carries a visible Sponsored label and rel=\"sponsored\" on the outbound link. Nothing paid is dressed up as editorial.",
-        "Rankings and figures are not for sale. Sponsorship never changes category order, per-second cost calculation, or whether a limitations note is included.",
+        "Figures and assessments are not for sale. Partner tools may appear first under the Recommended sort, but verification status, per-second cost calculations and limitations notes stay independent; the Lowest price / Recently updated sorts follow the data strictly.",
         "Relevant products only. No lending, gambling, engagement farming, or anything unrelated to video creation.",
         "Corrections are always free. Sponsors and non-sponsors alike can ask us to fix pricing, quotas or API status, or to remove a listing."
       ];
@@ -550,10 +553,18 @@ ${pk.map(r => `      <tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td class="num">
 });
 
 /* ---------------- English home（横版工作台） ---------------- */
+const FX_RATE = 6.7, LOW_480 = 0.3, LOW_1080 = 0.5, HERO_MULT = 2.5;
+function enMoney(v) {
+  const u = v / FX_RATE;
+  return "$" + (u >= 100 ? Math.round(u).toLocaleString("en-US") : (Math.round(u * 10) / 10).toFixed(1));
+}
+function enRate(v) {
+  return "$" + (Math.round((v / FX_RATE) * 100) / 100) + "/s";
+}
 function enCalcHTML() {
   const SC = window.SCENES || [];
   if (!SC.length) return "";
-  const RATE = 6.7, sc = SC[0], mult = 2.5;
+  const RATE = FX_RATE, sc = SC[0], mult = HERO_MULT;
   const money = v => { const u = v / RATE; return "$" + (u >= 100 ? Math.round(u).toLocaleString("en-US") : (Math.round(u * 10) / 10).toFixed(1)); };
   const rate = ps => { const n = v => String(Math.round(v * 100) / 100); const a = n(ps[0] / RATE), b = n(ps[1] / RATE); return ps[1] > ps[0] ? "$" + a + "–" + b + "/s" : "$" + a + "/s"; };
   const secTxt = String(Math.round(sc.sec * mult * 10) / 10);
@@ -586,6 +597,9 @@ function enHome() {
   ];
   const recent = window.pickUpdates ? window.pickUpdates(3) : SITES.filter(s => s.lu).sort((a, b) => b.lu.date.localeCompare(a.lu.date)).slice(0, 3);
   const cap = t => String(t || "").replace(/^[a-z]/, c => c.toUpperCase());
+  const sc0 = (window.SCENES || [])[0] || { sec: 180 };
+  const hSec = sc0.sec || 180;
+  const calcSummary = `Lowest per-second rate: HappyWan 480p from ${enRate(LOW_480)} (1080p floor: MAGI-2 ${enRate(LOW_1080)}). A 3-minute (${hSec}s) clip costs ${enMoney(LOW_480 * hSec)} on the cheapest route, or ${enMoney(LOW_1080 * hSec)} at MAGI-2 1080p — ${enMoney(LOW_480 * hSec * HERO_MULT)} and ${enMoney(LOW_1080 * hSec * HERO_MULT)} with ${HERO_MULT}× retries.`;
   const radarItems = recent.map(s => `<div class="rd-item" data-upd="${s.lu.date}"><span class="rd-dot"></span><time>${s.lu.date.slice(5)}</time><b class="rd-nm">${esc((EN.tools[s.n] || {}).n || s.n)}</b><span class="rd-tx">${esc(cap(s.lu.en))}</span></div>`).join("");
   return `<noscript><p class="note" style="margin:12px 0">JavaScript is off: every tool is listed below by category. Category filters, the calculator and hover details need JavaScript.</p></noscript>
 <div class="work-bar">
@@ -601,7 +615,7 @@ function enHome() {
 </header>
 
 <div class="calc-hero" id="heroCalc" data-hero-calc aria-label="Instant scene cost">${enCalcHTML()}</div>
-<p class="note" data-calc-summary>Lowest per-second rate: HappyWan 480p from $0.05/s (1080p floor: MAGI-2 about $0.075/s). A 3-minute (180s) clip costs about $9.00 on the cheapest route, or about $13.50 at MAGI-2 1080p — $22.50 and $33.75 with 2.5× retries. <a href="${R}en/pricing"><b>Full pricing table and calculator →</b></a></p>
+<p class="note" data-calc-summary>${calcSummary} <a href="${R}en/pricing"><b>Full pricing table and calculator →</b></a></p>
 
 <div class="radar-wrap" data-radar>
   <div class="radar radar-row" data-radar-list><span class="rl"><span class="rd-dot"></span>7-day updates</span>${radarItems}</div>
@@ -629,7 +643,7 @@ ${wb.toolbarHTML("en")}
     <div class="fn"><b>Update cadence</b><span>Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on rows and pricing tables.</span></div>
     <div class="fn"><b>No fake codes</b><span>No invented discount codes or fake countdowns. Every signup perk points to the destination's own official page.</span></div>
   </div>
-  <p class="ft-disc"><b>Affiliate disclosure (FTC):</b> Some outbound links on this site are affiliate links. If you sign up or purchase through them we may earn a commission, at no extra cost to you. It does not affect listing order, verification or the Watch out notes.</p>
+  <p class="ft-disc"><b>Affiliate disclosure (FTC):</b> Some outbound links on this site are affiliate links. If you sign up or purchase through them we may earn a commission, at no extra cost to you. The Recommended sort may place partner tools first; the Lowest price / Recently updated sorts, verification status, rates and Watch out notes stay independent.</p>
   <p>Prices checked 2026-12-19 · Links checked 2026-12-19 · FX baseline 1 USD = 6.7 CNY · Listing is not an endorsement. Industry data indicates that about 98.7% of AI micro-dramas in China do not break even within six months. Tools address throughput, not editorial or distribution judgement.</p>
   <p class="ft-mail"><span>Contact:</span> <a href="mailto:hello@aividcost.com">hello@aividcost.com</a><span>·</span><a href="mailto:partners@aividcost.com">partners@aividcost.com</a><span>·</span><a href="${R}en/pricing.html">Pricing</a><span>·</span><a href="${R}llms.txt">llms.txt</a></p>
   <div class="fl"><a href="${R}en/about.html">About</a><a href="${R}en/privacy.html">Privacy</a><a href="${R}en/disclaimer.html">Disclaimer</a><a href="${R}en/contact.html">Contact</a><a href="${R}en/submit.html">Submit</a><a href="${R}en/media-kit.html">Partnership</a></div>

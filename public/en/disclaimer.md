@@ -9,7 +9,7 @@ checked: 2026-12-19
 
 Affiliate disclosure, pricing accuracy, content rights
 
-Some outbound links are affiliate links: they cost you nothing extra and we may earn a commission. Every paid placement is labeled Sponsored and never affects inclusion or ranking.
+Some outbound links are affiliate links: they cost you nothing extra and we may earn a commission. Every paid placement is labeled Sponsored. The Recommended sort may place partner tools first; the Lowest price / Recently updated sorts, verification status and Watch out notes stay independent.
 
 Prices, free tiers, episode caps and revenue-share policies change at any time. Data is checked by hand and dated (FX baseline 1 USD = 6.7 CNY, for comparison only). Nothing here is purchase or investment advice — verify on the official site.
 
@@ -21,7 +21,7 @@ We do not generate AI content. Any AI-generated sample imagery, if shown, will c
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.
 - **No fake codes**: No invented discount codes or fake countdowns. Every signup perk points to the destination's own official page.
 
-**Affiliate disclosure (FTC):**Some outbound links on this site are affiliate links. If you sign up or purchase through them we may earn a commission, at no extra cost to you. It does not affect listing order, verification or the Watch out notes.
+**Affiliate disclosure (FTC):** Some outbound links on this site are affiliate links. If you sign up or purchase through them we may earn a commission, at no extra cost to you. The Recommended sort may place partner tools first; the Lowest price / Recently updated sorts, verification status, rates and Watch out notes stay independent.
 
 Prices checked 2026-12-19 · Links checked 2026-12-19 · FX baseline 1 USD = 6.7 CNY · Listing is not an endorsement.
 

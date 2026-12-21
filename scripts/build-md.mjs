@@ -579,7 +579,7 @@ function cleanText(v) {
       "linkStatus: verified = reachable from our test network; unchecked = site not reachable from our network, URL taken from official sources; pending = product exists but official domain is unconfirmed (url is null).",
       "officialOffer is the vendor's own public signup credit or free tier. This site issues no coupon codes; confirm terms on the vendor site.",
       "pricing.en is null where no verified English price record exists; pricing.zh is the source of record.",
-      "Outbound tool URLs may be affiliate links; this does not affect listing order, verification or caveats.",
+      "Outbound tool URLs may be affiliate links. The Recommended sort can place partner tools first; the Lowest price / Recently updated sorts, verification status, rates and caveats stay independent.",
       "strength, caveat and latestUpdate are editorial notes, not vendor claims."
     ],
     tools

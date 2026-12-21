@@ -25,7 +25,7 @@ const ICONS = {
   bolt: '<svg class="ric ric-bolt" viewBox="0 0 16 16" aria-hidden="true"><g class="ra"><path d="M8.9 1.7 3.2 8.9h4.1l-.5 5.4 6.2-7.5H8.4z"/></g></svg>'
 };
 
-/* 分类顺序：5 个分类 + 全部工具（最后一项），默认激活第一项"视频生成模型" */
+/* 分类顺序：全部工具第 1 位（默认激活），其后为 5 个分类 */
 function catItems(lang) {
   const zh = lang === "zh";
   const sites = (window.SITES || []);
@@ -39,7 +39,7 @@ function catItems(lang) {
     full: zh ? c.name : ((EN.cats && EN.cats[c.id] && EN.cats[c.id].name) || c.name),
     count: sites.filter(s => s.c === c.id).length
   }));
-  items.push({
+  items.unshift({
     v: "all", icon: "all",
     label: zh ? "全部工具" : "All tools",
     full: zh ? "全部工具" : "All tools",
@@ -114,6 +114,11 @@ function sidebarHTML(lang, pre) {
       </a>
     </div>
   </div>
+  <a class="sb-promo" href="https://ccgptai.com" target="_blank" rel="noopener" aria-label="ccgptai.com · ${zh ? "自营 API 中转站" : "Our API Gateway"}">
+    <span class="sb-promo-d">ccgptai.com</span>
+    <span class="sb-promo-t"><span>${zh ? "自营 API 中转站" : "Our API Gateway"}</span><span class="sb-promo-a" aria-hidden="true">↗</span></span>
+    <span class="sb-promo-s" aria-hidden="true">API↗</span>
+  </a>
   <div class="sb-dock">
     <span class="sb-verify" data-tip="${esc(I.verify)}" aria-label="${esc(I.verify)}"><i aria-hidden="true"></i><span>${I.verify}</span></span>
   </div>
@@ -152,13 +157,8 @@ function sponsorBarHTML(lang) {
 function toolbarHTML(lang) {
   const zh = lang === "zh";
   const sites = window.SITES || [];
-  const cats = window.CATS || [];
-  const EN = window.EN || {};
-  const c = cats[0];
-  const n = c ? sites.filter(s => s.c === c.id).length : sites.length;
-  const name = c ? (zh ? c.name : ((EN.cats && EN.cats[c.id] && EN.cats[c.id].name) || c.name)) : "";
   return `<div class="list-tools">
-  <span class="lt-name" id="ltName">${esc(name)} <span class="lt-n">· ${n}</span></span>
+  <span class="lt-name" id="ltName">${zh ? "全部工具" : "All tools"} <span class="lt-n">· ${sites.length}</span></span>
   <div class="seg sort-seg" role="group" aria-label="${zh ? "排序" : "Sort"}">
     <button type="button" data-sort="rec" class="on" aria-pressed="true">${zh ? "默认推荐" : "Recommended"}</button>
     <button type="button" data-sort="price" aria-pressed="false">${zh ? "单价最低" : "Lowest"}</button>

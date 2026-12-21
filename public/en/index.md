@@ -13,7 +13,7 @@ checked: 2026-12-19
 - **Kling API** $0.09–0.18/s × 450s → $40.3–80.6（+$6.7） https://aividcost.com/en/pricing
 - **Seedance 2.6 Flash** $0.18/s × 450s → $80.6（+$47.0） https://aividcost.com/en/seedance/2-6/
 
-Lowest per-second rate: HappyWan 480p from $0.05/s (1080p floor: MAGI-2 about $0.075/s). A 3-minute (180s) clip costs about $9.00 on the cheapest route, or about $13.50 at MAGI-2 1080p — $22.50 and $33.75 with 2.5× retries. [**Full pricing table and calculator →**](https://aividcost.com/en/pricing)
+Lowest per-second rate: HappyWan 480p from $0.04/s (1080p floor: MAGI-2 $0.07/s). A 3-minute (180s) clip costs $8.1 on the cheapest route, or $13.4 at MAGI-2 1080p — $20.1 and $33.6 with 2.5× retries. [**Full pricing table and calculator →**](https://aividcost.com/en/pricing)
 
 7-day updates
 
@@ -24,6 +24,15 @@ Lowest per-second rate: HappyWan 480p from $0.05/s (1080p floor: MAGI-2 about $0
 ## Video Generation Models（28 tools）
 
 _Foundation engines that generate footage; they do not assemble a drama_
+
+### WaveSpeedAI — WaveSpeedAI · From $0.045/s
+- Site Perk: Free tools without sign-up
+- Tags: Wan 3.0 / Seedance 2.6 / Free tier
+- Strength: Per-second API billing across Wan 3.0, MAGI-2 and Seedance 2.6, no subscription
+- Watch out: API/developer-oriented; no full timeline editing
+- Pricing: Per-second API: Wan 3.0 $0.045/s · MAGI-2 $0.08/s · Seedance 2.6 Flash $0.144/s · Seedance 2.6 $0.342/s
+- Free tier: Free tools without sign-up
+- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/wavespeed-ai/) · [wavespeed.ai](https://wavespeed.ai)
 
 ### Runway — Runway AI · $15/mo
 - Site Perk: Free tier: 125 credits once
@@ -129,15 +138,6 @@ _Foundation engines that generate footage; they do not assemble a drama_
 - Pricing: Starter $8.33/mo (billed $100/yr, 23,100 credits/yr) · Creator $24/mo yearly / $29.90 monthly · Pro $30/mo yearly / $49.90 monthly · One-time packs from $19.90 (2,800 credits, never expire)
 - Free tier: 20 sign-in credits + daily check-in (up to ~100/week); free engine without an account (watermarked)
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [kavel.ai](https://www.kavel.ai)
-
-### WaveSpeedAI — WaveSpeedAI · From $0.045/s
-- Site Perk: Free tools without sign-up
-- Tags: Wan 3.0 / Seedance 2.6 / Free tier
-- Strength: Per-second API billing across Wan 3.0, MAGI-2 and Seedance 2.6, no subscription
-- Watch out: API/developer-oriented; no full timeline editing
-- Pricing: Per-second API: Wan 3.0 $0.045/s · MAGI-2 $0.08/s · Seedance 2.6 Flash $0.144/s · Seedance 2.6 $0.342/s
-- Free tier: Free tools without sign-up
-- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/wavespeed-ai/) · [wavespeed.ai](https://wavespeed.ai)
 
 ### OpenArt — OpenArt · From $14/mo
 - Site Perk: Free trial available
@@ -605,7 +605,7 @@ Verified: the official URL was reachable from our test network; the check date i
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on rows and pricing tables.
 - **No fake codes**: No invented discount codes or fake countdowns. Every signup perk points to the destination's own official page.
 
-**Affiliate disclosure (FTC):** Some outbound links on this site are affiliate links. If you sign up or purchase through them we may earn a commission, at no extra cost to you. It does not affect listing order, verification or the Watch out notes.
+**Affiliate disclosure (FTC):** Some outbound links on this site are affiliate links. If you sign up or purchase through them we may earn a commission, at no extra cost to you. The Recommended sort may place partner tools first; the Lowest price / Recently updated sorts, verification status, rates and Watch out notes stay independent.
 
 Prices checked 2026-12-19 · Links checked 2026-12-19 · FX baseline 1 USD = 6.7 CNY · Listing is not an endorsement. Industry data indicates that about 98.7% of AI micro-dramas in China do not break even within six months. Tools address throughput, not editorial or distribution judgement.
 
