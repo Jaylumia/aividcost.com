@@ -43,6 +43,10 @@ Tiangong AI Music sits in the "Audio & Music" layer: Users in mainland China try
 
 [ElevenLabs](https://aividcost.com/en/tools/elevenlabs/) [Suno](https://aividcost.com/en/tools/suno/) [Mureka](https://aividcost.com/en/tools/mureka/) [Google Flow Music](https://aividcost.com/en/tools/google-flow-music/) [Soundraw](https://aividcost.com/en/tools/soundraw/) [Stable Audio](https://aividcost.com/en/tools/stable-audio/) [Mubert](https://aividcost.com/en/tools/mubert/) [AIVA](https://aividcost.com/en/tools/aiva/) [Udio](https://aividcost.com/en/tools/udio/) [MiniMax Music 2.5 / 2.6](https://aividcost.com/en/tools/minimax-music/) [Vocuno](https://aividcost.com/en/tools/vocuno/) [Fish Audio](https://aividcost.com/en/tools/fish-audio/) [Cartesia](https://aividcost.com/en/tools/cartesia/) [MiniMax Audio](https://aividcost.com/en/tools/minimax-audio/) [Speechify Studio](https://aividcost.com/en/tools/speechify-studio/) [Murf AI](https://aividcost.com/en/tools/murf-ai/) [Sonilo](https://aividcost.com/en/tools/sonilo/) [Haimian Music](https://aividcost.com/en/tools/haimian-music/) [Moyin](https://aividcost.com/en/tools/moyin/) [All Audio & Music →](https://aividcost.com/en/category/audio-music)
 
+## Audio pricing guides
+
+[AI music generator pricing](https://aividcost.com/en/pricing/ai-music/)
+
 ## FAQ
 
 #### How much does Tiangong AI Music cost?

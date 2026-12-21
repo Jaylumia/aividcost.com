@@ -43,6 +43,10 @@ MiniMax Audio 属于「AI 音频与音乐」一类，适合：短视频配音、
 
 [ElevenLabs](https://aividcost.com/tools/elevenlabs/) [Suno](https://aividcost.com/tools/suno/) [Mureka](https://aividcost.com/tools/mureka/) [Google Flow Music](https://aividcost.com/tools/google-flow-music/) [Soundraw](https://aividcost.com/tools/soundraw/) [Stable Audio](https://aividcost.com/tools/stable-audio/) [Mubert](https://aividcost.com/tools/mubert/) [AIVA](https://aividcost.com/tools/aiva/) [Udio](https://aividcost.com/tools/udio/) [MiniMax Music 2.5 / 2.6](https://aividcost.com/tools/minimax-music/) [Vocuno](https://aividcost.com/tools/vocuno/) [Fish Audio](https://aividcost.com/tools/fish-audio/) [Cartesia](https://aividcost.com/tools/cartesia/) [Speechify Studio](https://aividcost.com/tools/speechify-studio/) [Murf AI](https://aividcost.com/tools/murf-ai/) [Sonilo](https://aividcost.com/tools/sonilo/) [海绵音乐](https://aividcost.com/tools/haimian-music/) [天工 AI 音乐](https://aividcost.com/tools/tiangong-ai-music/) [魔音工坊](https://aividcost.com/tools/moyin/) [全部AI 音频与音乐 →](https://aividcost.com/category/audio-music)
 
+## 音频定价专题（英文）
+
+[cheapest TTS API comparison](https://aividcost.com/en/pricing/tts-api/) [ElevenLabs alternatives](https://aividcost.com/en/alternatives/elevenlabs/) [AI music generator pricing](https://aividcost.com/en/pricing/ai-music/)
+
 ## 常见问题
 
 #### MiniMax Audio 多少钱？

@@ -747,6 +747,12 @@ No tools match these filters. Clear a filter and try again.
 
 _35 in-depth reviews: capability, pricing and who each is not for_
 
+## Pricing Guides & Comparisons
+
+_Voice, music and API cost breakdowns — all checked Dec 21, 2026_
+
+[**ElevenLabs pricing guide**Free 10k credits, Starter $6/mo, Creator $22/mo, Pro $99/mo; API $0.04–$0.08 per 1,000 characters and Music at $0.15/min.Checked Dec 21, 2026](https://aividcost.com/en/pricing/elevenlabs/) [**Cheapest TTS API comparison**Fish Audio, ElevenLabs, Cartesia, MiniMax Audio, Murf AI and Speechify Studio converted to per 1,000 characters and per minute for English and Chinese.Checked Dec 21, 2026](https://aividcost.com/en/pricing/tts-api/) [**AI music generator pricing**Suno, Mureka, Google Flow Music (Lyria), Soundraw, Stable Audio, Mubert, AIVA, Udio and Vocuno: plans, download caps and real cost per usable song.Checked Dec 21, 2026](https://aividcost.com/en/pricing/ai-music/) [**ElevenLabs alternatives**ElevenLabs vs Fish Audio and vs Cartesia, plus MiniMax Audio, Speechify Studio and Murf AI by use case.Checked Dec 21, 2026](https://aividcost.com/en/alternatives/elevenlabs/) [**Suno alternatives**Suno download limits per month, Suno vs Mureka, and cheaper vocal, instrumental and API music options.Checked Dec 21, 2026](https://aividcost.com/en/alternatives/suno/) [**Udio alternatives**What changed after the UMG deal and which export-safe generators still deliver MP3/WAV, stems and commercial licences.Checked Dec 21, 2026](https://aividcost.com/en/alternatives/udio/)
+
 ## FAQ
 
 _Four things to ask before picking a tool_
@@ -777,4 +783,4 @@ Prices checked 2026-12-19 · Links checked 2026-12-19 · FX baseline 1 USD = 6.7
 
 Contact: [hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com) · [Pricing](https://aividcost.com/en/pricing) · [llms.txt](https://aividcost.com/llms.txt)
 
-[About](https://aividcost.com/en/about) [Privacy](https://aividcost.com/en/privacy) [Disclaimer](https://aividcost.com/en/disclaimer) [Contact](https://aividcost.com/en/contact) [Submit](https://aividcost.com/en/submit) [Partnership](https://aividcost.com/en/media-kit)
+[About](https://aividcost.com/en/about) [Privacy](https://aividcost.com/en/privacy) [Disclaimer](https://aividcost.com/en/disclaimer) [Contact](https://aividcost.com/en/contact) [Submit](https://aividcost.com/en/submit)

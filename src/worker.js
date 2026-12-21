@@ -81,6 +81,8 @@ function isDirCanonical(p) {
   if (p === "/" || p === "/en/" || p === "/seedance/" || p === "/en/seedance/") return true;
   if (/^\/tools\/[a-z0-9-]+\/$/.test(p) || /^\/en\/tools\/[a-z0-9-]+\/$/.test(p)) return true;
   if (/^\/(?:en\/)?seedance\/(?:2-0|2-5|2-6|3-0)\/$/.test(p)) return true;
+  if (/^\/en\/pricing\/(?:elevenlabs|tts-api|ai-music)\/$/.test(p)) return true;
+  if (/^\/en\/alternatives\/(?:elevenlabs|suno|udio)\/$/.test(p)) return true;
   return false;
 }
 function canonicalPath(pathname) {

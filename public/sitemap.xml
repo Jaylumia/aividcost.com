@@ -810,4 +810,40 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://aividcost.com/en/alternatives/runway-alternatives"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aividcost.com/en/alternatives/runway-alternatives"/>
   </url>
+  <url>
+    <loc>https://aividcost.com/en/pricing/elevenlabs/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aividcost.com/en/pricing/elevenlabs/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aividcost.com/en/pricing/elevenlabs/"/>
+  </url>
+  <url>
+    <loc>https://aividcost.com/en/pricing/tts-api/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aividcost.com/en/pricing/tts-api/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aividcost.com/en/pricing/tts-api/"/>
+  </url>
+  <url>
+    <loc>https://aividcost.com/en/pricing/ai-music/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aividcost.com/en/pricing/ai-music/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aividcost.com/en/pricing/ai-music/"/>
+  </url>
+  <url>
+    <loc>https://aividcost.com/en/alternatives/elevenlabs/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aividcost.com/en/alternatives/elevenlabs/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aividcost.com/en/alternatives/elevenlabs/"/>
+  </url>
+  <url>
+    <loc>https://aividcost.com/en/alternatives/suno/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aividcost.com/en/alternatives/suno/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aividcost.com/en/alternatives/suno/"/>
+  </url>
+  <url>
+    <loc>https://aividcost.com/en/alternatives/udio/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aividcost.com/en/alternatives/udio/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aividcost.com/en/alternatives/udio/"/>
+  </url>
 </urlset>

@@ -461,6 +461,12 @@ const llms = `# aividcost
 - [关于 / About](${DOM}/about): scope, three-state link verification, pricing check dates. Markdown: ${DOM}/about.md
 - [English home](${DOM}/en/): all ${sites.length} tools in English. Markdown: ${DOM}/en/index.md
 - [AI 音频与音乐 / Audio & Music](${DOM}/category/audio-music): 20 AI music, voiceover and TTS tools (Suno, ElevenLabs, Mureka and more). Markdown: ${DOM}/category/audio-music.md
+- [ElevenLabs pricing guide](${DOM}/en/pricing/elevenlabs/): plans, credits, per-1,000-character API rates and Music API pricing (checked 2026-12-21). Markdown: ${DOM}/en/pricing/elevenlabs/index.md
+- [Cheapest TTS API comparison](${DOM}/en/pricing/tts-api/): per 1,000 characters and per minute for English vs Chinese, free-tier labels (checked 2026-12-21). Markdown: ${DOM}/en/pricing/tts-api/index.md
+- [AI music generator pricing](${DOM}/en/pricing/ai-music/): Suno, Mureka, Google Flow Music/Lyria, Soundraw, Stable Audio and more; cost per usable song (checked 2026-12-21). Markdown: ${DOM}/en/pricing/ai-music/index.md
+- [ElevenLabs alternatives](${DOM}/en/alternatives/elevenlabs/): ElevenLabs vs Fish Audio and vs Cartesia, plus MiniMax Audio, Speechify Studio and Murf AI (checked 2026-12-21). Markdown: ${DOM}/en/alternatives/elevenlabs/index.md
+- [Suno alternatives](${DOM}/en/alternatives/suno/): Suno download limits per month, Suno vs Mureka and cheaper generators (checked 2026-12-21). Markdown: ${DOM}/en/alternatives/suno/index.md
+- [Udio alternatives](${DOM}/en/alternatives/udio/): export-safe generators after Udio closed downloads (checked 2026-12-21). Markdown: ${DOM}/en/alternatives/udio/index.md
 
 ## Notes
 

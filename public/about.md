@@ -21,6 +21,6 @@ aividcost 收录 AI 视频与音频创作平台，共六类 91 家：视频生�
 
 价格核对 2026-12-19 · 链接巡检 2026-12-19 · 汇率基准 1 USD = 6.7 CNY · 收录不等于推荐。
 
-[关于](https://aividcost.com/about) [隐私](https://aividcost.com/privacy) [免责声明](https://aividcost.com/disclaimer) [联系](https://aividcost.com/contact) [提交工具](https://aividcost.com/submit) [商务合作](https://aividcost.com/media-kit)
+[关于](https://aividcost.com/about) [隐私](https://aividcost.com/privacy) [免责声明](https://aividcost.com/disclaimer) [联系](https://aividcost.com/contact) [提交工具](https://aividcost.com/submit)
 
 联络：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com)

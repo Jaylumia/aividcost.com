@@ -21,6 +21,7 @@ const PRICE = require(path.join(dir, "price-data.js"));
 const makeCard = require(path.join(dir, "card-lib.js"));
 const wb = require(path.join(dir, "workbench-lib.js"));
 const { cleanHtml } = require(path.join(dir, "clean-urls.js"));
+const { GUIDES: AUDIO_GUIDES, renderGuide: renderAudioGuide } = require(path.join(dir, "audio-guides.js"));
 
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const S = SITES;
@@ -91,7 +92,7 @@ function footBlock(lang, pre) {
   const links = (t
     ? [["关于", "about.html"], ["隐私", "privacy.html"], ["免责声明", "disclaimer.html"], ["联系", "contact.html"], ["提交工具", "submit.html"], ["商务合作", "media-kit.html"]]
     : [["About", "en/about.html"], ["Privacy", "en/privacy.html"], ["Disclaimer", "en/disclaimer.html"], ["Contact", "en/contact.html"], ["Submit", "en/submit.html"], ["Partnership", "en/media-kit.html"]]
-  ).map(([x, h]) => `<a href="${pre}${h}">${x}</a>`).join("");
+  ).map(([x, h]) => (h === "media-kit.html" || h === "en/media-kit.html") ? `<button type="button" data-open-sponsor>${x}</button>` : `<a href="${pre}${h}">${x}</a>`).join("");
   const checked = t
     ? "价格核对 2026-12-19 · 链接巡检 2026-12-19 · 汇率基准 1 USD = 6.7 CNY · 收录不等于推荐。"
     : "Prices checked 2026-12-19 · Links checked 2026-12-19 · FX baseline 1 USD = 6.7 CNY · Listing is not an endorsement.";
@@ -148,7 +149,7 @@ function shell(p, body, pre) {
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 ${headMeta(p)}
-<link rel="stylesheet" href="/assets/css/ds.css?v=11">
+<link rel="stylesheet" href="/assets/css/ds.css?v=12">
 </head>
 <body class="app-body">
 <div class="shell" id="shell">
@@ -164,6 +165,7 @@ ${body}
 <div class="tip" id="tip" role="tooltip"></div>
 <div class="sb-tip" id="sbTip" role="tooltip"></div>
 ${wb.submitDialogHTML(p.lang)}
+${wb.sponsorDialogHTML(p.lang)}
 <script src="${pre}data.js" defer></script>
 <script src="${pre}assets/js/search-index.js" defer></script>
 <script src="${pre}assets/js/app.js" defer></script>
@@ -176,7 +178,7 @@ ${wb.submitDialogHTML(p.lang)}
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 ${headMeta(p)}
-<link rel="stylesheet" href="/assets/css/ds.css?v=11">
+<link rel="stylesheet" href="/assets/css/ds.css?v=12">
 </head>
 <body>
 ${topbar(p.lang, pre, p.active || "", otherHref, SITES.length)}
@@ -186,6 +188,8 @@ ${p.noFooter ? "" : footBlock(p.lang, pre)}
 </main>
 <div id="geobanner" class="geo-banner" hidden data-lang="${p.lang}" data-msg="${esc(geo.msg)}" data-btn="${esc(geo.btn)}" data-no="${esc(geo.no)}"></div>
 <div class="tip" id="tip" role="tooltip"></div>
+${wb.submitDialogHTML(p.lang)}
+${wb.sponsorDialogHTML(p.lang)}
 <script src="${pre}data.js" defer></script>
 <script src="${pre}assets/js/search-index.js" defer></script>
 <script src="${pre}assets/js/app.js" defer></script>
@@ -466,11 +470,16 @@ LEGAL.forEach(([file, key, zhT, enT, zhD, enD, zhTitle, zhDesc, enTitle, enDesc]
   const catSel = `<div class="note" style="margin:0 0 14px"><label><b>${lang === "zh" ? "所属分类" : "Category"}</b>${lang === "zh" ? "：" : ": "}<select aria-label="${lang === "zh" ? "所属分类" : "Category"}" style="height:32px;border:1px solid var(--border);border-radius:8px;padding:0 8px;margin-left:6px;background:#fff;font-family:inherit;font-size:12.5px;color:var(--text-primary)">${CATS.map(c => `<option value="${c.id}">${esc(lang === "zh" ? c.name : ((EN.cats[c.id] || {}).name || c.name))}</option>`).join("")}</select></label></div>`;
   const body = `<nav class="crumb"><a href="${pre}${lang === "zh" ? "index.html" : "en/index.html"}">${lang === "zh" ? "首页" : "Home"}</a> / <span>${lang === "zh" ? "提交工具" : "Submit"}</span></nav>
 <header class="hero"><h1>${lang === "zh" ? "提交工具 / 认领收录" : "Submit a tool / claim a listing"}</h1></header>
+<section class="sub-page-plans">
+  ${wb.submitPlansHTML(lang, "pagePlan")}
+  <div class="sub-page-cta"><button type="button" class="btn" data-open-submit>${lang === "zh" ? "填写申请表单 →" : "Open the submission form →"}</button><span class="dim" style="font-size:11.5px">${lang === "zh" ? "三档方案会带入弹窗表单与申请模板" : "Your selected plan carries into the form and template"}</span></div>
+  <p class="sub-promise">${lang === "zh" ? "付费仅影响审核速度或广告位展示，不修改客观单价、避坑提示与客观价格排序；付费档提交后由 partners@aividcost.com 确认付款与排期。" : "Paid options only affect review speed or ad-slot placement. They never change published per-unit prices, watch-out notes or price-based sorting. After a paid submission, partners@aividcost.com confirms payment and scheduling."}</p>
+</section>
 <section>${catSel}${T.map(p => `<p>${esc(p)}</p>`).join("")}</section>
 <section><div class="rel"><a href="mailto:hello@aividcost.com">hello@aividcost.com</a><a href="${pre}${lang === "zh" ? "media-kit.html" : "en/media-kit.html"}">${lang === "zh" ? "商务合作与赞助刊例 →" : "Sponsorship & media kit →"}</a></div></section>`;
   build({ lang, path: pth, og: "default", alt: { zh: "submit.html", en: "en/submit.html" },
-    title: lang === "zh" ? "提交工具与认领收录：免费排队与加急核验｜aividcost" : "Submit a tool or claim a listing: free queue and fast-track | aividcost",
-    desc: lang === "zh" ? "免费收录排队审阅；加急核验 $29（约 ¥199，48 小时内上线）；已收录平台可免费认领纠错。" : "Free listing in queue; expedited review $29 within 48h; claim an existing listing for free.",
+    title: lang === "zh" ? "提交工具与认领收录：标准免费、24h 极速核验与首页赞助｜aividcost" : "Submit a tool or claim a listing: free, 24h fast-track & hero slot | aividcost",
+    desc: lang === "zh" ? "标准免费收录 3–7 个工作日核验上线；24h 极速核验 $19（约 ¥139）；首页顶部赞助位 $99/月早鸟价（约 ¥689/月）。付费不修改客观单价、避坑提示与价格排序。" : "Standard free listing in 3–7 business days; 24h fast-track $19; homepage hero sponsor slot $99/mo early-bird. Payment never changes rates, watch-out notes or price sorting.",
     body: () => body });
 });
 
@@ -481,17 +490,17 @@ LEGAL.forEach(([file, key, zhT, enT, zhD, enD, zhTitle, zhDesc, enTitle, enDesc]
   const cnN = SITES.filter(x => (x.rg || "cn") === "cn").length;
   const intlN = SITES.filter(x => x.rg === "intl").length;
   const okN = SITES.filter(x => x.u && x.v !== "unchecked").length;
-  const mail = "mailto:hello@aividcost.com?subject=" + (isZh ? "%E5%95%86%E5%8A%A1%E5%90%88%E4%BD%9C" : "Sponsorship%20inquiry");
+  const mail = "mailto:partners@aividcost.com?subject=" + (isZh ? "%E5%95%86%E5%8A%A1%E5%90%88%E4%BD%9C" : "Sponsorship%20inquiry");
   const pk = isZh
     ? [
-        ["付费加急收录", "48 小时内完成人工核验并上线，单秒成本录入价格测算表，永久保留收录", "$29 <span class=\"num\">一次性</span>"],
-        ["首页新品聚焦位（7 天）", "中英双语首页顶部聚焦卡片展示 7 天，含加急收录，标注 Sponsored", "$79 <span class=\"num\">/ 7 天</span>"],
+        ["24h 极速收录与深度价格核验", "24 小时内完成官网定价、免费额度与避坑卡核验并上线，价格录入对照表", "$19 <span class=\"num\">一次性</span>"],
+        ["首页顶部双赞助位（Hero Featured Slot）", "首屏双广告位之一，标注 Sponsored，可选中文站、英文站或双语联投", "$49 <span class=\"num\">/ 月（早鸟价）</span>"],
         ["分类页 / 专题首位（按月）", "指定 1 个分类页或热门专题（如 Seedance、Runway 平替）首位卡片，标注 Sponsored", "$199 <span class=\"num\">/ 月</span>"],
         ["价格测算页推荐位（按月）", "单集成本测算表正下方的专属推荐卡，中英双语同步展示", "$299 <span class=\"num\">/ 月</span>"]
       ]
     : [
-        ["Fast-track listing", "Manually checked and published within 48 hours, per-second cost added to the pricing table, kept permanently", "$29 <span class=\"num\">one-time</span>"],
-        ["7-day homepage spotlight", "Spotlight card at the top of the EN + ZH homepages for 7 days, fast-track listing included, labelled Sponsored", "$79 <span class=\"num\">/ 7 days</span>"],
+        ["24h fast-track + deep price check", "Official pricing, free tier and watch-out card checked and published within 24 hours; rates added to the comparison table", "$19 <span class=\"num\">one-time</span>"],
+        ["Hero Featured Slot", "One of the two hero ad cards on the homepages, labelled Sponsored; run on the Chinese site, English site or both", "$49 <span class=\"num\">/ month (early bird)</span>"],
         ["Category / topic top slot (monthly)", "Pinned #1 card on one category page or one high-intent hub (e.g. Seedance, Runway alternatives), labelled Sponsored", "$199 <span class=\"num\">/ month</span>"],
         ["Pricing-page partner slot (monthly)", "Dedicated callout directly under the per-episode cost calculator, shown on both language versions", "$299 <span class=\"num\">/ month</span>"]
       ];
@@ -526,12 +535,12 @@ LEGAL.forEach(([file, key, zhT, enT, zhD, enD, zhTitle, zhDesc, enTitle, enDesc]
   <div style="overflow-x:auto"><table>
     <thead><tr><th style="width:22%">${isZh ? "方案" : "Package"}</th><th style="width:44%">${isZh ? "包含什么" : "What you get"}</th><th style="width:15%">${isZh ? "刊例价" : "Rate"}</th><th style="width:19%">${isZh ? "预约" : "Book"}</th></tr></thead>
     <tbody>
-${pk.map(r => `      <tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td class="num"><b>${r[2]}</b></td><td><a class="btn ghost" style="height:30px;padding:0 11px;font-size:12.5px" href="${mail}">${isZh ? "邮件咨询 ↗" : "Email us ↗"}</a></td></tr>`).join("\n")}
+${pk.map(r => `      <tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td class="num"><b>${r[2]}</b></td><td><button type="button" class="btn ghost" style="height:30px;padding:0 11px;font-size:12.5px" data-open-sponsor>${isZh ? "邮件咨询 ↗" : "Email us ↗"}</button></td></tr>`).join("\n")}
     </tbody>
   </table></div>
   <div class="note">${isZh
-    ? "美元刊例，按 1 USD = 6.7 CNY 折算约 ¥199 / ¥529 / ¥1,333 / ¥2,003。付款方式与发票另行确认；上线初期一次仅接受 1 家聚焦位赞助，以保持首页信息密度。"
-    : "Quoted in USD; at 1 USD = 6.7 CNY that is roughly ¥199 / ¥529 / ¥1,333 / ¥2,003. Invoicing and payment are confirmed case by case. Only one spotlight sponsor is accepted at a time to keep the homepage free of ad clutter."}</div>
+    ? "美元刊例，按 1 USD = 6.7 CNY 折算约 ¥139 / ¥349 / ¥1,333 / ¥2,003。付款方式与发票另行确认；上线初期一次仅接受 1 家核心赞助，以保持首页信息密度。"
+    : "Quoted in USD; at 1 USD = 6.7 CNY that is roughly ¥139 / ¥349 / ¥1,333 / ¥2,003. Invoicing and payment are confirmed case by case. Only one hero sponsor is accepted at a time to keep the homepage free of ad clutter."}</div>
 </section>
 <section>
   <h2>${isZh ? "合作规则" : "Rules of engagement"}</h2>
@@ -539,7 +548,7 @@ ${pk.map(r => `      <tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td class="num">
 </section>
 <section>
   <h2>${isZh ? "联系" : "Contact"}</h2>
-  <p>${isZh ? "合作、CPS 分成、联盟返佣或厂商认领，统一发邮件：" : "Sponsorship, CPS pilots, affiliate programmes or claiming a listing — one inbox:"} <a href="${mail}" style="color:var(--ac)">hello@aividcost.com</a></p>
+  <p>${isZh ? "合作、CPS 分成、联盟返佣或厂商认领，统一发邮件：" : "Sponsorship, CPS pilots, affiliate programmes or claiming a listing — one inbox:"} <button type="button" class="ft-link-inline" data-open-sponsor style="border:0;background:none;padding:0;font:inherit;color:var(--accent-ink);text-decoration:underline;cursor:pointer">partners@aividcost.com</button></p>
   <p class="note" style="margin-top:10px">${isZh
     ? "邮件请写明：产品名称、官网、意向方案（或 CPS 意向）与可接受的结算方式。48 小时内回复。"
     : "Please include the product name, official URL, the package (or CPS intent) and your preferred settlement. We reply within 48 hours."}</p>
@@ -549,8 +558,8 @@ ${pk.map(r => `      <tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td class="num">
   build({ lang, path: pth, og: "default", alt: { zh: "media-kit.html", en: "en/media-kit.html" },
     title: isZh ? "商务合作与赞助刊例：首页聚焦位与专题合作｜aividcost" : "Sponsorship and media kit: spotlight and topic slots | aividcost",
     desc: isZh
-      ? "面向 AI 视频与漫剧创作端选型人群的赞助方案：加急收录 $29、首页聚焦 $79、分类页首位 $199/月、价格页推荐位 $299/月。所有付费位标注 Sponsored。"
-      : "Sponsorship for a creation-side AI video directory: fast-track listing $29, 7-day homepage spotlight $79, category top slot $199/mo, pricing-page slot $299/mo. Every paid slot is labelled Sponsored.",
+      ? "面向 AI 视频与漫剧创作端选型人群的赞助方案：24h 极速收录 $19、首页顶部双赞助位 $49/月早鸟价、分类页首位 $199/月、价格页推荐位 $299/月。所有付费位标注 Sponsored。"
+      : "Sponsorship for a creation-side AI video directory: 24h fast-track $19, Hero Featured Slot $49/mo early bird, category top slot $199/mo, pricing-page slot $299/mo. Every paid slot is labelled Sponsored.",
     body: () => body });
 });
 
@@ -634,8 +643,19 @@ ${wb.toolbarHTML("en")}
   <div class="sec-hd"><span class="idx">06</span><h2>Featured deep dives</h2><span class="nt">${DETAILS.length} in-depth reviews: capability, pricing and who each is not for</span></div>
   <div class="deepnav">${DETAILS.map(n => `<a href="${R}en/tools/${DETAIL[n].slug}/">${esc((EN.tools[n] || {}).n || n)}</a>`).join("")}</div>
 </section>
+<section class="sec" id="guides">
+  <div class="sec-hd"><span class="idx">07</span><h2>Pricing Guides &amp; Comparisons</h2><span class="nt">Voice, music and API cost breakdowns — all checked Dec 21, 2026</span></div>
+  <div class="gcards">
+    <a class="gcard" href="${R}en/pricing/elevenlabs/"><b>ElevenLabs pricing guide</b><span>Free 10k credits, Starter $6/mo, Creator $22/mo, Pro $99/mo; API $0.04–$0.08 per 1,000 characters and Music at $0.15/min.</span><em>Checked Dec 21, 2026</em></a>
+    <a class="gcard" href="${R}en/pricing/tts-api/"><b>Cheapest TTS API comparison</b><span>Fish Audio, ElevenLabs, Cartesia, MiniMax Audio, Murf AI and Speechify Studio converted to per 1,000 characters and per minute for English and Chinese.</span><em>Checked Dec 21, 2026</em></a>
+    <a class="gcard" href="${R}en/pricing/ai-music/"><b>AI music generator pricing</b><span>Suno, Mureka, Google Flow Music (Lyria), Soundraw, Stable Audio, Mubert, AIVA, Udio and Vocuno: plans, download caps and real cost per usable song.</span><em>Checked Dec 21, 2026</em></a>
+    <a class="gcard" href="${R}en/alternatives/elevenlabs/"><b>ElevenLabs alternatives</b><span>ElevenLabs vs Fish Audio and vs Cartesia, plus MiniMax Audio, Speechify Studio and Murf AI by use case.</span><em>Checked Dec 21, 2026</em></a>
+    <a class="gcard" href="${R}en/alternatives/suno/"><b>Suno alternatives</b><span>Suno download limits per month, Suno vs Mureka, and cheaper vocal, instrumental and API music options.</span><em>Checked Dec 21, 2026</em></a>
+    <a class="gcard" href="${R}en/alternatives/udio/"><b>Udio alternatives</b><span>What changed after the UMG deal and which export-safe generators still deliver MP3/WAV, stems and commercial licences.</span><em>Checked Dec 21, 2026</em></a>
+  </div>
+</section>
 <section class="sec" id="faq">
-  <div class="sec-hd"><span class="idx">07</span><h2>FAQ</h2><span class="nt">Four things to ask before picking a tool</span></div>
+  <div class="sec-hd"><span class="idx">08</span><h2>FAQ</h2><span class="nt">Four things to ask before picking a tool</span></div>
   <div class="faq">${faq.map(f => `<details><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join("")}</div>
 </section>
 <footer class="ft">
@@ -647,7 +667,7 @@ ${wb.toolbarHTML("en")}
   <p class="ft-disc"><b>Affiliate disclosure (FTC):</b> Some outbound links on this site are affiliate links. If you sign up or purchase through them we may earn a commission, at no extra cost to you. The Recommended sort may place partner tools first; the Lowest price / Recently updated sorts, verification status, rates and Watch out notes stay independent.</p>
   <p>Prices checked 2026-12-19 · Links checked 2026-12-19 · FX baseline 1 USD = 6.7 CNY · Listing is not an endorsement. Industry data indicates that about 98.7% of AI micro-dramas in China do not break even within six months. Tools address throughput, not editorial or distribution judgement.</p>
   <p class="ft-mail"><span>Contact:</span> <a href="mailto:hello@aividcost.com">hello@aividcost.com</a><span>·</span><a href="mailto:partners@aividcost.com">partners@aividcost.com</a><span>·</span><a href="${R}en/pricing.html">Pricing</a><span>·</span><a href="${R}llms.txt">llms.txt</a></p>
-  <div class="fl"><a href="${R}en/about.html">About</a><a href="${R}en/privacy.html">Privacy</a><a href="${R}en/disclaimer.html">Disclaimer</a><a href="${R}en/contact.html">Contact</a><a href="${R}en/submit.html">Submit</a><a href="${R}en/media-kit.html">Partnership</a></div>
+  <div class="fl"><a href="${R}en/about.html">About</a><a href="${R}en/privacy.html">Privacy</a><a href="${R}en/disclaimer.html">Disclaimer</a><a href="${R}en/contact.html">Contact</a><a href="${R}en/submit.html">Submit</a><button type="button" data-open-sponsor>Partnership</button></div>
 </footer>`;
 }
 
@@ -712,6 +732,18 @@ ${tbl(T.subHead, T.subRows, true)}
 </section>
 
 <section id="faq"><h2>FAQ</h2><div class="faq">${T.faq.map(q => `<details><summary>${esc(q[0])}</summary><p>${esc(q[1])}</p></details>`).join("")}</div></section>
+<section id="audio-guides">
+<h2>Voice, TTS and AI music pricing guides</h2>
+<p>Same-condition comparisons for audio tools, with per-1,000-character and per-song costs converted to one unit. All checked Dec 21, 2026.</p>
+<div class="gcards">
+<a class="gcard" href="${R}en/pricing/elevenlabs/"><b>ElevenLabs pricing guide</b><span>Plans, credits, overage and API rates ($0.04–$0.08 per 1,000 characters).</span><em>Checked Dec 21, 2026</em></a>
+<a class="gcard" href="${R}en/pricing/tts-api/"><b>Cheapest TTS API comparison</b><span>Per 1,000 characters and per minute for English vs Chinese across six TTS providers.</span><em>Checked Dec 21, 2026</em></a>
+<a class="gcard" href="${R}en/pricing/ai-music/"><b>AI music generator pricing</b><span>Plans, download caps, Lyria API pricing and cost per usable song.</span><em>Checked Dec 21, 2026</em></a>
+<a class="gcard" href="${R}en/alternatives/elevenlabs/"><b>ElevenLabs alternatives</b><span>ElevenLabs vs Fish Audio, vs Cartesia and cheaper voice-cloning routes.</span><em>Checked Dec 21, 2026</em></a>
+<a class="gcard" href="${R}en/alternatives/suno/"><b>Suno alternatives</b><span>Suno download limits, Suno vs Mureka and cheaper music generators.</span><em>Checked Dec 21, 2026</em></a>
+<a class="gcard" href="${R}en/alternatives/udio/"><b>Udio alternatives</b><span>Export-safe music generators after Udio closed downloads.</span><em>Checked Dec 21, 2026</em></a>
+</div>
+</section>
 <section><div class="rel"><a href="${R}en/tools/kling-ai/">Kling 4.5 Preview pricing →</a><a href="${R}en/tools/tongyi-wanxiang/">Wan 3.0 &amp; HappyWan pricing →</a><a href="${R}en/seedance/2-6/">Seedance 2.6 pricing →</a><a href="${R}en/alternatives/runway-alternatives">Runway alternatives →</a></div></section>`;
 }
 
@@ -786,6 +818,25 @@ build({ lang: "en", path: "en/alternatives/runway-alternatives.html", og: "prici
   jsonld: [{ "@context": "https://schema.org", "@type": "Article", "headline": alt.h1, "inLanguage": "en", "dateModified": "2026-12-19" }],
   body: () => runwayAltPage() });
 
+/* ---------------- EN audio SEO guides (6 directory pages, checked 2026-12-21) ---------------- */
+AUDIO_GUIDES.forEach(g => {
+  const isPricing = g.key === "elevenlabs-pricing" || g.key === "tts-api" || g.key === "ai-music";
+  const crumbUrl = isPricing ? DOM + "/en/pricing" : DOM + "/en/#guides";
+  const crumbName = isPricing ? "Pricing" : "Guides";
+  const pageUrl = DOM + "/" + g.path.replace(/index\.html$/, "");
+  build({ lang: "en", path: g.path, og: "pricing", alt: { en: g.path },
+    title: g.title, desc: g.desc,
+    jsonld: [
+      { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": g.faq.map(([q, ans]) => ({ "@type": "Question", "name": q, "acceptedAnswer": { "@type": "Answer", "text": ans } })) },
+      { "@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": DOM + "/en/" },
+        { "@type": "ListItem", "position": 2, "name": crumbName, "item": crumbUrl },
+        { "@type": "ListItem", "position": 3, "name": g.h1, "item": pageUrl }
+      ] }
+    ],
+    body: () => renderAudioGuide(g) });
+});
+
 /* ---------------- sitemap ---------------- */
 const allPages = out.slice();
 const sm = [];
@@ -811,6 +862,7 @@ PAGES.workflows.zh.forEach(w => addSm("workflows/" + w.id + ".html", "en/workflo
 ["about.html", "privacy.html", "disclaimer.html", "contact.html", "submit.html", "media-kit.html"].forEach(f => addSm(f, "en/" + f, "2026-12-19"));
 addSm(null, "en/vs/seedance-vs-kling.html", "2026-12-19");
 addSm(null, "en/alternatives/runway-alternatives.html", "2026-12-19");
+AUDIO_GUIDES.forEach(g => addSm(null, g.path, "2026-12-21"));
 
 fs.writeFileSync(path.join(dir, "public", "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">

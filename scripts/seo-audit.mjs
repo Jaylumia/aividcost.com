@@ -263,7 +263,13 @@ const requiredUrls = [
   `${DOMAIN}/seedance/3-0/`,
   `${DOMAIN}/en/seedance/`,
   `${DOMAIN}/en/seedance/2-6/`,
-  `${DOMAIN}/en/seedance/3-0/`
+  `${DOMAIN}/en/seedance/3-0/`,
+  `${DOMAIN}/en/pricing/elevenlabs/`,
+  `${DOMAIN}/en/pricing/tts-api/`,
+  `${DOMAIN}/en/pricing/ai-music/`,
+  `${DOMAIN}/en/alternatives/elevenlabs/`,
+  `${DOMAIN}/en/alternatives/suno/`,
+  `${DOMAIN}/en/alternatives/udio/`
 ];
 for (const reqUrl of requiredUrls) {
   if (!allPageUrls.has(reqUrl)) fixes.push(`[FIX] 缺少目标页面: ${reqUrl}`);

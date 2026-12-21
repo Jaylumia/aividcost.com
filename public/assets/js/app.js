@@ -860,6 +860,18 @@
     var web = form.elements.website;
     var lastFocus = null;
 
+    // 提交页顶部若有三档方案单选卡，切换时同步进弹窗表单
+    var pagePlans = $$('input[name="pagePlan"]');
+    if (pagePlans.length) {
+      pagePlans.forEach(function (r) {
+        r.addEventListener("change", function () {
+          if (!r.checked) return;
+          var target = form.querySelector('input[name="plan"][value="' + r.value + '"]');
+          if (target) target.checked = true;
+        });
+      });
+    }
+
     function isHttpsUrl(v) {
       var t = String(v || "").trim();
       if (t.slice(0, 8) !== "https://" || t.length < 10) return false;
@@ -929,6 +941,8 @@
 
       var sep = dlg.getAttribute("data-sep") || ": ";
       var lines = [dlg.getAttribute("data-title") || "Tool submission"];
+      var planEl = form.querySelector('input[name="plan"]:checked');
+      if (planEl) lines.push((dlg.getAttribute("data-plan-field") || "Submission plan") + sep + (planEl.getAttribute("data-plan-text") || planEl.value));
       $$("[data-label]", form).forEach(function (el) {
         if (el.disabled) return;
         var box = el.closest ? el.closest("label") : null;
@@ -1002,6 +1016,132 @@
     }
   }
 
+  /* ---------- 6.5 商务合作弹窗（Sponsor / Advertise / partners@ 入口统一触发） ---------- */
+  function bindSponsorDialog() {
+    var dlg = $("#sponsorDlg");
+    if (!dlg) return;
+    var email = dlg.getAttribute("data-email") || "partners@aividcost.com";
+    var statusEl = $("[data-sponsor-status]", dlg);
+    var mailEl = $("[data-mail-sponsor]", dlg);
+    var copyMailBtn = $("[data-copy-sponsor-mail]", dlg);
+    var copyInqBtn = $("[data-copy-sponsor-inquiry]", dlg);
+    var form = $("[data-sponsor-form]", dlg);
+    var lastFocus = null;
+
+    function setStatus(t) { if (statusEl) statusEl.textContent = t || ""; }
+    function lock(on) { if (d.body) d.body.classList.toggle("modal-open", !!on); }
+    function open(trigger) {
+      lastFocus = trigger || d.activeElement;
+      if (typeof dlg.showModal === "function") { if (!dlg.open) dlg.showModal(); }
+      else { dlg.setAttribute("open", ""); }
+      lock(true);
+      updateMail();
+      setStatus("");
+      try { setTimeout(function () { var b = $("[data-copy-sponsor-mail]", dlg); if (b) b.focus(); }, 40); } catch (e) {}
+    }
+    function onClosed() {
+      lock(false);
+      if (lastFocus && lastFocus.focus) { try { lastFocus.focus(); } catch (e) {} }
+    }
+    function close() {
+      if (typeof dlg.close === "function" && dlg.open) dlg.close();
+      else { dlg.removeAttribute("open"); onClosed(); }
+    }
+    dlg.addEventListener("close", onClosed);
+
+    function valOf(name, phAttr) {
+      var el = form && form.elements[name];
+      var v = el ? String(el.value || "").trim() : "";
+      if (!v) v = dlg.getAttribute(phAttr) || "";
+      return v;
+    }
+    function buildInquiry() {
+      var slotEl = form && form.elements.sp_slot;
+      var slot = slotEl ? String(slotEl.value || "").trim() : "";
+      if (!slot) slot = dlg.getAttribute("data-tpl-ph-slot") || "";
+      var lines = [
+        dlg.getAttribute("data-tpl-title") || "aividcost sponsorship inquiry",
+        (dlg.getAttribute("data-tpl-product") || "Product name") + ": " + valOf("sp_product", "data-tpl-ph-product"),
+        (dlg.getAttribute("data-tpl-website") || "Official website") + ": " + valOf("sp_website", "data-tpl-ph-website"),
+        (dlg.getAttribute("data-tpl-slot") || "Preferred slot") + ": " + slot,
+        (dlg.getAttribute("data-tpl-period") || "Campaign period") + ": " + valOf("sp_period", "data-tpl-ph-period")
+      ];
+      return lines.join("\n");
+    }
+    function updateMail() {
+      if (!mailEl) return;
+      var subj = dlg.getAttribute("data-subject") || "aividcost sponsorship inquiry";
+      mailEl.setAttribute("href", "mailto:" + email + "?subject=" + encodeURIComponent(subj) + "&body=" + encodeURIComponent(buildInquiry()));
+    }
+    if (form) {
+      form.addEventListener("input", updateMail);
+      form.addEventListener("change", updateMail);
+    }
+
+    function legacyCopy(text) {
+      var ta = d.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.top = "-1000px";
+      ta.style.opacity = "0";
+      d.body.appendChild(ta);
+      ta.select();
+      var ok = false;
+      try { ok = d.execCommand("copy"); } catch (err) {}
+      ta.remove();
+      return ok;
+    }
+    function copyText(text, okMsg, btn, originalLabel) {
+      function done(ok) {
+        if (ok) {
+          setStatus(okMsg);
+          if (btn) {
+            var label = btn.getAttribute("data-label-orig") || originalLabel || btn.textContent;
+            btn.setAttribute("data-label-orig", label);
+            btn.textContent = okMsg;
+            setTimeout(function () { btn.textContent = label; }, 1600);
+          }
+        } else {
+          setStatus(dlg.getAttribute("data-copy-failed") || "Copy failed");
+        }
+      }
+      var syncOk = legacyCopy(text);
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(syncOk); });
+      } else {
+        done(syncOk);
+      }
+    }
+    if (copyMailBtn) {
+      copyMailBtn.addEventListener("click", function () {
+        copyText(email, dlg.getAttribute("data-copied-mail") || "Copied", copyMailBtn);
+      });
+    }
+    if (copyInqBtn) {
+      copyInqBtn.addEventListener("click", function () {
+        copyText(buildInquiry(), dlg.getAttribute("data-copied-tpl") || "Copied", copyInqBtn);
+      });
+    }
+    if (mailEl) mailEl.addEventListener("click", function () { updateMail(); });
+
+    d.addEventListener("click", function (e) {
+      var t = e.target;
+      if (dlg.open) {
+        if (t === dlg) { close(); return; }
+        var closer = t.closest ? t.closest("[data-close-sponsor]") : null;
+        if (closer && dlg.contains(closer)) { e.preventDefault(); close(); return; }
+      }
+      if (t.closest && t.closest("#sponsorDlg")) return;
+      var opener = t.closest ? t.closest("[data-open-sponsor]") : null;
+      var partnerLink = t.closest ? t.closest('a[href^="mailto:partners@aividcost.com"]') : null;
+      if (opener || partnerLink) { e.preventDefault(); open(opener || partnerLink); return; }
+    });
+    dlg.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") { e.preventDefault(); close(); }
+    });
+  }
+
   /* ---------- boot ---------- */
   function boot() {
     applyExpiry();
@@ -1013,6 +1153,7 @@
     bindHoverCard();
     bindGeoBanner();
     bindSubmitDialog();
+    bindSponsorDialog();
     bindSidebar();
     syncFilterUI();
     applyFilters();

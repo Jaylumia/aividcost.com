@@ -138,7 +138,7 @@
  }
 }
 </script>
-<link rel="stylesheet" href="/assets/css/ds.css?v=11">
+<link rel="stylesheet" href="/assets/css/ds.css?v=12">
 </head>
 <body>
 <header class="hd"><div class="wrap hd-in">
@@ -161,12 +161,176 @@
   <div class="ft-note"><div class="fn"><b>独立人工核验</b><span>价格与免费额度按官网公开页逐项核对，链接分「已核验 / 未检测 / 待核验」三态，不售卖排名。</span></div><div class="fn"><b>更新节奏</b><span>Seedance 2.6 / 3.0 等版本变动 24 小时内更新；价格核对日期标注在每张卡片与价格页。</span></div><div class="fn"><b>零折扣码</b><span>本站不放任何伪造折扣码或倒计时，所有新人福利均指向目标官网官方活动页。</span></div></div>
   <p class="ft-disc"><b>联盟披露（FTC）：</b>本站部分外链为联盟推广链接。您通过链接注册或购买，我们可能获得佣金，不影响您的支付价格；「推荐」排序会优先展示已合作工具，「最低价 / 最近更新」排序、核验状态、单价与「避坑」说明保持独立。</p>
   <p>价格核对 2026-12-19 · 链接巡检 2026-12-19 · 汇率基准 1 USD = 6.7 CNY · 收录不等于推荐。</p>
-  <div class="fl"><a href="../about">关于</a><a href="../privacy">隐私</a><a href="../disclaimer">免责声明</a><a href="../contact">联系</a><a href="../submit">提交工具</a><a href="../media-kit">商务合作</a></div>
+  <div class="fl"><a href="../about">关于</a><a href="../privacy">隐私</a><a href="../disclaimer">免责声明</a><a href="../contact">联系</a><a href="../submit">提交工具</a><button type="button" data-open-sponsor>商务合作</button></div>
   <p class="ft-mail"><span>联络：</span><a href="mailto:hello@aividcost.com">hello@aividcost.com</a><span>·</span><a href="mailto:partners@aividcost.com">partners@aividcost.com</a></p>
 </footer>
 </main>
 <div id="geobanner" class="geo-banner" hidden data-lang="zh" data-msg="检测到您的浏览器语言为英文，是否切换至英文版？" data-btn="Switch to English" data-no="无需切换"></div>
 <div class="tip" id="tip" role="tooltip"></div>
+<dialog class="sub-dlg" id="submitDlg" aria-labelledby="subDlgTitle" data-lang="zh"
+  data-title="工具收录申请"
+  data-sep="："
+  data-subject="工具收录申请"
+  data-copied="已复制申请模板，可直接粘贴到邮件发送。"
+  data-copy-failed="自动复制失败，已选中摘要文本，请按 Ctrl/⌘+C 复制。"
+  data-https-err="请输入以 https:// 开头的官网地址"
+  data-date-label="提交日期"
+  data-plan-field="收录方案">
+  <div class="sub-box">
+    <div class="sub-head">
+      <div>
+        <p class="sub-eyebrow">SUBMIT A TOOL</p>
+        <h2 id="subDlgTitle">申请收录工具</h2>
+      </div>
+      <button type="button" class="sub-x" data-close-submit aria-label="关闭">×</button>
+    </div>
+    <div class="sub-body">
+      <form class="sub-form" id="submitForm" novalidate>
+        <fieldset class="sub-plans"><legend>收录方案（单选，自动写入申请模板）</legend>
+    <label class="sub-plan"><input type="radio" name="plan" value="free" data-plan-text="标准免费收录（Free / 免费）" checked><span class="sub-plan-card"><span class="sub-plan-top"><b>标准免费收录</b><em>Free / 免费</em></span><small>3–7 个工作日核验上线（欢迎互挂 aividcost 核验徽章享优先审核）</small></span></label>
+    <label class="sub-plan"><input type="radio" name="plan" value="fast" data-plan-text="24h 极速核验（$19 一次性 / ¥139）"><span class="sub-plan-card"><span class="sub-plan-top"><b>24h 极速核验</b><em>$19 一次性 / ¥139</em></span><small>24 小时内完成官方定价与避坑卡核验上线，免挂徽章</small></span></label>
+    <label class="sub-plan"><input type="radio" name="plan" value="sponsor" data-plan-text="首页顶部赞助位（$99/月 / ¥689/月 · 早鸟价）"><span class="sub-plan-card"><span class="sub-plan-top"><b>首页顶部赞助位</b><em>$99/月 / ¥689/月 · 早鸟价</em></span><small>首屏双广告位独立曝光（标注 Sponsored）</small></span></label>
+  </fieldset>
+        <div class="sub-grid">
+          <label class="sub-f"><span>工具名称 <b>*</b></span>
+            <input name="name" type="text" required maxlength="80" autocomplete="organization" data-label="工具名称" placeholder="如：Seedance Studio">
+          </label>
+          <label class="sub-f"><span>官网地址 <b>*</b></span>
+            <input name="website" type="url" required inputmode="url" data-label="官网地址" placeholder="https://acme-video.ai">
+          </label>
+          <label class="sub-f"><span>所属分类 <b>*</b></span>
+            <select name="category" required data-label="所属分类">
+              <option value="">请选择</option>
+              <option value="model">视频生成模型</option>
+              <option value="onestop">一站式 AI 剧 / 漫剧平台</option>
+              <option value="industrial">工业级流水线</option>
+              <option value="light">轻量一键成片</option>
+              <option value="single">单点补位工具</option>
+              <option value="audio">AI 音频与音乐</option>
+            </select>
+          </label>
+          <label class="sub-f"><span>面向地区 <b>*</b></span>
+            <select name="region" required data-label="面向地区">
+              <option value="">请选择</option>
+              <option value="global">全球海外</option>
+              <option value="cn">中国大陆</option>
+              <option value="bilingual">中英双语</option>
+            </select>
+          </label>
+          <label class="sub-f sub-wide"><span>计费模式与最低公开价 <b>*</b></span>
+            <input name="pricing" type="text" required maxlength="120" data-label="计费模式与最低公开价" placeholder="如：订阅 $15/月（720p），或按秒 ¥0.3/秒（480p）">
+          </label>
+          <label class="sub-f"><span>官方新人免费额度</span>
+            <input name="offer" type="text" maxlength="100" data-label="官方新人免费额度" placeholder="选填，如：注册送 200 积分">
+          </label>
+          <label class="sub-f"><span>是否提供公开 API</span>
+            <select name="api" data-label="是否提供公开 API">
+              <option value="">选填</option>
+              <option value="yes">是</option>
+              <option value="no">否</option>
+              <option value="enterprise">仅企业定制</option>
+            </select>
+          </label>
+          <label class="sub-f sub-wide" data-api-doc hidden><span>API 文档链接 <b>*</b></span>
+            <input name="apiDoc" type="url" inputmode="url" data-label="API 文档链接" placeholder="https://docs.acme-video.ai/api">
+          </label>
+          <label class="sub-f sub-wide"><span>核心模型与已知限制 <b>*</b> <i class="sub-cnt" data-cnt-for="models">0/200</i></span>
+            <textarea name="models" required maxlength="200" rows="3" data-label="核心模型与已知限制" placeholder="写清支持的模型、时长/分辨率上限、商用授权、水印等限制"></textarea>
+          </label>
+          <label class="sub-f"><span>联系邮箱 <b>*</b></span>
+            <input name="email" type="email" required autocomplete="email" data-label="联系邮箱" placeholder="name@company.com">
+          </label>
+          <label class="sub-f"><span>联盟计划或首页赞助意向</span>
+            <input name="intent" type="text" maxlength="100" data-label="联盟计划或首页赞助意向" placeholder="选填，如：可提供联盟佣金 / 咨询首页赞助">
+          </label>
+        </div>
+        <label class="sub-hp" aria-hidden="true">Company website<input type="text" name="hp_company" tabindex="-1" autocomplete="off"></label>
+        <div class="sub-actions">
+          <button type="button" class="btn ghost" data-close-submit>取消</button>
+          <button type="submit" class="btn">生成申请摘要</button>
+        </div>
+        <p class="sub-note">标准免费收录 3–7 个工作日内核验上线；加急与广告位由 partners@aividcost.com 跟进确认。</p>
+        <p class="sub-promise">付费仅影响审核速度或广告位展示，不修改客观单价、避坑提示与客观价格排序；付费档提交后由 partners@aividcost.com 确认付款与排期。</p>
+      </form>
+      <div class="sub-result" data-sub-result hidden>
+        <pre class="sub-summary" data-sub-summary></pre>
+        <div class="sub-result-actions">
+          <button type="button" class="btn" data-copy-submit>一键复制申请模板</button>
+          <a class="btn ghost" data-mail-submit href="mailto:hello@aividcost.com">用邮箱客户端发送</a>
+          <button type="button" class="sub-link" data-edit-submit>返回修改</button>
+          <span class="sub-status" data-sub-status role="status" aria-live="polite"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</dialog>
+<dialog class="sub-dlg sp-dlg" id="sponsorDlg" aria-labelledby="sponsorDlgTitle" data-lang="zh"
+  data-copied="已复制 ✓"
+  data-copied-mail="邮箱已复制 ✓"
+  data-copied-tpl="询价模板已复制 ✓"
+  data-copy-failed="复制失败，请手动选择文本。"
+  data-email="partners@aividcost.com"
+  data-subject="aividcost 首页赞助与广告投放咨询"
+  data-tpl-product="产品名称"
+  data-tpl-website="官网"
+  data-tpl-slot="意向槽位"
+  data-tpl-period="投放周期"
+  data-tpl-title="aividcost 合作询价"
+  data-tpl-ph-product="[请填写产品名称]"
+  data-tpl-ph-website="[请填写官网 URL]"
+  data-tpl-ph-slot="首页顶部双赞助位（Hero Featured Slot）"
+  data-tpl-ph-period="[起止日期或月数]">
+  <div class="sub-box">
+    <div class="sub-head">
+      <div>
+        <p class="sub-eyebrow">SPONSOR &amp; ADVERTISE</p>
+        <h2 id="sponsorDlgTitle">首页赞助与广告投放</h2>
+      </div>
+      <button type="button" class="sub-x" data-close-sponsor aria-label="关闭">×</button>
+    </div>
+    <div class="sub-body">
+      <p class="sp-lead">合作档期、早鸟报价与付款排期统一走下面这个邮箱，工作时间内 48 小时回复。</p>
+      <div class="sp-mailbox">
+        <div class="sp-mail-meta"><span>合作邮箱</span><code class="sp-mail" id="sponsorMail">partners@aividcost.com</code></div>
+        <button type="button" class="btn" data-copy-sponsor-mail>一键复制邮箱</button>
+      </div>
+      <div class="sp-pricegrid">
+        <article class="sp-price is-featured">
+          <span class="sp-price-tag">早鸟价</span>
+          <b>首页顶部双赞助位</b>
+          <em>$49/月 <i>（约 ¥349/月）</i></em>
+          <small>Hero Featured Slot：首屏双广告位之一，标注 Sponsored，可选中文站、英文站或双语联投。</small>
+        </article>
+        <article class="sp-price">
+          <b>24h 极速收录与深度价格核验</b>
+          <em>$19 <i>一次性（约 ¥139）</i></em>
+          <small>24 小时内完成官网定价、免费额度与避坑卡核验并上线，适合新品首发。</small>
+        </article>
+        <article class="sp-price">
+          <b>定制评测 / 邮件直连洽谈</b>
+          <em>按需报价</em>
+          <small>专题评测、分类页首位或 CPS 分成测试，发邮件说明产品与目标即可。</small>
+        </article>
+      </div>
+      <form class="sp-form" data-sponsor-form novalidate>
+        <label class="sub-f"><span>产品名称</span><input name="sp_product" type="text" maxlength="80" placeholder="如：Seedance Studio"></label>
+        <label class="sub-f"><span>官网</span><input name="sp_website" type="url" inputmode="url" placeholder="https://acme-video.ai"></label>
+        <label class="sub-f"><span>意向槽位</span><select name="sp_slot">
+          <option value="" data-empty="1">首页顶部双赞助位</option>
+          <option>24h 极速收录与深度价格核验</option>
+          <option>定制评测 / CPS 分成</option>
+        </select></label>
+        <label class="sub-f"><span>投放周期</span><input name="sp_period" type="text" maxlength="60" placeholder="如：1 个月 / 2027-01 起"></label>
+      </form>
+      <div class="sub-actions sp-actions">
+        <button type="button" class="btn ghost" data-copy-sponsor-inquiry>一键复制询价模板</button>
+        <a class="btn" data-mail-sponsor href="mailto:partners@aividcost.com?subject=aividcost%20%E9%A6%96%E9%A1%B5%E8%B5%9E%E5%8A%A9%E4%B8%8E%E5%B9%BF%E5%91%8A%E6%8A%95%E6%94%BE%E5%92%A8%E8%AF%A2">打开邮件客户端发送</a>
+      </div>
+      <p class="sub-status" data-sponsor-status role="status" aria-live="polite"></p>
+      <p class="sub-note">所有广告位均规范标注 <b>Sponsored</b>，外链统一 rel="noopener nofollow sponsored"；付费只影响展示位，不修改单价与避坑结论。</p>
+    </div>
+  </div>
+</dialog>
 <script src="../data.js" defer></script>
 <script src="../assets/js/search-index.js" defer></script>
 <script src="../assets/js/app.js" defer></script>

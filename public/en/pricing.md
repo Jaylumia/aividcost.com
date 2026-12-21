@@ -92,6 +92,12 @@ Draft at 480p or 720p on the cheapest model, keep retries low, and pay for 1080p
 
 For the lowest per-second API rate, HappyWan / Wan 3.0 at $0.05/s (480p) and MAGI-2 at ~$0.075/s (1080p). For quality per dollar with native audio, Seedance 2.6 Flash at ~$0.102/s (720p). If you need frame-level editing, Runway Standard at $15/mo is the cheapest entry.
 
+## Voice, TTS and AI music pricing guides
+
+Same-condition comparisons for audio tools, with per-1,000-character and per-song costs converted to one unit. All checked Dec 21, 2026.
+
+[**ElevenLabs pricing guide**Plans, credits, overage and API rates ($0.04–$0.08 per 1,000 characters).Checked Dec 21, 2026](https://aividcost.com/en/pricing/elevenlabs/) [**Cheapest TTS API comparison**Per 1,000 characters and per minute for English vs Chinese across six TTS providers.Checked Dec 21, 2026](https://aividcost.com/en/pricing/tts-api/) [**AI music generator pricing**Plans, download caps, Lyria API pricing and cost per usable song.Checked Dec 21, 2026](https://aividcost.com/en/pricing/ai-music/) [**ElevenLabs alternatives**ElevenLabs vs Fish Audio, vs Cartesia and cheaper voice-cloning routes.Checked Dec 21, 2026](https://aividcost.com/en/alternatives/elevenlabs/) [**Suno alternatives**Suno download limits, Suno vs Mureka and cheaper music generators.Checked Dec 21, 2026](https://aividcost.com/en/alternatives/suno/) [**Udio alternatives**Export-safe music generators after Udio closed downloads.Checked Dec 21, 2026](https://aividcost.com/en/alternatives/udio/)
+
 [Kling 4.5 Preview pricing →](https://aividcost.com/en/tools/kling-ai/) [Wan 3.0 & HappyWan pricing →](https://aividcost.com/en/tools/tongyi-wanxiang/) [Seedance 2.6 pricing →](https://aividcost.com/en/seedance/2-6/) [Runway alternatives →](https://aividcost.com/en/alternatives/runway-alternatives)
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
@@ -102,6 +108,6 @@ For the lowest per-second API rate, HappyWan / Wan 3.0 at $0.05/s (480p) and MAG
 
 Prices checked 2026-12-19 · Links checked 2026-12-19 · FX baseline 1 USD = 6.7 CNY · Listing is not an endorsement.
 
-[About](https://aividcost.com/en/about) [Privacy](https://aividcost.com/en/privacy) [Disclaimer](https://aividcost.com/en/disclaimer) [Contact](https://aividcost.com/en/contact) [Submit](https://aividcost.com/en/submit) [Partnership](https://aividcost.com/en/media-kit)
+[About](https://aividcost.com/en/about) [Privacy](https://aividcost.com/en/privacy) [Disclaimer](https://aividcost.com/en/disclaimer) [Contact](https://aividcost.com/en/contact) [Submit](https://aividcost.com/en/submit)
 
 Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com)

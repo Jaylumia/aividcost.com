@@ -1,5 +1,5 @@
 ---
-title: "提交工具与认领收录：免费排队与加急核验｜aividcost"
+title: "提交工具与认领收录：标准免费、24h 极速核验与首页赞助｜aividcost"
 canonical: https://aividcost.com/submit
 lang: zh-CN
 checked: 2026-12-19
@@ -7,11 +7,23 @@ checked: 2026-12-19
 
 # 提交工具 / 认领收录
 
+收录方案（单选，自动写入申请模板）
+
+**标准免费收录**Free / 免费3–7 个工作日核验上线（欢迎互挂 aividcost 核验徽章享优先审核） **24h 极速核验**$19 一次性 / ¥13924 小时内完成官方定价与避坑卡核验上线，免挂徽章 **首页顶部赞助位**$99/月 / ¥689/月 · 早鸟价首屏双广告位独立曝光（标注 Sponsored）
+
+三档方案会带入弹窗表单与申请模板
+
+付费仅影响审核速度或广告位展示，不修改客观单价、避坑提示与客观价格排序；付费档提交后由 partners@aividcost.com 确认付款与排期。
+
 **所属分类**：
 
-免费收录：发邮件说明平台名称、官网、所属分类、一句话定位、定价方式，排队审阅，不保证收录。
+标准免费收录：提交后 3–7 个工作日核验上线；欢迎互挂 aividcost 核验徽章享优先审核。
 
-加急审核：$29（约 ¥199）一次性，48 小时内核验并优先上线；付费不改变评价内容，是否标注「不适合谁」不受付费影响。
+24h 极速核验：$19 一次性（约 ¥139），24 小时内完成官方定价与避坑卡核验上线，免挂徽章。
+
+首页顶部赞助位：$99/月（早鸟价约 ¥689/月），首屏双广告位独立曝光并标注 Sponsored。
+
+透明承诺：付费仅影响审核速度或广告位展示，不修改客观单价、避坑提示与客观价格排序；付费档提交后由 partners@aividcost.com 确认付款与排期。
 
 已收录平台认领：可要求更正数据或申请删除收录，均免费。
 
@@ -25,6 +37,6 @@ checked: 2026-12-19
 
 价格核对 2026-12-19 · 链接巡检 2026-12-19 · 汇率基准 1 USD = 6.7 CNY · 收录不等于推荐。
 
-[关于](https://aividcost.com/about) [隐私](https://aividcost.com/privacy) [免责声明](https://aividcost.com/disclaimer) [联系](https://aividcost.com/contact) [提交工具](https://aividcost.com/submit) [商务合作](https://aividcost.com/media-kit)
+[关于](https://aividcost.com/about) [隐私](https://aividcost.com/privacy) [免责声明](https://aividcost.com/disclaimer) [联系](https://aividcost.com/contact) [提交工具](https://aividcost.com/submit)
 
 联络：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com)

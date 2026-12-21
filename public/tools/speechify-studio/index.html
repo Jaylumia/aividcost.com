@@ -95,7 +95,7 @@
  ]
 }
 </script>
-<link rel="stylesheet" href="/assets/css/ds.css?v=11">
+<link rel="stylesheet" href="/assets/css/ds.css?v=12">
 </head>
 <body>
 <header class="hd"><div class="wrap hd-in">
@@ -166,6 +166,11 @@
   </section>
 
   <section>
+    <h2>音频定价专题（英文）</h2>
+    <div class="rel"><a href="../../en/pricing/tts-api/">cheapest TTS API comparison</a><a href="../../en/alternatives/elevenlabs/">ElevenLabs alternatives</a></div>
+  </section>
+
+  <section>
     <h2>常见问题</h2>
     <div class="faq">
     <details><summary>Speechify Studio 多少钱？</summary><p>Free：600 积分<br>Starter $100/年（86,400 积分，含商用 / 配音 / 译制）<br>Creator $300/年（345,600 积分）；仅支持年付。免费额度：Free：600 积分。</p></details>
@@ -186,6 +191,73 @@
   </footer>
 </main>
 
+<dialog class="sub-dlg sp-dlg" id="sponsorDlg" aria-labelledby="sponsorDlgTitle" data-lang="zh"
+  data-copied="已复制 ✓"
+  data-copied-mail="邮箱已复制 ✓"
+  data-copied-tpl="询价模板已复制 ✓"
+  data-copy-failed="复制失败，请手动选择文本。"
+  data-email="partners@aividcost.com"
+  data-subject="aividcost 首页赞助与广告投放咨询"
+  data-tpl-product="产品名称"
+  data-tpl-website="官网"
+  data-tpl-slot="意向槽位"
+  data-tpl-period="投放周期"
+  data-tpl-title="aividcost 合作询价"
+  data-tpl-ph-product="[请填写产品名称]"
+  data-tpl-ph-website="[请填写官网 URL]"
+  data-tpl-ph-slot="首页顶部双赞助位（Hero Featured Slot）"
+  data-tpl-ph-period="[起止日期或月数]">
+  <div class="sub-box">
+    <div class="sub-head">
+      <div>
+        <p class="sub-eyebrow">SPONSOR &amp; ADVERTISE</p>
+        <h2 id="sponsorDlgTitle">首页赞助与广告投放</h2>
+      </div>
+      <button type="button" class="sub-x" data-close-sponsor aria-label="关闭">×</button>
+    </div>
+    <div class="sub-body">
+      <p class="sp-lead">合作档期、早鸟报价与付款排期统一走下面这个邮箱，工作时间内 48 小时回复。</p>
+      <div class="sp-mailbox">
+        <div class="sp-mail-meta"><span>合作邮箱</span><code class="sp-mail" id="sponsorMail">partners@aividcost.com</code></div>
+        <button type="button" class="btn" data-copy-sponsor-mail>一键复制邮箱</button>
+      </div>
+      <div class="sp-pricegrid">
+        <article class="sp-price is-featured">
+          <span class="sp-price-tag">早鸟价</span>
+          <b>首页顶部双赞助位</b>
+          <em>$49/月 <i>（约 ¥349/月）</i></em>
+          <small>Hero Featured Slot：首屏双广告位之一，标注 Sponsored，可选中文站、英文站或双语联投。</small>
+        </article>
+        <article class="sp-price">
+          <b>24h 极速收录与深度价格核验</b>
+          <em>$19 <i>一次性（约 ¥139）</i></em>
+          <small>24 小时内完成官网定价、免费额度与避坑卡核验并上线，适合新品首发。</small>
+        </article>
+        <article class="sp-price">
+          <b>定制评测 / 邮件直连洽谈</b>
+          <em>按需报价</em>
+          <small>专题评测、分类页首位或 CPS 分成测试，发邮件说明产品与目标即可。</small>
+        </article>
+      </div>
+      <form class="sp-form" data-sponsor-form novalidate>
+        <label class="sub-f"><span>产品名称</span><input name="sp_product" type="text" maxlength="80" placeholder="如：Seedance Studio"></label>
+        <label class="sub-f"><span>官网</span><input name="sp_website" type="url" inputmode="url" placeholder="https://acme-video.ai"></label>
+        <label class="sub-f"><span>意向槽位</span><select name="sp_slot">
+          <option value="" data-empty="1">首页顶部双赞助位</option>
+          <option>24h 极速收录与深度价格核验</option>
+          <option>定制评测 / CPS 分成</option>
+        </select></label>
+        <label class="sub-f"><span>投放周期</span><input name="sp_period" type="text" maxlength="60" placeholder="如：1 个月 / 2027-01 起"></label>
+      </form>
+      <div class="sub-actions sp-actions">
+        <button type="button" class="btn ghost" data-copy-sponsor-inquiry>一键复制询价模板</button>
+        <a class="btn" data-mail-sponsor href="mailto:partners@aividcost.com?subject=aividcost%20%E9%A6%96%E9%A1%B5%E8%B5%9E%E5%8A%A9%E4%B8%8E%E5%B9%BF%E5%91%8A%E6%8A%95%E6%94%BE%E5%92%A8%E8%AF%A2">打开邮件客户端发送</a>
+      </div>
+      <p class="sub-status" data-sponsor-status role="status" aria-live="polite"></p>
+      <p class="sub-note">所有广告位均规范标注 <b>Sponsored</b>，外链统一 rel="noopener nofollow sponsored"；付费只影响展示位，不修改单价与避坑结论。</p>
+    </div>
+  </div>
+</dialog>
 <div id="geobanner" class="geo-banner" hidden data-lang="zh" data-msg="检测到您的浏览器语言为英文，是否切换至英文版？" data-btn="Switch to English" data-no="×"></div>
 <script src="../../data.js" defer></script>
 <script src="../../assets/js/search-index.js" defer></script>

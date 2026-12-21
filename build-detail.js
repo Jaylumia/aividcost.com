@@ -17,6 +17,7 @@ const DOM = "https://aividcost.com";
 
 const PRICE = require(path.join(dir, "price-data.js"));
 const { cleanHtml } = require(path.join(dir, "clean-urls.js"));
+const wb = require(path.join(dir, "workbench-lib.js"));
 
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const catName = Object.fromEntries(CATS.map(c => [c.id, c.name]));
@@ -26,6 +27,37 @@ const byName = Object.fromEntries(SITES.map(s => [s.n, s]));
 
 const LOGO_SVG = `<svg class="brand-icon" width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="8" fill="#111113" stroke="rgba(255,255,255,0.14)" stroke-width="1"/><path d="M11.2 8.4C11.2 7.3 12.4 6.6 13.3 7.2L23.2 13.4C24.1 14 24.1 15.2 23.2 15.8L13.3 22C12.4 22.6 11.2 21.9 11.2 20.8V8.4Z" fill="#FAFAFA"/><rect x="6.5" y="17" width="19" height="5" rx="1" fill="#111113"/><rect x="7.5" y="18" width="17" height="3.2" rx="0.8" fill="#10B981"/><path d="M10 18V19.5M12.5 18V19M15 18V19.7M17.5 18V19M20 18V19.5M22.5 18V19" stroke="#111113" stroke-width="1.1" stroke-linecap="square"/></svg>`;
 const MAG_SVG = `<svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.6"/><path d="M10.4 10.4L14 14"/></svg>`;
+
+const AUDIO_GUIDE_DEF = {
+  "elevenlabs-pricing": ["en/pricing/elevenlabs/", "ElevenLabs pricing guide"],
+  "tts-api": ["en/pricing/tts-api/", "cheapest TTS API comparison"],
+  "ai-music": ["en/pricing/ai-music/", "AI music generator pricing"],
+  "elevenlabs-alternatives": ["en/alternatives/elevenlabs/", "ElevenLabs alternatives"],
+  "suno-alternatives": ["en/alternatives/suno/", "Suno alternatives"],
+  "udio-alternatives": ["en/alternatives/udio/", "Udio alternatives"]
+};
+const AUDIO_GUIDE_MAP = {
+  "ElevenLabs": ["elevenlabs-pricing", "elevenlabs-alternatives", "tts-api"],
+  "Fish Audio": ["tts-api", "elevenlabs-alternatives"],
+  "Cartesia": ["tts-api", "elevenlabs-alternatives"],
+  "MiniMax Audio": ["tts-api", "elevenlabs-alternatives", "ai-music"],
+  "Murf AI": ["tts-api", "elevenlabs-alternatives"],
+  "Speechify Studio": ["tts-api", "elevenlabs-alternatives"],
+  "Suno": ["suno-alternatives", "ai-music"],
+  "Mureka": ["ai-music", "suno-alternatives", "udio-alternatives"],
+  "Google Flow Music": ["ai-music", "suno-alternatives", "udio-alternatives"],
+  "Soundraw": ["ai-music", "suno-alternatives", "udio-alternatives"],
+  "Stable Audio": ["ai-music", "udio-alternatives"],
+  "Mubert": ["ai-music"],
+  "AIVA": ["ai-music"],
+  "Udio": ["udio-alternatives", "ai-music"],
+  "MiniMax Music 2.5 / 2.6": ["ai-music", "suno-alternatives", "tts-api"],
+  "Vocuno": ["ai-music", "suno-alternatives", "udio-alternatives"],
+  "Sonilo": ["ai-music", "tts-api"],
+  "海绵音乐": ["ai-music"],
+  "天工 AI 音乐": ["ai-music"],
+  "魔音工坊": ["ai-music"]
+};
 
 function buildPage(s, d, lang) {
   const isZh = lang === "zh";
@@ -75,6 +107,8 @@ function buildPage(s, d, lang) {
 
   const rel = NAMES.filter(n => n !== s.n && byName[n].c === s.c).map(n => ({ slug: DETAIL[n].slug, name: isZh ? n : ((EN.tools[n] || {}).n || n) }));
   const relHtml = `<div class="rel">${rel.map(r => `<a href="../${r.slug}/">${esc(r.name)}</a>`).join("")}<a href="${pre}${isZh ? "category/" + CAT_SLUG[s.c] + ".html" : "en/category/" + CAT_SLUG[s.c] + ".html"}">${isZh ? "全部" + esc(cat) + " →" : "All " + esc(catEn) + " →"}</a></div>`;
+  const guideKeys = AUDIO_GUIDE_MAP[s.n] || [];
+  const guideHtml = guideKeys.length ? `<div class="rel">${guideKeys.map(k => { const g = AUDIO_GUIDE_DEF[k]; return `<a href="${pre}${g[0]}">${esc(g[1])}</a>`; }).join("")}</div>` : "";
 
   const title = (ov && ov.title) || (isZh
     ? `${name} 是什么？价格、免费额度与适用场景 - aividcost`
@@ -162,7 +196,7 @@ function buildPage(s, d, lang) {
 <script type="application/ld+json">
 ${JSON.stringify(ld, null, 1)}
 </script>
-<link rel="stylesheet" href="/assets/css/ds.css?v=11">
+<link rel="stylesheet" href="/assets/css/ds.css?v=12">
 </head>
 <body>
 <header class="hd"><div class="wrap hd-in">
@@ -221,6 +255,11 @@ ${JSON.stringify(ld, null, 1)}
     ${relHtml}
   </section>
 
+  ${guideHtml ? `<section>
+    <h2>${isZh ? "音频定价专题（英文）" : "Audio pricing guides"}</h2>
+    ${guideHtml}
+  </section>` : ""}
+
   <section>
     <h2>${esc(L.sec4)}</h2>
     <div class="faq">
@@ -240,6 +279,7 @@ ${JSON.stringify(ld, null, 1)}
   </footer>
 </main>
 
+${wb.sponsorDialogHTML(lang)}
 <div id="geobanner" class="geo-banner" hidden data-lang="${isZh ? "zh" : "en"}" data-msg="${isZh ? "检测到您的浏览器语言为英文，是否切换至英文版？" : "It looks like your browser is in Chinese. Switch to 中文?"}" data-btn="${isZh ? "Switch to English" : "切换到中文"}" data-no="×"></div>
 <script src="${pre}data.js" defer></script>
 <script src="${pre}assets/js/search-index.js" defer></script>

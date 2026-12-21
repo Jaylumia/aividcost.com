@@ -108,6 +108,7 @@ html = wrap("MTOP", wb.mobileTopHTML("zh", ""));
 html = wrap("LANG", wb.langSwitchHTML("zh", ""));
 html = wrap("SPONSOR", wb.sponsorBarHTML("zh"));
 html = wrap("SUBDLG", wb.submitDialogHTML("zh"));
+html = wrap("SPONSORDLG", wb.sponsorDialogHTML("zh"));
 html = wrap("TOOLBAR", wb.toolbarHTML("zh"));
 html = wrap("MOBILE", wb.mobileControlsHTML("zh"));
 const FX_RATE = 6.7, LOW_480 = 0.3, LOW_1080 = 0.5, HERO_MULT = 2.5;

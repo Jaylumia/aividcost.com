@@ -74,7 +74,7 @@
  ]
 }
 </script>
-<link rel="stylesheet" href="/assets/css/ds.css?v=11">
+<link rel="stylesheet" href="/assets/css/ds.css?v=12">
 </head>
 <body class="app-body">
 <div class="shell" id="shell">
@@ -86,9 +86,12 @@
   <div class="sb-search">
     <button type="button" class="cmdk-btn sb-cmdk" data-cmdk aria-label="Open command palette" data-tip="Search 91 tools…"><svg class="ric-s" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.6"/><path d="M10.4 10.4 14 14"/></svg><span class="ct">Search 91 tools…</span><kbd data-cmdk-kbd>Ctrl K</kbd></button>
   </div>
+  <div class="sb-submit-wrap">
+    <button type="button" class="sb-submit" data-open-submit aria-label="Submit a Tool" data-tip="Submit a Tool"><svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg><span>Submit a Tool</span></button>
+  </div>
   <div class="sb-scroll">
     <div class="sb-group">
-      <div class="sb-hd"><span>Categories</span><button type="button" class="sb-add" data-open-submit>+ Submit</button></div>
+      <div class="sb-hd"><span>Categories</span></div>
       <div class="sb-nav" data-sb-nav>
         <span class="sb-pill" aria-hidden="true"></span>
         <button type="button" class="sb-item on" data-f="cat" data-v="all" data-tip="All tools" aria-label="All tools" aria-pressed="true"><span class="sb-ic"><svg class="ric ric-all" viewBox="0 0 16 16" aria-hidden="true"><rect class="ra" x="2.4" y="2.4" width="4.6" height="4.6" rx="1.1"/><rect class="rb" x="9" y="2.4" width="4.6" height="4.6" rx="1.1"/><rect class="rc" x="2.4" y="9" width="4.6" height="4.6" rx="1.1"/><rect class="rd" x="9" y="9" width="4.6" height="4.6" rx="1.1"/></svg></span><span class="sb-label">All tools</span><span class="sb-count">91</span></button><button type="button" class="sb-item" data-f="cat" data-v="model" data-tip="Video Generation Models" aria-label="Video Generation Models" aria-pressed="false"><span class="sb-ic"><svg class="ric ric-model" viewBox="0 0 16 16" aria-hidden="true"><rect x="1.9" y="3" width="12.2" height="10" rx="2.2"/><path class="ra" d="M6.5 5.7 10 8l-3.5 2.3z"/></svg></span><span class="sb-label">Video Models</span><span class="sb-count">28</span></button><button type="button" class="sb-item" data-f="cat" data-v="onestop" data-tip="All-in-one AI Drama Platforms" aria-label="All-in-one AI Drama Platforms" aria-pressed="false"><span class="sb-ic"><svg class="ric ric-onestop" viewBox="0 0 16 16" aria-hidden="true"><path class="ra" d="M8 2.2 13.5 4.9 8 7.6 2.5 4.9z"/><path class="rb" d="M2.7 8.1 8 10.7l5.3-2.6"/><path class="rc" d="M2.7 10.9 8 13.5l5.3-2.6"/></svg></span><span class="sb-label">All-in-one Drama</span><span class="sb-count">19</span></button><button type="button" class="sb-item" data-f="cat" data-v="industrial" data-tip="Industrial Pipelines" aria-label="Industrial Pipelines" aria-pressed="false"><span class="sb-ic"><svg class="ric ric-industrial" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.6 4.4h10.8M2.6 8h10.8M2.6 11.6h10.8"/><circle class="ra" cx="5.6" cy="4.4" r="1.6"/><circle class="rb" cx="10.4" cy="8" r="1.6"/><circle class="rc" cx="7" cy="11.6" r="1.6"/></svg></span><span class="sb-label">Industrial Pipelines</span><span class="sb-count">5</span></button><button type="button" class="sb-item" data-f="cat" data-v="light" data-tip="Lightweight One-click" aria-label="Lightweight One-click" aria-pressed="false"><span class="sb-ic"><svg class="ric ric-light" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.6 13.4 9.2 6.8"/><g class="ra"><path d="M11 2.2l.6 1.7 1.7.6-1.7.6-.6 1.7-.7-1.7-1.7-.6 1.7-.6z"/><path d="M13.4 9.2l.4 1.1 1.1.4-1.1.4-.4 1.1-.4-1.1-1.1-.4 1.1-.4z"/></g></svg></span><span class="sb-label">Lightweight</span><span class="sb-count">9</span></button><button type="button" class="sb-item" data-f="cat" data-v="single" data-tip="Single-step Tools" aria-label="Single-step Tools" aria-pressed="false"><span class="sb-ic"><svg class="ric ric-single" viewBox="0 0 16 16" aria-hidden="true"><g class="ra"><path d="M3 3h3.9v1.5a1.3 1.3 0 1 0 2.6 0V3H13v3.9h-1.5a1.3 1.3 0 1 0 0 2.6H13V13H9.5v-1.5a1.3 1.3 0 1 0-2.6 0V13H3V9.1h1.5a1.3 1.3 0 1 0 0-2.6H3z"/></g></svg></span><span class="sb-label">Single-step Tools</span><span class="sb-count">10</span></button><button type="button" class="sb-item" data-f="cat" data-v="audio" data-tip="Audio &amp; Music" aria-label="Audio &amp; Music" aria-pressed="false"><span class="sb-ic"><svg class="ric ric-audio" viewBox="0 0 16 16" aria-hidden="true"><path d="M6.3 11.9V4.4l6.2-1.5v7.5"/><circle class="ra" cx="4.6" cy="12" r="1.8"/><circle class="rb" cx="10.8" cy="10.5" r="1.8"/></svg></span><span class="sb-label">Audio &amp; Music</span><span class="sb-count">20</span></button>
@@ -148,7 +151,7 @@
     <div class="sp-bot"><span class="sp-sub">Multi-model · from $15/mo</span><a class="sp-cta" href="https://pollo.ai" target="_blank" rel="noopener nofollow sponsored" data-track-out>Explore<svg viewBox="0 0 16 16" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M5.8 4.5h5.7v5.7"/></svg></a></div>
   </article><article class="sp-card is-reserved" data-slot="2">
     <div class="sp-top"><span class="sp-ic" aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.2" y="2.2" width="11.6" height="11.6" rx="2.4"/><path d="M8 5.2v5.6M5.2 8h5.6"/></svg></span><b class="sp-title">Sponsor Slot</b><span class="sp-badge">Partner</span></div>
-    <div class="sp-bot"><span class="sp-sub">Top hero placement</span><a class="sp-cta" href="mailto:partners@aividcost.com?subject=aividcost%20homepage%20sponsor%20slot">Advertise<svg viewBox="0 0 16 16" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M5.8 4.5h5.7v5.7"/></svg></a></div>
+    <div class="sp-bot"><span class="sp-sub">Top hero placement</span><button type="button" class="sp-cta" data-open-sponsor>Advertise<svg viewBox="0 0 16 16" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M5.8 4.5h5.7v5.7"/></svg></button></div>
   </article>
   
 </aside>
@@ -203,8 +206,19 @@
   <div class="sec-hd"><span class="idx">06</span><h2>Featured deep dives</h2><span class="nt">35 in-depth reviews: capability, pricing and who each is not for</span></div>
   <div class="deepnav"><a href="../en/tools/jimeng/">Jimeng (Dreamina)</a><a href="../en/tools/kling-ai/">Kling AI</a><a href="../en/tools/zhipu-qingying/">Zhipu Qingying</a><a href="../en/tools/tongyi-wanxiang/">Tongyi Wanxiang</a><a href="../en/tools/vidu/">Vidu</a><a href="../en/tools/pixverse/">PixVerse</a><a href="../en/tools/skyreels/">SkyReels</a><a href="../en/tools/hailuo-ai/">Hailuo AI</a><a href="../en/tools/runway/">Runway</a><a href="../en/tools/heygen/">HeyGen</a><a href="../en/tools/elevenlabs/">ElevenLabs</a><a href="../en/tools/higgsfield/">Higgsfield</a><a href="../en/tools/wavespeed-ai/">WaveSpeedAI</a><a href="../en/tools/openart/">OpenArt</a><a href="../en/tools/getimg-ai/">getimg.ai</a><a href="../en/tools/creatify/">Creatify</a><a href="../en/tools/suno/">Suno</a><a href="../en/tools/mureka/">Mureka</a><a href="../en/tools/google-flow-music/">Google Flow Music</a><a href="../en/tools/soundraw/">Soundraw</a><a href="../en/tools/stable-audio/">Stable Audio</a><a href="../en/tools/mubert/">Mubert</a><a href="../en/tools/aiva/">AIVA</a><a href="../en/tools/udio/">Udio</a><a href="../en/tools/minimax-music/">MiniMax Music 2.5 / 2.6</a><a href="../en/tools/vocuno/">Vocuno</a><a href="../en/tools/fish-audio/">Fish Audio</a><a href="../en/tools/cartesia/">Cartesia</a><a href="../en/tools/minimax-audio/">MiniMax Audio</a><a href="../en/tools/speechify-studio/">Speechify Studio</a><a href="../en/tools/murf-ai/">Murf AI</a><a href="../en/tools/sonilo/">Sonilo</a><a href="../en/tools/haimian-music/">Haimian Music</a><a href="../en/tools/tiangong-ai-music/">Tiangong AI Music</a><a href="../en/tools/moyin/">Moyin</a></div>
 </section>
+<section class="sec" id="guides">
+  <div class="sec-hd"><span class="idx">07</span><h2>Pricing Guides &amp; Comparisons</h2><span class="nt">Voice, music and API cost breakdowns — all checked Dec 21, 2026</span></div>
+  <div class="gcards">
+    <a class="gcard" href="../en/pricing/elevenlabs/"><b>ElevenLabs pricing guide</b><span>Free 10k credits, Starter $6/mo, Creator $22/mo, Pro $99/mo; API $0.04–$0.08 per 1,000 characters and Music at $0.15/min.</span><em>Checked Dec 21, 2026</em></a>
+    <a class="gcard" href="../en/pricing/tts-api/"><b>Cheapest TTS API comparison</b><span>Fish Audio, ElevenLabs, Cartesia, MiniMax Audio, Murf AI and Speechify Studio converted to per 1,000 characters and per minute for English and Chinese.</span><em>Checked Dec 21, 2026</em></a>
+    <a class="gcard" href="../en/pricing/ai-music/"><b>AI music generator pricing</b><span>Suno, Mureka, Google Flow Music (Lyria), Soundraw, Stable Audio, Mubert, AIVA, Udio and Vocuno: plans, download caps and real cost per usable song.</span><em>Checked Dec 21, 2026</em></a>
+    <a class="gcard" href="../en/alternatives/elevenlabs/"><b>ElevenLabs alternatives</b><span>ElevenLabs vs Fish Audio and vs Cartesia, plus MiniMax Audio, Speechify Studio and Murf AI by use case.</span><em>Checked Dec 21, 2026</em></a>
+    <a class="gcard" href="../en/alternatives/suno/"><b>Suno alternatives</b><span>Suno download limits per month, Suno vs Mureka, and cheaper vocal, instrumental and API music options.</span><em>Checked Dec 21, 2026</em></a>
+    <a class="gcard" href="../en/alternatives/udio/"><b>Udio alternatives</b><span>What changed after the UMG deal and which export-safe generators still deliver MP3/WAV, stems and commercial licences.</span><em>Checked Dec 21, 2026</em></a>
+  </div>
+</section>
 <section class="sec" id="faq">
-  <div class="sec-hd"><span class="idx">07</span><h2>FAQ</h2><span class="nt">Four things to ask before picking a tool</span></div>
+  <div class="sec-hd"><span class="idx">08</span><h2>FAQ</h2><span class="nt">Four things to ask before picking a tool</span></div>
   <div class="faq"><details><summary>Which AI video generator should I start with?</summary><p>For a first free clip try Jimeng (sign-up credits), Hailuo AI or Zhipu Qingying. If you will pay, Kling AI Global starts at $10/mo and Runway at $15/mo.</p></details><details><summary>How much does AI video cost per second?</summary><p>From about $0.07/sec (MAGI-2) and $0.09/sec (Kling API) to ~$0.96/sec (Veo 3.1 with audio); Seedance 2.6 flagship runs $0.22–$0.90/sec. See the pricing page for a full table.</p></details><details><summary>Is Seedance better than Kling?</summary><p>Seedance 2.6 produces multi-shot scenes with dialogue in one pass; Kling 4.5 Preview is stronger on long continuous takes and costs far less per second via API.</p></details><details><summary>What does the link status mean?</summary><p>Verified: the official URL was reachable from our test network; the check date is stamped in each row's hover panel. Unchecked: overseas sites our network could not reach; the URL comes from official sources. Pending is reserved for products whose official domain is not yet confirmed — as of 2026-12-19 all 91 listed tools have a confirmed official domain.</p></details></div>
 </section>
 <footer class="ft">
@@ -216,7 +230,7 @@
   <p class="ft-disc"><b>Affiliate disclosure (FTC):</b> Some outbound links on this site are affiliate links. If you sign up or purchase through them we may earn a commission, at no extra cost to you. The Recommended sort may place partner tools first; the Lowest price / Recently updated sorts, verification status, rates and Watch out notes stay independent.</p>
   <p>Prices checked 2026-12-19 · Links checked 2026-12-19 · FX baseline 1 USD = 6.7 CNY · Listing is not an endorsement. Industry data indicates that about 98.7% of AI micro-dramas in China do not break even within six months. Tools address throughput, not editorial or distribution judgement.</p>
   <p class="ft-mail"><span>Contact:</span> <a href="mailto:hello@aividcost.com">hello@aividcost.com</a><span>·</span><a href="mailto:partners@aividcost.com">partners@aividcost.com</a><span>·</span><a href="../en/pricing">Pricing</a><span>·</span><a href="../llms.txt">llms.txt</a></p>
-  <div class="fl"><a href="../en/about">About</a><a href="../en/privacy">Privacy</a><a href="../en/disclaimer">Disclaimer</a><a href="../en/contact">Contact</a><a href="../en/submit">Submit</a><a href="../en/media-kit">Partnership</a></div>
+  <div class="fl"><a href="../en/about">About</a><a href="../en/privacy">Privacy</a><a href="../en/disclaimer">Disclaimer</a><a href="../en/contact">Contact</a><a href="../en/submit">Submit</a><button type="button" data-open-sponsor>Partnership</button></div>
 </footer>
 </main>
 </div>
@@ -231,7 +245,8 @@
   data-copied="Submission template copied — paste it into your email."
   data-copy-failed="Copy failed — the summary is selected, press Ctrl/⌘+C to copy."
   data-https-err="Enter an official URL starting with https://"
-  data-date-label="Submitted">
+  data-date-label="Submitted"
+  data-plan-field="Submission plan">
   <div class="sub-box">
     <div class="sub-head">
       <div>
@@ -242,6 +257,11 @@
     </div>
     <div class="sub-body">
       <form class="sub-form" id="submitForm" novalidate>
+        <fieldset class="sub-plans"><legend>Submission plan (pick one — added to your template)</legend>
+    <label class="sub-plan"><input type="radio" name="plan" value="free" data-plan-text="Standard free listing (Free / $0)" checked><span class="sub-plan-card"><span class="sub-plan-top"><b>Standard free listing</b><em>Free / $0</em></span><small>3–7 business days to verify and publish (link our aividcost verification badge for priority review)</small></span></label>
+    <label class="sub-plan"><input type="radio" name="plan" value="fast" data-plan-text="24h fast-track verification ($19 one-time)"><span class="sub-plan-card"><span class="sub-plan-top"><b>24h fast-track verification</b><em>$19 one-time</em></span><small>Official pricing and watch-out card verified and live within 24 hours; no badge needed</small></span></label>
+    <label class="sub-plan"><input type="radio" name="plan" value="sponsor" data-plan-text="Homepage hero sponsor slot ($99/mo · early-bird)"><span class="sub-plan-card"><span class="sub-plan-top"><b>Homepage hero sponsor slot</b><em>$99/mo · early-bird</em></span><small>Hero dual ad slot with independent exposure (labelled Sponsored)</small></span></label>
+  </fieldset>
         <div class="sub-grid">
           <label class="sub-f"><span>Tool name <b>*</b></span>
             <input name="name" type="text" required maxlength="80" autocomplete="organization" data-label="Tool name" placeholder="e.g. Seedance Studio">
@@ -300,7 +320,8 @@
           <button type="button" class="btn ghost" data-close-submit>Cancel</button>
           <button type="submit" class="btn">Generate summary</button>
         </div>
-        <p class="sub-note">Free listing, usually reviewed and published within 1–3 business days. For ad slots or sponsorship, contact partners@aividcost.com</p>
+        <p class="sub-note">Standard listings are verified within 3–7 business days; fast-track and ad slots are confirmed by partners@aividcost.com.</p>
+        <p class="sub-promise">Paid options only affect review speed or ad-slot placement. They never change published per-unit prices, watch-out notes or price-based sorting. After a paid submission, partners@aividcost.com confirms payment and scheduling.</p>
       </form>
       <div class="sub-result" data-sub-result hidden>
         <pre class="sub-summary" data-sub-summary></pre>
@@ -311,6 +332,73 @@
           <span class="sub-status" data-sub-status role="status" aria-live="polite"></span>
         </div>
       </div>
+    </div>
+  </div>
+</dialog>
+<dialog class="sub-dlg sp-dlg" id="sponsorDlg" aria-labelledby="sponsorDlgTitle" data-lang="en"
+  data-copied="Copied ✓"
+  data-copied-mail="Email copied ✓"
+  data-copied-tpl="Inquiry template copied ✓"
+  data-copy-failed="Copy failed — select the text manually."
+  data-email="partners@aividcost.com"
+  data-subject="aividcost sponsorship &amp; advertising inquiry"
+  data-tpl-product="Product name"
+  data-tpl-website="Official website"
+  data-tpl-slot="Preferred slot"
+  data-tpl-period="Campaign period"
+  data-tpl-title="aividcost sponsorship inquiry"
+  data-tpl-ph-product="[your product name]"
+  data-tpl-ph-website="[official website URL]"
+  data-tpl-ph-slot="Hero Featured Slot"
+  data-tpl-ph-period="[start date or months]">
+  <div class="sub-box">
+    <div class="sub-head">
+      <div>
+        <p class="sub-eyebrow">SPONSOR &amp; ADVERTISE</p>
+        <h2 id="sponsorDlgTitle">Sponsor &amp; Advertising Inquiries</h2>
+      </div>
+      <button type="button" class="sub-x" data-close-sponsor aria-label="Close">×</button>
+    </div>
+    <div class="sub-body">
+      <p class="sp-lead">Schedules, early-bird rates and invoicing all go through one inbox. We reply within 48 business hours.</p>
+      <div class="sp-mailbox">
+        <div class="sp-mail-meta"><span>Partnership inbox</span><code class="sp-mail" id="sponsorMail">partners@aividcost.com</code></div>
+        <button type="button" class="btn" data-copy-sponsor-mail>Copy email</button>
+      </div>
+      <div class="sp-pricegrid">
+        <article class="sp-price is-featured">
+          <span class="sp-price-tag">Early bird</span>
+          <b>Hero Featured Slot</b>
+          <em>$49<span>/mo</span></em>
+          <small>One of the two hero ad cards on the homepages, labelled Sponsored. Run on the Chinese site, the English site or both.</small>
+        </article>
+        <article class="sp-price">
+          <b>24h fast-track + deep price check</b>
+          <em>$19<span> one-time</span></em>
+          <small>Official pricing, free tier and watch-out card verified and published within 24 hours — built for launches.</small>
+        </article>
+        <article class="sp-price">
+          <b>Custom review / direct email</b>
+          <em>Custom quote</em>
+          <small>Topic reviews, category top slots or CPS pilots — email us with the product and goal.</small>
+        </article>
+      </div>
+      <form class="sp-form" data-sponsor-form novalidate>
+        <label class="sub-f"><span>Product name</span><input name="sp_product" type="text" maxlength="80" placeholder="e.g. Seedance Studio"></label>
+        <label class="sub-f"><span>Official website</span><input name="sp_website" type="url" inputmode="url" placeholder="https://acme-video.ai"></label>
+        <label class="sub-f"><span>Preferred slot</span><select name="sp_slot">
+          <option value="" data-empty="1">Hero Featured Slot</option>
+          <option>24h fast-track + deep price check</option>
+          <option>Custom review / CPS pilot</option>
+        </select></label>
+        <label class="sub-f"><span>Campaign period</span><input name="sp_period" type="text" maxlength="60" placeholder="e.g. 1 month / from Jan 2027"></label>
+      </form>
+      <div class="sub-actions sp-actions">
+        <button type="button" class="btn ghost" data-copy-sponsor-inquiry>Copy inquiry template</button>
+        <a class="btn" data-mail-sponsor href="mailto:partners@aividcost.com?subject=aividcost%20sponsorship%20%26%20advertising%20inquiry">Open in email client</a>
+      </div>
+      <p class="sub-status" data-sponsor-status role="status" aria-live="polite"></p>
+      <p class="sub-note">Every ad placement is clearly labelled <b>Sponsored</b> and outbound links carry rel="noopener nofollow sponsored". Payment buys placement only — never edits rates or watch-out verdicts.</p>
     </div>
   </div>
 </dialog>

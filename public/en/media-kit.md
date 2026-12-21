@@ -15,12 +15,12 @@ aividcost lists **creation-side** AI video and short-drama tools only — no dis
 
 | Package | What you get | Rate | Book |
 | --- | --- | --- | --- |
-| **Fast-track listing** | Manually checked and published within 48 hours, per-second cost added to the pricing table, kept permanently | **$29 one-time** | [Email us ↗](mailto:hello@aividcost.com?subject=Sponsorship%20inquiry) |
-| **7-day homepage spotlight** | Spotlight card at the top of the EN + ZH homepages for 7 days, fast-track listing included, labelled Sponsored | **$79 / 7 days** | [Email us ↗](mailto:hello@aividcost.com?subject=Sponsorship%20inquiry) |
-| **Category / topic top slot (monthly)** | Pinned #1 card on one category page or one high-intent hub (e.g. Seedance, Runway alternatives), labelled Sponsored | **$199 / month** | [Email us ↗](mailto:hello@aividcost.com?subject=Sponsorship%20inquiry) |
-| **Pricing-page partner slot (monthly)** | Dedicated callout directly under the per-episode cost calculator, shown on both language versions | **$299 / month** | [Email us ↗](mailto:hello@aividcost.com?subject=Sponsorship%20inquiry) |
+| **24h fast-track + deep price check** | Official pricing, free tier and watch-out card checked and published within 24 hours; rates added to the comparison table | **$19 one-time** |   |
+| **Hero Featured Slot** | One of the two hero ad cards on the homepages, labelled Sponsored; run on the Chinese site, English site or both | **$49 / month (early bird)** |   |
+| **Category / topic top slot (monthly)** | Pinned #1 card on one category page or one high-intent hub (e.g. Seedance, Runway alternatives), labelled Sponsored | **$199 / month** |   |
+| **Pricing-page partner slot (monthly)** | Dedicated callout directly under the per-episode cost calculator, shown on both language versions | **$299 / month** |   |
 
-Quoted in USD; at 1 USD = 6.7 CNY that is roughly ¥199 / ¥529 / ¥1,333 / ¥2,003. Invoicing and payment are confirmed case by case. Only one spotlight sponsor is accepted at a time to keep the homepage free of ad clutter.
+Quoted in USD; at 1 USD = 6.7 CNY that is roughly ¥139 / ¥349 / ¥1,333 / ¥2,003. Invoicing and payment are confirmed case by case. Only one hero sponsor is accepted at a time to keep the homepage free of ad clutter.
 
 ## Rules of engagement
 
@@ -31,7 +31,7 @@ Quoted in USD; at 1 USD = 6.7 CNY that is roughly ¥199 / ¥529 / ¥1,333 / ¥2,
 
 ## Contact
 
-Sponsorship, CPS pilots, affiliate programmes or claiming a listing — one inbox: [hello@aividcost.com](mailto:hello@aividcost.com?subject=Sponsorship%20inquiry)
+Sponsorship, CPS pilots, affiliate programmes or claiming a listing — one inbox:
 
 Please include the product name, official URL, the package (or CPS intent) and your preferred settlement. We reply within 48 hours.
 
@@ -45,6 +45,6 @@ Please include the product name, official URL, the package (or CPS intent) and y
 
 Prices checked 2026-12-19 · Links checked 2026-12-19 · FX baseline 1 USD = 6.7 CNY · Listing is not an endorsement.
 
-[About](https://aividcost.com/en/about) [Privacy](https://aividcost.com/en/privacy) [Disclaimer](https://aividcost.com/en/disclaimer) [Contact](https://aividcost.com/en/contact) [Submit](https://aividcost.com/en/submit) [Partnership](https://aividcost.com/en/media-kit)
+[About](https://aividcost.com/en/about) [Privacy](https://aividcost.com/en/privacy) [Disclaimer](https://aividcost.com/en/disclaimer) [Contact](https://aividcost.com/en/contact) [Submit](https://aividcost.com/en/submit)
 
 Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com)

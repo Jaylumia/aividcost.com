@@ -12,6 +12,7 @@ const ICON_COLLAPSE = '<svg class="sb-col-ic" viewBox="0 0 20 20" width="17" hei
 const ICON_GIFT = '<svg class="gift-ic" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg>';
 const SP_IC = '<svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 1.9l1.65 4.15L13.8 7.7l-4.15 1.65L8 13.5 6.35 9.35 2.2 7.7l4.15-1.65z"/></svg>';
 const SP_ARROW = '<svg viewBox="0 0 16 16" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M5.8 4.5h5.7v5.7"/></svg>';
+const ICON_PLUS = '<svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg>';
 
 /* 侧边栏线性图标（16×16，stroke 1.65，子路径悬停微动效由 ds.css 驱动） */
 const ICONS = {
@@ -85,9 +86,12 @@ function sidebarHTML(lang, pre) {
   <div class="sb-search">
     <button type="button" class="cmdk-btn sb-cmdk" data-cmdk aria-label="${esc(I.searchAria)}" data-tip="${esc(I.search)}">${ICON_SEARCH}<span class="ct">${esc(I.search)}</span><kbd data-cmdk-kbd>Ctrl K</kbd></button>
   </div>
+  <div class="sb-submit-wrap">
+    <button type="button" class="sb-submit" data-open-submit aria-label="${zh ? "申请收录工具" : "Submit a Tool"}" data-tip="${zh ? "申请收录" : "Submit a Tool"}">${ICON_PLUS}<span>${zh ? "申请收录" : "Submit a Tool"}</span></button>
+  </div>
   <div class="sb-scroll">
     <div class="sb-group">
-      <div class="sb-hd"><span>${I.cats}</span>${I.catsE ? `<i>${I.catsE}</i>` : ""}<button type="button" class="sb-add" data-open-submit>+ ${zh ? "申请收录" : "Submit"}</button></div>
+      <div class="sb-hd"><span>${I.cats}</span>${I.catsE ? `<i>${I.catsE}</i>` : ""}</div>
       <div class="sb-nav" data-sb-nav>
         <span class="sb-pill" aria-hidden="true"></span>
         ${catBtns}
@@ -146,16 +150,21 @@ function sponsorBarHTML(lang) {
   if (!slots.length) return "";
   const cards = slots.map((s, i) => {
     const kind = s.kind === "reserved" ? "reserved" : "sponsor";
+    const isDialog = kind === "reserved" || /^mailto:/i.test(s.href || "");
     const ext = s.external !== false && /^https?:/i.test(s.href || "");
     const rel = ext ? ' target="_blank" rel="noopener nofollow sponsored" data-track-out' : "";
     const icon = s.icon === "plus" ? SP_PLUS : SP_IC;
+    const ctaLabel = esc(s.cta || (zh ? "了解详情" : "Explore")) + SP_ARROW;
+    const cta = isDialog
+      ? `<button type="button" class="sp-cta" data-open-sponsor>${ctaLabel}</button>`
+      : `<a class="sp-cta" href="${esc(s.href || "#")}"${rel}>${ctaLabel}</a>`;
     return `<article class="sp-card is-${kind}" data-slot="${i + 1}">
     <div class="sp-top"><span class="sp-ic" aria-hidden="true">${icon}</span><b class="sp-title">${esc(s.title || "")}</b><span class="sp-badge">${esc(s.badge || (kind === "reserved" ? (zh ? "预留" : "Partner") : (zh ? "赞助" : "Sponsored")))}</span></div>
-    <div class="sp-bot"><span class="sp-sub">${esc(s.sub || "")}</span><a class="sp-cta" href="${esc(s.href || "#")}"${rel}>${esc(s.cta || (zh ? "了解详情" : "Explore"))}${SP_ARROW}</a></div>
+    <div class="sp-bot"><span class="sp-sub">${esc(s.sub || "")}</span>${cta}</div>
   </article>`;
   }).join("");
   const allFilled = slots.length > 1 && slots.every(s => (s.kind || "sponsor") === "sponsor" && s.href && !/^mailto:/i.test(s.href));
-  const foot = allFilled ? `<a class="sp-foot" href="mailto:partners@aividcost.com">${zh ? "Sponsor / 广告合作" : "Sponsor / Advertise"}</a>` : "";
+  const foot = allFilled ? `<button type="button" class="sp-foot" data-open-sponsor>${zh ? "Sponsor / 广告合作" : "Sponsor / Advertise"}</button>` : "";
   return `<aside class="sponsor-slots" aria-label="${zh ? "赞助与广告位" : "Sponsorship slots"}">
   ${cards}
   ${foot}
@@ -210,6 +219,21 @@ function mobileControlsHTML(lang) {
 </div>`;
 }
 
+/* 申请收录三档方案（单选卡片：标准免费 / 24h 极速 / 首页赞助，自动写入申请模板） */
+function submitPlansHTML(lang, name) {
+  const zh = lang === "zh";
+  const P = name || "plan";
+  const card = (v, title, price, desc, checked) => {
+    const text = zh ? `${title}（${price}）` : `${title} (${price})`;
+    return `<label class="sub-plan"><input type="radio" name="${P}" value="${v}" data-plan-text="${esc(text)}"${checked ? " checked" : ""}><span class="sub-plan-card"><span class="sub-plan-top"><b>${esc(title)}</b><em>${esc(price)}</em></span><small>${esc(desc)}</small></span></label>`;
+  };
+  return `<fieldset class="sub-plans"><legend>${zh ? "收录方案（单选，自动写入申请模板）" : "Submission plan (pick one — added to your template)"}</legend>
+    ${card("free", zh ? "标准免费收录" : "Standard free listing", zh ? "Free / 免费" : "Free / $0", zh ? "3–7 个工作日核验上线（欢迎互挂 aividcost 核验徽章享优先审核）" : "3–7 business days to verify and publish (link our aividcost verification badge for priority review)", true)}
+    ${card("fast", zh ? "24h 极速核验" : "24h fast-track verification", zh ? "$19 一次性 / ¥139" : "$19 one-time", zh ? "24 小时内完成官方定价与避坑卡核验上线，免挂徽章" : "Official pricing and watch-out card verified and live within 24 hours; no badge needed", false)}
+    ${card("sponsor", zh ? "首页顶部赞助位" : "Homepage hero sponsor slot", zh ? "$99/月 / ¥689/月 · 早鸟价" : "$99/mo · early-bird", zh ? "首屏双广告位独立曝光（标注 Sponsored）" : "Hero dual ad slot with independent exposure (labelled Sponsored)", false)}
+  </fieldset>`;
+}
+
 /* 申请收录弹窗（原生 <dialog>，无外部依赖；表单字段随语言切换） */
 function submitDialogHTML(lang) {
   const zh = lang === "zh";
@@ -224,7 +248,8 @@ function submitDialogHTML(lang) {
   data-copied="${zh ? "已复制申请模板，可直接粘贴到邮件发送。" : "Submission template copied — paste it into your email."}"
   data-copy-failed="${zh ? "自动复制失败，已选中摘要文本，请按 Ctrl/⌘+C 复制。" : "Copy failed — the summary is selected, press Ctrl/⌘+C to copy."}"
   data-https-err="${zh ? "请输入以 https:// 开头的官网地址" : "Enter an official URL starting with https://"}"
-  data-date-label="${zh ? "提交日期" : "Submitted"}">
+  data-date-label="${zh ? "提交日期" : "Submitted"}"
+  data-plan-field="${zh ? "收录方案" : "Submission plan"}">
   <div class="sub-box">
     <div class="sub-head">
       <div>
@@ -235,6 +260,7 @@ function submitDialogHTML(lang) {
     </div>
     <div class="sub-body">
       <form class="sub-form" id="submitForm" novalidate>
+        ${submitPlansHTML(lang, "plan")}
         <div class="sub-grid">
           <label class="sub-f"><span>${zh ? "工具名称" : "Tool name"} <b>*</b></span>
             <input name="name" type="text" required maxlength="80" autocomplete="organization" data-label="${zh ? "工具名称" : "Tool name"}" placeholder="${zh ? "如：Seedance Studio" : "e.g. Seedance Studio"}">
@@ -288,7 +314,8 @@ function submitDialogHTML(lang) {
           <button type="button" class="btn ghost" data-close-submit>${zh ? "取消" : "Cancel"}</button>
           <button type="submit" class="btn">${zh ? "生成申请摘要" : "Generate summary"}</button>
         </div>
-        <p class="sub-note">${zh ? "免费收录，通常 1–3 个工作日核验上线；广告位/赞助请联系 partners@aividcost.com" : "Free listing, usually reviewed and published within 1–3 business days. For ad slots or sponsorship, contact partners@aividcost.com"}</p>
+        <p class="sub-note">${zh ? "标准免费收录 3–7 个工作日内核验上线；加急与广告位由 partners@aividcost.com 跟进确认。" : "Standard listings are verified within 3–7 business days; fast-track and ad slots are confirmed by partners@aividcost.com."}</p>
+        <p class="sub-promise">${zh ? "付费仅影响审核速度或广告位展示，不修改客观单价、避坑提示与客观价格排序；付费档提交后由 partners@aividcost.com 确认付款与排期。" : "Paid options only affect review speed or ad-slot placement. They never change published per-unit prices, watch-out notes or price-based sorting. After a paid submission, partners@aividcost.com confirms payment and scheduling."}</p>
       </form>
       <div class="sub-result" data-sub-result hidden>
         <pre class="sub-summary" data-sub-summary></pre>
@@ -304,4 +331,78 @@ function submitDialogHTML(lang) {
 </dialog>`;
 }
 
-module.exports = { sidebarHTML, langSwitchHTML, sponsorBarHTML, submitDialogHTML, toolbarHTML, mobileTopHTML, mobileControlsHTML, catItems, LOGO_SVG, ICONS, ICON_GIFT };
+/* 商务合作弹窗（全站所有 Sponsor / Advertise / partners@ 入口触发；原生 <dialog>） */
+function sponsorDialogHTML(lang) {
+  const zh = lang === "zh";
+  const email = "partners@aividcost.com";
+  const subj = zh ? "aividcost 首页赞助与广告投放咨询" : "aividcost sponsorship & advertising inquiry";
+  return `<dialog class="sub-dlg sp-dlg" id="sponsorDlg" aria-labelledby="sponsorDlgTitle" data-lang="${zh ? "zh" : "en"}"
+  data-copied="${zh ? "已复制 ✓" : "Copied ✓"}"
+  data-copied-mail="${zh ? "邮箱已复制 ✓" : "Email copied ✓"}"
+  data-copied-tpl="${zh ? "询价模板已复制 ✓" : "Inquiry template copied ✓"}"
+  data-copy-failed="${zh ? "复制失败，请手动选择文本。" : "Copy failed — select the text manually."}"
+  data-email="${email}"
+  data-subject="${esc(subj)}"
+  data-tpl-product="${zh ? "产品名称" : "Product name"}"
+  data-tpl-website="${zh ? "官网" : "Official website"}"
+  data-tpl-slot="${zh ? "意向槽位" : "Preferred slot"}"
+  data-tpl-period="${zh ? "投放周期" : "Campaign period"}"
+  data-tpl-title="${zh ? "aividcost 合作询价" : "aividcost sponsorship inquiry"}"
+  data-tpl-ph-product="${zh ? "[请填写产品名称]" : "[your product name]"}"
+  data-tpl-ph-website="${zh ? "[请填写官网 URL]" : "[official website URL]"}"
+  data-tpl-ph-slot="${zh ? "首页顶部双赞助位（Hero Featured Slot）" : "Hero Featured Slot"}"
+  data-tpl-ph-period="${zh ? "[起止日期或月数]" : "[start date or months]"}">
+  <div class="sub-box">
+    <div class="sub-head">
+      <div>
+        <p class="sub-eyebrow">SPONSOR &amp; ADVERTISE</p>
+        <h2 id="sponsorDlgTitle">${zh ? "首页赞助与广告投放" : "Sponsor &amp; Advertising Inquiries"}</h2>
+      </div>
+      <button type="button" class="sub-x" data-close-sponsor aria-label="${zh ? "关闭" : "Close"}">×</button>
+    </div>
+    <div class="sub-body">
+      <p class="sp-lead">${zh ? "合作档期、早鸟报价与付款排期统一走下面这个邮箱，工作时间内 48 小时回复。" : "Schedules, early-bird rates and invoicing all go through one inbox. We reply within 48 business hours."}</p>
+      <div class="sp-mailbox">
+        <div class="sp-mail-meta"><span>${zh ? "合作邮箱" : "Partnership inbox"}</span><code class="sp-mail" id="sponsorMail">${email}</code></div>
+        <button type="button" class="btn" data-copy-sponsor-mail>${zh ? "一键复制邮箱" : "Copy email"}</button>
+      </div>
+      <div class="sp-pricegrid">
+        <article class="sp-price is-featured">
+          <span class="sp-price-tag">${zh ? "早鸟价" : "Early bird"}</span>
+          <b>${zh ? "首页顶部双赞助位" : "Hero Featured Slot"}</b>
+          <em>${zh ? "$49/月 <i>（约 ¥349/月）</i>" : "$49<span>/mo</span>"}</em>
+          <small>${zh ? "Hero Featured Slot：首屏双广告位之一，标注 Sponsored，可选中文站、英文站或双语联投。" : "One of the two hero ad cards on the homepages, labelled Sponsored. Run on the Chinese site, the English site or both."}</small>
+        </article>
+        <article class="sp-price">
+          <b>${zh ? "24h 极速收录与深度价格核验" : "24h fast-track + deep price check"}</b>
+          <em>${zh ? "$19 <i>一次性（约 ¥139）</i>" : "$19<span> one-time</span>"}</em>
+          <small>${zh ? "24 小时内完成官网定价、免费额度与避坑卡核验并上线，适合新品首发。" : "Official pricing, free tier and watch-out card verified and published within 24 hours — built for launches."}</small>
+        </article>
+        <article class="sp-price">
+          <b>${zh ? "定制评测 / 邮件直连洽谈" : "Custom review / direct email"}</b>
+          <em>${zh ? "按需报价" : "Custom quote"}</em>
+          <small>${zh ? "专题评测、分类页首位或 CPS 分成测试，发邮件说明产品与目标即可。" : "Topic reviews, category top slots or CPS pilots — email us with the product and goal."}</small>
+        </article>
+      </div>
+      <form class="sp-form" data-sponsor-form novalidate>
+        <label class="sub-f"><span>${zh ? "产品名称" : "Product name"}</span><input name="sp_product" type="text" maxlength="80" placeholder="${zh ? "如：Seedance Studio" : "e.g. Seedance Studio"}"></label>
+        <label class="sub-f"><span>${zh ? "官网" : "Official website"}</span><input name="sp_website" type="url" inputmode="url" placeholder="https://acme-video.ai"></label>
+        <label class="sub-f"><span>${zh ? "意向槽位" : "Preferred slot"}</span><select name="sp_slot">
+          <option value="" data-empty="1">${zh ? "首页顶部双赞助位" : "Hero Featured Slot"}</option>
+          <option>${zh ? "24h 极速收录与深度价格核验" : "24h fast-track + deep price check"}</option>
+          <option>${zh ? "定制评测 / CPS 分成" : "Custom review / CPS pilot"}</option>
+        </select></label>
+        <label class="sub-f"><span>${zh ? "投放周期" : "Campaign period"}</span><input name="sp_period" type="text" maxlength="60" placeholder="${zh ? "如：1 个月 / 2027-01 起" : "e.g. 1 month / from Jan 2027"}"></label>
+      </form>
+      <div class="sub-actions sp-actions">
+        <button type="button" class="btn ghost" data-copy-sponsor-inquiry>${zh ? "一键复制询价模板" : "Copy inquiry template"}</button>
+        <a class="btn" data-mail-sponsor href="mailto:${email}?subject=${encodeURIComponent(subj)}">${zh ? "打开邮件客户端发送" : "Open in email client"}</a>
+      </div>
+      <p class="sub-status" data-sponsor-status role="status" aria-live="polite"></p>
+      <p class="sub-note">${zh ? '所有广告位均规范标注 <b>Sponsored</b>，外链统一 rel="noopener nofollow sponsored"；付费只影响展示位，不修改单价与避坑结论。' : 'Every ad placement is clearly labelled <b>Sponsored</b> and outbound links carry rel="noopener nofollow sponsored". Payment buys placement only — never edits rates or watch-out verdicts.'}</p>
+    </div>
+  </div>
+</dialog>`;
+}
+
+module.exports = { sidebarHTML, langSwitchHTML, sponsorBarHTML, submitDialogHTML, submitPlansHTML, sponsorDialogHTML, toolbarHTML, mobileTopHTML, mobileControlsHTML, catItems, LOGO_SVG, ICONS, ICON_GIFT };

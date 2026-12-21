@@ -251,8 +251,8 @@ window.PAGES = {
         "Corrections from listed vendors are always free, and no payment can change a listing assessment or its price figures. Privacy questions about local preferences or the geo_hint cookie can go to the same address: include the browser and page involved so we can reproduce the issue."]
     },
     submit: {
-      zh: ["免费收录：发邮件说明平台名称、官网、所属分类、一句话定位、定价方式，排队审阅，不保证收录。", "加急审核：$29（约 ¥199）一次性，48 小时内核验并优先上线；付费不改变评价内容，是否标注「不适合谁」不受付费影响。", "已收录平台认领：可要求更正数据或申请删除收录，均免费。"],
-      en: ["Free listing: email the tool name, official site, category, one-line positioning and pricing model. Reviewed in queue, no guarantee of inclusion.", "Expedited review: $29 one-off (about ¥199), checked and published within 48 hours. Payment does not affect the assessment; whether a not-for note is included is not for sale.", "Claim an existing listing: request data corrections or removal, free of charge."]
+      zh: ["标准免费收录：提交后 3–7 个工作日核验上线；欢迎互挂 aividcost 核验徽章享优先审核。", "24h 极速核验：$19 一次性（约 ¥139），24 小时内完成官方定价与避坑卡核验上线，免挂徽章。", "首页顶部赞助位：$99/月（早鸟价约 ¥689/月），首屏双广告位独立曝光并标注 Sponsored。", "透明承诺：付费仅影响审核速度或广告位展示，不修改客观单价、避坑提示与客观价格排序；付费档提交后由 partners@aividcost.com 确认付款与排期。", "已收录平台认领：可要求更正数据或申请删除收录，均免费。"],
+      en: ["Standard free listing: verified and published within 3–7 business days. Link an aividcost verification badge for priority review.", "24h fast-track verification: $19 one-time — official pricing and the watch-out card checked and live within 24 hours, no badge needed.", "Homepage hero sponsor slot: $99/mo early-bird — independent exposure in one of the two hero ad cards, labelled Sponsored.", "Transparency: payment only affects review speed or ad placement; it never changes published per-unit prices, watch-out notes or price-based sorting. After a paid submission, partners@aividcost.com confirms payment and scheduling.", "Claim an existing listing: request data corrections or removal, free of charge."]
     }
   },
   vs: {

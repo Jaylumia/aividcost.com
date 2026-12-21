@@ -15,12 +15,12 @@ aividcost仅收录 AI 视频与漫剧的**创作端**工具，不含发行平台
 
 | 方案 | 包含什么 | 刊例价 | 预约 |
 | --- | --- | --- | --- |
-| **付费加急收录** | 48 小时内完成人工核验并上线，单秒成本录入价格测算表，永久保留收录 | **$29 一次性** | [邮件咨询 ↗](mailto:hello@aividcost.com?subject=%E5%95%86%E5%8A%A1%E5%90%88%E4%BD%9C) |
-| **首页新品聚焦位（7 天）** | 中英双语首页顶部聚焦卡片展示 7 天，含加急收录，标注 Sponsored | **$79 / 7 天** | [邮件咨询 ↗](mailto:hello@aividcost.com?subject=%E5%95%86%E5%8A%A1%E5%90%88%E4%BD%9C) |
-| **分类页 / 专题首位（按月）** | 指定 1 个分类页或热门专题（如 Seedance、Runway 平替）首位卡片，标注 Sponsored | **$199 / 月** | [邮件咨询 ↗](mailto:hello@aividcost.com?subject=%E5%95%86%E5%8A%A1%E5%90%88%E4%BD%9C) |
-| **价格测算页推荐位（按月）** | 单集成本测算表正下方的专属推荐卡，中英双语同步展示 | **$299 / 月** | [邮件咨询 ↗](mailto:hello@aividcost.com?subject=%E5%95%86%E5%8A%A1%E5%90%88%E4%BD%9C) |
+| **24h 极速收录与深度价格核验** | 24 小时内完成官网定价、免费额度与避坑卡核验并上线，价格录入对照表 | **$19 一次性** |   |
+| **首页顶部双赞助位（Hero Featured Slot）** | 首屏双广告位之一，标注 Sponsored，可选中文站、英文站或双语联投 | **$49 / 月（早鸟价）** |   |
+| **分类页 / 专题首位（按月）** | 指定 1 个分类页或热门专题（如 Seedance、Runway 平替）首位卡片，标注 Sponsored | **$199 / 月** |   |
+| **价格测算页推荐位（按月）** | 单集成本测算表正下方的专属推荐卡，中英双语同步展示 | **$299 / 月** |   |
 
-美元刊例，按 1 USD = 6.7 CNY 折算约 ¥199 / ¥529 / ¥1,333 / ¥2,003。付款方式与发票另行确认；上线初期一次仅接受 1 家聚焦位赞助，以保持首页信息密度。
+美元刊例，按 1 USD = 6.7 CNY 折算约 ¥139 / ¥349 / ¥1,333 / ¥2,003。付款方式与发票另行确认；上线初期一次仅接受 1 家核心赞助，以保持首页信息密度。
 
 ## 合作规则
 
@@ -31,7 +31,7 @@ aividcost仅收录 AI 视频与漫剧的**创作端**工具，不含发行平台
 
 ## 联系
 
-合作、CPS 分成、联盟返佣或厂商认领，统一发邮件： [hello@aividcost.com](mailto:hello@aividcost.com?subject=%E5%95%86%E5%8A%A1%E5%90%88%E4%BD%9C)
+合作、CPS 分成、联盟返佣或厂商认领，统一发邮件：
 
 邮件请写明：产品名称、官网、意向方案（或 CPS 意向）与可接受的结算方式。48 小时内回复。
 
@@ -45,6 +45,6 @@ aividcost仅收录 AI 视频与漫剧的**创作端**工具，不含发行平台
 
 价格核对 2026-12-19 · 链接巡检 2026-12-19 · 汇率基准 1 USD = 6.7 CNY · 收录不等于推荐。
 
-[关于](https://aividcost.com/about) [隐私](https://aividcost.com/privacy) [免责声明](https://aividcost.com/disclaimer) [联系](https://aividcost.com/contact) [提交工具](https://aividcost.com/submit) [商务合作](https://aividcost.com/media-kit)
+[关于](https://aividcost.com/about) [隐私](https://aividcost.com/privacy) [免责声明](https://aividcost.com/disclaimer) [联系](https://aividcost.com/contact) [提交工具](https://aividcost.com/submit)
 
 联络：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com)
