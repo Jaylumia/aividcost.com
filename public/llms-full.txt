@@ -1330,6 +1330,7 @@ The number that matters for most creators is downloads per dollar: at $10/mo, Mu
 | **[MiniMax Audio](https://aividcost.com/en/tools/minimax-audio/)** | Free 10k credits; Starter $5/mo; Creator $17/mo (annual $13, 330k) | Free ≈33 songs or ~12 min HD; credit pool on paid | Per audio platform features | Free-period songs marked commercial-use; paid commercial | Trial only (10,000 credits) | Free trial songs plus TTS/cloning in one account |
 | **[Mureka](https://aividcost.com/en/tools/mureka/)** | $10/mo (annual $8); Premier $30/mo (annual $24) | ~500 MP3 / ~2,000 tracks | MP3, WAV/stems/MIDI on paid tiers (confirm) | Paid plans | No free tier | Maximum tracks per dollar; studio exports |
 | **[Udio](https://aividcost.com/en/tools/udio/)** | From $10/mo | Downloads closed since Oct 29, 2025 UMG deal | Not exportable for release | Transition deal blocks release | Check site | Not recommended as a Suno alternative for release |
+| **[ElevenLabs Music](https://aividcost.com/en/tools/elevenlabs/)** | Music API $0.15/min; Starter $6/mo (annual $5) includes Music commercial use | Music API tracks up to 5 minutes; billed per minute, not per download slot | Audio exports via API/studio | Starter+ includes Music commercial use | Free monthly credits (10k/mo, non-commercial) | Teams already on ElevenLabs for voice/dubbing who want music in one subscription |
 
 ## Which Suno alternative should you pick?
 
@@ -1339,6 +1340,7 @@ The number that matters for most creators is downloads per dollar: at $10/mo, Mu
 - **Free vocal songs to test:** Suno Free (50 credits/day, 7 trial downloads total since Sep 3, 2026) or MiniMax Audio free 10,000 credits (≈33 songs, free-period songs marked commercial-use).
 - **Cheapest way to keep Suno's sound:** Vocuno Starter at $15/mo annual ($19 monthly), 4,000 credits ≈160 Suno tracks; WAV arrives on Pro ($49/mo, annual $34).
 - **Instrumental/SFX beds:** Stable Audio Solo $12/mo for ~250 tracks up to 3 minutes (instrumentals and sound effects, no vocals).
+- **Already using ElevenLabs for voice:** ElevenLabs Music API is $0.15/min (tracks up to 5 minutes) with Music commercial use included from Starter $6/mo ($5 annual) — see the [ElevenLabs pricing guide](https://aividcost.com/en/pricing/elevenlabs/) .
 
 ## Free tiers compared
 
@@ -1390,6 +1392,7 @@ No. Suno Free is non-commercial and limited to 7 trial downloads; commercial use
 - [Stable Audio — Pricing](https://stableaudio.com/pricing) — Solo $12/mo (~250 tracks ≤3 min)
 - [Vocuno — Pricing](https://vocuno.com/pricing) — Starter $15/mo annual, Pro $49/mo (annual $34, WAV)
 - [MiniMax Audio](https://www.minimax.io/audio) — Free 10k credits (~33 songs); Creator $17/mo (annual $13)
+- [ElevenLabs — API pricing](https://elevenlabs.io/pricing/api) — Music $0.15/min; commercial use on Starter+ plans
 
 **Last checked: Dec 21, 2026.** Figures may change; verify on the official pricing pages linked above before purchasing.
 
@@ -1443,19 +1446,19 @@ Sources: public reporting on the UMG–Udio partnership and subsequent filings, 
 
 ## Udio alternatives compared: quality, editing, exports and licensing
 
-| Tool | Entry price | Exports (MP3 / WAV / Stems) | Editing / redraw | Commercial rights | Free tier type | Best fit |
-| --- | --- | --- | --- | --- | --- | --- |
-| **[Mureka](https://aividcost.com/en/tools/mureka/)** | $10/mo (annual $8); Premier $30/mo (annual $24) | MP3 on Pro (~500 tracks); WAV, 12-track stems and MIDI offered on paid/studio tiers — confirm plan at checkout | Track regeneration and editing in studio workflow | Paid plans | No free tier (official API $10 trial) | Highest track volume per dollar and studio exports |
-| **[Suno](https://aividcost.com/en/tools/suno/)** | $10/mo (annual $8) | MP3 downloads; WAV availability varies by plan; stems not on entry plan (confirm) | Extend, cover and remix tools inside app; capped by 20 downloads/mo on Pro | Paid plans (Pro+); Free non-commercial | Free web generation (50 credits/day; 7 trial downloads total) | Vocal-first songwriting when 20 downloads/month is enough |
-| **[Google Flow Music (Lyria)](https://aividcost.com/en/tools/google-flow-music/)** | Starter $8/mo (annual $6); Plus $24; Member $64 | App exports carry SynthID watermark + C2PA; Gemini API $0.10/song (Lyria 4), $0.08 (Lyria 3.5) | Lyria 4 launched Dec 15, 2026; every edit billed +$0.10 on API | Paid plans; Google API terms | Free web generation (daily credits); no free API tier | Editing-heavy workflows and Google ecosystem |
-| **[Stable Audio](https://aividcost.com/en/tools/stable-audio/)** | Solo $12/mo; Session $30; Producer $90; Studio $199 | Audio downloads per credit plan; Solo 660 credits ≈250 tracks ≤3 min | Prompt-based variations and audio-to-audio workflows (per official docs) | Paid plans | No free tier | Instrumentals, ambient beds and sound effects (no vocals) |
-| **[Vocuno](https://aividcost.com/en/tools/vocuno/)** | Starter $15/mo annual ($19 monthly); Pro $49/mo (annual $34); Studio $99/mo (annual $69) | MP3; WAV on Pro+ | Multi-model aggregator (Suno and others); WAV on Pro | Paid plans | No free tier | One subscription with Suno-like output; WAV on Pro |
-| **[Soundraw](https://aividcost.com/en/tools/soundraw/)** | Creator $16.99/mo or $11.04/mo annual | Unlimited MP3 instrumental downloads | Style, mood, length and arrangement controls; no vocals | Included for individuals and teams under 10 | Trial only (preview only) | Unlimited vocal-free background music |
-| **[MiniMax Music 2.5/2.6](https://aividcost.com/en/tools/minimax-music/)** | API only: Venice ~$0.18/song; official ~300 credits/run (est. ~$0.075, verify) | MP3 only (no WAV/FLAC) | Prompt/libretto input; 2.6 up to ~6 min, 2.5 ~4 min | Paid API credits | No API access (no free tier) | Programmatic MP3 generation at low per-track cost |
-| **[MiniMax Audio](https://aividcost.com/en/tools/minimax-audio/)** | Creator $17/mo (annual $13, 330k credits); Starter 100k | Credit-based voice and song generation | Studio UI plus API; free credits 10k ≈33 songs | Free-period songs marked commercial-use; paid commercial | Trial only (10,000 credits) | Cheapest way to trial songs plus TTS/cloning |
-| **[ElevenLabs Music](https://aividcost.com/en/tools/elevenlabs/)** | API $0.15/min; Starter $6/mo includes Music commercial use | Music API up to 5 min per track | Prompt-driven studio; commercial use from Starter | Starter+ includes Music commercial use | Free monthly credits (10k/mo, non-commercial) | Music inside a broader voice/TTS subscription |
+| Tool | Entry price | Sound quality | Exports (MP3 / WAV / Stems) | Redraw / editing | Commercial rights | Free tier type | Best fit |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| **[Mureka](https://aividcost.com/en/tools/mureka/)** | $10/mo (annual $8); Premier $30/mo (annual $24) | Clear vocal and instrumental tracks across multilingual styles; quality varies by model and prompt — audition before batch runs | MP3 on Pro (~500 tracks); WAV, 12-track stems and MIDI offered on paid/studio tiers — confirm plan at checkout | Regenerate tracks in studio; WAV, stems and MIDI enable local edits | Paid plans | No free tier (official API $10 trial) | Highest track volume per dollar and studio exports |
+| **[Suno](https://aividcost.com/en/tools/suno/)** | $10/mo (annual $8) | Vocal-first full songs with lyric-driven arrangements; the reference for sung vocals, not like-for-like with instrumentals | MP3 downloads; WAV availability varies by plan; stems not on entry plan (confirm) | Extend, cover and remix inside the app; capped by 20 downloads/mo on Pro | Paid plans (Pro+); Free non-commercial | Free web generation (50 credits/day; 7 trial downloads total) | Vocal-first songwriting when 20 downloads/month is enough |
+| **[Google Flow Music (Lyria)](https://aividcost.com/en/tools/google-flow-music/)** | Starter $8/mo (annual $6); Plus $24; Member $64 | Lyria 4 (live Dec 15, 2026) aims at clean, editable studio tracks; SynthID watermark + C2PA on exports | App exports carry SynthID watermark + C2PA; Gemini API $0.10/song (Lyria 4), $0.08 (Lyria 3.5) | Lyria 4 iterative edit loop; every API edit billed +$0.10 | Paid plans; Google API terms | Free web generation (daily credits); no free API tier | Editing-heavy workflows and Google ecosystem |
+| **[Stable Audio](https://aividcost.com/en/tools/stable-audio/)** | Solo $12/mo; Session $30; Producer $90; Studio $199 | High-fidelity instrumentals, ambient beds and sound effects; no vocals | Audio downloads per credit plan; Solo 660 credits ≈250 tracks ≤3 min | Prompt-based variations and audio-to-audio workflows (per official docs) | Paid plans | No free tier | Instrumentals, ambient beds and sound effects (no vocals) |
+| **[Vocuno](https://aividcost.com/en/tools/vocuno/)** | Starter $15/mo annual ($19 monthly); Pro $49/mo (annual $34); Studio $99/mo (annual $69) | Tracks follow the chosen underlying model (Suno and others); WAV available on Pro+ | MP3; WAV on Pro+ | Aggregator controls with limited direct redraw; WAV on Pro for DAW edits | Paid plans | No free tier | One subscription with Suno-like output; WAV on Pro |
+| **[Soundraw](https://aividcost.com/en/tools/soundraw/)** | Creator $16.99/mo or $11.04/mo annual | Clean instrumental BGM; no vocals | Unlimited MP3 instrumental downloads | Style, mood, length and arrangement controls | Included for individuals and teams under 10 | Trial only (preview only) | Unlimited vocal-free background music |
+| **[MiniMax Music 2.5/2.6](https://aividcost.com/en/tools/minimax-music/)** | API only: Venice ~$0.18/song; official ~300 credits/run (est. ~$0.075, verify) | Vocal songs up to ~6 min (2.6) or ~4 min (2.5); MP3-only output | MP3 only (no WAV/FLAC) | Prompt/libretto input; no stem-level redraw | Paid API credits | No API access (no free tier) | Programmatic MP3 generation at low per-track cost |
+| **[MiniMax Audio](https://aividcost.com/en/tools/minimax-audio/)** | Creator $17/mo (annual $13, 330k credits); Starter 100k | TTS, cloning and songs in one studio; free-period songs marked commercial-use | Credit-based voice and song generation | Studio UI plus API; credit-based | Free-period songs marked commercial-use; paid commercial | Trial only (10,000 credits) | Cheapest way to trial songs plus TTS/cloning |
+| **[ElevenLabs Music](https://aividcost.com/en/tools/elevenlabs/)** | API $0.15/min; Starter $6/mo includes Music commercial use | Studio-grade 44.1kHz music up to 5 min per track, prompt-driven | Music API up to 5 min per track | Prompt-driven studio; commercial use from Starter | Starter+ includes Music commercial use | Free monthly credits (10k/mo, non-commercial) | Music inside a broader voice/TTS subscription |
 
-Formats and editing features vary by tier; where a vendor's pricing page does not publish a detail we mark it “confirm” rather than inventing it. Checked Dec 21, 2026.
+Formats and editing features vary by tier; where a vendor's pricing page does not publish a detail we mark it “confirm” rather than inventing it. Quality notes describe positioning, not a scored listening test. Checked Dec 21, 2026.
 
 ## Vocal quality, editing and export-safe workflows
 
@@ -4299,7 +4302,7 @@ checked: 2026-12-19
 
 Submission plan (pick one — added to your template)
 
-**Standard free listing**Free / $03–7 business days to verify and publish (link our aividcost verification badge for priority review) **24h fast-track verification**$19 one-timeOfficial pricing and watch-out card verified and live within 24 hours; no badge needed **Homepage hero sponsor slot**$99/mo · early-birdHero dual ad slot with independent exposure (labelled Sponsored)
+**Standard free listing**Free / $03–7 business days to verify and publish (link our aividcost verification badge for priority review) **24h fast-track verification**$19 one-timeOfficial pricing and watch-out card verified and live within 24 hours; no badge needed **Homepage hero sponsor slot**$49/mo · early-birdHero dual ad slot with independent exposure (labelled Sponsored)
 
 Your selected plan carries into the form and template
 
@@ -4311,7 +4314,7 @@ Standard free listing: verified and published within 3–7 business days. Link a
 
 24h fast-track verification: $19 one-time — official pricing and the watch-out card checked and live within 24 hours, no badge needed.
 
-Homepage hero sponsor slot: $99/mo early-bird — independent exposure in one of the two hero ad cards, labelled Sponsored.
+Homepage hero sponsor slot: $49/mo early-bird — independent exposure in one of the two hero ad cards, labelled Sponsored.
 
 Transparency: payment only affects review speed or ad placement; it never changes published per-unit prices, watch-out notes or price-based sorting. After a paid submission, partners@aividcost.com confirms payment and scheduling.
 
@@ -8777,7 +8780,7 @@ checked: 2026-12-19
 
 收录方案（单选，自动写入申请模板）
 
-**标准免费收录**Free / 免费3–7 个工作日核验上线（欢迎互挂 aividcost 核验徽章享优先审核） **24h 极速核验**$19 一次性 / ¥13924 小时内完成官方定价与避坑卡核验上线，免挂徽章 **首页顶部赞助位**$99/月 / ¥689/月 · 早鸟价首屏双广告位独立曝光（标注 Sponsored）
+**标准免费收录**Free / 免费3–7 个工作日核验上线（欢迎互挂 aividcost 核验徽章享优先审核） **24h 极速核验**$19 一次性 / ¥13924 小时内完成官方定价与避坑卡核验上线，免挂徽章 **首页顶部赞助位**$49/月 / ¥349/月 · 早鸟价首屏双广告位独立曝光（标注 Sponsored）
 
 三档方案会带入弹窗表单与申请模板
 
@@ -8789,7 +8792,7 @@ checked: 2026-12-19
 
 24h 极速核验：$19 一次性（约 ¥139），24 小时内完成官方定价与避坑卡核验上线，免挂徽章。
 
-首页顶部赞助位：$99/月（早鸟价约 ¥689/月），首屏双广告位独立曝光并标注 Sponsored。
+首页顶部赞助位：$49/月（早鸟价约 ¥349/月），首屏双广告位独立曝光并标注 Sponsored。
 
 透明承诺：付费仅影响审核速度或广告位展示，不修改客观单价、避坑提示与客观价格排序；付费档提交后由 partners@aividcost.com 确认付款与排期。
 

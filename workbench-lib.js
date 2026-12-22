@@ -230,7 +230,7 @@ function submitPlansHTML(lang, name) {
   return `<fieldset class="sub-plans"><legend>${zh ? "收录方案（单选，自动写入申请模板）" : "Submission plan (pick one — added to your template)"}</legend>
     ${card("free", zh ? "标准免费收录" : "Standard free listing", zh ? "Free / 免费" : "Free / $0", zh ? "3–7 个工作日核验上线（欢迎互挂 aividcost 核验徽章享优先审核）" : "3–7 business days to verify and publish (link our aividcost verification badge for priority review)", true)}
     ${card("fast", zh ? "24h 极速核验" : "24h fast-track verification", zh ? "$19 一次性 / ¥139" : "$19 one-time", zh ? "24 小时内完成官方定价与避坑卡核验上线，免挂徽章" : "Official pricing and watch-out card verified and live within 24 hours; no badge needed", false)}
-    ${card("sponsor", zh ? "首页顶部赞助位" : "Homepage hero sponsor slot", zh ? "$99/月 / ¥689/月 · 早鸟价" : "$99/mo · early-bird", zh ? "首屏双广告位独立曝光（标注 Sponsored）" : "Hero dual ad slot with independent exposure (labelled Sponsored)", false)}
+    ${card("sponsor", zh ? "首页顶部赞助位" : "Homepage hero sponsor slot", zh ? "$49/月 / ¥349/月 · 早鸟价" : "$49/mo · early-bird", zh ? "首屏双广告位独立曝光（标注 Sponsored）" : "Hero dual ad slot with independent exposure (labelled Sponsored)", false)}
   </fieldset>`;
 }
 

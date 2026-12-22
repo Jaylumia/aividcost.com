@@ -50,6 +50,7 @@ The number that matters for most creators is downloads per dollar: at $10/mo, Mu
 | **[MiniMax Audio](https://aividcost.com/en/tools/minimax-audio/)** | Free 10k credits; Starter $5/mo; Creator $17/mo (annual $13, 330k) | Free ≈33 songs or ~12 min HD; credit pool on paid | Per audio platform features | Free-period songs marked commercial-use; paid commercial | Trial only (10,000 credits) | Free trial songs plus TTS/cloning in one account |
 | **[Mureka](https://aividcost.com/en/tools/mureka/)** | $10/mo (annual $8); Premier $30/mo (annual $24) | ~500 MP3 / ~2,000 tracks | MP3, WAV/stems/MIDI on paid tiers (confirm) | Paid plans | No free tier | Maximum tracks per dollar; studio exports |
 | **[Udio](https://aividcost.com/en/tools/udio/)** | From $10/mo | Downloads closed since Oct 29, 2025 UMG deal | Not exportable for release | Transition deal blocks release | Check site | Not recommended as a Suno alternative for release |
+| **[ElevenLabs Music](https://aividcost.com/en/tools/elevenlabs/)** | Music API $0.15/min; Starter $6/mo (annual $5) includes Music commercial use | Music API tracks up to 5 minutes; billed per minute, not per download slot | Audio exports via API/studio | Starter+ includes Music commercial use | Free monthly credits (10k/mo, non-commercial) | Teams already on ElevenLabs for voice/dubbing who want music in one subscription |
 
 ## Which Suno alternative should you pick?
 
@@ -59,6 +60,7 @@ The number that matters for most creators is downloads per dollar: at $10/mo, Mu
 - **Free vocal songs to test:** Suno Free (50 credits/day, 7 trial downloads total since Sep 3, 2026) or MiniMax Audio free 10,000 credits (≈33 songs, free-period songs marked commercial-use).
 - **Cheapest way to keep Suno's sound:** Vocuno Starter at $15/mo annual ($19 monthly), 4,000 credits ≈160 Suno tracks; WAV arrives on Pro ($49/mo, annual $34).
 - **Instrumental/SFX beds:** Stable Audio Solo $12/mo for ~250 tracks up to 3 minutes (instrumentals and sound effects, no vocals).
+- **Already using ElevenLabs for voice:** ElevenLabs Music API is $0.15/min (tracks up to 5 minutes) with Music commercial use included from Starter $6/mo ($5 annual) — see the [ElevenLabs pricing guide](https://aividcost.com/en/pricing/elevenlabs/) .
 
 ## Free tiers compared
 
@@ -110,6 +112,7 @@ No. Suno Free is non-commercial and limited to 7 trial downloads; commercial use
 - [Stable Audio — Pricing](https://stableaudio.com/pricing) — Solo $12/mo (~250 tracks ≤3 min)
 - [Vocuno — Pricing](https://vocuno.com/pricing) — Starter $15/mo annual, Pro $49/mo (annual $34, WAV)
 - [MiniMax Audio](https://www.minimax.io/audio) — Free 10k credits (~33 songs); Creator $17/mo (annual $13)
+- [ElevenLabs — API pricing](https://elevenlabs.io/pricing/api) — Music $0.15/min; commercial use on Starter+ plans
 
 **Last checked: Dec 21, 2026.** Figures may change; verify on the official pricing pages linked above before purchasing.
 

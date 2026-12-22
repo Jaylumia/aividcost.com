@@ -479,7 +479,7 @@ LEGAL.forEach(([file, key, zhT, enT, zhD, enD, zhTitle, zhDesc, enTitle, enDesc]
 <section><div class="rel"><a href="mailto:hello@aividcost.com">hello@aividcost.com</a><a href="${pre}${lang === "zh" ? "media-kit.html" : "en/media-kit.html"}">${lang === "zh" ? "商务合作与赞助刊例 →" : "Sponsorship & media kit →"}</a></div></section>`;
   build({ lang, path: pth, og: "default", alt: { zh: "submit.html", en: "en/submit.html" },
     title: lang === "zh" ? "提交工具与认领收录：标准免费、24h 极速核验与首页赞助｜aividcost" : "Submit a tool or claim a listing: free, 24h fast-track & hero slot | aividcost",
-    desc: lang === "zh" ? "标准免费收录 3–7 个工作日核验上线；24h 极速核验 $19（约 ¥139）；首页顶部赞助位 $99/月早鸟价（约 ¥689/月）。付费不修改客观单价、避坑提示与价格排序。" : "Standard free listing in 3–7 business days; 24h fast-track $19; homepage hero sponsor slot $99/mo early-bird. Payment never changes rates, watch-out notes or price sorting.",
+    desc: lang === "zh" ? "标准免费收录 3–7 个工作日核验上线；24h 极速核验 $19（约 ¥139）；首页顶部赞助位 $49/月早鸟价（约 ¥349/月）。付费不修改客观单价、避坑提示与价格排序。" : "Standard free listing in 3–7 business days; 24h fast-track $19; homepage hero sponsor slot $49/mo early-bird. Payment never changes rates, watch-out notes or price sorting.",
     body: () => body });
 });
 

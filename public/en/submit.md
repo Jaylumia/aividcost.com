@@ -9,7 +9,7 @@ checked: 2026-12-19
 
 Submission plan (pick one — added to your template)
 
-**Standard free listing**Free / $03–7 business days to verify and publish (link our aividcost verification badge for priority review) **24h fast-track verification**$19 one-timeOfficial pricing and watch-out card verified and live within 24 hours; no badge needed **Homepage hero sponsor slot**$99/mo · early-birdHero dual ad slot with independent exposure (labelled Sponsored)
+**Standard free listing**Free / $03–7 business days to verify and publish (link our aividcost verification badge for priority review) **24h fast-track verification**$19 one-timeOfficial pricing and watch-out card verified and live within 24 hours; no badge needed **Homepage hero sponsor slot**$49/mo · early-birdHero dual ad slot with independent exposure (labelled Sponsored)
 
 Your selected plan carries into the form and template
 
@@ -21,7 +21,7 @@ Standard free listing: verified and published within 3–7 business days. Link a
 
 24h fast-track verification: $19 one-time — official pricing and the watch-out card checked and live within 24 hours, no badge needed.
 
-Homepage hero sponsor slot: $99/mo early-bird — independent exposure in one of the two hero ad cards, labelled Sponsored.
+Homepage hero sponsor slot: $49/mo early-bird — independent exposure in one of the two hero ad cards, labelled Sponsored.
 
 Transparency: payment only affects review speed or ad placement; it never changes published per-unit prices, watch-out notes or price-based sorting. After a paid submission, partners@aividcost.com confirms payment and scheduling.
 
