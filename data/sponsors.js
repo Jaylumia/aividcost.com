@@ -6,17 +6,17 @@
  * 修改本文件后重新运行 node prerender.js && node build-detail.js && node build-site.js && node scripts/build-md.mjs。
  */
 window.SPONSOR_SLOTS = {
-  checked: "2026-12-19",
+  checked: "2026-12-26",
   zh: [
     {
       kind: "sponsor",
       badge: "赞助",
-      icon: "spark",
-      title: "Seedance 2.6 已上架",
-      sub: "Flash ¥0.6/秒起",
-      cta: "了解详情",
-      href: "/seedance/2-6/",
-      external: false
+      icon: "higgsfield_ai.ico",
+      title: "Higgsfield",
+      sub: "多模型影视工作室 · 登录 3h 内最高 5 折",
+      cta: "了解详情 ↗",
+      href: "https://higgsfield.ai?fpr=zhe-e39986",
+      external: true
     },
     {
       kind: "reserved",
@@ -33,11 +33,11 @@ window.SPONSOR_SLOTS = {
     {
       kind: "sponsor",
       badge: "Sponsored",
-      icon: "spark",
-      title: "Pollo AI",
-      sub: "Multi-model · from $15/mo",
-      cta: "Explore",
-      href: "https://pollo.ai",
+      icon: "higgsfield_ai.ico",
+      title: "Higgsfield",
+      sub: "Cinema Studio & top models · Up to 50% off (3h)",
+      cta: "Explore ↗",
+      href: "https://higgsfield.ai?fpr=zhe-e39986",
       external: true
     },
     {

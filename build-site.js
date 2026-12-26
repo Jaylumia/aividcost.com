@@ -165,7 +165,7 @@ function shell(p, body, pre) {
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 ${headMeta(p)}
-<link rel="stylesheet" href="/assets/css/ds.css?v=13">
+<link rel="stylesheet" href="/assets/css/ds.css?v=14">
 </head>
 <body class="app-body">
 <div class="shell" id="shell">
@@ -194,7 +194,7 @@ ${wb.sponsorDialogHTML(p.lang)}
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 ${headMeta(p)}
-<link rel="stylesheet" href="/assets/css/ds.css?v=13">
+<link rel="stylesheet" href="/assets/css/ds.css?v=14">
 </head>
 <body>
 ${topbar(p.lang, pre, p.active || "", otherHref, SITES.length)}

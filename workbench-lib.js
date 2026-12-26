@@ -153,8 +153,11 @@ function sponsorBarHTML(lang) {
     const isDialog = kind === "reserved" || /^mailto:/i.test(s.href || "");
     const ext = s.external !== false && /^https?:/i.test(s.href || "");
     const rel = ext ? ' target="_blank" rel="noopener nofollow sponsored" data-track-out' : "";
-    const icon = s.icon === "plus" ? SP_PLUS : SP_IC;
-    const ctaLabel = esc(s.cta || (zh ? "了解详情" : "Explore")) + SP_ARROW;
+    const icon = s.icon === "plus" ? SP_PLUS
+      : (s.icon && /\.(ico|png|svg|gif|webp)$/i.test(s.icon)
+        ? '<img src="/assets/icons/' + esc(s.icon) + '" alt="" width="16" height="16" loading="lazy" decoding="async">'
+        : SP_IC);
+    const ctaLabel = esc(s.cta || (zh ? "了解详情" : "Explore")) + (/↗/.test(s.cta || "") ? "" : SP_ARROW);
     const cta = isDialog
       ? `<button type="button" class="sp-cta" data-open-sponsor>${ctaLabel}</button>`
       : `<a class="sp-cta" href="${esc(s.href || "#")}"${rel}>${ctaLabel}</a>`;
