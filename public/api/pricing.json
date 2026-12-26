@@ -1,6 +1,6 @@
 {
  "name": "aividcost pricing index",
- "description": "Machine-readable index of 91 AI video & audio creation tools (China 47 / global 44): pricing, official signup offers, strengths, caveats and link verification status.",
+ "description": "Machine-readable index of 92 AI video & audio creation tools (China 47 / global 45): pricing, official signup offers, strengths, caveats and link verification status.",
  "url": "https://aividcost.com/api/pricing.json",
  "site": "https://aividcost.com/",
  "license": "Free to use with attribution to https://aividcost.com",
@@ -14,12 +14,12 @@
   "to": "CNY",
   "rate": 6.7
  },
- "count": 91,
+ "count": 92,
  "counts": {
   "cn": 47,
-  "intl": 44,
-  "verifiedLinks": 82,
-  "officialOffers": 39
+  "intl": 45,
+  "verifiedLinks": 83,
+  "officialOffers": 40
  },
  "notes": [
   "Prices are checked against each vendor's public pages; checkedAt is the check date. FX baseline 1 USD = 6.7 CNY.",
@@ -2934,6 +2934,58 @@
      "from": "From $9/mo",
      "plans": "Basic $9/mo (annual, 600 credits) · Standard $29/mo (annual, 2,200 credits); about $0.013–0.015 per credit; DomoAI 2.6, Seedance 2.6, Kling 4.5 Preview, MiniMax H3",
      "free": "No clear free tier in the snapshot; top-up credits available"
+    }
+   },
+   "latestUpdate": null,
+   "detailPage": null,
+   "detailPageEn": null
+  },
+  {
+   "name": "OpusClip",
+   "nameEn": "OpusClip",
+   "org": "OpusClip",
+   "orgEn": "OpusClip",
+   "region": "intl",
+   "category": "single",
+   "categoryZh": "单点补位工具",
+   "categoryEn": "Single-step Tools",
+   "url": "https://opus.pro",
+   "linkStatus": "verified",
+   "tags": [
+    "长转短",
+    "自动字幕",
+    "智能重构"
+   ],
+   "tagsEn": [
+    "Long to Shorts",
+    "Auto Captions",
+    "AI Reframe"
+   ],
+   "strength": {
+    "zh": "长视频智能切片成竖屏短视频，自动字幕与 9:16 重构图",
+    "en": "long-form video into captioned vertical shorts with AI reframe"
+   },
+   "caveat": {
+    "zh": "免费档带水印、不支持编辑，剪辑 3 天后不能再导出；定位切片与发布，不是完整时间线剪辑器",
+    "en": "Free is watermarked with no editing and clips stop being exportable after 3 days; made for clipping and publishing, not full timeline editing"
+   },
+   "officialOffer": {
+    "tier": "official-free",
+    "zh": "Free：每月 60 积分（带水印，3 天后不可导出）",
+    "en": "Free: 60 credits/mo (watermarked; not exportable after 3 days)",
+    "verifiedAt": "2026-12-21",
+    "expiresAt": null
+   },
+   "pricing": {
+    "zh": {
+     "from": "$15/月起",
+     "plans": "Free 60 积分/月（带水印，3 天后不可导出） · Starter $15/月（150 积分，仅月付） · Pro $29/月（年付折合 $14.50/月，300 积分可结转 2 个月） · Business 定制",
+     "free": "Free：每月 60 积分（带水印）"
+    },
+    "en": {
+     "from": "From $15/mo",
+     "plans": "Free 60 credits/mo (watermarked, not exportable after 3 days) · Starter $15/mo (150 credits, monthly billing only) · Pro $29/mo (annual $14.50/mo, 300 credits rolling over 2 months) · Business custom",
+     "free": "Free: 60 credits/mo (watermarked)"
     }
    },
    "latestUpdate": null,

@@ -37,7 +37,7 @@ Higgsfield 属于「视频生成模型」一类，适合：广告与短片、需
 - **官网**: higgsfield.ai
 - **最后核对**: ${CHK}
 
-[访问官网 ↗](https://higgsfield.ai) [看单价对照 →](https://aividcost.com/pricing)
+[访问官网 ↗](https://higgsfield.ai?fpr=zhe-e39986) [看单价对照 →](https://aividcost.com/pricing)
 
 ## 同类对比
 

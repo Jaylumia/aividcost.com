@@ -37,7 +37,7 @@ WaveSpeedAI sits in the "Video Generation Models" layer: Developers and teams ca
 - **Official site**: wavespeed.ai
 - **Last checked**: ${CHK}
 
-[Visit official site ↗](https://wavespeed.ai) [Compare per-second cost →](https://aividcost.com/en/pricing)
+[Visit official site ↗](https://wavespeed.ai/?ref=zhe) [Compare per-second cost →](https://aividcost.com/en/pricing)
 
 ## Same category
 

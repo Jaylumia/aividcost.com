@@ -10,6 +10,8 @@ function esc(s) {
   return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 }
 var PRICEY = /\d\s*(元|美元)\s*[\/／]\s*(月|年|秒)|^[¥$]/;
+/* 已获批联盟工具的统一置顶顺序（中英文首页与分类页共用）：推荐排序严格按此 1–6 位 */
+var AFF_ORDER = ["WaveSpeedAI", "Pollo AI", "getimg.ai", "Creatify", "Higgsfield", "OpusClip"];
 var CJK = /[\u3400-\u9fff]/;
 var RATE = 6.7;
 
@@ -181,6 +183,8 @@ module.exports = function makeCard(cfg) {
 
     var hasOf = !!s.of;
     var affActive = !!(s.affApproved || (s.affUrl && String(s.affUrl).trim()) || (s.a && String(s.a).trim()));
+    var affIdx = AFF_ORDER.indexOf(s.n);
+    var affRankVal = affActive ? (affIdx >= 0 ? affIdx + 1 : 99) : 0;
     var ok = !!s.u && s.v !== "unchecked";
     var vState = s.v === "unchecked" ? "unchecked" : (s.u ? "verified" : "pending");
     var pinList = isZh ? (PINNED.zh || []) : (PINNED.en || []);
@@ -238,7 +242,7 @@ module.exports = function makeCard(cfg) {
       'data-exp="' + esc(s.of && s.of.expiresAt ? s.of.expiresAt : "") + '"',
       'data-sp="' + priceKey(zpr) + '"', 'data-lu="' + esc(luDate) + '"',
       isPinned ? 'data-sponsored="1"' : "",
-      affActive ? 'data-aff="1"' : "",
+      affActive ? 'data-aff="1"' : "", 'data-affr="' + affRankVal + '"',
       'data-q="' + esc(q) + '"'
     ].filter(Boolean).join(" ");
 

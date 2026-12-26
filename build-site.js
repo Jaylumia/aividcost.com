@@ -34,13 +34,29 @@ const intlN = SITES.filter(s => s.rg === "intl").length;
 const SPONSORS = window.SPONSORS || {};
 const cardHTML = makeCard({ PRICE, EN, DETAIL, pinned: { zh: ((SPONSORS.zh || {}).pinned || []), en: ((SPONSORS.en || {}).pinned || []) } });
 const PINNED_EN = (SPONSORS.en || {}).pinned || [];
+const PINNED_ZH = (SPONSORS.zh || {}).pinned || [];
 const affActive = s => !!(s.affApproved || (s.affUrl && String(s.affUrl).trim()) || (s.a && String(s.a).trim()));
+/* 已获批联盟工具置顶顺序（中英文统一 1–6 位） */
+const AFF_ORDER = ["WaveSpeedAI", "Pollo AI", "getimg.ai", "Creatify", "Higgsfield", "OpusClip"];
+const affRank = s => affActive(s) ? (AFF_ORDER.indexOf(s.n) >= 0 ? AFF_ORDER.indexOf(s.n) + 1 : 99) : 100;
 function pinFirstEn(list) {
   return list.map((s, i) => ({ s, i })).sort((a, b) => {
-    const aa = affActive(a.s) ? 1 : 0, ab = affActive(b.s) ? 1 : 0;
-    if (aa !== ab) return ab - aa;
+    const ra = affRank(a.s), rb = affRank(b.s);
+    if (ra !== rb) return ra - rb;
     const pa = (a.s.sponsored || PINNED_EN.indexOf(a.s.n) !== -1) ? 1 : 0, pb = (b.s.sponsored || PINNED_EN.indexOf(b.s.n) !== -1) ? 1 : 0;
-    return pb - pa || a.i - b.i;
+    if (pa !== pb) return pb - pa;
+    return a.i - b.i;
+  }).map(x => x.s);
+}
+function pinFirstZh(list) {
+  return list.map((s, i) => ({ s, i })).sort((a, b) => {
+    const ra = affRank(a.s), rb = affRank(b.s);
+    if (ra !== rb) return ra - rb;
+    const pa = (a.s.sponsored || PINNED_ZH.indexOf(a.s.n) !== -1) ? 1 : 0, pb = (b.s.sponsored || PINNED_ZH.indexOf(b.s.n) !== -1) ? 1 : 0;
+    if (pa !== pb) return pb - pa;
+    const ca = (a.s.rg || "cn") === "cn" ? 0 : 1, cb = (b.s.rg || "cn") === "cn" ? 0 : 1;
+    if (ca !== cb) return ca - cb;
+    return a.i - b.i;
   }).map(x => x.s);
 }
 
@@ -149,7 +165,7 @@ function shell(p, body, pre) {
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 ${headMeta(p)}
-<link rel="stylesheet" href="/assets/css/ds.css?v=12">
+<link rel="stylesheet" href="/assets/css/ds.css?v=13">
 </head>
 <body class="app-body">
 <div class="shell" id="shell">
@@ -178,7 +194,7 @@ ${wb.sponsorDialogHTML(p.lang)}
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 ${headMeta(p)}
-<link rel="stylesheet" href="/assets/css/ds.css?v=12">
+<link rel="stylesheet" href="/assets/css/ds.css?v=13">
 </head>
 <body>
 ${topbar(p.lang, pre, p.active || "", otherHref, SITES.length)}
@@ -204,8 +220,8 @@ function build(p) { write(p.path, shell(p, p.body(p.pre || "../".repeat(p.path.s
 
 /* ---------------- category pages ---------------- */
 CATS.forEach(c => {
-  const list = SITES.filter(s => s.c === c.id);
-  const listEn = orderEn(list);
+  const list = pinFirstZh(SITES.filter(s => s.c === c.id));
+  const listEn = pinFirstEn(orderEn(SITES.filter(s => s.c === c.id)));
   const slug = CAT_SLUG[c.id];
   const zh = {
     lang: "zh", path: `category/${slug}.html`, og: "default", ogtype: "website",
@@ -594,12 +610,10 @@ function enCalcHTML() {
 function enHome() {
   const R = "../";
   const total = SITES.length;
-  const groups = CATS.map(c => {
-    const list = pinFirstEn(orderEn(SITES.filter(s => s.c === c.id)));
-    return `<section class="cgroup" data-sec="${c.id}"><div class="sec-hd"><h2>${esc(EN.cats[c.id].name)}</h2><span class="nt">${esc(EN.cats[c.id].note)}</span><span class="cnt" data-cnt="${c.id}">${list.length} tools</span></div>
-    <div class="grid">${list.map(s => cardHTML(s, "en", R)).join("")}</div>
-    <div class="rel"><a href="${R}en/category/${CAT_SLUG[c.id]}.html">Explore ${esc(EN.cats[c.id].name)} →</a></div></section>`;
-  }).join("");
+  const allList = pinFirstEn(orderEn(SITES));
+  const groups = `<section class="sec" data-sec="all" id="sec-all"><div class="sec-hd"><h2>All tools</h2><span class="nt">Six categories · Recommended sort (approved affiliate partners first)</span><span class="cnt" data-cnt="all">${allList.length} tools</span></div>
+    <div class="grid">${allList.map(s => cardHTML(s, "en", R)).join("")}</div></section>
+  <div class="rel" style="margin-top:14px">${CATS.map(c => `<a href="${R}en/category/${CAT_SLUG[c.id]}.html">Explore ${esc(EN.cats[c.id].name)} →</a>`).join("")}</div>`;
   const faq = [
     ["Which AI video generator should I start with?", "For a first free clip try Jimeng (sign-up credits), Hailuo AI or Zhipu Qingying. If you will pay, Kling AI Global starts at $10/mo and Runway at $15/mo."],
     ["How much does AI video cost per second?", "From about $0.07/sec (MAGI-2) and $0.09/sec (Kling API) to ~$0.96/sec (Veo 3.1 with audio); Seedance 2.6 flagship runs $0.22–$0.90/sec. See the pricing page for a full table."],
@@ -614,18 +628,18 @@ function enHome() {
   const radarItems = recent.map(s => `<div class="rd-item" data-upd="${s.lu.date}"><span class="rd-dot"></span><time>${s.lu.date.slice(5)}</time><b class="rd-nm">${esc((EN.tools[s.n] || {}).n || s.n)}</b><span class="rd-tx">${esc(cap(s.lu.en))}</span></div>`).join("");
   return `<noscript><p class="note" style="margin:12px 0">JavaScript is off: every tool is listed below by category. Category filters, the calculator and hover details need JavaScript.</p></noscript>
 <div class="work-bar">
-  <p class="eyebrow">AI video tools · Per-second pricing</p>
+  <p class="eyebrow">AI VIDEO &amp; AUDIO TOOL DIRECTORY</p>
   ${wb.langSwitchHTML("en", R)}
 </div>
 <header class="work-head">
   <div class="wh-main">
-    <h1>AI Video Tools, Priced per Second.</h1>
+    <h1>AI Video &amp; Audio Tools, Better Choices.</h1>
   </div>
   ${wb.sponsorBarHTML("en")}
 </header>
 
 <div class="calc-hero" id="heroCalc" data-hero-calc aria-label="Instant scene cost">${enCalcHTML()}</div>
-<p class="note" data-calc-summary>${calcSummary} <a href="${R}en/pricing"><b>Full pricing table and calculator →</b></a></p>
+<p class="note" data-calc-summary>${calcSummary} Audio tools bill per minute, per track or per 1,000 characters. <a href="${R}en/pricing"><b>Full pricing table and calculator →</b></a></p>
 
 <div class="radar-wrap" data-radar>
   <div class="radar radar-row" data-radar-list><span class="rl"><span class="rd-dot"></span>7-day updates</span>${radarItems}</div>

@@ -73,29 +73,32 @@ const radarHtml =
 
 const PINNED_ZH = (SPONSORS.zh || {}).pinned || [];
 const affActive = s => !!(s.affApproved || (s.affUrl && String(s.affUrl).trim()) || (s.a && String(s.a).trim()));
+/* 已获批联盟工具置顶顺序（1–6 位），优先级高于国内地区加权；单价最低 / 最近更新排序不受影响 */
+const AFF_ORDER = ["WaveSpeedAI", "Pollo AI", "getimg.ai", "Creatify", "Higgsfield", "OpusClip"];
+const affRank = s => affActive(s) ? (AFF_ORDER.indexOf(s.n) >= 0 ? AFF_ORDER.indexOf(s.n) + 1 : 99) : 100;
 function pinFirst(list, pins) {
   return list.map((s, i) => ({ s, i })).sort((a, b) => {
-    const aa = affActive(a.s) ? 1 : 0, ab = affActive(b.s) ? 1 : 0;
-    if (aa !== ab) return ab - aa;
+    const ra = affRank(a.s), rb = affRank(b.s);
+    if (ra !== rb) return ra - rb;
     const pa = (a.s.sponsored || pins.indexOf(a.s.n) !== -1) ? 1 : 0, pb = (b.s.sponsored || pins.indexOf(b.s.n) !== -1) ? 1 : 0;
-    return pb - pa || a.i - b.i;
+    if (pa !== pb) return pb - pa;
+    const ca = (a.s.rg || "cn") === "cn" ? 0 : 1, cb = (b.s.rg || "cn") === "cn" ? 0 : 1;
+    if (ca !== cb) return ca - cb;
+    return a.i - b.i;
   }).map(x => x.s);
 }
-const sections = CATS.map((c, i) => {
-  const list = SITES.filter(s => s.c === c.id);
-  const ordered = pinFirst(list, PINNED_ZH);
-  return `
-  <section class="sec" data-sec="${c.id}" id="sec-${c.id}">
+const ALL_ZH = pinFirst(SITES, PINNED_ZH);
+const sections = `
+  <section class="sec" data-sec="all" id="sec-all">
     <div class="sec-hd">
-      <span class="idx">${String(i + 1).padStart(2, "0")}</span>
-      <h2>${esc(c.name)}</h2>
-      <span class="nt">${esc(c.note)}</span>
-      <span class="cnt" data-cnt="${c.id}">${list.length} 个站点</span>
+      <span class="idx">01</span>
+      <h2>全部工具</h2>
+      <span class="nt">六大分类 · 默认推荐排序（已获批联盟工具置顶）</span>
+      <span class="cnt" data-cnt="all">${SITES.length} 个站点</span>
     </div>
-    <div class="grid">${ordered.map(s => card(s, "zh", "")).join("")}
+    <div class="grid">${ALL_ZH.map(s => card(s, "zh", "")).join("")}
     </div>
   </section>`;
-}).join("");
 
 function wrap(tag, content) {
   const re = new RegExp(`<!--PRERENDER_${tag}-->[\\s\\S]*?<!--/PRERENDER_${tag}-->`);
@@ -116,7 +119,7 @@ const heroSec = (SCENES[0] && SCENES[0].sec) || 180;
 const yuan = v => "¥" + Math.round(v).toLocaleString("en-US");
 const yuanRate = v => "¥" + (Math.abs(v - Math.round(v)) < 1e-9 ? String(v) : v.toFixed(1));
 const heroSummary = `当前最低单秒价：HappyWan 480p ${yuanRate(LOW_480)}/秒起（1080p 最低 MAGI-2 ${yuanRate(LOW_1080)}/秒）。3 分钟（${heroSec} 秒）成片：最低档 1× 约 ${yuan(LOW_480 * heroSec)}、${HERO_MULT}× 重试约 ${yuan(LOW_480 * heroSec * HERO_MULT)}；1080p 最低档 1× 约 ${yuan(LOW_1080 * heroSec)}、${HERO_MULT}× 重试约 ${yuan(LOW_1080 * heroSec * HERO_MULT)}。`;
-html = wrap("HERO", `<div class="calc-hero" id="heroCalc" data-hero-calc aria-label="3 秒场景算账">${calcHTML()}</div><p class="note" data-calc-summary>${heroSummary}<a href="pricing"><b>查看完整价格对照与测算 →</b></a></p>`);
+html = wrap("HERO", `<div class="calc-hero" id="heroCalc" data-hero-calc aria-label="3 秒场景算账">${calcHTML()}</div><p class="note" data-calc-summary>${heroSummary} 音频工具另按分钟 / 每首 / 每千字符计费。<a href="pricing"><b>查看完整价格对照与测算 →</b></a></p>`);
 html = wrap("RADAR", radarHtml);
 html = wrap("SECTIONS", `<div id="sections">${sections}</div>`);
 
@@ -136,7 +139,7 @@ html = html.replace(/(<script type="application\/ld\+json">)([\s\S]*?)(<\/script
   const nodes = graph["@graph"] || [graph];
   const il = nodes.find(o => o["@type"] === "ItemList");
   if (!il) return all;
-  const list = SITES.filter(s => s.u);
+  const list = ALL_ZH.filter(s => s.u);
   il.numberOfItems = list.length;
   il.itemListElement = list.map((s, i) => ({
     "@type": "ListItem",

@@ -63,6 +63,7 @@ module.exports = {
   "ElevenLabs":{"s":"$6/月起","p":"Starter $6/月（年付 $5，30,000 积分，含商用授权与 ElevenLabs Music 商用） · Creator $22/月（121,000 积分）<br>Pro $99（600k） · Scale $299（1.8M） · Business $990（6M）<br>ElevenLabs Music API 约 $0.15/分钟","f":"Free：每月 10,000 积分（非商用）"},
   "Descript":{s:"$16/月起",p:"Hobbyist $16（10 小时媒体） · Creator $24（30 小时）<br>Business $50（40 小时，1,500 AI 积分）",f:"Free：60 分钟媒体时长/月"},
   "Domo AI":{"s":"$9/月起","p":"Basic $9/月（年付，600 积分） · Standard $29/月（年付，2,200 积分）<br>约 $0.013–0.015/积分；覆盖 DomoAI 2.6 / Seedance 2.6 / Kling 4.5 Preview / MiniMax H3","f":"快照未见明确免费档；积分可随时加购"},
+  "OpusClip":{"s":"$15/月起","p":"Free 60 积分/月（带水印，3 天后不可导出） · Starter $15/月（150 积分，仅月付）<br>Pro $29/月（年付折合 $14.50/月，300 积分可结转 2 个月） · Business 定制","f":"Free：每月 60 积分（带水印）"},
   "HappyWan":{s:"¥1.2/秒",p:"API 按秒：480p ¥0.3 · 720p ¥0.6 · 1080p ¥1.2",f:"千问创作首次生成限时免费"},
   "MAGI-2":{s:"¥0.5/秒",p:"1080p 每秒 ¥0.5，30 秒成片约 ¥15",f:"API 已开放申请；个人可在 LibTV 体验"},
   "奇叙TV":{"s":"¥0.18/秒起","p":"1 元 = 10 积分，最少充 9.9 元，积分不过期，无会员订阅<br>HappyWan ¥0.18/秒起（720P 约 ¥0.35 / 1080P 约 ¥0.7）<br>MAGI-2 1080P ¥0.27/秒起 · Seedance 2.5 ¥0.28/秒起（480P）","f":"无需会员订阅；最低充值 9.9 元（99 积分）"},

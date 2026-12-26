@@ -37,7 +37,7 @@ getimg.ai 属于「视频生成模型」一类，适合：图像与视频混合�
 - **官网**: getimg.ai
 - **最后核对**: ${CHK}
 
-[访问官网 ↗](https://getimg.ai) [看单价对照 →](https://aividcost.com/pricing)
+[访问官网 ↗](https://refer.getimg.ai/zhe-li) [看单价对照 →](https://aividcost.com/pricing)
 
 ## 同类对比
 

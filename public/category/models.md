@@ -9,6 +9,40 @@ checked: 2026-12-19
 
 底层生成引擎，输出画面，不含剧集组装能力。共 **28** 个平台，按收录顺序排列。
 
+### WaveSpeedAI — WaveSpeedAI · 按秒 $0.045 起
+- 官网新人: 免注册可用免费工具
+- 能力标签: 按秒 API / Wan 3.0 / 免费额度
+- 擅长: 按秒 API 计费的模型聚合层，Wan 3.0 $0.045/秒起
+- 避坑: 偏 API 与开发者调用，无完整时间线剪辑
+- 定价: Wan 3.0 $0.045/秒 · MAGI-2 $0.08/秒 / Seedance 2.6 Flash $0.144/秒 · Seedance 2.6 $0.342/秒
+- 免费额度: 免注册可用免费工具
+- 链接: [完整评测与算账](https://aividcost.com/tools/wavespeed-ai/) · [wavespeed.ai](https://wavespeed.ai/?ref=zhe)
+
+### Pollo AI — Pollo · $15/月起
+- 官网新人: 提供免费额度
+- 能力标签: 聚合站 / 短视频 / 免费额度
+- 擅长: 多模型一站式聚合，套餐档位灵活
+- 避坑: 聚合平台单价高于直购，促销价波动大；订阅积分不结转
+- 定价: Lite $15/月（年付 $12，400 积分） · Pro $29/月（800） / Ultra $129/月（5,000）；已上线 Seedance 2.6 与 Kling 4.5 Preview，订阅积分不结转 / 欧洲区结算显示 €13 / €25 / €116（年付）
+- 免费额度: Free：20 积分
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [pollo.ai](https://pollo.ai?ref=mtnlnwe)
+
+### getimg.ai — getimg.ai · Entry $15/月起
+- 官网新人: 免费试用额度
+- 能力标签: Veo 3.1 / 全模型池 / 免费额度
+- 擅长: 图像起家的全模型视频工作台，支持 Veo 3.1 / Kling / Seedance / Wan / MiniMax H3
+- 避坑: Entry 仅含部分精选模型，全模型池从 Core $35/月 起
+- 定价: Entry $15（8,000 积分） · Core $35（19,000 积分） · Plus $79（42,500） · Ultra $199（107,500） / Entry 仅精选模型；Core 起全模型（Veo 3.1 / Kling / Seedance / Wan / MiniMax H3）
+- 免费额度: 免费试用额度
+- 链接: [完整评测与算账](https://aividcost.com/tools/getimg-ai/) · [getimg.ai](https://refer.getimg.ai/zhe-li)
+
+### Higgsfield — Higgsfield AI · $9/月起
+- 能力标签: 30+ 模型 / Soul ID
+- 擅长: 30+ 模型一账通，Soul ID 锁人设、Cinema Studio 控运镜
+- 定价: Basic $9（120 积分，年付） · Plus $49/月（年付 $25，1,000） / Ultra $129/月（年付 $45，3,000）
+- 免费额度: 按档位发放积分
+- 链接: [完整评测与算账](https://aividcost.com/tools/higgsfield/) · [higgsfield.ai](https://higgsfield.ai?fpr=zhe-e39986)
+
 ### 即梦 — 字节跳动 · ¥69/月起
 - 官网新人: 注册赠送积分（720P 带水印）
 - 能力标签: Seedance / 剪映打通 / 免费额度
@@ -176,13 +210,6 @@ checked: 2026-12-19
 - 免费额度: 每月赠送生成积分
 - 链接: [完整评测与算账](https://aividcost.com/pricing) · [firefly.adobe.com](https://firefly.adobe.com)
 
-### Higgsfield — Higgsfield AI · $9/月起
-- 能力标签: 30+ 模型 / Soul ID
-- 擅长: 30+ 模型一账通，Soul ID 锁人设、Cinema Studio 控运镜
-- 定价: Basic $9（120 积分，年付） · Plus $49/月（年付 $25，1,000） / Ultra $129/月（年付 $45，3,000）
-- 免费额度: 按档位发放积分
-- 链接: [完整评测与算账](https://aividcost.com/tools/higgsfield/) · [higgsfield.ai](https://higgsfield.ai)
-
 ### Krea — Krea AI · $9/月起
 - 官网新人: 每日 100 计算单元
 - 能力标签: 实时生成 / 多模型 / 免费额度
@@ -199,15 +226,6 @@ checked: 2026-12-19
 - 免费额度: 积分有效期 1 年，不清零
 - 链接: [完整评测与算账](https://aividcost.com/pricing) · [magnific.ai](https://magnific.ai)
 
-### Pollo AI — Pollo · $15/月起
-- 官网新人: 提供免费额度
-- 能力标签: 聚合站 / 短视频 / 免费额度
-- 擅长: 多模型一站式聚合，套餐档位灵活
-- 避坑: 聚合平台单价高于直购，促销价波动大；订阅积分不结转
-- 定价: Lite $15/月（年付 $12，400 积分） · Pro $29/月（800） / Ultra $129/月（5,000）；已上线 Seedance 2.6 与 Kling 4.5 Preview，订阅积分不结转 / 欧洲区结算显示 €13 / €25 / €116（年付）
-- 免费额度: Free：20 积分
-- 链接: [完整评测与算账](https://aividcost.com/pricing) · [pollo.ai](https://pollo.ai)
-
 ### Kavel AI — Kavel · $8.33/月起
 - 官网新人: 20 注册积分 + 每日签到（约 100/周）；免登录可用免费引擎
 - 能力标签: Seedance / 33 模型 / 免费额度
@@ -216,15 +234,6 @@ checked: 2026-12-19
 - 定价: Starter $8.33/月（年付 $100，23,100 积分/年） / Creator $24/月（年付 $288；月付 $29.9，75,000 积分/年） / Pro $30/月（年付 $360；月付 $49.9，94,500 积分/年） / 一次性积分包 $19.90 起（2,800 积分，永不过期）
 - 免费额度: 免费：20 注册积分 + 每日签到（约 100/周）；免登录可用免费引擎（带水印）
 - 链接: [完整评测与算账](https://aividcost.com/pricing) · [kavel.ai](https://www.kavel.ai)
-
-### WaveSpeedAI — WaveSpeedAI · 按秒 $0.045 起
-- 官网新人: 免注册可用免费工具
-- 能力标签: 按秒 API / Wan 3.0 / 免费额度
-- 擅长: 按秒 API 计费的模型聚合层，Wan 3.0 $0.045/秒起
-- 避坑: 偏 API 与开发者调用，无完整时间线剪辑
-- 定价: Wan 3.0 $0.045/秒 · MAGI-2 $0.08/秒 / Seedance 2.6 Flash $0.144/秒 · Seedance 2.6 $0.342/秒
-- 免费额度: 免注册可用免费工具
-- 链接: [完整评测与算账](https://aividcost.com/tools/wavespeed-ai/) · [wavespeed.ai](https://wavespeed.ai)
 
 ### OpenArt — OpenArt · Starter $14/月起
 - 官网新人: Free 档可试用
@@ -235,18 +244,9 @@ checked: 2026-12-19
 - 免费额度: Free 档可试用；商用授权从 Plus 起
 - 链接: [完整评测与算账](https://aividcost.com/tools/openart/) · [openart.ai](https://openart.ai)
 
-### getimg.ai — getimg.ai · Entry $15/月起
-- 官网新人: 免费试用额度
-- 能力标签: Veo 3.1 / 全模型池 / 免费额度
-- 擅长: 图像起家的全模型视频工作台，支持 Veo 3.1 / Kling / Seedance / Wan / MiniMax H3
-- 避坑: Entry 仅含部分精选模型，全模型池从 Core $35/月 起
-- 定价: Entry $15（8,000 积分） · Core $35（19,000 积分） · Plus $79（42,500） · Ultra $199（107,500） / Entry 仅精选模型；Core 起全模型（Veo 3.1 / Kling / Seedance / Wan / MiniMax H3）
-- 免费额度: 免费试用额度
-- 链接: [完整评测与算账](https://aividcost.com/tools/getimg-ai/) · [getimg.ai](https://getimg.ai)
-
 ## 相关阅读
 
-[全部 91 个平台 →](https://aividcost.com/) [价格对照 →](https://aividcost.com/pricing) [Seedance 专题 →](https://aividcost.com/seedance/) [三套工作流 →](https://aividcost.com/workflows/free-stack)
+[全部 92 个平台 →](https://aividcost.com/) [价格对照 →](https://aividcost.com/pricing) [Seedance 专题 →](https://aividcost.com/seedance/) [三套工作流 →](https://aividcost.com/workflows/free-stack)
 
 - **独立人工核验**: 价格与免费额度按官网公开页逐项核对，链接分「已核验 / 未检测 / 待核验」三态，不售卖排名。
 - **更新节奏**: Seedance 2.6 / 3.0 等版本变动 24 小时内更新；价格核对日期标注在每张卡片与价格页。

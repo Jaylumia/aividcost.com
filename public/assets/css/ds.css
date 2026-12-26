@@ -154,6 +154,7 @@ td.num{text-align:right}
 .work-head{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:0 0 14px;flex-wrap:wrap;min-width:0}
 .wh-main{flex:1 1 380px;min-width:0}
 .work-head h1{font-size:30px;line-height:1.14;font-weight:600;letter-spacing:-.02em;color:var(--text-primary);text-wrap:balance}
+.h1-gap{display:inline-block;white-space:nowrap}
 html[lang="en"] .work-head h1{letter-spacing:-.035em}
 .wh-sub{color:var(--text-secondary);margin-top:7px;font-size:13px;line-height:1.6}
 .wh-sub b{color:var(--text-primary);font-weight:600}

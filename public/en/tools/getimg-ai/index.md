@@ -37,7 +37,7 @@ getimg.ai sits in the "Video Generation Models" layer: Mixed image-and-video wor
 - **Official site**: getimg.ai
 - **Last checked**: ${CHK}
 
-[Visit official site ↗](https://getimg.ai) [Compare per-second cost →](https://aividcost.com/en/pricing)
+[Visit official site ↗](https://refer.getimg.ai/zhe-li) [Compare per-second cost →](https://aividcost.com/en/pricing)
 
 ## Same category
 

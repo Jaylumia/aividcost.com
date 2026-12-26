@@ -37,7 +37,7 @@ Creatify sits in the "Lightweight One-click" layer: E-commerce performance ads a
 - **Official site**: creatify.ai
 - **Last checked**: ${CHK}
 
-[Visit official site ↗](https://creatify.ai) [Compare per-second cost →](https://aividcost.com/en/pricing)
+[Visit official site ↗](https://creatify.ai/?via=zhe) [Compare per-second cost →](https://aividcost.com/en/pricing)
 
 ## Same category
 

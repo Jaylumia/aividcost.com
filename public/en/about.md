@@ -9,7 +9,7 @@ checked: 2026-12-19
 
 What we list and how we verify
 
-aividcost lists AI video and audio creation platforms — 91 tools across six layers: video models, all-in-one drama platforms, industrial pipelines, lightweight generators, single-step tools, and AI audio and music. Distribution and revenue-share platforms are deliberately excluded.
+aividcost lists AI video and audio creation platforms — 92 tools across six layers: video models, all-in-one drama platforms, industrial pipelines, lightweight generators, single-step tools, and AI audio and music. Distribution and revenue-share platforms are deliberately excluded.
 
 We only claim what we can check: three-state links (verified / unchecked / pending), prices stamped with a check date, and an explicit not-for line on every page. We never sell ranking.
 

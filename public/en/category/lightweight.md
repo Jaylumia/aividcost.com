@@ -9,6 +9,15 @@ checked: 2026-12-19
 
 Low-barrier tools for a first finished clip. **9** tools in this layer.
 
+### Creatify — Creatify · From $15/mo
+- Site Perk: Free: 10 credits per month
+- Tags: Free tier
+- Strength: Turns product URLs into UGC talking-head ads
+- Watch out: Built for e-commerce URL-to-UGC ads; not suited to narrative comic drama
+- Pricing: Free 10 credits/mo · Starter $15/mo · Pro $55/mo · Ultra $95/mo · Business from $195/mo; a 15s ad uses ~5 credits; annual sale can bring Starter to $10 and Pro to $27 per month
+- Free tier: Free: 10 credits/mo
+- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/creatify/) · [creatify.ai](https://creatify.ai/?via=zhe)
+
 ### CapCut — ByteDance · $19.99/mo
 - Site Perk: Free tier + 200 sign-up credits
 - Tags: Free tier
@@ -18,15 +27,6 @@ Low-barrier tools for a first finished clip. **9** tools in this layer.
 - Free tier: Free：基础剪辑与模板，注册送 200 积分
 - Recent update: 12-18 Seedance 2.6 entry added
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [capcut.com](https://capcut.com)
-
-### Creatify — Creatify · From $15/mo
-- Site Perk: Free: 10 credits per month
-- Tags: Free tier
-- Strength: Turns product URLs into UGC talking-head ads
-- Watch out: Built for e-commerce URL-to-UGC ads; not suited to narrative comic drama
-- Pricing: Free 10 credits/mo · Starter $15/mo · Pro $55/mo · Ultra $95/mo · Business from $195/mo; a 15s ad uses ~5 credits; annual sale can bring Starter to $10 and Pro to $27 per month
-- Free tier: Free: 10 credits/mo
-- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/creatify/) · [creatify.ai](https://creatify.ai)
 
 ### Captions — Captions · Subscription
 - Strength: Mobile talking-head, auto captions, eye contact, 30+ language dubbing
@@ -74,7 +74,7 @@ Low-barrier tools for a first finished clip. **9** tools in this layer.
 
 ## Keep reading
 
-[All 91 tools →](https://aividcost.com/en/) [Pricing comparison →](https://aividcost.com/en/pricing) [Seedance hub →](https://aividcost.com/en/seedance/) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack)
+[All 92 tools →](https://aividcost.com/en/) [Pricing comparison →](https://aividcost.com/en/pricing) [Seedance hub →](https://aividcost.com/en/seedance/) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack)
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.

@@ -1,17 +1,17 @@
 ---
-title: "AI 视频与音频创作平台导航｜91 个 AI 短剧 / 漫剧 / 音频工具（国内 + 海外）- aividcost"
+title: "AI 视频与音频创作平台导航｜92 个 AI 短剧 / 漫剧 / 音频工具（国内 + 海外）- aividcost"
 canonical: https://aividcost.com/
 lang: zh-CN
 checked: 2026-12-19
 ---
 
-# 全网 AI 视频工具，按秒算清真实成本
+# AI视频音频工具 更多更好的选择
 
 - **MAGI-2** ¥0.5/秒 × 450 秒 → ¥225（最低） https://aividcost.com/pricing
 - **可灵 API** ¥0.6–1.2/秒 × 450 秒 → ¥270–540（+¥45） https://aividcost.com/pricing
 - **Seedance 2.6 Flash** ¥1.2/秒 × 450 秒 → ¥540（+¥315） https://aividcost.com/seedance/2-6/
 
-当前最低单秒价：HappyWan 480p ¥0.3/秒起（1080p 最低 MAGI-2 ¥0.5/秒）。3 分钟（180 秒）成片：最低档 1× 约 ¥54、2.5× 重试约 ¥135；1080p 最低档 1× 约 ¥90、2.5× 重试约 ¥225。[**查看完整价格对照与测算 →**](https://aividcost.com/pricing)
+当前最低单秒价：HappyWan 480p ¥0.3/秒起（1080p 最低 MAGI-2 ¥0.5/秒）。3 分钟（180 秒）成片：最低档 1× 约 ¥54、2.5× 重试约 ¥135；1080p 最低档 1× 约 ¥90、2.5× 重试约 ¥225。 音频工具另按分钟 / 每首 / 每千字符计费。[**查看完整价格对照与测算 →**](https://aividcost.com/pricing)
 
 7 日更新
 
@@ -19,9 +19,9 @@ checked: 2026-12-19
 - 12-16 · **Muse** Muse Video 2 / Muse Image 2 发布
 - 12-14 · **可灵 AI** Kling 4.5 Preview 发布
 
-## 视频生成模型（28 个站点）
+## 全部工具（92 个站点）
 
-_底层生成引擎，输出画面，不含剧集组装能力_
+_六大分类 · 默认推荐排序（已获批联盟工具置顶）_
 
 ### WaveSpeedAI — WaveSpeedAI · 按秒 $0.045 起
 - 官网新人: 免注册可用免费工具
@@ -30,7 +30,50 @@ _底层生成引擎，输出画面，不含剧集组装能力_
 - 避坑: 偏 API 与开发者调用，无完整时间线剪辑
 - 定价: Wan 3.0 $0.045/秒 · MAGI-2 $0.08/秒 / Seedance 2.6 Flash $0.144/秒 · Seedance 2.6 $0.342/秒
 - 免费额度: 免注册可用免费工具
-- 链接: [完整评测与算账](https://aividcost.com/tools/wavespeed-ai/) · [wavespeed.ai](https://wavespeed.ai)
+- 链接: [完整评测与算账](https://aividcost.com/tools/wavespeed-ai/) · [wavespeed.ai](https://wavespeed.ai/?ref=zhe)
+
+### Pollo AI — Pollo · $15/月起
+- 官网新人: 提供免费额度
+- 能力标签: 聚合站 / 短视频 / 免费额度
+- 擅长: 多模型一站式聚合，套餐档位灵活
+- 避坑: 聚合平台单价高于直购，促销价波动大；订阅积分不结转
+- 定价: Lite $15/月（年付 $12，400 积分） · Pro $29/月（800） / Ultra $129/月（5,000）；已上线 Seedance 2.6 与 Kling 4.5 Preview，订阅积分不结转 / 欧洲区结算显示 €13 / €25 / €116（年付）
+- 免费额度: Free：20 积分
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [pollo.ai](https://pollo.ai?ref=mtnlnwe)
+
+### getimg.ai — getimg.ai · Entry $15/月起
+- 官网新人: 免费试用额度
+- 能力标签: Veo 3.1 / 全模型池 / 免费额度
+- 擅长: 图像起家的全模型视频工作台，支持 Veo 3.1 / Kling / Seedance / Wan / MiniMax H3
+- 避坑: Entry 仅含部分精选模型，全模型池从 Core $35/月 起
+- 定价: Entry $15（8,000 积分） · Core $35（19,000 积分） · Plus $79（42,500） · Ultra $199（107,500） / Entry 仅精选模型；Core 起全模型（Veo 3.1 / Kling / Seedance / Wan / MiniMax H3）
+- 免费额度: 免费试用额度
+- 链接: [完整评测与算账](https://aividcost.com/tools/getimg-ai/) · [getimg.ai](https://refer.getimg.ai/zhe-li)
+
+### Creatify — Creatify · Starter $15/月起
+- 官网新人: Free：每月 10 积分
+- 能力标签: 电商口播 / URL 转视频 / 免费额度
+- 擅长: 电商 URL 转 UGC 口播广告，15 秒广告约耗 5 积分
+- 避坑: 聚焦电商 URL 转 UGC 口播广告，不适合剧情漫剧
+- 定价: Free 10 积分/月 · Starter $15/月 · Pro $55/月 / Ultra $95/月 · Business $195/月起；15 秒广告约耗 5 积分 / 年付促销可低至 Starter $10 / Pro $27 每月
+- 免费额度: Free：每月 10 积分
+- 链接: [完整评测与算账](https://aividcost.com/tools/creatify/) · [creatify.ai](https://creatify.ai/?via=zhe)
+
+### Higgsfield — Higgsfield AI · $9/月起
+- 能力标签: 30+ 模型 / Soul ID
+- 擅长: 30+ 模型一账通，Soul ID 锁人设、Cinema Studio 控运镜
+- 定价: Basic $9（120 积分，年付） · Plus $49/月（年付 $25，1,000） / Ultra $129/月（年付 $45，3,000）
+- 免费额度: 按档位发放积分
+- 链接: [完整评测与算账](https://aividcost.com/tools/higgsfield/) · [higgsfield.ai](https://higgsfield.ai?fpr=zhe-e39986)
+
+### OpusClip — OpusClip · $15/月起
+- 官网新人: Free：每月 60 积分（带水印，3 天后不可导出）
+- 能力标签: 长转短 / 自动字幕 / 免费额度
+- 擅长: 长视频智能切片成竖屏短视频，自动字幕与 9:16 重构图
+- 避坑: 免费档带水印、不支持编辑，剪辑 3 天后不能再导出；定位切片与发布，不是完整时间线剪辑器
+- 定价: Free 60 积分/月（带水印，3 天后不可导出） · Starter $15/月（150 积分，仅月付） / Pro $29/月（年付折合 $14.50/月，300 积分可结转 2 个月） · Business 定制
+- 免费额度: Free：每月 60 积分（带水印）
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [opus.pro](https://opus.pro/?via=zhe)
 
 ### 即梦 — 字节跳动 · ¥69/月起
 - 官网新人: 注册赠送积分（720P 带水印）
@@ -150,118 +193,6 @@ _底层生成引擎，输出画面，不含剧集组装能力_
 - 免费额度: API 已开放申请；个人可在 LibTV 体验
 - 链接: [完整评测与算账](https://aividcost.com/pricing) · [sand.ai](https://sand.ai)
 
-### Runway — Runway AI · $15/月
-- 官网新人: 免费档一次性 125 积分
-- 能力标签: Gen-4.5 / Aleph 2.0 / 免费额度
-- 擅长: 电影感画质、Aleph 帧级编辑与表演迁移，多模型同账单
-- 避坑: 积分消耗快，Standard（$15/月，625 积分）约够 52 秒 Gen-4.5（12 积分/秒）或 104 秒 Gen-4 Turbo
-- 定价: Standard $15（625 积分 ≈ 52 秒 Gen-4.5 或 104 秒 Gen-4 Turbo） · Pro $35（2,250） / Max $95（9,500） · 年付 $12 / $28 / $76 / 已接入 Seedance 2.6（128 积分/4s）、Kling 4.5 Preview（123 积分/5s）、HappyWan 等
-- 免费额度: Free：一次性 125 积分，永不过期
-- 链接: [完整评测与算账](https://aividcost.com/tools/runway/) · [runwayml.com](https://runwayml.com)
-
-### Muse — Meta · $0.08/秒
-- 官网新人: 免费档可用（用量限额未公开）
-- 能力标签: Muse Video 2 / 原生音频 / 免费额度
-- 擅长: 原生音画同步、4–30 秒单镜，多镜头自动拼接与对话式改片
-- 避坑: 消费端只出 720p / 24fps；API 输入视频同样按秒计费，重试成本翻倍
-- 定价: 消费端：Muse App / muse.ai 免费档（用量限额未公开） / Power $20/月 · Maximum $100/月（Muse 订阅） / API：Muse Video 2 $0.08/秒（≈¥0.54，输入视频也计费）· Muse Image 2 $0.01/张
-- 免费额度: 免费档可用，限额未公开
-- 近期更新: 12-16 Muse Video 2 / Muse Image 2 发布
-- 链接: [完整评测与算账](https://aividcost.com/pricing) · [muse.ai](https://muse.ai)
-
-### Google Veo 3.1 / Flow — Google · $19.99/月
-- 能力标签: Veo 3.1 / 原生音频
-- 擅长: 物理材质最真实、原生音画同步，Flow 按镜头编排
-- 定价: 随 Google 订阅：AI Plus $4.99（200 积分） / AI Pro $19.99（1,000 积分）
-- 免费额度: 有限体验额度
-- 链接: [完整评测与算账](https://aividcost.com/pricing) · [labs.google](https://labs.google)
-
-### Luma Dream Machine — Luma AI · $30/月
-- 能力标签: Ray 3.2 / 关键帧
-- 擅长: 图生视频最多 16 个关键帧、16 位色彩，氛围感强
-- 定价: Plus $30/月（10,000 积分） · Pro $90/月（40,000） / Ultra $300/月（150,000）；Ray 3.2 5 秒 720p 约 $0.30 / 1080p 约 $1.20；HDR 2× / HDR+EXR 3×
-- 免费额度: 定价页未列出免费档
-- 链接: [完整评测与算账](https://aividcost.com/pricing) · [lumalabs.ai](https://lumalabs.ai)
-
-### Pika — Pika Labs · $10/月起
-- 官网新人: 免费档可用全部模型（不含商用）
-- 能力标签: Pikaffects / 特效 / 免费额度
-- 擅长: 社媒特效模板与快节奏出片，单条成本低
-- 避坑: 免费与 Starter 档不支持商用，单条上限 30 秒
-- 定价: Starter $10（600 积分，年付 $8） · Creator $35（2,600，年付 $28） / Fancy $95（8,550，年付 $76）；接入 Seedance 2.5、HappyWan、Kling Image 4.0 等
-- 免费额度: Free：全部模型、无水印，但不含商用授权
-- 链接: [完整评测与算账](https://aividcost.com/pricing) · [pika.art](https://pika.art)
-
-### Adobe Firefly Video — Adobe · 按积分
-- 能力标签: 商用安全 / Adobe 生态
-- 擅长: 授权素材训练、商用最稳妥，Premiere 内直接生成
-- 定价: 含在 Creative Cloud 订阅内，按生成积分扣
-- 免费额度: 每月赠送生成积分
-- 链接: [完整评测与算账](https://aividcost.com/pricing) · [firefly.adobe.com](https://firefly.adobe.com)
-
-### Higgsfield — Higgsfield AI · $9/月起
-- 能力标签: 30+ 模型 / Soul ID
-- 擅长: 30+ 模型一账通，Soul ID 锁人设、Cinema Studio 控运镜
-- 定价: Basic $9（120 积分，年付） · Plus $49/月（年付 $25，1,000） / Ultra $129/月（年付 $45，3,000）
-- 免费额度: 按档位发放积分
-- 链接: [完整评测与算账](https://aividcost.com/tools/higgsfield/) · [higgsfield.ai](https://higgsfield.ai)
-
-### Krea — Krea AI · $9/月起
-- 官网新人: 每日 100 计算单元
-- 能力标签: 实时生成 / 多模型 / 免费额度
-- 擅长: 64+ 模型实时对比，可训练 LoRA 锁定角色
-- 避坑: 全量视频模型需 Pro 档（$42/月）
-- 定价: Basic $9（5,000 单元，年付 $5.25） · Pro $42（20,000，年付 $21） / Max $140（60,000，年付 $42） · Business $200（80,000，年付 $96） / 已接入 Seedance 2.6 / Kling 4.5 Preview / MiniMax H3
-- 免费额度: Free：每日 100 计算单元
-- 链接: [完整评测与算账](https://aividcost.com/pricing) · [krea.ai](https://krea.ai)
-
-### Magnific（Freepik） — Freepik · $20/月起
-- 能力标签: 模型最全 / 节点画布
-- 擅长: 模型覆盖最广，2.5 亿版权素材与 Spaces 节点画布
-- 定价: Premium $20/月 · Premium+ $45/月 · Pro $110/月
-- 免费额度: 积分有效期 1 年，不清零
-- 链接: [完整评测与算账](https://aividcost.com/pricing) · [magnific.ai](https://magnific.ai)
-
-### Pollo AI — Pollo · $15/月起
-- 官网新人: 提供免费额度
-- 能力标签: 聚合站 / 短视频 / 免费额度
-- 擅长: 多模型一站式聚合，套餐档位灵活
-- 避坑: 聚合平台单价高于直购，促销价波动大；订阅积分不结转
-- 定价: Lite $15/月（年付 $12，400 积分） · Pro $29/月（800） / Ultra $129/月（5,000）；已上线 Seedance 2.6 与 Kling 4.5 Preview，订阅积分不结转 / 欧洲区结算显示 €13 / €25 / €116（年付）
-- 免费额度: Free：20 积分
-- 链接: [完整评测与算账](https://aividcost.com/pricing) · [pollo.ai](https://pollo.ai)
-
-### Kavel AI — Kavel · $8.33/月起
-- 官网新人: 20 注册积分 + 每日签到（约 100/周）；免登录可用免费引擎
-- 能力标签: Seedance / 33 模型 / 免费额度
-- 擅长: 33 个图像与视频模型一账通，生成前先显示积分成本
-- 避坑: 免费档带水印、无商用授权；按积分计价，单秒成本要自己折算
-- 定价: Starter $8.33/月（年付 $100，23,100 积分/年） / Creator $24/月（年付 $288；月付 $29.9，75,000 积分/年） / Pro $30/月（年付 $360；月付 $49.9，94,500 积分/年） / 一次性积分包 $19.90 起（2,800 积分，永不过期）
-- 免费额度: 免费：20 注册积分 + 每日签到（约 100/周）；免登录可用免费引擎（带水印）
-- 链接: [完整评测与算账](https://aividcost.com/pricing) · [kavel.ai](https://www.kavel.ai)
-
-### OpenArt — OpenArt · Starter $14/月起
-- 官网新人: Free 档可试用
-- 能力标签: 图像+视频 / Free 试用 / 免费额度
-- 擅长: 图像与视频一体的创作平台，Free 试用 + 分级订阅
-- 避坑: Starter 不含商用授权，商用与加购积分需 Plus 起；未用完积分周期结束清零
-- 定价: Starter $14/月（4,000 积分，年付折合 $13） · Plus $34/月（12,000，年付 $26） / Pro $56/月（24,000，年付 $36） · Wonder $240/月（106,000，年付 $151）
-- 免费额度: Free 档可试用；商用授权从 Plus 起
-- 链接: [完整评测与算账](https://aividcost.com/tools/openart/) · [openart.ai](https://openart.ai)
-
-### getimg.ai — getimg.ai · Entry $15/月起
-- 官网新人: 免费试用额度
-- 能力标签: Veo 3.1 / 全模型池 / 免费额度
-- 擅长: 图像起家的全模型视频工作台，支持 Veo 3.1 / Kling / Seedance / Wan / MiniMax H3
-- 避坑: Entry 仅含部分精选模型，全模型池从 Core $35/月 起
-- 定价: Entry $15（8,000 积分） · Core $35（19,000 积分） · Plus $79（42,500） · Ultra $199（107,500） / Entry 仅精选模型；Core 起全模型（Veo 3.1 / Kling / Seedance / Wan / MiniMax H3）
-- 免费额度: 免费试用额度
-- 链接: [完整评测与算账](https://aividcost.com/tools/getimg-ai/) · [getimg.ai](https://getimg.ai)
-
-## 一站式 AI 剧 / 漫剧平台（19 个站点）
-
-_从剧本到成片的完整工作台_
-
 ### 小云雀 AI — 字节跳动 / 剪映 · ¥39 首月
 - 官网新人: 每日签到赠积分
 - 能力标签: 剧本直出 / 100 集 / 免费额度
@@ -360,47 +291,6 @@ _从剧本到成片的完整工作台_
 - 免费额度: 全部功能免费，稿件存本机
 - 链接: [完整评测与算账](https://aividcost.com/pricing) · [baogengtu.cn](https://baogengtu.cn)
 
-### LTX Studio — Lightricks · $35/月
-- 官网新人: 一次性 800 积分（个人使用）
-- 能力标签: 分镜流水线 / LTX-2.3 / 免费额度
-- 擅长: 分镜到时间线剪辑的完整叙事流水线
-- 避坑: 学习曲线较陡，Lite 档不含商用授权
-- 定价: Lite $15（8k 积分） · Standard $35（28k） / Pro $125（110k）；Standard 起含 Kling 3.0、Seedance 2.0、Nano Banana 2
-- 免费额度: Free：800 积分，仅个人使用
-- 链接: [完整评测与算账](https://aividcost.com/pricing) · [ltx.io](https://ltx.io)
-
-### Morphic — Morphic · 订阅制
-- 能力标签: Agent 编排 / 实时画布
-- 擅长: Agent 自动编排多模型并行生成，实时画布
-- 定价: 订阅制，团队按席位与额度上限
-- 免费额度: 有试用
-- 链接: [完整评测与算账](https://aividcost.com/pricing) · [morphic.today](https://morphic.today)
-
-### Soup.video — Soup · 按次计费
-- 能力标签: AI 导演 / 按次付费
-- 擅长: AI 导演式规划分镜与节奏，按次付费
-- 定价: 不订阅，1 积分 = $0.01，充值 $5 起 / 视频 From ✦2/秒（PixVerse V6 From ✦3/秒、MiniMax H3 From ✦8/秒）
-- 免费额度: 充值即用，积分不过期
-- 链接: [完整评测与算账](https://aividcost.com/pricing) · [soup.video](https://soup.video)
-
-### Sky Studio — Sky Studio · 积分包 $5 起
-- 能力标签: 角色四视图 / 积分不过期
-- 擅长: 角色四视图与对话式分镜，积分不过期
-- 定价: 一次性积分包，无订阅、积分不过期 / 500 积分 $5 · 1,000 积分 $10 · 2,200 积分 $20 / 5,750 积分 $50 · 12,000 积分 $100
-- 免费额度: 无订阅，按量付费；积分永不过期
-- 链接: [完整评测与算账](https://aividcost.com/pricing) · [skystudioai.com](https://skystudioai.com)
-
-### HypeStudio — Supercent（韩） · 待人工复核
-- 能力标签: 一句话成剧 / 封闭测试
-- 擅长: 一句话生成整部短剧（封闭测试）
-- 定价: 订阅 + 积分；官网未公开价格页，2026-12-19 快照未抓到具体数字
-- 免费额度: 以官网 / 应用内结算为准
-- 链接: [完整评测与算账](https://aividcost.com/pricing) · [hypestudio.ai](https://hypestudio.ai)
-
-## 工业级流水线（5 个站点）
-
-_按产量计费的批量生产线_
-
 ### 纳米漫剧流水线 — 360 集团 · 企业定制
 - 能力标签: 工业级 / 世界模型
 - 擅长: 工业级批量，30–60 分钟一集，模板与资产多
@@ -433,10 +323,6 @@ _按产量计费的批量生产线_
 - 定价: 个人版 ¥89 起/月（首月 ¥78，780 积分） · 旗舰 ¥668/月（5,880 积分） / 团队版 ¥888 / 2,888 / 5,888 / 8,888 每年（5–50 席位）
 - 免费额度: 提供免费体验入口
 - 链接: [完整评测与算账](https://aividcost.com/pricing) · [anishort.ai](https://anishort.ai)
-
-## 轻量一键成片（9 个站点）
-
-_低门槛的快速成片工具_
 
 ### 白日梦 — 创业团队 · ¥29/月
 - 官网新人: 注册一次性送 500 梦币
@@ -481,36 +367,6 @@ _低门槛的快速成片工具_
 - 免费额度: 免费档可用
 - 链接: [完整评测与算账](https://aividcost.com/pricing) · [kuaichupian.cn](http://www.kuaichupian.cn/)
 
-### CapCut — 字节跳动 · $19.99/月
-- 官网新人: 免费档可用，注册送 200 积分
-- 能力标签: 免费起 / TikTok 原生 / 免费额度
-- 擅长: 剪辑与 AI 生成一体，TikTok 原生工作流
-- 避坑: 深度定制受模板限制，品牌方需注意数据合规
-- 定价: Pro $19.99（1,200 积分，年付 $179.99） / Ultra $79（8,645 积分） · Teams 约 $12.49/席
-- 免费额度: Free：基础剪辑与模板，注册送 200 积分
-- 近期更新: 12-18 Seedance 2.6 入口上线
-- 链接: [完整评测与算账](https://aividcost.com/pricing) · [capcut.com](https://capcut.com)
-
-### Captions — Captions · 订阅制
-- 能力标签: 移动端 / 自动字幕
-- 擅长: 移动端口播、自动字幕与眼神校正，30+ 语言配音
-- 定价: 订阅制，按功能档位
-- 免费额度: 有免费档
-- 链接: [完整评测与算账](https://aividcost.com/pricing) · [captions.ai](https://captions.ai)
-
-### Creatify — Creatify · Starter $15/月起
-- 官网新人: Free：每月 10 积分
-- 能力标签: 电商口播 / URL 转视频 / 免费额度
-- 擅长: 电商 URL 转 UGC 口播广告，15 秒广告约耗 5 积分
-- 避坑: 聚焦电商 URL 转 UGC 口播广告，不适合剧情漫剧
-- 定价: Free 10 积分/月 · Starter $15/月 · Pro $55/月 / Ultra $95/月 · Business $195/月起；15 秒广告约耗 5 积分 / 年付促销可低至 Starter $10 / Pro $27 每月
-- 免费额度: Free：每月 10 积分
-- 链接: [完整评测与算账](https://aividcost.com/tools/creatify/) · [creatify.ai](https://creatify.ai)
-
-## 单点补位工具（10 个站点）
-
-_解决单一环节的补位工具_
-
 ### RunningHub — 海马云 · 按算力
 - 官网新人: 注册赠送算力
 - 能力标签: 工作流 / ComfyUI / 免费额度
@@ -549,6 +405,168 @@ _解决单一环节的补位工具_
 - 定价: 会员 / 按张计费，含可商用授权
 - 链接: [完整评测与算账](https://aividcost.com/pricing) · [699pic.com](https://699pic.com)
 
+### 海绵音乐 — 字节跳动 / 抖音 · 免费（商用需授权）
+- 官网新人: 网页版免费使用（商用需授权）
+- 能力标签: 人声歌曲 / 免费试用 / 免费额度
+- 擅长: 抖音旗下网页版免费写歌（商用需授权）
+- 避坑: 抖音旗下网页版免费 AI 写歌；据 2026-06 协议报道，版权由用户与平台共同享有，个人非商用外须平台授权，平台保留独占商业开发权
+- 定价: 网页版免费使用；商用需平台授权 / 据 2026-06 协议报道：版权由用户与平台共同享有，平台保留独占商业开发权
+- 免费额度: 网页版免费使用
+- 链接: [完整评测与算账](https://aividcost.com/tools/haimian-music/) · [haimian.com](https://haimian.com)
+
+### 天工 AI 音乐 — 昆仑万维 · 待官网核验
+- 能力标签: 人声歌曲 / 待核验
+- 擅长: 昆仑万维国内版 AI 音乐（待登录核验）
+- 避坑: 昆仑万维国内版（Mureka 同集团），公开页未披露最新档位，需手机登录后核验
+- 定价: 公开页未披露最新套餐档位，需手机登录后核验
+- 免费额度: 以官网为准
+- 链接: [完整评测与算账](https://aividcost.com/tools/tiangong-ai-music/) · [music.tiangong.cn](https://music.tiangong.cn)
+
+### 魔音工坊 — 魔音工坊 · 约 ¥48/月起
+- 能力标签: 短视频配音 / 待核验
+- 擅长: 短视频与有声书配音，约 ¥48/月起
+- 避坑: 短视频/有声书配音平台；价格来自 2026-06 第三方评测，官网具体分档与音色解锁门槛待登录复核
+- 定价: 短视频 / 有声书配音平台；价格来自 2026-06 第三方评测 / 官网具体分档与音色解锁门槛待登录复核
+- 免费额度: 以官网为准
+- 链接: [完整评测与算账](https://aividcost.com/tools/moyin/) · [moyin.com](https://moyin.com)
+
+### Runway — Runway AI · $15/月
+- 官网新人: 免费档一次性 125 积分
+- 能力标签: Gen-4.5 / Aleph 2.0 / 免费额度
+- 擅长: 电影感画质、Aleph 帧级编辑与表演迁移，多模型同账单
+- 避坑: 积分消耗快，Standard（$15/月，625 积分）约够 52 秒 Gen-4.5（12 积分/秒）或 104 秒 Gen-4 Turbo
+- 定价: Standard $15（625 积分 ≈ 52 秒 Gen-4.5 或 104 秒 Gen-4 Turbo） · Pro $35（2,250） / Max $95（9,500） · 年付 $12 / $28 / $76 / 已接入 Seedance 2.6（128 积分/4s）、Kling 4.5 Preview（123 积分/5s）、HappyWan 等
+- 免费额度: Free：一次性 125 积分，永不过期
+- 链接: [完整评测与算账](https://aividcost.com/tools/runway/) · [runwayml.com](https://runwayml.com)
+
+### Muse — Meta · $0.08/秒
+- 官网新人: 免费档可用（用量限额未公开）
+- 能力标签: Muse Video 2 / 原生音频 / 免费额度
+- 擅长: 原生音画同步、4–30 秒单镜，多镜头自动拼接与对话式改片
+- 避坑: 消费端只出 720p / 24fps；API 输入视频同样按秒计费，重试成本翻倍
+- 定价: 消费端：Muse App / muse.ai 免费档（用量限额未公开） / Power $20/月 · Maximum $100/月（Muse 订阅） / API：Muse Video 2 $0.08/秒（≈¥0.54，输入视频也计费）· Muse Image 2 $0.01/张
+- 免费额度: 免费档可用，限额未公开
+- 近期更新: 12-16 Muse Video 2 / Muse Image 2 发布
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [muse.ai](https://muse.ai)
+
+### Google Veo 3.1 / Flow — Google · $19.99/月
+- 能力标签: Veo 3.1 / 原生音频
+- 擅长: 物理材质最真实、原生音画同步，Flow 按镜头编排
+- 定价: 随 Google 订阅：AI Plus $4.99（200 积分） / AI Pro $19.99（1,000 积分）
+- 免费额度: 有限体验额度
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [labs.google](https://labs.google)
+
+### Luma Dream Machine — Luma AI · $30/月
+- 能力标签: Ray 3.2 / 关键帧
+- 擅长: 图生视频最多 16 个关键帧、16 位色彩，氛围感强
+- 定价: Plus $30/月（10,000 积分） · Pro $90/月（40,000） / Ultra $300/月（150,000）；Ray 3.2 5 秒 720p 约 $0.30 / 1080p 约 $1.20；HDR 2× / HDR+EXR 3×
+- 免费额度: 定价页未列出免费档
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [lumalabs.ai](https://lumalabs.ai)
+
+### Pika — Pika Labs · $10/月起
+- 官网新人: 免费档可用全部模型（不含商用）
+- 能力标签: Pikaffects / 特效 / 免费额度
+- 擅长: 社媒特效模板与快节奏出片，单条成本低
+- 避坑: 免费与 Starter 档不支持商用，单条上限 30 秒
+- 定价: Starter $10（600 积分，年付 $8） · Creator $35（2,600，年付 $28） / Fancy $95（8,550，年付 $76）；接入 Seedance 2.5、HappyWan、Kling Image 4.0 等
+- 免费额度: Free：全部模型、无水印，但不含商用授权
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [pika.art](https://pika.art)
+
+### Adobe Firefly Video — Adobe · 按积分
+- 能力标签: 商用安全 / Adobe 生态
+- 擅长: 授权素材训练、商用最稳妥，Premiere 内直接生成
+- 定价: 含在 Creative Cloud 订阅内，按生成积分扣
+- 免费额度: 每月赠送生成积分
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [firefly.adobe.com](https://firefly.adobe.com)
+
+### Krea — Krea AI · $9/月起
+- 官网新人: 每日 100 计算单元
+- 能力标签: 实时生成 / 多模型 / 免费额度
+- 擅长: 64+ 模型实时对比，可训练 LoRA 锁定角色
+- 避坑: 全量视频模型需 Pro 档（$42/月）
+- 定价: Basic $9（5,000 单元，年付 $5.25） · Pro $42（20,000，年付 $21） / Max $140（60,000，年付 $42） · Business $200（80,000，年付 $96） / 已接入 Seedance 2.6 / Kling 4.5 Preview / MiniMax H3
+- 免费额度: Free：每日 100 计算单元
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [krea.ai](https://krea.ai)
+
+### Magnific（Freepik） — Freepik · $20/月起
+- 能力标签: 模型最全 / 节点画布
+- 擅长: 模型覆盖最广，2.5 亿版权素材与 Spaces 节点画布
+- 定价: Premium $20/月 · Premium+ $45/月 · Pro $110/月
+- 免费额度: 积分有效期 1 年，不清零
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [magnific.ai](https://magnific.ai)
+
+### Kavel AI — Kavel · $8.33/月起
+- 官网新人: 20 注册积分 + 每日签到（约 100/周）；免登录可用免费引擎
+- 能力标签: Seedance / 33 模型 / 免费额度
+- 擅长: 33 个图像与视频模型一账通，生成前先显示积分成本
+- 避坑: 免费档带水印、无商用授权；按积分计价，单秒成本要自己折算
+- 定价: Starter $8.33/月（年付 $100，23,100 积分/年） / Creator $24/月（年付 $288；月付 $29.9，75,000 积分/年） / Pro $30/月（年付 $360；月付 $49.9，94,500 积分/年） / 一次性积分包 $19.90 起（2,800 积分，永不过期）
+- 免费额度: 免费：20 注册积分 + 每日签到（约 100/周）；免登录可用免费引擎（带水印）
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [kavel.ai](https://www.kavel.ai)
+
+### OpenArt — OpenArt · Starter $14/月起
+- 官网新人: Free 档可试用
+- 能力标签: 图像+视频 / Free 试用 / 免费额度
+- 擅长: 图像与视频一体的创作平台，Free 试用 + 分级订阅
+- 避坑: Starter 不含商用授权，商用与加购积分需 Plus 起；未用完积分周期结束清零
+- 定价: Starter $14/月（4,000 积分，年付折合 $13） · Plus $34/月（12,000，年付 $26） / Pro $56/月（24,000，年付 $36） · Wonder $240/月（106,000，年付 $151）
+- 免费额度: Free 档可试用；商用授权从 Plus 起
+- 链接: [完整评测与算账](https://aividcost.com/tools/openart/) · [openart.ai](https://openart.ai)
+
+### LTX Studio — Lightricks · $35/月
+- 官网新人: 一次性 800 积分（个人使用）
+- 能力标签: 分镜流水线 / LTX-2.3 / 免费额度
+- 擅长: 分镜到时间线剪辑的完整叙事流水线
+- 避坑: 学习曲线较陡，Lite 档不含商用授权
+- 定价: Lite $15（8k 积分） · Standard $35（28k） / Pro $125（110k）；Standard 起含 Kling 3.0、Seedance 2.0、Nano Banana 2
+- 免费额度: Free：800 积分，仅个人使用
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [ltx.io](https://ltx.io)
+
+### Morphic — Morphic · 订阅制
+- 能力标签: Agent 编排 / 实时画布
+- 擅长: Agent 自动编排多模型并行生成，实时画布
+- 定价: 订阅制，团队按席位与额度上限
+- 免费额度: 有试用
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [morphic.today](https://morphic.today)
+
+### Soup.video — Soup · 按次计费
+- 能力标签: AI 导演 / 按次付费
+- 擅长: AI 导演式规划分镜与节奏，按次付费
+- 定价: 不订阅，1 积分 = $0.01，充值 $5 起 / 视频 From ✦2/秒（PixVerse V6 From ✦3/秒、MiniMax H3 From ✦8/秒）
+- 免费额度: 充值即用，积分不过期
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [soup.video](https://soup.video)
+
+### Sky Studio — Sky Studio · 积分包 $5 起
+- 能力标签: 角色四视图 / 积分不过期
+- 擅长: 角色四视图与对话式分镜，积分不过期
+- 定价: 一次性积分包，无订阅、积分不过期 / 500 积分 $5 · 1,000 积分 $10 · 2,200 积分 $20 / 5,750 积分 $50 · 12,000 积分 $100
+- 免费额度: 无订阅，按量付费；积分永不过期
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [skystudioai.com](https://skystudioai.com)
+
+### HypeStudio — Supercent（韩） · 待人工复核
+- 能力标签: 一句话成剧 / 封闭测试
+- 擅长: 一句话生成整部短剧（封闭测试）
+- 定价: 订阅 + 积分；官网未公开价格页，2026-12-19 快照未抓到具体数字
+- 免费额度: 以官网 / 应用内结算为准
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [hypestudio.ai](https://hypestudio.ai)
+
+### CapCut — 字节跳动 · $19.99/月
+- 官网新人: 免费档可用，注册送 200 积分
+- 能力标签: 免费起 / TikTok 原生 / 免费额度
+- 擅长: 剪辑与 AI 生成一体，TikTok 原生工作流
+- 避坑: 深度定制受模板限制，品牌方需注意数据合规
+- 定价: Pro $19.99（1,200 积分，年付 $179.99） / Ultra $79（8,645 积分） · Teams 约 $12.49/席
+- 免费额度: Free：基础剪辑与模板，注册送 200 积分
+- 近期更新: 12-18 Seedance 2.6 入口上线
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [capcut.com](https://capcut.com)
+
+### Captions — Captions · 订阅制
+- 能力标签: 移动端 / 自动字幕
+- 擅长: 移动端口播、自动字幕与眼神校正，30+ 语言配音
+- 定价: 订阅制，按功能档位
+- 免费额度: 有免费档
+- 链接: [完整评测与算账](https://aividcost.com/pricing) · [captions.ai](https://captions.ai)
+
 ### Synthesia — Synthesia · $29/月起
 - 官网新人: Basic 免费约 10 分钟/月（带水印）
 - 能力标签: 数字人 / 30+ 语言 / 免费额度
@@ -576,6 +594,15 @@ _解决单一环节的补位工具_
 - 免费额度: 有试用额度
 - 链接: [完整评测与算账](https://aividcost.com/pricing) · [d-id.com](https://d-id.com)
 
+### ElevenLabs — ElevenLabs · $6/月起
+- 官网新人: 每月 10,000 积分（非商用）
+- 能力标签: 配音标准 / 29+ 语言 / 免费额度
+- 擅长: 配音音质与音色克隆行业参照，Starter $6/月起含商用
+- 避坑: 配音按输出语言分别计费，多语种成倍消耗额度；联盟计划走 PartnerStack（Starter/Creator/Pro/Scale 前 12 个月 22% 复购，Business 11%），affUrl 占位待获批填入
+- 定价: Starter $6/月（年付 $5，30,000 积分，含商用授权与 ElevenLabs Music 商用） · Creator $22/月（121,000 积分） / Pro $99（600k） · Scale $299（1.8M） · Business $990（6M） / ElevenLabs Music API 约 $0.15/分钟
+- 免费额度: Free：每月 10,000 积分（非商用）
+- 链接: [完整评测与算账](https://aividcost.com/tools/elevenlabs/) · [elevenlabs.io](https://elevenlabs.io)
+
 ### Descript — Descript · $16/月起
 - 能力标签: 文本剪辑 / 声音克隆
 - 擅长: 改文字即改视频，声音克隆与长内容剪辑
@@ -589,19 +616,6 @@ _解决单一环节的补位工具_
 - 定价: Basic $9/月（年付，600 积分） · Standard $29/月（年付，2,200 积分） / 约 $0.013–0.015/积分；覆盖 DomoAI 2.6 / Seedance 2.6 / Kling 4.5 Preview / MiniMax H3
 - 免费额度: 快照未见明确免费档；积分可随时加购
 - 链接: [完整评测与算账](https://aividcost.com/pricing) · [domoai.app](https://domoai.app)
-
-## AI 音频与音乐（20 个站点）
-
-_AI 音乐、人声歌曲、配音与声音克隆_
-
-### ElevenLabs — ElevenLabs · $6/月起
-- 官网新人: 每月 10,000 积分（非商用）
-- 能力标签: 配音标准 / 29+ 语言 / 免费额度
-- 擅长: 配音音质与音色克隆行业参照，Starter $6/月起含商用
-- 避坑: 配音按输出语言分别计费，多语种成倍消耗额度；联盟计划走 PartnerStack（Starter/Creator/Pro/Scale 前 12 个月 22% 复购，Business 11%），affUrl 占位待获批填入
-- 定价: Starter $6/月（年付 $5，30,000 积分，含商用授权与 ElevenLabs Music 商用） · Creator $22/月（121,000 积分） / Pro $99（600k） · Scale $299（1.8M） · Business $990（6M） / ElevenLabs Music API 约 $0.15/分钟
-- 免费额度: Free：每月 10,000 积分（非商用）
-- 链接: [完整评测与算账](https://aividcost.com/tools/elevenlabs/) · [elevenlabs.io](https://elevenlabs.io)
 
 ### Suno — Suno · $10/月起
 - 官网新人: Free 每日 50 积分（7 次试用下载）
@@ -739,31 +753,6 @@ _AI 音乐、人声歌曲、配音与声音克隆_
 - 定价: 官网直订价：待核验 / Segmind：视频转音频 $0.01125/秒（音乐或音效）、$0.0225/秒（双轨） / Venice Sonilo V1.1 音效 $0.1242/分钟
 - 免费额度: 无免费档
 - 链接: [完整评测与算账](https://aividcost.com/tools/sonilo/) · [sonilo.com](https://sonilo.com)
-
-### 海绵音乐 — 字节跳动 / 抖音 · 免费（商用需授权）
-- 官网新人: 网页版免费使用（商用需授权）
-- 能力标签: 人声歌曲 / 免费试用 / 免费额度
-- 擅长: 抖音旗下网页版免费写歌（商用需授权）
-- 避坑: 抖音旗下网页版免费 AI 写歌；据 2026-06 协议报道，版权由用户与平台共同享有，个人非商用外须平台授权，平台保留独占商业开发权
-- 定价: 网页版免费使用；商用需平台授权 / 据 2026-06 协议报道：版权由用户与平台共同享有，平台保留独占商业开发权
-- 免费额度: 网页版免费使用
-- 链接: [完整评测与算账](https://aividcost.com/tools/haimian-music/) · [haimian.com](https://haimian.com)
-
-### 天工 AI 音乐 — 昆仑万维 · 待官网核验
-- 能力标签: 人声歌曲 / 待核验
-- 擅长: 昆仑万维国内版 AI 音乐（待登录核验）
-- 避坑: 昆仑万维国内版（Mureka 同集团），公开页未披露最新档位，需手机登录后核验
-- 定价: 公开页未披露最新套餐档位，需手机登录后核验
-- 免费额度: 以官网为准
-- 链接: [完整评测与算账](https://aividcost.com/tools/tiangong-ai-music/) · [music.tiangong.cn](https://music.tiangong.cn)
-
-### 魔音工坊 — 魔音工坊 · 约 ¥48/月起
-- 能力标签: 短视频配音 / 待核验
-- 擅长: 短视频与有声书配音，约 ¥48/月起
-- 避坑: 短视频/有声书配音平台；价格来自 2026-06 第三方评测，官网具体分档与音色解锁门槛待登录复核
-- 定价: 短视频 / 有声书配音平台；价格来自 2026-06 第三方评测 / 官网具体分档与音色解锁门槛待登录复核
-- 免费额度: 以官网为准
-- 链接: [完整评测与算账](https://aividcost.com/tools/moyin/) · [moyin.com](https://moyin.com)
 
 没有匹配的站点。换个筛选条件或关键词试试。
 

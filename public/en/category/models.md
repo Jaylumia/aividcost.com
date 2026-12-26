@@ -9,6 +9,40 @@ checked: 2026-12-19
 
 Foundation engines that generate footage; they do not assemble a drama. **28** tools in this layer.
 
+### WaveSpeedAI — WaveSpeedAI · From $0.045/s
+- Site Perk: Free tools without sign-up
+- Tags: Wan 3.0 / Seedance 2.6 / Free tier
+- Strength: Per-second API billing across Wan 3.0, MAGI-2 and Seedance 2.6, no subscription
+- Watch out: API/developer-oriented; no full timeline editing
+- Pricing: Per-second API: Wan 3.0 $0.045/s · MAGI-2 $0.08/s · Seedance 2.6 Flash $0.144/s · Seedance 2.6 $0.342/s
+- Free tier: Free tools without sign-up
+- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/wavespeed-ai/) · [wavespeed.ai](https://wavespeed.ai/?ref=zhe)
+
+### Pollo AI — Pollo · From $15/mo
+- Site Perk: Free credits available
+- Tags: Free tier
+- Strength: One-stop multi-model aggregator with flexible plans
+- Watch out: Aggregator pricing runs above direct and promos fluctuate; subscription credits do not roll over
+- Pricing: Lite $15/mo (annual $12, 400 credits) · Pro $29/mo (800) · Ultra $129/mo (5,000); Seedance 2.6 and Kling 4.5 Preview live; subscription credits do not roll over. EU checkout bills in EUR at local equivalent rates
+- Free tier: Free: 20 credits
+- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [pollo.ai](https://pollo.ai?ref=mtnlnwe)
+
+### getimg.ai — getimg.ai · From $15/mo
+- Site Perk: Free trial credits
+- Tags: Veo 3.1 / Free tier
+- Strength: A full video model roster (Veo 3.1 / Kling / Seedance / Wan / H3) on one plan
+- Watch out: Entry covers only selected models; the full roster starts at Core $35/mo
+- Pricing: Entry $15/mo (8,000 credits; selected models) · Core $35/mo (19,000; all models) · Plus $79/mo (42,500) · Ultra $199/mo (107,500); Veo 3.1, Kling, Seedance, Wan, MiniMax H3
+- Free tier: Free trial credits
+- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/getimg-ai/) · [getimg.ai](https://refer.getimg.ai/zhe-li)
+
+### Higgsfield — Higgsfield AI · $9/mo
+- Tags: Soul ID
+- Strength: 30+ models on one bill, Soul ID identity lock, Cinema Studio camera control
+- Pricing: Basic $9 (120 credits, yearly) · Plus $49/mo (yearly $25, 1,000) · Ultra $129/mo (yearly $45, 3,000)
+- Free tier: Credits by tier
+- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/higgsfield/) · [higgsfield.ai](https://higgsfield.ai?fpr=zhe-e39986)
+
 ### Runway — Runway AI · $15/mo
 - Site Perk: Free tier: 125 credits once
 - Tags: Gen-4.5 / Aleph 2.0 / Free tier
@@ -89,13 +123,6 @@ Foundation engines that generate footage; they do not assemble a drama. **28** t
 - Recent update: 12-16 Muse Video 2 and Muse Image 2 launched
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [muse.ai](https://muse.ai)
 
-### Higgsfield — Higgsfield AI · $9/mo
-- Tags: Soul ID
-- Strength: 30+ models on one bill, Soul ID identity lock, Cinema Studio camera control
-- Pricing: Basic $9 (120 credits, yearly) · Plus $49/mo (yearly $25, 1,000) · Ultra $129/mo (yearly $45, 3,000)
-- Free tier: Credits by tier
-- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/higgsfield/) · [higgsfield.ai](https://higgsfield.ai)
-
 ### Krea — Krea AI · From $9/mo
 - Site Perk: 100 compute units per day
 - Tags: Free tier
@@ -114,15 +141,6 @@ Foundation engines that generate footage; they do not assemble a drama. **28** t
 - Free tier: 20 sign-in credits + daily check-in (up to ~100/week); free engine without an account (watermarked)
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [kavel.ai](https://www.kavel.ai)
 
-### WaveSpeedAI — WaveSpeedAI · From $0.045/s
-- Site Perk: Free tools without sign-up
-- Tags: Wan 3.0 / Seedance 2.6 / Free tier
-- Strength: Per-second API billing across Wan 3.0, MAGI-2 and Seedance 2.6, no subscription
-- Watch out: API/developer-oriented; no full timeline editing
-- Pricing: Per-second API: Wan 3.0 $0.045/s · MAGI-2 $0.08/s · Seedance 2.6 Flash $0.144/s · Seedance 2.6 $0.342/s
-- Free tier: Free tools without sign-up
-- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/wavespeed-ai/) · [wavespeed.ai](https://wavespeed.ai)
-
 ### OpenArt — OpenArt · From $14/mo
 - Site Perk: Free trial available
 - Tags: Free tier
@@ -131,15 +149,6 @@ Foundation engines that generate footage; they do not assemble a drama. **28** t
 - Pricing: Starter $14/mo (4,000 credits; annual-billed ≈ $13) · Plus $34/mo (12,000; ≈ $26) · Pro $56/mo (24,000; ≈ $36) · Wonder $240/mo (106,000; ≈ $151); commercial rights from Plus
 - Free tier: Free trial available
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/openart/) · [openart.ai](https://openart.ai)
-
-### getimg.ai — getimg.ai · From $15/mo
-- Site Perk: Free trial credits
-- Tags: Veo 3.1 / Free tier
-- Strength: A full video model roster (Veo 3.1 / Kling / Seedance / Wan / H3) on one plan
-- Watch out: Entry covers only selected models; the full roster starts at Core $35/mo
-- Pricing: Entry $15/mo (8,000 credits; selected models) · Core $35/mo (19,000; all models) · Plus $79/mo (42,500) · Ultra $199/mo (107,500); Veo 3.1, Kling, Seedance, Wan, MiniMax H3
-- Free tier: Free trial credits
-- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/getimg-ai/) · [getimg.ai](https://getimg.ai)
 
 ### Adobe Firefly Video — Adobe · Credit-based
 - Strength: Licensed-data training for commercial safety, runs inside Premiere
@@ -152,15 +161,6 @@ Foundation engines that generate footage; they do not assemble a drama. **28** t
 - Pricing: Premium $20/mo · Premium+ $45/mo · Pro $110/mo
 - Free tier: Credits valid for 1 year, no monthly reset
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [magnific.ai](https://magnific.ai)
-
-### Pollo AI — Pollo · From $15/mo
-- Site Perk: Free credits available
-- Tags: Free tier
-- Strength: One-stop multi-model aggregator with flexible plans
-- Watch out: Aggregator pricing runs above direct and promos fluctuate; subscription credits do not roll over
-- Pricing: Lite $15/mo (annual $12, 400 credits) · Pro $29/mo (800) · Ultra $129/mo (5,000); Seedance 2.6 and Kling 4.5 Preview live; subscription credits do not roll over. EU checkout bills in EUR at local equivalent rates
-- Free tier: Free: 20 credits
-- Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [pollo.ai](https://pollo.ai)
 
 ### 通义万相 — Alibaba · API from $0.05/s
 - Tags: Wan 3.0 / API
@@ -240,7 +240,7 @@ Foundation engines that generate footage; they do not assemble a drama. **28** t
 
 ## Keep reading
 
-[All 91 tools →](https://aividcost.com/en/) [Pricing comparison →](https://aividcost.com/en/pricing) [Seedance hub →](https://aividcost.com/en/seedance/) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack)
+[All 92 tools →](https://aividcost.com/en/) [Pricing comparison →](https://aividcost.com/en/pricing) [Seedance hub →](https://aividcost.com/en/seedance/) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack)
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.

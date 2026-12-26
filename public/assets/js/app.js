@@ -147,6 +147,10 @@
         if (state.sort === "rec") {
           var aa = a.getAttribute("data-aff") === "1" ? 0 : 1, ab = b.getAttribute("data-aff") === "1" ? 0 : 1;
           if (aa !== ab) return aa - ab;
+          if (aa === 0) {
+            var ra = numOf(a.getAttribute("data-affr"), 99), rb = numOf(b.getAttribute("data-affr"), 99);
+            if (ra !== rb) return ra - rb;
+          }
           var pa = a.getAttribute("data-sponsored") === "1" ? 0 : 1, pb = b.getAttribute("data-sponsored") === "1" ? 0 : 1;
           if (pa !== pb) return pa - pb;
         } else if (state.sort === "price") {
@@ -173,9 +177,17 @@
     if (!lt) return;
     var name = state.cat === "all" ? (lang === "zh" ? "全部工具" : "All tools") : "";
     if (state.cat !== "all") {
-      var sec = $('#sections [data-sec="' + state.cat + '"]');
-      var h = sec ? sec.querySelector(".sec-hd h2") : null;
-      name = h ? h.textContent.trim() : "";
+      var sbItem = $('.sb-item[data-f="cat"][data-v="' + state.cat + '"]');
+      if (sbItem) name = sbItem.getAttribute("data-tip") || "";
+      if (!name) {
+        var sbLabel = sbItem ? sbItem.querySelector(".sb-label") : null;
+        if (sbLabel) name = sbLabel.textContent.trim();
+      }
+      if (!name) {
+        var sec = $('#sections [data-sec="' + state.cat + '"]');
+        var h = sec ? sec.querySelector(".sec-hd h2") : null;
+        name = h ? h.textContent.trim() : "";
+      }
     }
     var vis = $$("#sections .card:not(.is-hidden)").length;
     lt.innerHTML = esc(name) + ' <span class="lt-n">· ' + vis + "</span>";
