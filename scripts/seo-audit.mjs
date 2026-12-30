@@ -269,7 +269,8 @@ const requiredUrls = [
   `${DOMAIN}/en/pricing/ai-music/`,
   `${DOMAIN}/en/alternatives/elevenlabs/`,
   `${DOMAIN}/en/alternatives/suno/`,
-  `${DOMAIN}/en/alternatives/udio/`
+  `${DOMAIN}/en/alternatives/udio/`,
+  `${DOMAIN}/en/vs/seedance-vs-kling`
 ];
 for (const reqUrl of requiredUrls) {
   if (!allPageUrls.has(reqUrl)) fixes.push(`[FIX] 缺少目标页面: ${reqUrl}`);
@@ -281,6 +282,69 @@ for (const lang of ["zh", "en"]) {
     if (targets.size > 1) {
       fixes.push(`[FIX] 锚文本蚕食(${lang}): "${anchor}" 同时指向了 ${[...targets].join(" 和 ")}`);
     }
+  }
+}
+
+// 4. 泄露熔断（P0）：未解析模板占位 ${ 与内部联盟备注不得出现在任何公开产物
+{
+  const SKIP_DIRS = new Set(["node_modules", ".git", "functions", "scripts", "src", "assets"]);
+  const leakExt = /\.(html|md|txt|json|xml)$/i;
+  const artifactFiles = [];
+  (function walk(dir) {
+    for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+      if (entry.isDirectory()) { if (!SKIP_DIRS.has(entry.name)) walk(path.join(dir, entry.name)); continue; }
+      const full = path.join(dir, entry.name);
+      if (entry.isFile() && (leakExt.test(entry.name) || entry.name === "api-catalog")) artifactFiles.push(full);
+    }
+  })(SITE_ROOT);
+  const LEAKS = [
+    { re: /\$\{/, label: "未解析模板占位 ${" },
+    { re: /affUrl/i, label: "affUrl" },
+    { re: /\bPartnerStack\b/i, label: "PartnerStack" },
+    { re: /待获批/, label: "待获批" },
+    { re: /slot reserved/i, label: "slot reserved" },
+    { re: /\bplaceholder\b(?!\s*=)/i, label: "placeholder" },
+    { re: /占位/, label: "占位" },
+    { re: /\b\d{1,2}%\s*(?:recurring|复购)/i, label: "联盟佣金比例" },
+    { re: /recurring affiliate/i, label: "recurring affiliate" },
+    { re: /affiliate (?:slot|pending|programme runs)/i, label: "affiliate 内部备注" },
+    { re: /pending approval/i, label: "pending approval" }
+  ];
+  let leakHits = 0;
+  for (const f of artifactFiles) {
+    const text = fs.readFileSync(f, "utf8");
+    for (const { re, label } of LEAKS) {
+      const m = re.exec(text);
+      if (!m) continue;
+      leakHits++;
+      const i = m.index;
+      const ctx = text.slice(Math.max(0, i - 35), i + m[0].length + 35).replace(/\s+/g, " ");
+      fixes.push(`[FIX] 敏感内容泄露(${label}): ${path.relative(SITE_ROOT, f).split(path.sep).join("/")} → …${ctx}…`);
+      break;
+    }
+  }
+  if (leakHits === 0) console.log(`\n=== 泄露检查: ${artifactFiles.length} 个公开产物文件，0 处 ${"$"}{ 占位 / 0 处内部联盟备注 ===`);
+
+  // 4b. E-E-A-T / GEO 结构护栏：Direct Answer、Organization、专题页 dateModified
+  const detailHtml = htmlFiles.filter(f => /[\\/](en[\\/])?tools[\\/][a-z0-9-]+[\\/]index\.html$/.test(f));
+  for (const f of detailHtml) {
+    const html = fs.readFileSync(f, "utf8");
+    if (!/data-direct-answer/.test(html)) fixes.push(`[FIX] ${fileToUrl(f)} 缺少 Direct Answer 块`);
+    if (!/"dateModified"\s*:\s*"2026-\d{2}-\d{2}"/.test(html)) fixes.push(`[FIX] ${fileToUrl(f)} JSON-LD 缺少 dateModified`);
+  }
+  for (const f of [path.join(SITE_ROOT, "index.html"), path.join(SITE_ROOT, "en", "index.html")]) {
+    if (fs.existsSync(f) && !/"@type":\s*"Organization"/.test(fs.readFileSync(f, "utf8"))) fixes.push(`[FIX] ${fileToUrl(f)} 首页 JSON-LD 缺少 Organization`);
+  }
+  const datedRel = [
+    "pricing.html", "en/pricing.html", "en/vs/seedance-vs-kling.html", "en/alternatives/runway-alternatives.html",
+    "seedance/index.html", "seedance/2-6/index.html", "seedance/3-0/index.html", "seedance/2-5/index.html", "seedance/2-0/index.html",
+    "en/seedance/index.html", "en/seedance/2-6/index.html", "en/seedance/3-0/index.html", "en/seedance/2-5/index.html", "en/seedance/2-0/index.html",
+    ...["en/pricing/elevenlabs", "en/pricing/tts-api", "en/pricing/ai-music", "en/alternatives/elevenlabs", "en/alternatives/suno", "en/alternatives/udio"].map(d => d + "/index.html")
+  ];
+  for (const rel of datedRel) {
+    const f = path.join(SITE_ROOT, rel);
+    if (!fs.existsSync(f)) continue;
+    if (!/"dateModified"\s*:\s*"2026-\d{2}-\d{2}"/.test(fs.readFileSync(f, "utf8"))) fixes.push(`[FIX] ${fileToUrl(f)} 专题/价格页 JSON-LD 缺少 dateModified`);
   }
 }
 

@@ -11,7 +11,7 @@ checked: 2026-12-19
 
 Seedance 2.5 is ByteDance Seed's video model released Jul 31, 2026: up to 30s per generation, up to 50 references and native synchronized audio. After Seedance 2.6 launched on Dec 16 it became the previous generation, but it remains callable through official APIs and some partner canvases.
 
-Available · 30s output · Token-billed · Previous version
+Available · 30s output · Token-billed · Previous version · Checked 2026-12-19
 
 ## Key facts
 

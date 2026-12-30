@@ -1,5 +1,5 @@
 ---
-title: "Stable Audio: pricing, free tier and who it is (not) for - aividcost"
+title: "Stable Audio 2026: $12/mo, Instrumental & SFX | aividcost"
 canonical: https://aividcost.com/en/tools/stable-audio/
 lang: en
 checked: 2026-12-19
@@ -9,7 +9,9 @@ checked: 2026-12-19
 
 Stability's instrumental and SFX generator: Solo $12/mo (660 credits, ~250 tracks up to 3 min).
 
-Audio & Music · Stability AI · Price From $12/mo · Verified · Checked ${CHK}
+**Direct answer:**Stable Audio starts at $12/mo; no permanent free tier (No free tier); best for game sfx (checked 2026-12-21).
+
+Audio & Music · Stability AI · Price From $12/mo · Verified · Checked 2026-12-21
 
 - **Pricing**: From $12/mo
 - **Free tier**: No free tier
@@ -35,7 +37,7 @@ Stable Audio sits in the "Audio & Music" layer: Game SFX, podcast beds, ambient 
 - **Best for**: Game SFX, podcast beds, ambient short-film score
 - **Not for**: Songs with sung lyrics
 - **Official site**: stableaudio.com
-- **Last checked**: ${CHK}
+- **Last checked**: 2026-12-21
 
 [Visit official site ↗](https://stableaudio.com) [Compare per-second cost →](https://aividcost.com/en/pricing)
 
@@ -51,15 +53,27 @@ Stable Audio sits in the "Audio & Music" layer: Game SFX, podcast beds, ambient 
 
 #### How much does Stable Audio cost?
 
-Solo $12/mo (660 credits, ~250 tracks up to 3 min) Session $30/mo · Producer $90/mo · Studio $199/mo. Free tier: No free tier.
+Solo $12/mo (660 credits, ~250 tracks up to 3 min) Session $30/mo · Producer $90/mo · Studio $199/mo. Free tier: No free tier. (checked 2026-12-21)
 
-#### What is Stable Audio best for?
+#### Can I use Stable Audio commercially on the free tier?
+
+There is no free tier (No free tier); commercial use requires a paid plan under the vendor's licence terms. (checked 2026-12-21)
+
+#### How much can I use Stable Audio for free?
+
+There is no permanent free tier. Choose a paid plan for regular use.
+
+#### Does Stable Audio have a public API, and how is it billed?
+
+No standalone public API price is listed; billing runs through subscriptions or credits. Confirm developer or enterprise API terms with the vendor (checked 2026-12-21).
+
+#### What should I watch out for with Stable Audio?
+
+Solo $12/mo (660 credits, ~250 tracks up to 3 min); Session $30, Producer $90, Studio $199; built for instrumentals and ambient SFX, not lyric vocals (checked 2026-12-21)
+
+#### What is Stable Audio best for, and what is it not for?
 
 Best for: Game SFX, podcast beds, ambient short-film score. Not for: Songs with sung lyrics.
-
-#### What is the official site for Stable Audio?
-
-stableaudio.com. Link tested reachable.
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.

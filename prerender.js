@@ -14,6 +14,7 @@ require(path.join(dir, "content-en.js"));
 require(path.join(dir, "data", "sponsors.js"));
 const wb = require(path.join(dir, "workbench-lib.js"));
 const { cleanHtml } = require(path.join(dir, "clean-urls.js"));
+const { assertClean } = require(path.join(dir, "guard.js"));
 const SITES = window.SITES;
 const CATS = window.CATS;
 const SCENES = window.SCENES || [];
@@ -132,7 +133,7 @@ html = html.replace(/<meta property="og:description" content="[^"]*">/, `<meta p
 html = html.replace(/<meta name="twitter:description" content="[^"]*">/, `<meta name="twitter:description" content="${SITES.length} 个 AI 视频创作平台，国内 + 海外，带报价与核验状态。">`);
 html = html.replace(/"description": "收录 \d+ 个国内外 AI 视频创作平台[^"]*"/, `"description": "收录 ${SITES.length} 个国内外 AI 视频创作平台，含真实报价与链接核验状态。"`);
 
-// JSON-LD 的 ItemList 从 data.js 重建，避免新增站点后结构化数据与页面卡片脱节
+// JSON-LD 的 ItemList 从 data.js 重建，避免新增站点后结构化数据与页面卡片脱节；同时补齐 Organization 节点
 html = html.replace(/(<script type="application\/ld\+json">)([\s\S]*?)(<\/script>)/g, (all, open, body, close) => {
   if (!body.includes('"ItemList"')) return all;
   const graph = JSON.parse(body);
@@ -146,10 +147,27 @@ html = html.replace(/(<script type="application\/ld\+json">)([\s\S]*?)(<\/script
     position: i + 1,
     item: { "@type": "SoftwareApplication", name: s.n, applicationCategory: "MultimediaApplication", operatingSystem: "Web", url: "https://" + s.u }
   }));
+  if (!nodes.some(o => o["@type"] === "Organization")) {
+    nodes.unshift({
+      "@type": "Organization",
+      "@id": "https://aividcost.com/#organization",
+      "name": "aividcost",
+      "url": "https://aividcost.com/",
+      "logo": { "@type": "ImageObject", "url": "https://aividcost.com/favicon.svg" },
+      "email": "hello@aividcost.com",
+      "description": "中英双语 AI 视频与音频创作工具目录：人工核对单秒 / 按首 / 每千字符定价、免费额度、API 计费与避坑说明。"
+    });
+  }
   return open + "\n" + JSON.stringify(graph, null, 1) + "\n" + close;
 });
 
-fs.writeFileSync(path.join(dir, "public", "index.html"), cleanHtml(html), "utf8");
-// 同步一份 data.js 到站点根，供首页脚本与 ⌘K 读取（源文件在仓库根，public/ 才是部署目录）
-fs.copyFileSync(path.join(dir, "data.js"), path.join(dir, "public", "data.js"));
+const finalHtml = cleanHtml(html);
+assertClean("index.html", finalHtml);
+fs.writeFileSync(path.join(dir, "public", "index.html"), finalHtml, "utf8");
+// 同步一份脱敏 data.js 到站点根，供首页脚本与 ⌘K 读取（源文件在仓库根，public/ 才是部署目录）
+// 去掉联盟内部字段（affUrl / affApproved），客户端渲染只依赖 data-aff 属性与 search-index 的 "a" 字段。
+const publicData = fs.readFileSync(path.join(dir, "data.js"), "utf8")
+  .replace(/,\s*(?:affUrl|affApproved|"affUrl"|"affApproved")\s*:\s*(?:"[^"]*"|true|false)/g, "");
+assertClean("public/data.js", publicData);
+fs.writeFileSync(path.join(dir, "public", "data.js"), publicData, "utf8");
 console.log("prerendered:", SITES.length, "sites;", html.length, "bytes");

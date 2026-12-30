@@ -1,5 +1,5 @@
 ---
-title: "WaveSpeedAI: pricing, free tier and who it is (not) for - aividcost"
+title: "WaveSpeedAI 2026: $0.045/s, Per-second model API | aividcost"
 canonical: https://aividcost.com/en/tools/wavespeed-ai/
 lang: en
 checked: 2026-12-19
@@ -9,7 +9,9 @@ checked: 2026-12-19
 
 Per-second model API: Wan 3.0 $0.045/s, MAGI-2 $0.08/s, Seedance 2.6 Flash $0.144/s and Seedance 2.6 $0.342/s; free tools need no sign-up.
 
-Video Generation Models · WaveSpeedAI · Price From $0.045/s · Verified · Checked ${CHK}
+**Direct answer:**WaveSpeedAI starts at $0.045/s; free tier: Free tools without sign-up; best for developers and teams calling video models at volume or embedding them into products (checked 2026-12-19).
+
+Video Generation Models · WaveSpeedAI · Price From $0.045/s · Verified · Checked 2026-12-19
 
 - **Pricing**: From $0.045/s
 - **Free tier**: Free tools without sign-up
@@ -35,7 +37,7 @@ WaveSpeedAI sits in the "Video Generation Models" layer: Developers and teams ca
 - **Best for**: Developers and teams calling video models at volume or embedding them into products
 - **Not for**: Teams that want a full timeline editor and episode management
 - **Official site**: wavespeed.ai
-- **Last checked**: ${CHK}
+- **Last checked**: 2026-12-19
 
 [Visit official site ↗](https://wavespeed.ai/?ref=zhe) [Compare per-second cost →](https://aividcost.com/en/pricing)
 
@@ -47,15 +49,27 @@ WaveSpeedAI sits in the "Video Generation Models" layer: Developers and teams ca
 
 #### How much does WaveSpeedAI cost?
 
-Per-second API: Wan 3.0 $0.045/s · MAGI-2 $0.08/s · Seedance 2.6 Flash $0.144/s · Seedance 2.6 $0.342/s. Free tier: Free tools without sign-up.
+Per-second API: Wan 3.0 $0.045/s · MAGI-2 $0.08/s · Seedance 2.6 Flash $0.144/s · Seedance 2.6 $0.342/s. Free tier: Free tools without sign-up. (checked 2026-12-19)
 
-#### What is WaveSpeedAI best for?
+#### Can I use WaveSpeedAI commercially on the free tier?
+
+Free tier: Free tools without sign-up. Commercial rights and export limits follow the vendor's current terms. (checked 2026-12-19)
+
+#### How much can I use WaveSpeedAI for free?
+
+Free allowance: Free tools without sign-up. Checked 2026-12-19.
+
+#### Does WaveSpeedAI have a public API, and how is it billed?
+
+Public details: Per-second API: Wan 3.0 $0.045/s · MAGI-2 $0.08/s · Seedance 2.6 Flash $0.144/s · Seedance 2.6 $0.342/s; Per-second model API: Wan 3.0 $0.045/s, MAGI-2 $0.08/s, Seedance 2.6 Flash $0.144/s and Seedance 2.6 $0.342/s. Confirm volume tiers and billing on the vendor's developer page (checked 2026-12-19).
+
+#### What should I watch out for with WaveSpeedAI?
+
+API/developer-oriented; no full timeline editing (checked 2026-12-19)
+
+#### What is WaveSpeedAI best for, and what is it not for?
 
 Best for: Developers and teams calling video models at volume or embedding them into products. Not for: Teams that want a full timeline editor and episode management.
-
-#### What is the official site for WaveSpeedAI?
-
-wavespeed.ai. Link tested reachable.
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.

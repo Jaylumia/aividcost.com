@@ -44,6 +44,8 @@ Short answer: at published 2026 rates a 10-second AI video costs about $0.50–$
 
 Direct from the model owner's API: no router markup. Where a model supports edit or extend, input video is billed on top of output.
 
+**Seedance or Kling?** Both are in the table above; for output length, audio and per-clip cost side by side, [See the full Seedance vs Kling price comparison →](https://aividcost.com/en/vs/seedance-vs-kling)
+
 ## 2. Third-party routers and aggregators
 
 | Platform | Model | Price | Versus official | Checked |

@@ -21,6 +21,7 @@ const PRICE = require(path.join(dir, "price-data.js"));
 const makeCard = require(path.join(dir, "card-lib.js"));
 const wb = require(path.join(dir, "workbench-lib.js"));
 const { cleanHtml } = require(path.join(dir, "clean-urls.js"));
+const { assertClean } = require(path.join(dir, "guard.js"));
 const { GUIDES: AUDIO_GUIDES, renderGuide: renderAudioGuide } = require(path.join(dir, "audio-guides.js"));
 
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -214,7 +215,7 @@ ${wb.sponsorDialogHTML(p.lang)}
 }
 
 
-function write(p, html) { fs.mkdirSync(path.dirname(path.join(dir, "public", p)), { recursive: true }); fs.writeFileSync(path.join(dir, "public", p), cleanHtml(html), "utf8"); out.push(p); }
+function write(p, html) { const clean = cleanHtml(html); assertClean(p, clean); fs.mkdirSync(path.dirname(path.join(dir, "public", p)), { recursive: true }); fs.writeFileSync(path.join(dir, "public", p), clean, "utf8"); out.push(p); }
 const out = [];
 function build(p) { write(p.path, shell(p, p.body(p.pre || "../".repeat(p.path.split("/").length - 1)), p.pre || "../".repeat(p.path.split("/").length - 1))); }
 
@@ -279,6 +280,7 @@ ${T.versions.map(v => `<tr><td><b>${esc(v[0])}</b></td><td class="num">${esc(v[1
 ${T.where.map(w => `<tr><td><b>${esc(w[0])}</b></td><td>${esc(w[1])}</td></tr>`).join("")}
 </tbody></table></div></section>
 <section><h2>${isZh ? "同价位替代" : "Same-budget alternatives"}</h2><p>${esc(T.alt)}</p>
+${!isZh ? `<p class="note">Kling is the closest subscription-first rival. <a href="${pre}en/vs/seedance-vs-kling">See the full Seedance vs Kling price comparison →</a></p>` : `<p class="note">英文深度对比：<a href="${pre}en/vs/seedance-vs-kling">Seedance vs Kling 英文定价对比</a>（英文深度对比）· <a href="${pre}en/seedance/2-6/">Seedance 2.6 英文定价专题</a>（英文深度对比）</p>`}
 <div class="rel"><a href="${pre}${isZh ? "tools/kling-ai/" : "en/tools/kling-ai/"}">Kling 4.5 Preview</a><a href="${pre}${isZh ? "tools/runway/" : "en/tools/runway/"}">Runway</a><a href="${pre}${isZh ? "tools/jimeng/" : "en/tools/jimeng/"}">${isZh ? "即梦" : "Jimeng"}</a><a href="${sLink(lang, pre, "2-0.html")}">Seedance 2.0</a></div></section>
 <section><h2>FAQ</h2><div class="faq">${T.faq.map(q => `<details><summary>${esc(q[0])}</summary><p>${esc(q[1])}</p></details>`).join("")}</div></section>`;
 }
@@ -298,6 +300,7 @@ ${T.rows.map(r => `<tr><td><b>${esc(r[0])}</b></td><td>${esc(r[1])}</td><td>${es
 <section><h2>${isZh ? "相对 2.5 的主要变化" : "What changed from 2.5"}</h2>
 <ul style="margin:8px 0;padding-left:18px;color:var(--tx-2);line-height:1.85">${T.changes.map(c => `<li>${esc(c)}</li>`).join("")}</ul></section>
 <section><h2>${isZh ? "一集 3 分钟要多少钱" : "What a 3-minute episode costs"}</h2><p>${esc(T.episode)}</p>
+${!isZh ? `<p class="note">Deciding between Seedance 2.6 and its subscription-first rival? <a href="${pre}en/vs/seedance-vs-kling">See the full Seedance vs Kling price comparison →</a></p>` : `<p class="note">英文深度对比：<a href="${pre}en/vs/seedance-vs-kling">Seedance vs Kling 英文定价对比</a>（英文深度对比）· <a href="${pre}en/tools/jimeng/">Jimeng 英文详情页</a>（英文深度对比）</p>`}
 <div class="note"><b>${isZh ? "工作流建议：" : "Workflow tips:"}</b> ${T.tips.map(esc).join(isZh ? " " : " ")}</div>
 <div class="cta"><a class="btn" href="${pre}${isZh ? "pricing.html" : "en/pricing.html"}">${isZh ? "完整价格对照与测算 →" : "Full pricing table and calculator →"}</a><a class="btn ghost" href="${sLink(lang, pre, "2-5.html")}">${isZh ? "对比 Seedance 2.5" : "Compare Seedance 2.5"}</a></div></section>
 <section id="sources"><h2>${isZh ? "已核验来源与各渠道报价" : "Verified sources & channel rates"}</h2>
@@ -340,7 +343,7 @@ function seedanceVersion(lang, pre, ver) {
 <header class="hero"><div class="note" style="margin-top:0"><b>${isZh ? "2.6 已发布：" : "2.6 is out:"}</b> ${isZh ? "2026-12-16 发布旗舰版与 2.6 Flash，取消 480p，旗舰版支持原生 4K；国内刊例价与 2.5 持平。" : "Released Dec 16, 2026 with a flagship and 2.6 Flash; 480p is dropped and the flagship adds native 4K; the 480p-free lineup is priced from ~$0.102/s (Flash 720p) to ~$1.011/s (flagship 4K)."} <a href="${sLink(lang, pre, "2-6.html")}"><b>${isZh ? "查看 Seedance 2.6 →" : "See Seedance 2.6 →"}</b></a></div>
 <h1>${isZh ? "Seedance 2.5 是什么？价格、入口与 2.0 对比" : "Seedance 2.5: price, API access and 2.6 comparison"}</h1>
 <p class="lead">${esc(S.lead)}</p>
-<div class="meta"><span class="tag ok">${isZh ? "在运行" : "Available"}</span><span class="tag">${isZh ? "30 秒直出" : "30s output"}</span><span class="tag">${isZh ? "按 token 计费" : "Token-billed"}</span><span class="tag">${isZh ? "上一代版本" : "Previous version"}</span></div></header>
+<div class="meta"><span class="tag ok">${isZh ? "在运行" : "Available"}</span><span class="tag">${isZh ? "30 秒直出" : "30s output"}</span><span class="tag">${isZh ? "按 token 计费" : "Token-billed"}</span><span class="tag">${isZh ? "上一代版本" : "Previous version"}</span><span class="tag">${isZh ? "核对 2026-12-19" : "Checked 2026-12-19"}</span></div></header>
 <section><h2>${isZh ? "关键参数" : "Key facts"}</h2>
 <div style="overflow-x:auto"><table><tr><td>${isZh ? "厂商" : "Vendor"}</td><td><b>${isZh ? "字节跳动 Seed" : "ByteDance Seed"}</b></td></tr>
 <tr><td>${isZh ? "单次时长" : "Clip length"}</td><td>30 ${isZh ? "秒" : "seconds"}</td></tr>
@@ -371,7 +374,7 @@ ${S.tableRows.map(r => `<tr><td><b>${esc(r[0])}</b></td><td>${esc(r[1])}</td><td
 <nav class="crumb"><a href="${pre}${isZh ? "index.html" : "en/index.html"}">${isZh ? "首页" : "Home"}</a> / <a href="${sLink(lang, pre, "index.html")}">Seedance</a> / <span>2.0</span></nav>
 <header class="hero"><div class="note" style="margin-top:0"><b>${isZh ? "注意：" : "Note:"}</b> ${isZh ? "2.6 已发布（12-16 发布、12-18 上线 API），当前最新版本。" : "2.6 is out (released Dec 16, API live Dec 18) and is the current version."} <a href="${sLink(lang, pre, "2-6.html")}"><b>${isZh ? "查看 Seedance 2.6 →" : "See Seedance 2.6 →"}</b></a></div>
 <h1>Seedance 2.0${isZh ? "：已进入维护期的旧版本" : ": the previous version, kept for reference"}</h1>
-<p class="lead">${isZh ? "2026 年 2 月 12 日发布，统一多模态音视频架构，单次生成 15 秒带原生音频的多镜头视频，最多 9 张图片、3 段视频和 3 段音频作为参考。" : "Released Feb 12, 2026 with a unified multimodal audio-video architecture: 15s multi-shot clips with native audio, up to 9 images, 3 videos and 3 audio references."}</p></header>
+<p class="lead">${isZh ? "2026 年 2 月 12 日发布，统一多模态音视频架构，单次生成 15 秒带原生音频的多镜头视频，最多 9 张图片、3 段视频和 3 段音频作为参考。" : "Released Feb 12, 2026 with a unified multimodal audio-video architecture: 15s multi-shot clips with native audio, up to 9 images, 3 videos and 3 audio references."}</p><div class="meta"><span class="tag">${isZh ? "旧版存档" : "Legacy archive"}</span><span class="tag">${isZh ? "核对 2026-12-19" : "Checked 2026-12-19"}</span></div></header>
 <section><h2>${isZh ? "保留此页的原因" : "Why this page is retained"}</h2><p>${isZh ? "仍有用户查询 Seedance 2.0 的参数与历史价格。本页保留原始信息以便对照版本差异；新项目建议使用 2.6。" : "Users still look up Seedance 2.0 specifications and earlier pricing. Original information is kept here for version comparison; new projects should use 2.6."}</p></section>
 <section><div class="rel"><a href="${sLink(lang, pre, "2-6.html")}">→ Seedance 2.6</a><a href="${sLink(lang, pre, "2-5.html")}">Seedance 2.5</a><a href="${sLink(lang, pre, "index.html")}">${isZh ? "Seedance 总览" : "Seedance hub"}</a></div></section>`;
 }
@@ -380,14 +383,19 @@ ${S.tableRows.map(r => `<tr><td><b>${esc(r[0])}</b></td><td>${esc(r[1])}</td><td
   build({ lang, path: pth, og: "seedance", alt: { zh: "seedance/index.html", en: "en/seedance/index.html" },
     title: lang === "zh" ? "Seedance 是什么？2.6 / 3.0 版本、价格与入口（2026）｜aividcost" : "Seedance: 2.6, 3.0 and version pricing (2026) | aividcost",
     desc: lang === "zh" ? "Seedance 是字节跳动 Seed 的视频模型：1.0→2.0→2.5→2.6，3.0 预计 2027 年初。2.6 旗舰版 720p ¥1.5/秒、1080p ¥3.7/秒、4K ¥6.0/秒；Flash ¥0.6/¥1.2，含入口与替代。" : "Seedance by ByteDance Seed: 1.0 to 2.6, with 3.0 expected in early 2027. Seedance 2.6 Flash from about $0.102/s (720p) and flagship 720p ~$0.253/s, 1080p ~$0.622/s, 4K ~$1.011/s; access routes and alternatives.",
-    jsonld: [{ "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": PAGES.seedance[lang].faq.map(f => ({ "@type": "Question", "name": f[0], "acceptedAnswer": { "@type": "Answer", "text": f[1] } })) }],
+    jsonld: [
+      { "@context": "https://schema.org", "@type": "WebPage", "name": "Seedance", "url": DOM + "/" + (lang === "zh" ? "seedance/" : "en/seedance/"), "inLanguage": lang === "zh" ? "zh-CN" : "en", "dateModified": "2026-12-19", "isPartOf": { "@id": DOM + (lang === "zh" ? "/#website" : "/en/#website") } },
+      { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": PAGES.seedance[lang].faq.map(f => ({ "@type": "Question", "name": f[0], "acceptedAnswer": { "@type": "Answer", "text": f[1] } })) }
+    ],
     body: () => seedanceHub(lang, pre) });
 
   const vpre = "../".repeat(depth + 1);
   // Seedance 版本页为目录首页：/seedance/2-6/、/en/seedance/2-6/（唯一规范 URL 带尾斜杠）
   function verBuild(ver, title, desc, jsonld, fn) {
     const zhPath = `seedance/${ver}/index.html`, enPath = `en/seedance/${ver}/index.html`;
-    build({ lang, path: lang === "zh" ? zhPath : enPath, og: "seedance", alt: { zh: zhPath, en: enPath }, title, desc, jsonld, body: () => fn(lang, vpre) });
+    const pageUrl = DOM + "/" + (lang === "zh" ? zhPath : enPath).replace(/index\.html$/, "");
+    const withPage = [{ "@context": "https://schema.org", "@type": "WebPage", "name": title.replace(/\s*[｜|]\s*aividcost$/, ""), "url": pageUrl, "inLanguage": lang === "zh" ? "zh-CN" : "en", "dateModified": "2026-12-19", "isPartOf": { "@id": DOM + (lang === "zh" ? "/#website" : "/en/#website") } }].concat(jsonld);
+    build({ lang, path: lang === "zh" ? zhPath : enPath, og: "seedance", alt: { zh: zhPath, en: enPath }, title, desc, jsonld: withPage, body: () => fn(lang, vpre) });
   }
   verBuild("2-6",
     lang === "zh" ? "Seedance 2.6 价格与参数：旗舰版 ¥1.5–6.0/秒，Flash ¥0.6/1.2｜aividcost" : "Seedance 2.6 Pricing & Specs (2026): Flagship vs Flash Cost per Second | aividcost",
@@ -463,11 +471,24 @@ const LEGAL = [
     "Contact: corrections, tool submissions and partnerships | aividcost",
     "Report a dead link or price change, submit a tool, or discuss partnership: email hello@aividcost.com with the page URL. We reply on business days."]
 ];
+const ABOUT_TEAM = {
+  zh: `<section id="team">
+<h2>维护团队与纠错机制</h2>
+<p>aividcost 由独立编辑团队维护，不隶属于任何被收录平台。团队按固定节奏逐项人工核对各平台官方定价页、免费额度、商用授权与 API 计费说明，并在卡片、详情页与专题页标注核对日期（最新一轮为 2026-12-19，音频专题为 2026-12-21）。</p>
+<p>发现价格变化、失效链接、授权条款更新或内容错误，请发邮件至 <a href="mailto:hello@aividcost.com">hello@aividcost.com</a>，并附上页面 URL 与官方来源。我们承诺：工作日 24 小时内确认收到，3 个工作日内完成复核并更新页面；纠错与删除收录申请一律免费，付费不影响任何结论与排序口径。</p>
+</section>`,
+  en: `<section id="team">
+<h2>Editorial team and corrections</h2>
+<p>aividcost is maintained by an independent editorial team and is not owned by any listed platform. The team manually re-checks each vendor's official pricing page, free tier, commercial licence terms and API billing on a regular cadence, and stamps the check date on every card, detail page and guide (most recently 2026-12-19; 2026-12-21 for the audio guides).</p>
+<p>Found a price change, dead link, updated licence term or factual error? Email <a href="mailto:hello@aividcost.com">hello@aividcost.com</a> with the page URL and the official source. We acknowledge within 24 hours on business days and complete the re-check and page update within 3 business days. Corrections and removal requests are always free, and payment never changes a listing assessment or ranking rule.</p>
+</section>`
+};
 LEGAL.forEach(([file, key, zhT, enT, zhD, enD, zhTitle, zhDesc, enTitle, enDesc]) => {
   const zhBody = PAGES.legal[key].zh;
   const zh = `<nav class="crumb"><a href="index.html">首页</a> / <span>${esc(zhT)}</span></nav>
 <header class="hero"><h1>${esc(zhT)}</h1><p class="lead">${esc(zhD)}</p></header>
-<section>${zhBody.map(p => `<p>${p === "hello@aividcost.com" ? "<a href='mailto:hello@aividcost.com'>hello@aividcost.com</a>" : esc(p)}</p>`).join("")}</section>`;
+<section>${zhBody.map(p => `<p>${p === "hello@aividcost.com" ? "<a href='mailto:hello@aividcost.com'>hello@aividcost.com</a>" : esc(p)}</p>`).join("")}</section>
+${key === "about" ? ABOUT_TEAM.zh : ""}`;
   build({ lang: "zh", path: file, og: "default", pre: "", alt: { zh: file, en: "en/" + file },
     title: zhTitle, desc: zhDesc, body: () => zh });
 
@@ -476,7 +497,8 @@ LEGAL.forEach(([file, key, zhT, enT, zhD, enD, zhTitle, zhDesc, enTitle, enDesc]
     title: enTitle, desc: enDesc,
     body: () => `<nav class="crumb"><a href="../en/index.html">Home</a> / <span>${esc(enT)}</span></nav>
 <header class="hero"><h1>${esc(enT)}</h1><p class="lead">${esc(enD)}</p></header>
-<section>${enBody.map(p => `<p>${p}</p>`).join("")}</section>` });
+<section>${enBody.map(p => `<p>${p}</p>`).join("")}</section>
+${key === "about" ? ABOUT_TEAM.en : ""}` });
 });
 
 /* submit pages (list style with price tiers) */
@@ -686,9 +708,14 @@ ${wb.toolbarHTML("en")}
 }
 
 build({ lang: "en", path: "en/index.html", og: "home", alt: { zh: "index.html", en: "en/index.html" }, appShell: true,
-  title: `${SITES.length} AI Video & Audio Creation Tools (Global and China): Pricing and Verification | aividcost`,
+  title: `AI Video & Audio Tool Pricing: ${SITES.length} Tools Compared | aividcost`,
   desc: `A manually verified directory of ${SITES.length} AI video and audio creation tools: ${cnN} Chinese and ${intlN} global platforms. Per-second and per-track pricing, link verification status and explicit not-for notes.`,
-  jsonld: [{ "@context": "https://schema.org", "@type": "WebSite", "name": "aividcost", "url": DOM + "/en/", "inLanguage": "en" },
+  jsonld: [
+    { "@context": "https://schema.org", "@type": "Organization", "@id": DOM + "/#organization", "name": "aividcost", "url": DOM + "/",
+      "logo": { "@type": "ImageObject", "url": DOM + "/favicon.svg" },
+      "email": "hello@aividcost.com",
+      "description": "Bilingual (zh-CN / en) directory of AI video and audio creation tools with manually checked per-second, per-track and per-1,000-character pricing, free tiers, API rates and caveats." },
+    { "@context": "https://schema.org", "@type": "WebSite", "name": "aividcost", "url": DOM + "/en/", "inLanguage": "en" },
     { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
       { "@type": "Question", "name": "Which AI video generator should I start with?", "acceptedAnswer": { "@type": "Answer", "text": "For a first free clip try Jimeng (sign-up credits), Hailuo AI or Zhipu Qingying. If you will pay, Kling AI Global starts at $10/mo and Runway at $15/mo." } },
       { "@type": "Question", "name": "How much does AI video cost per second?", "acceptedAnswer": { "@type": "Answer", "text": "From about $0.07/sec (MAGI-2) and $0.09/sec (Kling API) to ~$0.96/sec (Veo 3.1 with audio); Seedance 2.6 flagship runs $0.22–$0.90/sec. See the pricing page for a full table." } },
@@ -726,6 +753,7 @@ ${tbl(T.answerHead, T.answerRows, true)}
 <h2>1. Official direct API rates (per second, USD)</h2>
 ${tbl(T.officialHead, T.officialRows, true)}
 <div class="note">Direct from the model owner's API: no router markup. Where a model supports edit or extend, input video is billed on top of output.</div>
+<div class="note"><b>Seedance or Kling?</b> Both are in the table above; for output length, audio and per-clip cost side by side, <a href="${R}en/vs/seedance-vs-kling">See the full Seedance vs Kling price comparison →</a></div>
 </section>
 
 <section id="routers">
@@ -764,14 +792,18 @@ ${tbl(T.subHead, T.subRows, true)}
 build({ lang: "en", path: "en/pricing.html", og: "pricing", alt: { zh: "pricing.html", en: "en/pricing.html" },
   title: "AI Video Pricing 2026: Cost to Make an AI Video (10s, 30s, 3-min) | aividcost",
   desc: "What AI video costs in 2026: 10-second, 30-second and 3-minute budgets at 1× and 2.5× retries, official API per-second rates, router markups and subscription credits, all in USD.",
-  jsonld: [{ "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": PAGES.pricingEn.faq.map(f => ({ "@type": "Question", "name": f[0], "acceptedAnswer": { "@type": "Answer", "text": f[1] } })) }],
+  jsonld: [
+    { "@context": "https://schema.org", "@type": "WebPage", "name": "AI Video Pricing 2026: Cost to Make an AI Video", "url": DOM + "/en/pricing", "inLanguage": "en", "dateModified": "2026-12-19", "isPartOf": { "@id": DOM + "/en/#website" } },
+    { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": PAGES.pricingEn.faq.map(f => ({ "@type": "Question", "name": f[0], "acceptedAnswer": { "@type": "Answer", "text": f[1] } })) }
+  ],
   body: () => enPricing() });
 
 /* ---------------- vs / alternatives (EN) ---------------- */
 function vsPage(o) {
   const pre = o.pre;
   return `<nav class="crumb"><a href="${pre}en/index.html">Home</a> / <span>${esc(o.crumb)}</span></nav>
-<header class="hero"><h1>${esc(o.title)}</h1><p class="lead">${esc(o.intro)}</p></header>
+<header class="hero"><h1>${esc(o.title)}</h1><p class="lead">${esc(o.intro)}</p>
+<div class="meta"><span class="tag ac">Head-to-head</span><span class="tag">USD · FX 1 USD = 6.7 CNY</span><span class="tag">Checked 2026-12-19</span></div></header>
 <section><div style="overflow-x:auto"><table><thead><tr><th></th>${o.head.map(h => `<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>
 ${o.rows.map(r => `<tr><td><b>${esc(r[0])}</b></td>${r.slice(1).map(c => `<td>${c}</td>`).join("")}</tr>`).join("")}
 </tbody></table></div>
@@ -781,7 +813,7 @@ ${o.rows.map(r => `<tr><td><b>${esc(r[0])}</b></td>${r.slice(1).map(c => `<td>${
 const vs = PAGES.vs.seedanceVsKling.en;
 build({ lang: "en", path: "en/vs/seedance-vs-kling.html", og: "seedance", alt: { en: "en/vs/seedance-vs-kling.html" },
   title: vs.title + " | aividcost", desc: vs.intro,
-  jsonld: [{ "@context": "https://schema.org", "@type": "Article", "headline": vs.title, "inLanguage": "en", "dateModified": "2026-12-18" }],
+  jsonld: [{ "@context": "https://schema.org", "@type": "Article", "headline": vs.title, "inLanguage": "en", "url": DOM + "/en/vs/seedance-vs-kling", "dateModified": "2026-12-19" }],
   body: () => vsPage({ pre: "../../", crumb: "Seedance vs Kling", title: vs.title, intro: vs.intro, head: ["", "Seedance 2.5", "Kling 4.5 Preview"], rows: vs.rows, verdict: vs.verdict,
     rel: [["Seedance hub", "seedance/index.html"], ["Seedance 2.5", "seedance/2-5.html"], ["Kling detail", "tools/kling-ai/"], ["Pricing", "pricing.html"]] }) });
 
@@ -841,6 +873,7 @@ AUDIO_GUIDES.forEach(g => {
   build({ lang: "en", path: g.path, og: "pricing", alt: { en: g.path },
     title: g.title, desc: g.desc,
     jsonld: [
+      { "@context": "https://schema.org", "@type": "WebPage", "name": g.h1, "url": pageUrl, "inLanguage": "en", "dateModified": "2026-12-21", "isPartOf": { "@id": DOM + "/en/#website" } },
       { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": g.faq.map(([q, ans]) => ({ "@type": "Question", "name": q, "acceptedAnswer": { "@type": "Answer", "text": ans } })) },
       { "@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         { "@type": "ListItem", "position": 1, "name": "Home", "item": DOM + "/en/" },
@@ -866,16 +899,18 @@ function addSm(zh, en, mod) {
     sm.push(`  <url>\n    <loc>${absUrl(u)}</loc>\n    <lastmod>${mod}</lastmod>\n${alts.join("\n")}\n  </url>`);
   });
 }
-// existing + new pairs
-addSm("index.html", "en/index.html", "2026-12-19");
-addSm("pricing.html", "en/pricing.html", "2026-12-19");
-DETAILS.forEach(n => addSm(`tools/${DETAIL[n].slug}/index.html`, `en/tools/${DETAIL[n].slug}/index.html`, "2026-12-19"));
-CATS.forEach(c => addSm(`category/${CAT_SLUG[c.id]}.html`, `en/category/${CAT_SLUG[c.id]}.html`, "2026-12-19"));
-["index.html", "2-6/index.html", "3-0/index.html", "2-5/index.html", "2-0/index.html"].forEach(f => addSm("seedance/" + f, "en/seedance/" + f, "2026-12-19"));
+// existing + new pairs（本轮更新的页面统一 lastmod 2026-12-30；音频专题数据核对日 2026-12-21）
+const LASTMOD = "2026-12-30";
+addSm("index.html", "en/index.html", LASTMOD);
+addSm("pricing.html", "en/pricing.html", LASTMOD);
+DETAILS.forEach(n => addSm(`tools/${DETAIL[n].slug}/index.html`, `en/tools/${DETAIL[n].slug}/index.html`, LASTMOD));
+CATS.forEach(c => addSm(`category/${CAT_SLUG[c.id]}.html`, `en/category/${CAT_SLUG[c.id]}.html`, LASTMOD));
+["index.html", "2-6/index.html", "3-0/index.html", "2-5/index.html", "2-0/index.html"].forEach(f => addSm("seedance/" + f, "en/seedance/" + f, LASTMOD));
 PAGES.workflows.zh.forEach(w => addSm("workflows/" + w.id + ".html", "en/workflows/" + w.id + ".html", "2026-12-19"));
-["about.html", "privacy.html", "disclaimer.html", "contact.html", "submit.html", "media-kit.html"].forEach(f => addSm(f, "en/" + f, "2026-12-19"));
-addSm(null, "en/vs/seedance-vs-kling.html", "2026-12-19");
-addSm(null, "en/alternatives/runway-alternatives.html", "2026-12-19");
+["about.html"].forEach(f => addSm(f, "en/" + f, LASTMOD));
+["privacy.html", "disclaimer.html", "contact.html", "submit.html", "media-kit.html"].forEach(f => addSm(f, "en/" + f, "2026-12-19"));
+addSm(null, "en/vs/seedance-vs-kling.html", LASTMOD);
+addSm(null, "en/alternatives/runway-alternatives.html", LASTMOD);
 AUDIO_GUIDES.forEach(g => addSm(null, g.path, "2026-12-21"));
 
 fs.writeFileSync(path.join(dir, "public", "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>

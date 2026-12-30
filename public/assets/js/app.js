@@ -211,7 +211,11 @@
     $$('[data-f="cat"]').forEach(function (b) {
       var on = b.getAttribute("data-v") === state.cat;
       b.classList.toggle("on", on);
-      b.setAttribute("aria-pressed", on ? "true" : "false");
+      if (b.tagName === "A") {
+        if (on) b.setAttribute("aria-current", "page"); else b.removeAttribute("aria-current");
+      } else {
+        b.setAttribute("aria-pressed", on ? "true" : "false");
+      }
     });
     $$('[data-f="rg"]').forEach(function (b) { b.classList.toggle("on", b.getAttribute("data-v") === state.rg); });
     $$('input[data-f="gift"]').forEach(function (i) { i.checked = !!state.gift; });
@@ -233,6 +237,11 @@
       if (!t || t.tagName === "INPUT" || t.tagName === "LABEL") return;
       var kind = t.getAttribute("data-f");
       if (kind === "cat") {
+        if (t.tagName === "A") {
+          // 保留原地筛选体验；Ctrl/Cmd/Shift 点击仍按真实分类页链接新标签打开
+          if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+          e.preventDefault();
+        }
         var v = t.getAttribute("data-v");
         if (state.cat === v) { moveSbPill(); return; }
         state.cat = v;

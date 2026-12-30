@@ -1,5 +1,5 @@
 ---
-title: "MiniMax Audio: pricing, free tier and who it is (not) for - aividcost"
+title: "MiniMax Audio 2026: $5/mo, TTS & voice cloning | aividcost"
 canonical: https://aividcost.com/en/tools/minimax-audio/
 lang: en
 checked: 2026-12-19
@@ -9,10 +9,12 @@ checked: 2026-12-19
 
 MiniMax audio studio for TTS, voice cloning and songs: Free 10k credits, Creator $17/mo (annual $13).
 
-Audio & Music · MiniMax · Price From $5/mo · Verified · Checked ${CHK}
+**Direct answer:**MiniMax Audio starts at $5/mo; free tier: 10,000 credits (~12 min); best for short-video voiceover (checked 2026-12-21).
+
+Audio & Music · MiniMax · Price From $5/mo · Verified · Checked 2026-12-21
 
 - **Pricing**: From $5/mo
-- **Free tier**: 10,000 credits, ~12 min
+- **Free tier**: 10,000 credits (~12 min)
 - **Best for**: Short-video voiceover
 - **Not for**: Ultra-low-latency realtime voice (see Cartesia)
 
@@ -31,11 +33,11 @@ MiniMax Audio sits in the "Audio & Music" layer: Short-video voiceover, localisa
 - **Length / cap**: Voiceover and full songs
 - **Consistency / control**: Voiceover · cloning · song generation · multilingual
 - **Pricing**: Free: 10,000 credits (~12 min HD or ~33 songs; free-period songs marked commercial-use) / Starter 100k credits; Creator $17/mo (annual $13, 330k) / Standard $38/mo · Pro $150/mo
-- **Free tier**: 10,000 credits, ~12 min
+- **Free tier**: 10,000 credits (~12 min)
 - **Best for**: Short-video voiceover, localisation and song generation
 - **Not for**: Ultra-low-latency realtime voice (see Cartesia)
 - **Official site**: minimax.io/audio
-- **Last checked**: ${CHK}
+- **Last checked**: 2026-12-21
 
 [Visit official site ↗](https://minimax.io/audio) [Compare per-second cost →](https://aividcost.com/en/pricing)
 
@@ -51,15 +53,27 @@ MiniMax Audio sits in the "Audio & Music" layer: Short-video voiceover, localisa
 
 #### How much does MiniMax Audio cost?
 
-Free: 10,000 credits (~12 min HD or ~33 songs; free-period songs marked commercial-use) Starter 100k credits; Creator $17/mo (annual $13, 330k) Standard $38/mo · Pro $150/mo. Free tier: 10,000 credits, ~12 min.
+Free: 10,000 credits (~12 min HD or ~33 songs; free-period songs marked commercial-use) Starter 100k credits; Creator $17/mo (annual $13, 330k) Standard $38/mo · Pro $150/mo. Free tier: 10,000 credits (~12 min). (checked 2026-12-21)
 
-#### What is MiniMax Audio best for?
+#### Can I use MiniMax Audio commercially on the free tier?
+
+The free tier (10,000 credits (~12 min)) is capped, watermarked or preview-only in practice; confirm commercial terms on the official site or upgrade to a paid plan. (checked 2026-12-21)
+
+#### How much can I use MiniMax Audio for free?
+
+Free allowance: 10,000 credits (~12 min). Checked 2026-12-21.
+
+#### Does MiniMax Audio have a public API, and how is it billed?
+
+No standalone public API price is listed; billing runs through subscriptions or credits. Confirm developer or enterprise API terms with the vendor (checked 2026-12-21).
+
+#### What should I watch out for with MiniMax Audio?
+
+Free 10k credits ≈12 min HD or ~33 songs (free-period songs marked commercially usable); Starter 100k, Creator $17/mo (annual $13, 330k), Standard $38/mo, Pro $150/mo (checked 2026-12-21)
+
+#### What is MiniMax Audio best for, and what is it not for?
 
 Best for: Short-video voiceover, localisation and song generation. Not for: Ultra-low-latency realtime voice (see Cartesia).
-
-#### What is the official site for MiniMax Audio?
-
-minimax.io/audio. Link tested reachable.
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.

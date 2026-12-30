@@ -42,6 +42,8 @@ Seedance 2.6 (released Dec 16, API live Dec 18) is billed per second: flagship ~
 
 Same-budget options: Kling 4.5 Preview (official API from about $0.065/s at 480p; global subscription from $10/mo), Veo 3.1 with audio (~$0.40/s API), HappyWan (from $0.05/s at 480p, $0.20/s at 1080p), MAGI-2 (~$0.075/s at 1080p).
 
+Kling is the closest subscription-first rival. [See the full Seedance vs Kling price comparison →](https://aividcost.com/en/vs/seedance-vs-kling)
+
 [Kling 4.5 Preview](https://aividcost.com/en/tools/kling-ai/) [Runway](https://aividcost.com/en/tools/runway/) [Jimeng](https://aividcost.com/en/tools/jimeng/) [Seedance 2.0](https://aividcost.com/en/seedance/2-0/)
 
 ## FAQ

@@ -21,7 +21,7 @@ const GUIDES = [
     key: "elevenlabs-pricing",
     path: "en/pricing/elevenlabs/index.html",
     crumb: "ElevenLabs pricing",
-    title: "ElevenLabs Pricing 2026: Plans, Credits, Cost per 1,000 Characters & API | aividcost",
+    title: "ElevenLabs Pricing 2026: Starter $6/mo, Credits & API | aividcost",
     desc: "ElevenLabs pricing checked Dec 21, 2026: Free 10k credits, Starter $6/mo ($5 annual) with 30k credits and commercial licence, Creator $22/mo, Pro $99/mo, Scale $299, Business $990; API $0.04-$0.08 per 1,000 characters and Music at $0.15/min.",
     h1: "ElevenLabs Pricing (2026): Plans, Credits and Cost per 1,000 Characters",
     lead: `<b>Direct answer:</b> ElevenLabs starts at <b>Free</b> (10,000 credits/month, non-commercial) and <b>Starter $6/mo</b> — $5/mo when billed yearly ($60/year) — which includes 30,000 credits and a commercial licence covering ElevenLabs Music commercial use. <b>Creator</b> is $22/mo (121,000 credits, professional voice cloning), <b>Pro</b> $99/mo (600,000), <b>Scale</b> $299/mo (1.8M) and <b>Business</b> $990/mo (6M). On the API, Flash/Turbo and v4 Turbo cost <b>$0.04 per 1,000 characters</b>, while v2 Multilingual, v3 and v4 cost <b>$0.08</b>; ElevenLabs Music is <b>$0.15/min</b>. Effective subscription cost is about <b>$0.17–$0.20 per 1,000 characters</b> and $0.18–$0.20/min.`,
@@ -480,7 +480,7 @@ const GUIDES = [
         id: "other-alternatives",
         title: "Other Suno alternatives compared",
         html: tbl(["Tool", "Entry price", "Output & download limits", "Formats", "Commercial rights", "Free tier type", "Best for"], [
-          [`${tool("vocuno", "Vocuno")}`, "Starter $15/mo annual ($19 monthly); Pro $49/mo (annual $34); Studio $99/mo (annual $69)", "4,000 credits ≈160 Suno tracks; Pro adds WAV", "MP3; WAV on Pro+", "Paid plans; 25% recurring affiliate slot pending", "No free tier", "One subscription for Suno-like output and other models; WAV on Pro"],
+          [`${tool("vocuno", "Vocuno")}`, "Starter $15/mo annual ($19 monthly); Pro $49/mo (annual $34); Studio $99/mo (annual $69)", "4,000 credits ≈160 Suno tracks; Pro adds WAV", "MP3; WAV on Pro+", "Paid plans (Starter+)", "No free tier", "One subscription for Suno-like output and other models; WAV on Pro"],
           [`${tool("google-flow-music", "Google Flow Music")} (Lyria)`, "Starter $8/mo (annual $6); Plus $24; Member $64", "Daily free credits; credit-based generation; download cap not published", "Studio exports with SynthID watermark + C2PA", "Paid plans; API commercial terms per Google", "Free web generation (daily credits)", "Google ecosystem, editing, Lyria 4; API $0.10/song (+$0.10/edit)"],
           [`${tool("soundraw", "Soundraw")}`, "Creator $16.99/mo or $11.04/mo annual", "Unlimited instrumental downloads, no vocals", "MP3", "Included for individuals & teams under 10", "Trial only (preview only)", "Background music for video/streams without vocals"],
           [`${tool("stable-audio", "Stable Audio")}`, "Solo $12/mo; Session $30; Producer $90; Studio $199", "Solo: 660 credits ≈250 tracks ≤3 min", "Audio downloads per plan credit", "Paid plans", "No free tier", "Ambient, SFX and instrumental beds"],

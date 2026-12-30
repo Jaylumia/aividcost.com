@@ -1,5 +1,5 @@
 ---
-title: "Soundraw: pricing, free tier and who it is (not) for - aividcost"
+title: "Soundraw Pricing 2026: $11.04/mo, Royalty-free | aividcost"
 canonical: https://aividcost.com/en/tools/soundraw/
 lang: en
 checked: 2026-12-19
@@ -9,7 +9,9 @@ checked: 2026-12-19
 
 Instrumental-only BGM generator with unlimited MP3 downloads on Creator: $16.99/mo or ~$11.04/mo annual.
 
-Audio & Music · Soundraw · Price From $11.04/mo (annual) · Verified · Checked ${CHK}
+**Direct answer:**Soundraw starts at $11.04/mo; free tier: preview only; best for video bgm (checked 2026-12-21).
+
+Audio & Music · Soundraw · Price From $11.04/mo (annual) · Verified · Checked 2026-12-21
 
 - **Pricing**: From $11.04/mo (annual)
 - **Free tier**: preview only
@@ -35,7 +37,7 @@ Soundraw sits in the "Audio & Music" layer: Video BGM, live-stream beds, podcast
 - **Best for**: Video BGM, live-stream beds, podcast beds
 - **Not for**: Projects needing sung vocals or finished songs
 - **Official site**: soundraw.io
-- **Last checked**: ${CHK}
+- **Last checked**: 2026-12-21
 
 [Visit official site ↗](https://soundraw.io) [Compare per-second cost →](https://aividcost.com/en/pricing)
 
@@ -51,15 +53,27 @@ Soundraw sits in the "Audio & Music" layer: Video BGM, live-stream beds, podcast
 
 #### How much does Soundraw cost?
 
-Free: preview only, no downloads Creator: $16.99/mo or ~$11.04/mo annual (checked Nov 2026) Unlimited MP3 downloads, licensed for individuals and teams under 10; no vocals. Free tier: preview only.
+Free: preview only, no downloads Creator: $16.99/mo or ~$11.04/mo annual (checked Nov 2026) Unlimited MP3 downloads, licensed for individuals and teams under 10; no vocals. Free tier: preview only. (checked 2026-12-21)
 
-#### What is Soundraw best for?
+#### Can I use Soundraw commercially on the free tier?
+
+The free tier (preview only) is capped, watermarked or preview-only in practice; confirm commercial terms on the official site or upgrade to a paid plan. (checked 2026-12-21)
+
+#### How much can I use Soundraw for free?
+
+Free allowance: preview only.
+
+#### Does Soundraw have a public API, and how is it billed?
+
+No standalone public API price is listed; billing runs through subscriptions or credits. Confirm developer or enterprise API terms with the vendor (checked 2026-12-21).
+
+#### What should I watch out for with Soundraw?
+
+Free is preview-only with no downloads; Creator $16.99/mo or ~$11.04 annual (checked Nov 2026), unlimited MP3 downloads licensed for individuals and teams under 10; no vocals at all (checked 2026-12-21)
+
+#### What is Soundraw best for, and what is it not for?
 
 Best for: Video BGM, live-stream beds, podcast beds. Not for: Projects needing sung vocals or finished songs.
-
-#### What is the official site for Soundraw?
-
-soundraw.io. Link tested reachable.
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.

@@ -42,6 +42,8 @@ Seedance 2.6（12-16 发布，12-18 上线 API）官方按秒计费：旗舰版 
 
 同价位对比：Kling 4.5 Preview（官方 API 480p 约 $0.065/秒起；全球订阅 $10/月起）、Veo 3.1（带音频 API 约 $0.40/秒）、HappyWan（480p 起 $0.05/秒，1080p $0.20/秒）、MAGI-2（1080p 约 $0.075/秒）。
 
+英文深度对比：[Seedance vs Kling 英文定价对比](https://aividcost.com/en/vs/seedance-vs-kling) （英文深度对比）· [Seedance 2.6 英文定价专题](https://aividcost.com/en/seedance/2-6/) （英文深度对比）
+
 [Kling 4.5 Preview](https://aividcost.com/tools/kling-ai/) [Runway](https://aividcost.com/tools/runway/) [即梦](https://aividcost.com/tools/jimeng/) [Seedance 2.0](https://aividcost.com/seedance/2-0/)
 
 ## FAQ

@@ -1,5 +1,5 @@
 ---
-title: "Sonilo: pricing, free tier and who it is (not) for - aividcost"
+title: "Sonilo 2026: API $0.01125/s, Video-to-music API | aividcost"
 canonical: https://aividcost.com/en/tools/sonilo/
 lang: en
 checked: 2026-12-19
@@ -9,7 +9,9 @@ checked: 2026-12-19
 
 Video-to-music and SFX API: $0.01125/s on Segmind, or $0.1242/min SFX on Venice.
 
-Audio & Music · Sonilo · Price API $0.01125/s · Verified · Checked ${CHK}
+**Direct answer:**Sonilo starts at API $0.01125/s; no permanent free tier (No free tier); best for batch video workflows needing automatic score and sfx (checked 2026-12-21).
+
+Audio & Music · Sonilo · Price API $0.01125/s · Verified · Checked 2026-12-21
 
 - **Pricing**: API $0.01125/s
 - **Free tier**: No free tier
@@ -35,7 +37,7 @@ Sonilo sits in the "Audio & Music" layer: Batch video workflows needing automati
 - **Best for**: Batch video workflows needing automatic score and SFX
 - **Not for**: Teams needing full vocal songs or direct official invoicing
 - **Official site**: sonilo.com
-- **Last checked**: ${CHK}
+- **Last checked**: 2026-12-21
 
 [Visit official site ↗](https://sonilo.com) [Compare per-second cost →](https://aividcost.com/en/pricing)
 
@@ -51,15 +53,27 @@ Sonilo sits in the "Audio & Music" layer: Batch video workflows needing automati
 
 #### How much does Sonilo cost?
 
-Official direct price: unverified Segmind: video-to-audio $0.01125/s (music or SFX), $0.0225/s (dual track) Venice Sonilo V1.1 SFX $0.1242/min. Free tier: No free tier.
+Official direct price: unverified Segmind: video-to-audio $0.01125/s (music or SFX), $0.0225/s (dual track) Venice Sonilo V1.1 SFX $0.1242/min. Free tier: No free tier. (checked 2026-12-21)
 
-#### What is Sonilo best for?
+#### Can I use Sonilo commercially on the free tier?
+
+There is no free tier (No free tier); commercial use requires a paid plan under the vendor's licence terms. (checked 2026-12-21)
+
+#### How much can I use Sonilo for free?
+
+There is no permanent free tier. Choose a paid plan for regular use.
+
+#### Does Sonilo have a public API, and how is it billed?
+
+Public details: Video-to-music and SFX API: $0.01125/s on Segmind, or $0.1242/min SFX on Venice. Confirm volume tiers and billing on the vendor's developer page (checked 2026-12-21).
+
+#### What should I watch out for with Sonilo?
+
+Official direct pricing unverified; third-party routes: Segmind video-to-audio $0.01125/s (music or SFX) or $0.0225/s (dual track); Venice Sonilo V1.1 SFX $0.1242/min (checked 2026-12-21)
+
+#### What is Sonilo best for, and what is it not for?
 
 Best for: Batch video workflows needing automatic score and SFX. Not for: Teams needing full vocal songs or direct official invoicing.
-
-#### What is the official site for Sonilo?
-
-sonilo.com. Link tested reachable.
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.

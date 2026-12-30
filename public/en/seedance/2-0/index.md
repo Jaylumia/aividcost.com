@@ -11,6 +11,8 @@ checked: 2026-12-19
 
 Released Feb 12, 2026 with a unified multimodal audio-video architecture: 15s multi-shot clips with native audio, up to 9 images, 3 videos and 3 audio references.
 
+Legacy archive · Checked 2026-12-19
+
 ## Why this page is retained
 
 Users still look up Seedance 2.0 specifications and earlier pricing. Original information is kept here for version comparison; new projects should use 2.6.

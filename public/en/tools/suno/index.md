@@ -1,5 +1,5 @@
 ---
-title: "Suno: pricing, free tier and who it is (not) for - aividcost"
+title: "Suno 2026: $10/mo, Full songs with vocals | aividcost"
 canonical: https://aividcost.com/en/tools/suno/
 lang: en
 checked: 2026-12-19
@@ -9,10 +9,12 @@ checked: 2026-12-19
 
 Full songs with vocals: Free 50 credits/day, Pro from $10/mo (annual $8); real download cost ~$0.50/track.
 
-Audio & Music · Suno · Price From $10/mo · Verified · Checked ${CHK}
+**Direct answer:**Suno starts at $10/mo; free tier: 50 credits/day (7 trial downloads); best for personal songwriting (checked 2026-12-21).
+
+Audio & Music · Suno · Price From $10/mo · Verified · Checked 2026-12-21
 
 - **Pricing**: From $10/mo
-- **Free tier**: 50 credits/day, 7 trial downloads
+- **Free tier**: 50 credits/day (7 trial downloads)
 - **Best for**: Personal songwriting
 - **Not for**: Teams needing unlimited downloads or instrumental-only licensing
 
@@ -31,11 +33,11 @@ Suno sits in the "Audio & Music" layer: Personal songwriting, short-video soundt
 - **Length / cap**: Full songs with vocals
 - **Consistency / control**: Lyrics-driven · full arrangements · many styles
 - **Pricing**: Free: 50 credits/day (no monthly downloads since Sep 3, 2026; 7 trial downloads only) / Pro $10/mo (annual $8; 20 downloads/mo, real cost ~$0.50/track, $0.40 annual) / Premier $30/mo (60 downloads/mo) · Platinum $120/mo (120 downloads)
-- **Free tier**: 50 credits/day, 7 trial downloads
+- **Free tier**: 50 credits/day (7 trial downloads)
 - **Best for**: Personal songwriting, short-video soundtracks, social distribution
 - **Not for**: Teams needing unlimited downloads or instrumental-only licensing
 - **Official site**: suno.com
-- **Last checked**: ${CHK}
+- **Last checked**: 2026-12-21
 
 [Visit official site ↗](https://suno.com) [Compare per-second cost →](https://aividcost.com/en/pricing)
 
@@ -51,15 +53,27 @@ Suno sits in the "Audio & Music" layer: Personal songwriting, short-video soundt
 
 #### How much does Suno cost?
 
-Free: 50 credits/day (no monthly downloads since Sep 3, 2026; 7 trial downloads only) Pro $10/mo (annual $8; 20 downloads/mo, real cost ~$0.50/track, $0.40 annual) Premier $30/mo (60 downloads/mo) · Platinum $120/mo (120 downloads). Free tier: 50 credits/day, 7 trial downloads.
+Free: 50 credits/day (no monthly downloads since Sep 3, 2026; 7 trial downloads only) Pro $10/mo (annual $8; 20 downloads/mo, real cost ~$0.50/track, $0.40 annual) Premier $30/mo (60 downloads/mo) · Platinum $120/mo (120 downloads). Free tier: 50 credits/day (7 trial downloads). (checked 2026-12-21)
 
-#### What is Suno best for?
+#### Can I use Suno commercially on the free tier?
+
+The free tier (50 credits/day (7 trial downloads)) is capped, watermarked or preview-only in practice; confirm commercial terms on the official site or upgrade to a paid plan. (checked 2026-12-21)
+
+#### How much can I use Suno for free?
+
+Free allowance: 50 credits/day (7 trial downloads). Checked 2026-12-21.
+
+#### Does Suno have a public API, and how is it billed?
+
+No standalone public API price is listed; billing runs through subscriptions or credits. Confirm developer or enterprise API terms with the vendor (checked 2026-12-21).
+
+#### What should I watch out for with Suno?
+
+Free has no monthly downloads since Sep 3, 2026 (7 trial downloads only); Pro allows 20 downloads/mo and Premier 60/mo — real cost ~$0.50/track ($0.40 annual) (checked 2026-12-21)
+
+#### What is Suno best for, and what is it not for?
 
 Best for: Personal songwriting, short-video soundtracks, social distribution. Not for: Teams needing unlimited downloads or instrumental-only licensing.
-
-#### What is the official site for Suno?
-
-suno.com. Link tested reachable.
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.

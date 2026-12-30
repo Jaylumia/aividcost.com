@@ -1,5 +1,5 @@
 ---
-title: "Google Flow Music: pricing, free tier and who it is (not) for - aividcost"
+title: "Google Flow Music Pricing 2026: $8/mo, Lyria 4 | aividcost"
 canonical: https://aividcost.com/en/tools/google-flow-music/
 lang: en
 checked: 2026-12-19
@@ -9,7 +9,9 @@ checked: 2026-12-19
 
 ProducerAI evolved into Google's music studio: Lyria 4, daily free credits, from $8/mo; API $0.08–$0.10/song.
 
-Audio & Music · Google Labs · Price From $8/mo · Verified · Checked ${CHK}
+**Direct answer:**Google Flow Music starts at $8/mo; free tier: daily credit refill; best for teams wanting a studio ui tied into google's stack (checked 2026-12-21).
+
+Audio & Music · Google Labs · Price From $8/mo · Verified · Checked 2026-12-21
 
 - **Pricing**: From $8/mo
 - **Free tier**: daily credit refill
@@ -35,7 +37,7 @@ Google Flow Music sits in the "Audio & Music" layer: Teams wanting a studio UI t
 - **Best for**: Teams wanting a studio UI tied into Google's stack
 - **Not for**: Developers expecting a free API or watermark-free output
 - **Official site**: producer.ai
-- **Last checked**: ${CHK}
+- **Last checked**: 2026-12-21
 
 [Visit official site ↗](https://producer.ai) [Compare per-second cost →](https://aividcost.com/en/pricing)
 
@@ -51,15 +53,27 @@ Google Flow Music sits in the "Audio & Music" layer: Teams wanting a studio UI t
 
 #### How much does Google Flow Music cost?
 
-Free: daily credit refill Starter $8/mo (annual $6) · Plus $24/mo · Member $64/mo Gemini API: Lyria 3.5 $0.08/song, Lyria 4 $0.10/song; every edit adds $0.10. Free tier: daily credit refill.
+Free: daily credit refill Starter $8/mo (annual $6) · Plus $24/mo · Member $64/mo Gemini API: Lyria 3.5 $0.08/song, Lyria 4 $0.10/song; every edit adds $0.10. Free tier: daily credit refill. (checked 2026-12-21)
 
-#### What is Google Flow Music best for?
+#### Can I use Google Flow Music commercially on the free tier?
+
+The free tier (daily credit refill) is capped, watermarked or preview-only in practice; confirm commercial terms on the official site or upgrade to a paid plan. (checked 2026-12-21)
+
+#### How much can I use Google Flow Music for free?
+
+Free allowance: daily credit refill. Checked 2026-12-21.
+
+#### Does Google Flow Music have a public API, and how is it billed?
+
+Public details: Gemini API: Lyria 3.5 $0.08/song, Lyria 4 $0.10/song; API $0.08–$0.10/song. Confirm volume tiers and billing on the vendor's developer page (checked 2026-12-21).
+
+#### What should I watch out for with Google Flow Music?
+
+Formerly ProducerAI (Google Labs); Gemini API has no free tier: Lyria 3.5 $0.08/song, Lyria 4 $0.10/song and every edit adds $0.10; output carries SynthID watermark and C2PA (checked 2026-12-21)
+
+#### What is Google Flow Music best for, and what is it not for?
 
 Best for: Teams wanting a studio UI tied into Google's stack. Not for: Developers expecting a free API or watermark-free output.
-
-#### What is the official site for Google Flow Music?
-
-producer.ai. Link tested reachable.
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.

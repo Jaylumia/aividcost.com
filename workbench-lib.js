@@ -27,7 +27,8 @@ const ICONS = {
   audio: '<svg class="ric ric-audio" viewBox="0 0 16 16" aria-hidden="true"><path d="M6.3 11.9V4.4l6.2-1.5v7.5"/><circle class="ra" cx="4.6" cy="12" r="1.8"/><circle class="rb" cx="10.8" cy="10.5" r="1.8"/></svg>'
 };
 
-/* 分类顺序：全部工具第 1 位（默认激活），其后为 5 个分类 */
+/* 分类顺序：全部工具第 1 位（默认激活），其后为 6 个分类（每项带真实分类页 href，无 JS 也可直达） */
+const CAT_SLUG_MAP = { model: "models", onestop: "all-in-one", industrial: "pipeline", light: "lightweight", single: "specialized", audio: "audio-music" };
 function catItems(lang) {
   const zh = lang === "zh";
   const sites = (window.SITES || []);
@@ -37,12 +38,14 @@ function catItems(lang) {
   const items = cats.map(c => ({
     v: c.id,
     icon: c.id,
+    href: (zh ? "/category/" : "/en/category/") + (CAT_SLUG_MAP[c.id] || c.id),
     label: zh ? c.name : (shorts[c.id] || (EN.cats && EN.cats[c.id] && EN.cats[c.id].name) || c.name),
     full: zh ? c.name : ((EN.cats && EN.cats[c.id] && EN.cats[c.id].name) || c.name),
     count: sites.filter(s => s.c === c.id).length
   }));
   items.unshift({
     v: "all", icon: "all",
+    href: zh ? "/" : "/en/",
     label: zh ? "全部工具" : "All tools",
     full: zh ? "全部工具" : "All tools",
     count: sites.length
@@ -75,8 +78,8 @@ function sidebarHTML(lang, pre) {
   };
   const cats = catItems(lang);
   const catBtns = cats.map((c, i) =>
-    `<button type="button" class="sb-item${i === 0 ? " on" : ""}" data-f="cat" data-v="${c.v}" data-tip="${esc(c.full)}" aria-label="${esc(c.full)}" aria-pressed="${i === 0}">` +
-    `<span class="sb-ic">${ICONS[c.icon] || ICONS.all}</span><span class="sb-label">${esc(c.label)}</span><span class="sb-count">${c.count}</span></button>`
+    `<a class="sb-item${i === 0 ? " on" : ""}" href="${esc(c.href)}" data-f="cat" data-v="${c.v}" data-tip="${esc(c.full)}" aria-label="${esc(c.full)}"${i === 0 ? ' aria-current="page"' : ""}>` +
+    `<span class="sb-ic">${ICONS[c.icon] || ICONS.all}</span><span class="sb-label">${esc(c.label)}</span><span class="sb-count">${c.count}</span></a>`
   ).join("");
   return `<aside class="sb" id="sb" aria-label="${I.nav}">
   <div class="sb-head">

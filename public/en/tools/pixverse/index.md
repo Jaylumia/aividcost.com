@@ -1,5 +1,5 @@
 ---
-title: "PixVerse: pricing, free tier and who it is (not) for - aividcost"
+title: "PixVerse 2026: credits, V6 effects & canvas | aividcost"
 canonical: https://aividcost.com/en/tools/pixverse/
 lang: en
 checked: 2026-12-19
@@ -9,10 +9,12 @@ checked: 2026-12-19
 
 V6 / C1 / R2 with effect templates, Canvas node graphs and a CLI.
 
-Video Generation Models · AIsphere · Price Credits · Verified · Checked ${CHK}
+**Direct answer:**PixVerse pricing is listed as credits; free tier: Free credits available; best for social effects (checked 2026-12-19).
+
+Video Generation Models · AIsphere · Price Credits · Verified · Checked 2026-12-19
 
 - **Pricing**: Credits
-- **Free tier**: Free credits
+- **Free tier**: Free credits available
 - **Best for**: Social effects
 - **Not for**: Long-form work needing Chinese script understanding or episode management
 
@@ -31,11 +33,11 @@ PixVerse sits in the "Video Generation Models" layer: Social effects, node workf
 - **Length / cap**: A few seconds per clip
 - **Consistency / control**: Effect templates · Canvas node graph · CLI
 - **Pricing**: Subscription + credits with effect templates
-- **Free tier**: Free credits
+- **Free tier**: Free credits available
 - **Best for**: Social effects, node workflows, batch scripting
 - **Not for**: Long-form work needing Chinese script understanding or episode management
 - **Official site**: pixverse.ai
-- **Last checked**: ${CHK}
+- **Last checked**: 2026-12-19
 
 [Visit official site ↗](https://pixverse.ai) [Compare per-second cost →](https://aividcost.com/en/pricing)
 
@@ -47,15 +49,27 @@ PixVerse sits in the "Video Generation Models" layer: Social effects, node workf
 
 #### How much does PixVerse cost?
 
-Subscription + credits with effect templates. Free tier: Free credits.
+Subscription + credits with effect templates. Free tier: Free credits available. (checked 2026-12-19)
 
-#### What is PixVerse best for?
+#### Can I use PixVerse commercially on the free tier?
+
+The free tier (Free credits available) is capped, watermarked or preview-only in practice; confirm commercial terms on the official site or upgrade to a paid plan. (checked 2026-12-19)
+
+#### How much can I use PixVerse for free?
+
+Free allowance: Free credits available. Checked 2026-12-19.
+
+#### Does PixVerse have a public API, and how is it billed?
+
+No standalone public API price is listed; billing runs through subscriptions or credits. Confirm developer or enterprise API terms with the vendor (checked 2026-12-19).
+
+#### What should I watch out for with PixVerse?
+
+Effect templates over long-form consistency (checked 2026-12-19)
+
+#### What is PixVerse best for, and what is it not for?
 
 Best for: Social effects, node workflows, batch scripting. Not for: Long-form work needing Chinese script understanding or episode management.
-
-#### What is the official site for PixVerse?
-
-pixverse.ai. Link tested reachable.
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.

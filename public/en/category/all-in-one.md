@@ -38,7 +38,7 @@ End-to-end workspaces from script to finished episode. **19** tools in this laye
 
 ### HypeStudio — Supercent (KR) · Check site
 - Strength: One-sentence full drama generation (closed beta)
-- Pricing: Subscription + credits; the official site exposed no price figures in the 2026-12-19 snapshot (manual check pending)
+- Pricing: Subscription + credits; the official site exposed no price figures in the 2026-12-19 snapshot
 - Free tier: Check the site / in-app checkout
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [hypestudio.ai](https://hypestudio.ai)
 

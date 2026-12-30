@@ -1,5 +1,5 @@
 ---
-title: "Jimeng (Dreamina): pricing, free tier and who it is (not) for - aividcost"
+title: "Jimeng (Dreamina) 2026: ~$10.3/mo, Seedance 2.6 | aividcost"
 canonical: https://aividcost.com/en/tools/jimeng/
 lang: en
 checked: 2026-12-19
@@ -9,10 +9,12 @@ checked: 2026-12-19
 
 ByteDance's flagship generator: Seedance 2.6 video plus Seedream images, wired into CapCut; from ~$10.3/mo.
 
-Video Generation Models · ByteDance · Price From ~$10.3/mo · Verified · Checked ${CHK}
+**Direct answer:**Jimeng (Dreamina) starts at ~$10.3/mo; free tier: Sign-up credits (720p, watermarked); best for cinematic shorts (checked 2026-12-19).
+
+Video Generation Models · ByteDance · Price From ~$10.3/mo · Verified · Checked 2026-12-19
 
 - **Pricing**: From ~$10.3/mo
-- **Free tier**: Sign-up credits; unlimited Seedance 2.0 Fast / Mini on Basic and Standard
+- **Free tier**: Sign-up credits (720p, watermarked)
 - **Best for**: Cinematic shorts
 - **Not for**: Season-long serials (quota is tight)
 
@@ -31,11 +33,11 @@ Jimeng (Dreamina) sits in the "Video Generation Models" layer: Cinematic shorts,
 - **Length / cap**: 30s per generation
 - **Consistency / control**: Strong character consistency · smart canvas · native CapCut handoff
 - **Pricing**: Basic ~$10.3/mo (725 credits) · Standard ~$29.7/mo (2,210) · Advanced ~$149/mo (12,320) · Super ~$642/mo (54,600)
-- **Free tier**: Sign-up credits; unlimited Seedance 2.0 Fast / Mini on Basic and Standard
+- **Free tier**: Sign-up credits (720p, watermarked)
 - **Best for**: Cinematic shorts, multi-shot stories, storyboard previz, short-form social video
 - **Not for**: Season-long serials (quota is tight); teams needing cross-episode asset management
 - **Official site**: jimeng.jianying.com
-- **Last checked**: ${CHK}
+- **Last checked**: 2026-12-19
 
 [Visit official site ↗](https://jimeng.jianying.com) [Compare per-second cost →](https://aividcost.com/en/pricing)
 
@@ -47,15 +49,27 @@ Jimeng (Dreamina) sits in the "Video Generation Models" layer: Cinematic shorts,
 
 #### How much does Jimeng (Dreamina) cost?
 
-Basic ~$10.3/mo (725 credits) · Standard ~$29.7/mo (2,210) · Advanced ~$149/mo (12,320) · Super ~$642/mo (54,600). Free tier: Sign-up credits; unlimited Seedance 2.0 Fast / Mini on Basic and Standard.
+Basic ~$10.3/mo (725 credits) · Standard ~$29.7/mo (2,210) · Advanced ~$149/mo (12,320) · Super ~$642/mo (54,600). Free tier: Sign-up credits (720p, watermarked). (checked 2026-12-19)
 
-#### What is Jimeng (Dreamina) best for?
+#### Can I use Jimeng (Dreamina) commercially on the free tier?
+
+The free tier (Sign-up credits (720p, watermarked)) is capped, watermarked or preview-only in practice; confirm commercial terms on the official site or upgrade to a paid plan. (checked 2026-12-19)
+
+#### How much can I use Jimeng (Dreamina) for free?
+
+Free allowance: Sign-up credits (720p, watermarked). Checked 2026-12-19.
+
+#### Does Jimeng (Dreamina) have a public API, and how is it billed?
+
+No standalone public API price is listed; billing runs through subscriptions or credits. Confirm developer or enterprise API terms with the vendor (checked 2026-12-19).
+
+#### What should I watch out for with Jimeng (Dreamina)?
+
+Seedance queues run long at peak; free tier is watermarked (checked 2026-12-19)
+
+#### What is Jimeng (Dreamina) best for, and what is it not for?
 
 Best for: Cinematic shorts, multi-shot stories, storyboard previz, short-form social video. Not for: Season-long serials (quota is tight); teams needing cross-episode asset management.
-
-#### What is the official site for Jimeng (Dreamina)?
-
-jimeng.jianying.com. Link tested reachable.
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.

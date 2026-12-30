@@ -38,6 +38,8 @@ Seedance 2.6 是字节跳动 Seed 于 2026 年 12 月 16 日在火山引擎 FORC
 
 按 1080p 官方刊例测算：旗舰版 ¥3.7/秒，3 分钟（180 秒）约 ¥666，按 2.5 次重试约 ¥1,665；2.6 Flash ¥1.2/秒，3 分钟约 ¥216，按 2.5 次重试约 ¥540。30 秒单条：旗舰版 1080p 约 ¥111，Flash 约 ¥36。
 
+英文深度对比：[Seedance vs Kling 英文定价对比](https://aividcost.com/en/vs/seedance-vs-kling) （英文深度对比）· [Jimeng 英文详情页](https://aividcost.com/en/tools/jimeng/) （英文深度对比）
+
 **工作流建议：** 先用 720p Flash 试镜与抽卡，定稿后再用旗舰版出 1080p 或 4K。 纯生成任务按输出时长计费；编辑与续写含视频输入，费用更高。 需要 4K、复杂参考或视频编辑选旗舰版；批量出稿、社交内容选 Flash。
 
 [完整价格对照与测算 →](https://aividcost.com/pricing) [对比 Seedance 2.5](https://aividcost.com/seedance/2-5/)

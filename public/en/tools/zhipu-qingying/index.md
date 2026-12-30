@@ -1,5 +1,5 @@
 ---
-title: "Zhipu Qingying: pricing, free tier and who it is (not) for - aividcost"
+title: "Zhipu Qingying 2026: Free basic video generation | aividcost"
 canonical: https://aividcost.com/en/tools/zhipu-qingying/
 lang: en
 checked: 2026-12-19
@@ -9,10 +9,12 @@ checked: 2026-12-19
 
 Zhipu's free basic video generation; a zero-cost starting point.
 
-Video Generation Models · Zhipu AI · Price Free tier · Verified · Checked ${CHK}
+**Direct answer:**Zhipu Qingying has a Free tier; free tier: Basic generation open for free; best for zero-cost trials (checked 2026-12-19).
+
+Video Generation Models · Zhipu AI · Price Free tier · Verified · Checked 2026-12-19
 
 - **Pricing**: Free tier
-- **Free tier**: Free basic generation
+- **Free tier**: Basic generation open for free
 - **Best for**: Zero-cost trials
 - **Not for**: Projects needing strong consistency or multi-episode serials
 
@@ -31,11 +33,11 @@ Zhipu Qingying sits in the "Video Generation Models" layer: Zero-cost trials, li
 - **Length / cap**: Short clips
 - **Consistency / control**: Basic generation; modest instruction following
 - **Pricing**: Basic video generation free
-- **Free tier**: Free basic generation
+- **Free tier**: Basic generation open for free
 - **Best for**: Zero-cost trials, lightweight generation
 - **Not for**: Projects needing strong consistency or multi-episode serials
 - **Official site**: chatglm.cn
-- **Last checked**: ${CHK}
+- **Last checked**: 2026-12-19
 
 [Visit official site ↗](https://chatglm.cn) [Compare per-second cost →](https://aividcost.com/en/pricing)
 
@@ -47,15 +49,27 @@ Zhipu Qingying sits in the "Video Generation Models" layer: Zero-cost trials, li
 
 #### How much does Zhipu Qingying cost?
 
-Basic video generation free. Free tier: Free basic generation.
+Basic video generation free. Free tier: Basic generation open for free. (checked 2026-12-19)
 
-#### What is Zhipu Qingying best for?
+#### Can I use Zhipu Qingying commercially on the free tier?
+
+Free tier: Basic generation open for free. Commercial rights and export limits follow the vendor's current terms. (checked 2026-12-19)
+
+#### How much can I use Zhipu Qingying for free?
+
+Free allowance: Basic generation open for free. Checked 2026-12-19.
+
+#### Does Zhipu Qingying have a public API, and how is it billed?
+
+No standalone public API price is listed; billing runs through subscriptions or credits. Confirm developer or enterprise API terms with the vendor (checked 2026-12-19).
+
+#### What should I watch out for with Zhipu Qingying?
+
+Basic-tier capability only; not a main pipeline (checked 2026-12-19)
+
+#### What is Zhipu Qingying best for, and what is it not for?
 
 Best for: Zero-cost trials, lightweight generation. Not for: Projects needing strong consistency or multi-episode serials.
-
-#### What is the official site for Zhipu Qingying?
-
-chatglm.cn. Link tested reachable.
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.

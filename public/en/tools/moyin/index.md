@@ -1,5 +1,5 @@
 ---
-title: "Moyin: pricing, free tier and who it is (not) for - aividcost"
+title: "Moyin Pricing 2026: ~$7/mo est. (CNY, verify) | aividcost"
 canonical: https://aividcost.com/en/tools/moyin/
 lang: en
 checked: 2026-12-19
@@ -9,7 +9,9 @@ checked: 2026-12-19
 
 Short-video and audiobook voiceover platform; from ~$7/mo est. (CNY, verify).
 
-Audio & Music · Moyin · Price From ~$7/mo est. (CNY, verify) · Verified · Checked ${CHK}
+**Direct answer:**Moyin starts at ~$7/mo est. (CNY, verify); free tier: Check the site; best for short-video narration (checked 2026-12-21).
+
+Audio & Music · Moyin · Price From ~$7/mo est. (CNY, verify) · Verified · Checked 2026-12-21
 
 - **Pricing**: From ~$7/mo est. (CNY, verify)
 - **Free tier**: Check the site
@@ -35,7 +37,7 @@ Moyin sits in the "Audio & Music" layer: Short-video narration, audiobooks and c
 - **Best for**: Short-video narration, audiobooks and course voiceover
 - **Not for**: Teams needing a public API or clear overseas commercial licensing
 - **Official site**: moyin.com
-- **Last checked**: ${CHK}
+- **Last checked**: 2026-12-21
 
 [Visit official site ↗](https://moyin.com) [Compare per-second cost →](https://aividcost.com/en/pricing)
 
@@ -51,15 +53,27 @@ Moyin sits in the "Audio & Music" layer: Short-video narration, audiobooks and c
 
 #### How much does Moyin cost?
 
-Short-video / audiobook voiceover platform; price from a Jun 2026 third-party review (about CNY 48/mo ≈ $7) Official tiers and voice-unlock thresholds need a signed-in check. Free tier: Check the site.
+Short-video / audiobook voiceover platform; price from a Jun 2026 third-party review (about CNY 48/mo ≈ $7) Official tiers and voice-unlock thresholds need a signed-in check. Free tier: Check the site. (checked 2026-12-21)
 
-#### What is Moyin best for?
+#### Can I use Moyin commercially on the free tier?
+
+Free tier: Check the site. Commercial rights and export limits follow the vendor's current terms. (checked 2026-12-21)
+
+#### How much can I use Moyin for free?
+
+Free allowance: Check the site.
+
+#### Does Moyin have a public API, and how is it billed?
+
+No standalone public API price is listed; billing runs through subscriptions or credits. Confirm developer or enterprise API terms with the vendor (checked 2026-12-21).
+
+#### What should I watch out for with Moyin?
+
+Short-video and audiobook voiceover platform; price comes from a Jun 2026 third-party review — plan tiers and voice-unlock thresholds need a signed-in check (checked 2026-12-21)
+
+#### What is Moyin best for, and what is it not for?
 
 Best for: Short-video narration, audiobooks and course voiceover. Not for: Teams needing a public API or clear overseas commercial licensing.
-
-#### What is the official site for Moyin?
-
-moyin.com. Link tested reachable.
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.

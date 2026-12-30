@@ -1,5 +1,5 @@
 ---
-title: "Haimian Music: pricing, free tier and who it is (not) for - aividcost"
+title: "Haimian Music 2026: Free web songs, licence req. | aividcost"
 canonical: https://aividcost.com/en/tools/haimian-music/
 lang: en
 checked: 2026-12-19
@@ -9,10 +9,12 @@ checked: 2026-12-19
 
 ByteDance/Douyin's free web AI song maker; commercial use requires a platform licence.
 
-Audio & Music · ByteDance / Douyin · Price Free · License req. · Verified · Checked ${CHK}
+**Direct answer:**Haimian Music has a Free tier; free tier: Free on web (commercial licence required); best for personal songwriting and short-video soundtrack experiments (checked 2026-12-21).
+
+Audio & Music · ByteDance / Douyin · Price Free · License req. · Verified · Checked 2026-12-21
 
 - **Pricing**: Free · License req.
-- **Free tier**: Free on web
+- **Free tier**: Free on web (commercial licence required)
 - **Best for**: Personal songwriting and short-video soundtrack experiments
 - **Not for**: Teams needing clear commercial licensing or an API
 
@@ -31,11 +33,11 @@ Haimian Music sits in the "Audio & Music" layer: Personal songwriting and short-
 - **Length / cap**: Full songs with vocals
 - **Consistency / control**: Free web app · vocal songs · Douyin ecosystem
 - **Pricing**: Free on web; commercial use requires a platform licence / Per Jun 2026 reporting: copyright is shared by user and platform; the platform keeps exclusive commercial development rights
-- **Free tier**: Free on web
+- **Free tier**: Free on web (commercial licence required)
 - **Best for**: Personal songwriting and short-video soundtrack experiments
 - **Not for**: Teams needing clear commercial licensing or an API
 - **Official site**: haimian.com
-- **Last checked**: ${CHK}
+- **Last checked**: 2026-12-21
 
 [Visit official site ↗](https://haimian.com) [Compare per-second cost →](https://aividcost.com/en/pricing)
 
@@ -51,15 +53,27 @@ Haimian Music sits in the "Audio & Music" layer: Personal songwriting and short-
 
 #### How much does Haimian Music cost?
 
-Free on web; commercial use requires a platform licence Per Jun 2026 reporting: copyright is shared by user and platform; the platform keeps exclusive commercial development rights. Free tier: Free on web.
+Free on web; commercial use requires a platform licence Per Jun 2026 reporting: copyright is shared by user and platform; the platform keeps exclusive commercial development rights. Free tier: Free on web (commercial licence required). (checked 2026-12-21)
 
-#### What is Haimian Music best for?
+#### Can I use Haimian Music commercially on the free tier?
+
+The free tier (Free on web (commercial licence required)) exists, but commercial use needs a separate platform licence — confirm or apply for one on the official site before publishing. (checked 2026-12-21)
+
+#### How much can I use Haimian Music for free?
+
+Free allowance: Free on web (commercial licence required). Checked 2026-12-21.
+
+#### Does Haimian Music have a public API, and how is it billed?
+
+No standalone public API price is listed; billing runs through subscriptions or credits. Confirm developer or enterprise API terms with the vendor (checked 2026-12-21).
+
+#### What should I watch out for with Haimian Music?
+
+ByteDance/Douyin's free web AI song maker; per Jun 2026 reporting, copyright is shared between user and platform — commercial use needs a platform licence and the platform keeps exclusive commercial development rights (checked 2026-12-21)
+
+#### What is Haimian Music best for, and what is it not for?
 
 Best for: Personal songwriting and short-video soundtrack experiments. Not for: Teams needing clear commercial licensing or an API.
-
-#### What is the official site for Haimian Music?
-
-haimian.com. Link tested reachable.
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.

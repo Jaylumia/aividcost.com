@@ -13,7 +13,7 @@ AI music, vocals, voiceover, TTS and voice cloning. **20** tools in this layer.
 - Site Perk: 10,000 credits per month (non-commercial)
 - Tags: Free tier
 - Strength: Voice quality and cloning benchmark; Starter $6/mo with commercial rights
-- Watch out: Dubbing bills per output language, multiplying usage; affiliate programme runs via PartnerStack (22% recurring for 12 months on Starter/Creator/Pro/Scale, 11% on Business), affUrl placeholder pending approval
+- Watch out: Dubbing bills per output language, multiplying usage; the free tier is non-commercial, so commercial work needs Starter or higher
 - Pricing: Starter $6/mo (annual $5; 30,000 credits; commercial licence incl. ElevenLabs Music) · Creator $22/mo (121,000) · Pro $99 (600k) · Scale $299 (1.8M) · Business $990 (6M) / ElevenLabs Music API ≈$0.15/min
 - Free tier: Free: 10,000 credits/mo (non-commercial)
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/elevenlabs/) · [elevenlabs.io](https://elevenlabs.io)
@@ -97,8 +97,8 @@ AI music, vocals, voiceover, TTS and voice cloning. **20** tools in this layer.
 ### Vocuno — Vocuno · From $15/mo (annual)
 - Tags: Music Aggregator / Multi-model
 - Strength: Multi-model music aggregation with one subscription
-- Watch out: Starter 4,000 credits ≈160 Suno tracks; Pro $49/mo (annual $34, WAV included), Studio $99/mo (annual $69); 25% recurring affiliate slot reserved (affUrl pending)
-- Pricing: Starter 4,000 credits (~160 Suno tracks), annual $15/mo / Pro $49/mo (annual $34, WAV included) · Studio $99/mo (annual $69) / Monthly from $19/mo; 25% recurring affiliate pending
+- Watch out: Starter 4,000 credits ≈160 Suno tracks; Pro $49/mo (annual $34, WAV included), Studio $99/mo (annual $69); no free tier — confirm the model list and licence terms before subscribing
+- Pricing: Starter 4,000 credits (~160 Suno tracks), annual $15/mo / Pro $49/mo (annual $34, WAV included) · Studio $99/mo (annual $69) / Monthly from $19/mo
 - Free tier: No free tier
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/vocuno/) · [vocuno.com](https://vocuno.com)
 

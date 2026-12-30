@@ -1,5 +1,5 @@
 ---
-title: "Murf AI: pricing, free tier and who it is (not) for - aividcost"
+title: "Murf AI 2026: $19/mo, Voiceover for courses | aividcost"
 canonical: https://aividcost.com/en/tools/murf-ai/
 lang: en
 checked: 2026-12-19
@@ -9,10 +9,12 @@ checked: 2026-12-19
 
 Voiceover studio for courses and teams: Creator $19/mo annual (24 h/yr), API $0.01–$0.03 per 1k chars.
 
-Audio & Music · Murf AI · Price From $19/mo (annual) · Verified · Checked ${CHK}
+**Direct answer:**Murf AI starts at $19/mo; free tier: 10 minutes total (no download, no commercial use); best for courses (checked 2026-12-21).
+
+Audio & Music · Murf AI · Price From $19/mo (annual) · Verified · Checked 2026-12-21
 
 - **Pricing**: From $19/mo (annual)
-- **Free tier**: 10 minutes total, no downloads
+- **Free tier**: 10 minutes total (no download, no commercial use)
 - **Best for**: Courses
 - **Not for**: Individuals wanting free downloadable trial audio (Free has no downloads)
 
@@ -31,11 +33,11 @@ Murf AI sits in the "Audio & Music" layer: Courses, corporate training and talki
 - **Length / cap**: Long-form voiceover (metered by minute)
 - **Consistency / control**: Many voices · team collaboration · API
 - **Pricing**: Free: 10 minutes total (no download, no commercial use) / Creator $19/mo ($228/yr, 24 h/yr) · Business $66/mo ($792/yr, 96 h/yr) / Re-renders burn the same annual pool; API $10 trial, TTS $0.01–$0.03 per 1k characters
-- **Free tier**: 10 minutes total, no downloads
+- **Free tier**: 10 minutes total (no download, no commercial use)
 - **Best for**: Courses, corporate training and talking-head voiceover
 - **Not for**: Individuals wanting free downloadable trial audio (Free has no downloads)
 - **Official site**: murf.ai
-- **Last checked**: ${CHK}
+- **Last checked**: 2026-12-21
 
 [Visit official site ↗](https://murf.ai) [Compare per-second cost →](https://aividcost.com/en/pricing)
 
@@ -51,15 +53,27 @@ Murf AI sits in the "Audio & Music" layer: Courses, corporate training and talki
 
 #### How much does Murf AI cost?
 
-Free: 10 minutes total (no download, no commercial use) Creator $19/mo ($228/yr, 24 h/yr) · Business $66/mo ($792/yr, 96 h/yr) Re-renders burn the same annual pool; API $10 trial, TTS $0.01–$0.03 per 1k characters. Free tier: 10 minutes total, no downloads.
+Free: 10 minutes total (no download, no commercial use) Creator $19/mo ($228/yr, 24 h/yr) · Business $66/mo ($792/yr, 96 h/yr) Re-renders burn the same annual pool; API $10 trial, TTS $0.01–$0.03 per 1k characters. Free tier: 10 minutes total (no download, no commercial use). (checked 2026-12-21)
 
-#### What is Murf AI best for?
+#### Can I use Murf AI commercially on the free tier?
+
+Free tier: 10 minutes total (no download, no commercial use). Commercial rights and export limits follow the vendor's current terms. (checked 2026-12-21)
+
+#### How much can I use Murf AI for free?
+
+Free allowance: 10 minutes total (no download, no commercial use). Checked 2026-12-21.
+
+#### Does Murf AI have a public API, and how is it billed?
+
+Public details: API $10 trial, TTS $0.01–$0.03 per 1k characters; Voiceover studio for courses and teams: Creator $19/mo annual (24 h/yr), API $0.01–$0.03 per 1k chars. Confirm volume tiers and billing on the vendor's developer page (checked 2026-12-21).
+
+#### What should I watch out for with Murf AI?
+
+Free is 10 minutes total with no downloads and no commercial use; Creator $19/mo ($228/yr, 24 h/yr), Business $66/mo ($792/yr, 96 h/yr); re-renders burn the same annual pool; API includes a $10 trial, TTS $0.01–$0.03 per 1k characters (checked 2026-12-21)
+
+#### What is Murf AI best for, and what is it not for?
 
 Best for: Courses, corporate training and talking-head voiceover. Not for: Individuals wanting free downloadable trial audio (Free has no downloads).
-
-#### What is the official site for Murf AI?
-
-murf.ai. Link tested reachable.
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.

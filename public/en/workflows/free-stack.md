@@ -57,7 +57,7 @@ First clip at $0 · ¥0 per episode (within free tiers) · First clip: 1–2 hou
 - Site Perk: 10,000 credits per month (non-commercial)
 - Tags: Free tier
 - Strength: Voice quality and cloning benchmark; Starter $6/mo with commercial rights
-- Watch out: Dubbing bills per output language, multiplying usage; affiliate programme runs via PartnerStack (22% recurring for 12 months on Starter/Creator/Pro/Scale, 11% on Business), affUrl placeholder pending approval
+- Watch out: Dubbing bills per output language, multiplying usage; the free tier is non-commercial, so commercial work needs Starter or higher
 - Pricing: Starter $6/mo (annual $5; 30,000 credits; commercial licence incl. ElevenLabs Music) · Creator $22/mo (121,000) · Pro $99 (600k) · Scale $299 (1.8M) · Business $990 (6M) / ElevenLabs Music API ≈$0.15/min
 - Free tier: Free: 10,000 credits/mo (non-commercial)
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/elevenlabs/) · [elevenlabs.io](https://elevenlabs.io)

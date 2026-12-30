@@ -1,5 +1,5 @@
 ---
-title: "Hailuo AI: pricing, free tier and who it is (not) for - aividcost"
+title: "Hailuo AI 2026: $9.99/mo, H3 native stereo audio | aividcost"
 canonical: https://aividcost.com/en/tools/hailuo-ai/
 lang: en
 checked: 2026-12-19
@@ -9,10 +9,12 @@ checked: 2026-12-19
 
 MiniMax H3 with native stereo audio; change character, line or voice by chat; from $9.99/mo (global).
 
-Video Generation Models · MiniMax · Price From $9.99/mo · Verified · Checked ${CHK}
+**Direct answer:**Hailuo AI starts at $9.99/mo; free tier: Daily free quota + starter credit pack; best for dialogue (checked 2026-12-19).
+
+Video Generation Models · MiniMax · Price From $9.99/mo · Verified · Checked 2026-12-19
 
 - **Pricing**: From $9.99/mo
-- **Free tier**: Daily free quota; starter credit pack
+- **Free tier**: Daily free quota + starter credit pack
 - **Best for**: Dialogue
 - **Not for**: Projects needing a longer single take
 
@@ -31,11 +33,11 @@ Hailuo AI sits in the "Video Generation Models" layer: Dialogue, voice and lip-s
 - **Length / cap**: 4–15s / 24fps
 - **Consistency / control**: 12 references · native dual-channel stereo · lip-sync
 - **Pricing**: Global: Standard $9.99 · Pro $34.99 · Master $79.99 · Ultra $124.99 · Max $199.99 per month (China app bills in shells from ~$15.7/mo list)
-- **Free tier**: Daily free quota; starter credit pack
+- **Free tier**: Daily free quota + starter credit pack
 - **Best for**: Dialogue, voice and lip-sync together; stylized mood pieces
 - **Not for**: Projects needing a longer single take
 - **Official site**: hailuoai.com
-- **Last checked**: ${CHK}
+- **Last checked**: 2026-12-19
 
 [Visit official site ↗](https://hailuoai.com) [Compare per-second cost →](https://aividcost.com/en/pricing)
 
@@ -47,15 +49,27 @@ Hailuo AI sits in the "Video Generation Models" layer: Dialogue, voice and lip-s
 
 #### How much does Hailuo AI cost?
 
-Global: Standard $9.99 · Pro $34.99 · Master $79.99 · Ultra $124.99 · Max $199.99 per month (China app bills in shells from ~$15.7/mo list). Free tier: Daily free quota; starter credit pack.
+Global: Standard $9.99 · Pro $34.99 · Master $79.99 · Ultra $124.99 · Max $199.99 per month (China app bills in shells from ~$15.7/mo list). Free tier: Daily free quota + starter credit pack. (checked 2026-12-19)
 
-#### What is Hailuo AI best for?
+#### Can I use Hailuo AI commercially on the free tier?
+
+The free tier (Daily free quota + starter credit pack) is capped, watermarked or preview-only in practice; confirm commercial terms on the official site or upgrade to a paid plan. (checked 2026-12-19)
+
+#### How much can I use Hailuo AI for free?
+
+Free allowance: Daily free quota + starter credit pack. Checked 2026-12-19.
+
+#### Does Hailuo AI have a public API, and how is it billed?
+
+No standalone public API price is listed; billing runs through subscriptions or credits. Confirm developer or enterprise API terms with the vendor (checked 2026-12-19).
+
+#### What should I watch out for with Hailuo AI?
+
+Audio is a relative weak spot; dub separately (checked 2026-12-19)
+
+#### What is Hailuo AI best for, and what is it not for?
 
 Best for: Dialogue, voice and lip-sync together; stylized mood pieces. Not for: Projects needing a longer single take.
-
-#### What is the official site for Hailuo AI?
-
-hailuoai.com. Link tested reachable.
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.

@@ -38,7 +38,7 @@ AI 音乐、人声歌曲、配音与声音克隆。共 **20** 个平台，按收
 - 官网新人: 每月 10,000 积分（非商用）
 - 能力标签: 配音标准 / 29+ 语言 / 免费额度
 - 擅长: 配音音质与音色克隆行业参照，Starter $6/月起含商用
-- 避坑: 配音按输出语言分别计费，多语种成倍消耗额度；联盟计划走 PartnerStack（Starter/Creator/Pro/Scale 前 12 个月 22% 复购，Business 11%），affUrl 占位待获批填入
+- 避坑: 配音按输出语言分别计费，多语种成倍消耗额度；免费档不可商用，商业发布需订阅 Starter 及以上
 - 定价: Starter $6/月（年付 $5，30,000 积分，含商用授权与 ElevenLabs Music 商用） · Creator $22/月（121,000 积分） / Pro $99（600k） · Scale $299（1.8M） · Business $990（6M） / ElevenLabs Music API 约 $0.15/分钟
 - 免费额度: Free：每月 10,000 积分（非商用）
 - 链接: [完整评测与算账](https://aividcost.com/tools/elevenlabs/) · [elevenlabs.io](https://elevenlabs.io)
@@ -122,8 +122,8 @@ AI 音乐、人声歌曲、配音与声音克隆。共 **20** 个平台，按收
 ### Vocuno — Vocuno · $15/月起（年付）
 - 能力标签: 音乐聚合 / 多模型
 - 擅长: 多模型音乐聚合，一次订阅调用 Suno 等
-- 避坑: Starter 4,000 积分约 160 首 Suno；Pro $49/月（年付 $34，含 WAV）、Studio $99/月（年付 $69）；25% 复购联盟预留 affUrl 待接入
-- 定价: Starter 4,000 积分（约 160 首 Suno），年付 $15/月 / Pro $49/月（年付 $34，含 WAV） · Studio $99/月（年付 $69） / 月付价 $19/月起；25% 复购联盟待接入
+- 避坑: Starter 4,000 积分约 160 首 Suno；Pro $49/月（年付 $34，含 WAV）、Studio $99/月（年付 $69）；无免费档，订阅前先确认模型与商用条款
+- 定价: Starter 4,000 积分（约 160 首 Suno），年付 $15/月 / Pro $49/月（年付 $34，含 WAV） · Studio $99/月（年付 $69） / 月付价 $19/月起
 - 免费额度: 无免费档
 - 链接: [完整评测与算账](https://aividcost.com/tools/vocuno/) · [vocuno.com](https://vocuno.com)
 

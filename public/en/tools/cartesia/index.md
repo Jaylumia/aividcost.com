@@ -1,5 +1,5 @@
 ---
-title: "Cartesia: pricing, free tier and who it is (not) for - aividcost"
+title: "Cartesia Pricing 2026: $5/mo, Realtime TTS API | aividcost"
 canonical: https://aividcost.com/en/tools/cartesia/
 lang: en
 checked: 2026-12-19
@@ -9,10 +9,12 @@ checked: 2026-12-19
 
 Low-latency realtime TTS API: Sonic 3.6 in 44 languages, 800+ voices; Pro from $5/mo.
 
-Audio & Music · Cartesia · Price From $5/mo · Verified · Checked ${CHK}
+**Direct answer:**Cartesia starts at $5/mo; free tier: 20,000 credits (~27 min, non-commercial); best for voice agents (checked 2026-12-21).
+
+Audio & Music · Cartesia · Price From $5/mo · Verified · Checked 2026-12-21
 
 - **Pricing**: From $5/mo
-- **Free tier**: 20,000 credits, ~27 min
+- **Free tier**: 20,000 credits (~27 min, non-commercial)
 - **Best for**: Voice agents
 - **Not for**: Music or full backing-track song generation
 
@@ -31,11 +33,11 @@ Cartesia sits in the "Audio & Music" layer: Voice agents, realtime support and g
 - **Length / cap**: Realtime streaming TTS
 - **Consistency / control**: <90ms first byte · 44 languages · 800+ voices
 - **Pricing**: Free: 20,000 credits (~27 min, non-commercial, no cloning) / Pro $5/mo (100k credits ≈ $0.038/min at 750 chars/min) / Startup $49/mo · Scale $299/mo
-- **Free tier**: 20,000 credits, ~27 min
+- **Free tier**: 20,000 credits (~27 min, non-commercial)
 - **Best for**: Voice agents, realtime support and game character dialogue
 - **Not for**: Music or full backing-track song generation
 - **Official site**: cartesia.ai
-- **Last checked**: ${CHK}
+- **Last checked**: 2026-12-21
 
 [Visit official site ↗](https://cartesia.ai) [Compare per-second cost →](https://aividcost.com/en/pricing)
 
@@ -51,15 +53,27 @@ Cartesia sits in the "Audio & Music" layer: Voice agents, realtime support and g
 
 #### How much does Cartesia cost?
 
-Free: 20,000 credits (~27 min, non-commercial, no cloning) Pro $5/mo (100k credits ≈ $0.038/min at 750 chars/min) Startup $49/mo · Scale $299/mo. Free tier: 20,000 credits, ~27 min.
+Free: 20,000 credits (~27 min, non-commercial, no cloning) Pro $5/mo (100k credits ≈ $0.038/min at 750 chars/min) Startup $49/mo · Scale $299/mo. Free tier: 20,000 credits (~27 min, non-commercial). (checked 2026-12-21)
 
-#### What is Cartesia best for?
+#### Can I use Cartesia commercially on the free tier?
+
+Free-tier allowance: 20,000 credits (~27 min, non-commercial) — non-commercial; upgrade to a paid plan with a commercial licence before publishing commercially. (checked 2026-12-21)
+
+#### How much can I use Cartesia for free?
+
+Free allowance: 20,000 credits (~27 min, non-commercial). Checked 2026-12-21.
+
+#### Does Cartesia have a public API, and how is it billed?
+
+Public details: Low-latency realtime TTS API: Sonic 3.6 in 44 languages, 800+ voices. Confirm volume tiers and billing on the vendor's developer page (checked 2026-12-21).
+
+#### What should I watch out for with Cartesia?
+
+Sonic 3.6: <90ms first byte, 44 languages, 800+ voices; Free 20k credits ≈27 min, non-commercial and no cloning; Pro $5/mo (100k credits ≈ $0.038/min at 750 chars/min); Startup $49/mo, Scale $299/mo (checked 2026-12-21)
+
+#### What is Cartesia best for, and what is it not for?
 
 Best for: Voice agents, realtime support and game character dialogue. Not for: Music or full backing-track song generation.
-
-#### What is the official site for Cartesia?
-
-cartesia.ai. Link tested reachable.
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.

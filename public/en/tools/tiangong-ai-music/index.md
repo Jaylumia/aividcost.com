@@ -1,5 +1,5 @@
 ---
-title: "Tiangong AI Music: pricing, free tier and who it is (not) for - aividcost"
+title: "Tiangong AI Music (2026): Plans & Mureka | aividcost"
 canonical: https://aividcost.com/en/tools/tiangong-ai-music/
 lang: en
 checked: 2026-12-19
@@ -9,7 +9,9 @@ checked: 2026-12-19
 
 Kunlun Tech's China-only AI music site (sister to Mureka); pricing needs a signed-in check.
 
-Audio & Music · Kunlun Tech · Price Verify on site · Verified · Checked ${CHK}
+**Direct answer:**Tiangong AI Music pricing is listed as plans; free tier: Check the site; best for users in mainland china trying chinese-language ai songwriting (checked 2026-12-21).
+
+Audio & Music · Kunlun Tech · Price Verify on site · Verified · Checked 2026-12-21
 
 - **Pricing**: Verify on site
 - **Free tier**: Check the site
@@ -35,7 +37,7 @@ Tiangong AI Music sits in the "Audio & Music" layer: Users in mainland China try
 - **Best for**: Users in mainland China trying Chinese-language AI songwriting
 - **Not for**: Projects needing a public API or clear commercial terms
 - **Official site**: music.tiangong.cn
-- **Last checked**: ${CHK}
+- **Last checked**: 2026-12-21
 
 [Visit official site ↗](https://music.tiangong.cn) [Compare per-second cost →](https://aividcost.com/en/pricing)
 
@@ -51,15 +53,27 @@ Tiangong AI Music sits in the "Audio & Music" layer: Users in mainland China try
 
 #### How much does Tiangong AI Music cost?
 
-Public pages do not list current tiers; sign in by phone to check pricing. Free tier: Check the site.
+Public pages do not list current tiers; sign in by phone to check pricing. Free tier: Check the site. (checked 2026-12-21)
 
-#### What is Tiangong AI Music best for?
+#### Can I use Tiangong AI Music commercially on the free tier?
+
+Free tier: Check the site. Commercial rights and export limits follow the vendor's current terms. (checked 2026-12-21)
+
+#### How much can I use Tiangong AI Music for free?
+
+Free allowance: Check the site.
+
+#### Does Tiangong AI Music have a public API, and how is it billed?
+
+No standalone public API price is listed; billing runs through subscriptions or credits. Confirm developer or enterprise API terms with the vendor (checked 2026-12-21).
+
+#### What should I watch out for with Tiangong AI Music?
+
+Kunlun Tech's China-only edition (sister product to Mureka); public pages do not list current tiers — sign in by phone to verify (checked 2026-12-21)
+
+#### What is Tiangong AI Music best for, and what is it not for?
 
 Best for: Users in mainland China trying Chinese-language AI songwriting. Not for: Projects needing a public API or clear commercial terms.
-
-#### What is the official site for Tiangong AI Music?
-
-music.tiangong.cn. Link tested reachable.
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.

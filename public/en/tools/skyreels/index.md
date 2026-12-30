@@ -1,5 +1,5 @@
 ---
-title: "SkyReels: pricing, free tier and who it is (not) for - aividcost"
+title: "SkyReels 2026: credits, V4 with native audio | aividcost"
 canonical: https://aividcost.com/en/tools/skyreels/
 lang: en
 checked: 2026-12-19
@@ -9,7 +9,9 @@ checked: 2026-12-19
 
 Kunlun's SkyReels-V4; multi-model access and overseas distribution tie-in.
 
-Video Generation Models · Kunlun Tech · Price Credits · Verified · Checked ${CHK}
+**Direct answer:**SkyReels pricing is listed as credits; free tier: Free trial credits; best for professional teams (checked 2026-12-19).
+
+Video Generation Models · Kunlun Tech · Price Credits · Verified · Checked 2026-12-19
 
 - **Pricing**: Credits
 - **Free tier**: Free trial credits
@@ -35,7 +37,7 @@ SkyReels sits in the "Video Generation Models" layer: Professional teams, qualit
 - **Best for**: Professional teams, quality-first, overseas release
 - **Not for**: Users looking for a ready-made episode workflow
 - **Official site**: skyreels.ai
-- **Last checked**: ${CHK}
+- **Last checked**: 2026-12-19
 
 [Visit official site ↗](https://skyreels.ai) [Compare per-second cost →](https://aividcost.com/en/pricing)
 
@@ -47,15 +49,27 @@ SkyReels sits in the "Video Generation Models" layer: Professional teams, qualit
 
 #### How much does SkyReels cost?
 
-Subscription + credits; multi-model access. Free tier: Free trial credits.
+Subscription + credits; multi-model access. Free tier: Free trial credits. (checked 2026-12-19)
 
-#### What is SkyReels best for?
+#### Can I use SkyReels commercially on the free tier?
+
+The free tier (Free trial credits) is capped, watermarked or preview-only in practice; confirm commercial terms on the official site or upgrade to a paid plan. (checked 2026-12-19)
+
+#### How much can I use SkyReels for free?
+
+Free allowance: Free trial credits. Checked 2026-12-19.
+
+#### Does SkyReels have a public API, and how is it billed?
+
+No standalone public API price is listed; billing runs through subscriptions or credits. Confirm developer or enterprise API terms with the vendor (checked 2026-12-19).
+
+#### What should I watch out for with SkyReels?
+
+Aggregates several engines; no single best-in-class (checked 2026-12-19)
+
+#### What is SkyReels best for, and what is it not for?
 
 Best for: Professional teams, quality-first, overseas release. Not for: Users looking for a ready-made episode workflow.
-
-#### What is the official site for SkyReels?
-
-skyreels.ai. Link tested reachable.
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.

@@ -7,6 +7,10 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { createRequire } from "node:module";
+
+const requireCjs = createRequire(import.meta.url);
+const { assertClean, assertCleanOutputs } = requireCjs("../guard.js");
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
@@ -615,3 +619,11 @@ function cleanText(v) {
 
   console.log(`md mirrors: ${written} files, ${(totalBytes / 1024).toFixed(0)} KB total; llms.txt + .well-known/ai-catalog.json + .well-known/api-catalog + api/pricing.json (${tools.length} tools, ${(fs.statSync(pricingPath).size / 1024).toFixed(1)} KB) written`);
 })();
+
+// 构建收尾硬性熔断：全量产物不得出现未解析 ${ 或内部联盟备注
+{
+  const checked = assertCleanOutputs(PUB);
+  assertClean("llms.txt", fs.readFileSync(path.join(PUB, "llms.txt"), "utf8"));
+  assertClean("llms-full.txt", fs.readFileSync(path.join(PUB, "llms-full.txt"), "utf8"));
+  console.log(`leak fuse: ${checked} public files clean (0 unresolved placeholders, 0 internal affiliate notes)`);
+}

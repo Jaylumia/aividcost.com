@@ -1,5 +1,5 @@
 ---
-title: "Runway: pricing, free tier and who it is (not) for - aividcost"
+title: "Runway Pricing 2026: $15/mo, Gen-4.5, Aleph 2.0 | aividcost"
 canonical: https://aividcost.com/en/tools/runway/
 lang: en
 checked: 2026-12-19
@@ -9,10 +9,12 @@ checked: 2026-12-19
 
 Gen-4.5 and Aleph 2.0, now with Kling 4.5 Preview, Seedance 2.6 and HappyWan on one bill; from $15/mo.
 
-Video Generation Models · Runway AI · Price $15/mo · Unchecked · Checked ${CHK}
+**Direct answer:**Runway starts at $15/mo; free tier: Free tier: 125 credits once; best for editing control (checked 2026-12-19).
+
+Video Generation Models · Runway AI · Price $15/mo · Unchecked · Checked 2026-12-19
 
 - **Pricing**: $15/mo
-- **Free tier**: 125 credits once, never expire
+- **Free tier**: Free tier: 125 credits once
 - **Best for**: Editing control
 - **Not for**: Single-model users who are price sensitive
 
@@ -31,11 +33,11 @@ Runway sits in the "Video Generation Models" layer: Editing control, cinematic g
 - **Length / cap**: Standard: 625 credits/mo (~10 x 5s Gen-4.5 clips)
 - **Consistency / control**: Frame-level editing · performance capture · multi-model aggregation
 - **Pricing**: Standard $15/mo (625 credits ≈ 52s of Gen-4.5 or 104s of Gen-4 Turbo; annual $12) · Pro $35/mo (2,250; annual $28) · Max $95/mo (9,500; annual $76); Seedance 2.6 (128 credits/4s), Kling 4.5 Preview (123 credits/5s), HappyWan and more
-- **Free tier**: 125 credits once, never expire
+- **Free tier**: Free tier: 125 credits once
 - **Best for**: Editing control, cinematic generation, teams wanting many models on one bill
 - **Not for**: Single-model users who are price sensitive
 - **Official site**: runwayml.com
-- **Last checked**: ${CHK}
+- **Last checked**: 2026-12-19
 
 [Visit official site ↗](https://runwayml.com) [Compare per-second cost →](https://aividcost.com/en/pricing)
 
@@ -47,15 +49,27 @@ Runway sits in the "Video Generation Models" layer: Editing control, cinematic g
 
 #### How much does Runway cost?
 
-Standard $15/mo (625 credits ≈ 52s of Gen-4.5 or 104s of Gen-4 Turbo; annual $12) · Pro $35/mo (2,250; annual $28) · Max $95/mo (9,500; annual $76); Seedance 2.6 (128 credits/4s), Kling 4.5 Preview (123 credits/5s), HappyWan and more. Free tier: 125 credits once, never expire.
+Standard $15/mo (625 credits ≈ 52s of Gen-4.5 or 104s of Gen-4 Turbo; annual $12) · Pro $35/mo (2,250; annual $28) · Max $95/mo (9,500; annual $76); Seedance 2.6 (128 credits/4s), Kling 4.5 Preview (123 credits/5s), HappyWan and more. Free tier: Free tier: 125 credits once. (checked 2026-12-19)
 
-#### What is Runway best for?
+#### Can I use Runway commercially on the free tier?
+
+The free tier (Free tier: 125 credits once) is capped, watermarked or preview-only in practice; confirm commercial terms on the official site or upgrade to a paid plan. (checked 2026-12-19)
+
+#### How much can I use Runway for free?
+
+Free allowance: Free tier: 125 credits once. Checked 2026-12-19.
+
+#### Does Runway have a public API, and how is it billed?
+
+No standalone public API price is listed; billing runs through subscriptions or credits. Confirm developer or enterprise API terms with the vendor (checked 2026-12-19).
+
+#### What should I watch out for with Runway?
+
+Credits burn fast; Standard ($15/mo, 625 credits) covers ~52s of Gen-4.5 (12 credits/s) or ~104s of Gen-4 Turbo (checked 2026-12-19)
+
+#### What is Runway best for, and what is it not for?
 
 Best for: Editing control, cinematic generation, teams wanting many models on one bill. Not for: Single-model users who are price sensitive.
-
-#### What is the official site for Runway?
-
-runwayml.com. Overseas site we could not reach from our test network; domain taken from official sources.
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.

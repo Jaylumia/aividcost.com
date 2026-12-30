@@ -1,5 +1,5 @@
 ---
-title: "AIVA: pricing, free tier and who it is (not) for - aividcost"
+title: "AIVA 2026: €11/mo, Film-score composition | aividcost"
 canonical: https://aividcost.com/en/tools/aiva/
 lang: en
 checked: 2026-12-19
@@ -9,10 +9,12 @@ checked: 2026-12-19
 
 AI composition and film-score generator; full copyright on Pro (€33/mo annual, 300 downloads + WAV).
 
-Audio & Music · AIVA · Price From €11/mo (annual) · Verified · Checked ${CHK}
+**Direct answer:**AIVA starts at €11/mo (≈$11.88/mo); free tier: 3 downloads/mo (AIVA keeps copyright); best for short-film scores (checked 2026-12-21).
+
+Audio & Music · AIVA · Price From €11/mo (annual) · Verified · Checked 2026-12-21
 
 - **Pricing**: From €11/mo (annual)
-- **Free tier**: 3 downloads/mo, AIVA owns copyright
+- **Free tier**: 3 downloads/mo (AIVA keeps copyright)
 - **Best for**: Short-film scores
 - **Not for**: Pop songs with sung lyrics
 
@@ -31,11 +33,11 @@ AIVA sits in the "Audio & Music" layer: Short-film scores, game music, productio
 - **Length / cap**: Full scores (MIDI / audio)
 - **Consistency / control**: Film scoring · multi-genre · stem export
 - **Pricing**: Free: 3 downloads/mo (AIVA keeps copyright) / Standard €11/mo (annual; 15 downloads/mo, restricted monetisation) / Pro €33/mo (annual; 300 downloads + WAV, you own full copyright)
-- **Free tier**: 3 downloads/mo, AIVA owns copyright
+- **Free tier**: 3 downloads/mo (AIVA keeps copyright)
 - **Best for**: Short-film scores, game music, productions needing full rights
 - **Not for**: Pop songs with sung lyrics
 - **Official site**: aiva.ai
-- **Last checked**: ${CHK}
+- **Last checked**: 2026-12-21
 
 [Visit official site ↗](https://aiva.ai) [Compare per-second cost →](https://aividcost.com/en/pricing)
 
@@ -51,15 +53,27 @@ AIVA sits in the "Audio & Music" layer: Short-film scores, game music, productio
 
 #### How much does AIVA cost?
 
-Free: 3 downloads/mo (AIVA keeps copyright) Standard €11/mo (annual; 15 downloads/mo, restricted monetisation) Pro €33/mo (annual; 300 downloads + WAV, you own full copyright). Free tier: 3 downloads/mo, AIVA owns copyright.
+Free: 3 downloads/mo (AIVA keeps copyright) Standard €11/mo (annual; 15 downloads/mo, restricted monetisation) Pro €33/mo (annual; 300 downloads + WAV, you own full copyright). Free tier: 3 downloads/mo (AIVA keeps copyright). (checked 2026-12-21)
 
-#### What is AIVA best for?
+#### Can I use AIVA commercially on the free tier?
+
+Free tier: 3 downloads/mo (AIVA keeps copyright). Commercial rights and export limits follow the vendor's current terms. (checked 2026-12-21)
+
+#### How much can I use AIVA for free?
+
+Free allowance: 3 downloads/mo (AIVA keeps copyright). Checked 2026-12-21.
+
+#### Does AIVA have a public API, and how is it billed?
+
+No standalone public API price is listed; billing runs through subscriptions or credits. Confirm developer or enterprise API terms with the vendor (checked 2026-12-21).
+
+#### What should I watch out for with AIVA?
+
+Free gives 3 downloads/mo and AIVA keeps the copyright; Standard €11/mo (annual, 15 downloads, restricted monetisation); Pro €33/mo (annual, 300 downloads + WAV, you own full copyright) (checked 2026-12-21)
+
+#### What is AIVA best for, and what is it not for?
 
 Best for: Short-film scores, game music, productions needing full rights. Not for: Pop songs with sung lyrics.
-
-#### What is the official site for AIVA?
-
-aiva.ai. Link tested reachable.
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.

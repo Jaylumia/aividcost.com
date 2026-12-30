@@ -9,7 +9,9 @@ checked: 2026-12-19
 
 Wan 3.0 is Alibaba's hosted video API on Model Studio — not open weights. In Singapore the standard price is $0.05 / $0.10 / $0.20 per second (480p / 720p / 1080p), and the Prime tier is $0.068 / $0.14 / $0.28. US East and Beijing regions cost less, input video is billed at the same per-second rate, and new accounts get 30 seconds free for 90 days. HappyWan (launched Dec 7, 2026) uses the same Singapore standard rates — $0.05 / $0.10 / $0.20 per second — and differs in maximum clip length (45s) and API surface.
 
-Video Generation Models · Alibaba · Price API from $0.05/s · Verified · Checked ${CHK}
+**Direct answer:**Tongyi Wanxiang starts at API $0.05/s; free tier: Trial credits; best for e-commerce (checked 2026-12-19).
+
+Video Generation Models · Alibaba · Price API from $0.05/s · Verified · Checked 2026-12-19
 
 - **Pricing**: API from $0.05/s
 - **Free tier**: Trial credits
@@ -55,7 +57,7 @@ Tongyi Wanxiang sits in the "Video Generation Models" layer: E-commerce, enterpr
 - **Best for**: E-commerce, enterprise marketing, teams needing API or on-prem deployment
 - **Not for**: Non-technical users who want one-click finished clips
 - **Official site**: tongyi.aliyun.com
-- **Last checked**: ${CHK}
+- **Last checked**: 2026-12-19
 
 [Visit official site ↗](https://tongyi.aliyun.com) [Compare per-second cost →](https://aividcost.com/en/pricing)
 
@@ -81,13 +83,29 @@ HappyWan launched on 2026-12-07 at the same Singapore standard rates ($0.05 / $0
 
 Yes: new accounts get 30 seconds of free generation valid for 90 days.
 
-#### What is Tongyi Wanxiang best for?
+#### How much does Tongyi Wanxiang cost?
+
+Wan 3.0 / HappyWan API: $0.05 (480p) / $0.10 (720p) / $0.20 (1080p) per second (Singapore standard). Free tier: Trial credits. (checked 2026-12-19)
+
+#### Can I use Tongyi Wanxiang commercially on the free tier?
+
+The free tier (Trial credits) is capped, watermarked or preview-only in practice; confirm commercial terms on the official site or upgrade to a paid plan. (checked 2026-12-19)
+
+#### How much can I use Tongyi Wanxiang for free?
+
+Free allowance: Trial credits.
+
+#### Does Tongyi Wanxiang have a public API, and how is it billed?
+
+Public details: Wan 3.0 / HappyWan API: $0.05 (480p) / $0.10 (720p) / $0.20 (1080p) per second (Singapore standard); open API, private deployment, 45s output. Confirm volume tiers and billing on the vendor's developer page (checked 2026-12-19).
+
+#### What should I watch out for with Tongyi Wanxiang?
+
+Balanced but not best-in-class on any one axis (checked 2026-12-19)
+
+#### What is Tongyi Wanxiang best for, and what is it not for?
 
 Best for: E-commerce, enterprise marketing, teams needing API or on-prem deployment. Not for: Non-technical users who want one-click finished clips.
-
-#### What is the official site for Tongyi Wanxiang?
-
-tongyi.aliyun.com. Link tested reachable.
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.

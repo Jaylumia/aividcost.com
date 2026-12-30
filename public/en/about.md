@@ -13,6 +13,12 @@ aividcost lists AI video and audio creation platforms — 92 tools across six la
 
 We only claim what we can check: three-state links (verified / unchecked / pending), prices stamped with a check date, and an explicit not-for line on every page. We never sell ranking.
 
+## Editorial team and corrections
+
+aividcost is maintained by an independent editorial team and is not owned by any listed platform. The team manually re-checks each vendor's official pricing page, free tier, commercial licence terms and API billing on a regular cadence, and stamps the check date on every card, detail page and guide (most recently 2026-12-19; 2026-12-21 for the audio guides).
+
+Found a price change, dead link, updated licence term or factual error? Email [hello@aividcost.com](mailto:hello@aividcost.com) with the page URL and the official source. We acknowledge within 24 hours on business days and complete the re-check and page update within 3 business days. Corrections and removal requests are always free, and payment never changes a listing assessment or ranking rule.
+
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.
 - **No fake codes**: No invented discount codes or fake countdowns. Every signup perk points to the destination's own official page.

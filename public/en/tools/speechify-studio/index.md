@@ -1,5 +1,5 @@
 ---
-title: "Speechify Studio: pricing, free tier and who it is (not) for - aividcost"
+title: "Speechify Studio 2026: $100/yr, Long-form TTS | aividcost"
 canonical: https://aividcost.com/en/tools/speechify-studio/
 lang: en
 checked: 2026-12-19
@@ -9,7 +9,9 @@ checked: 2026-12-19
 
 Long-form voiceover and dubbing with annual credit pools: Starter $100/yr (86,400 credits, commercial use).
 
-Audio & Music · Speechify · Price From $100/yr · Verified · Checked ${CHK}
+**Direct answer:**Speechify Studio starts at $100/yr; free tier: 600 credits; best for audiobooks (checked 2026-12-21).
+
+Audio & Music · Speechify · Price From $100/yr · Verified · Checked 2026-12-21
 
 - **Pricing**: From $100/yr
 - **Free tier**: 600 credits
@@ -35,7 +37,7 @@ Speechify Studio sits in the "Audio & Music" layer: Audiobooks, courses and long
 - **Best for**: Audiobooks, courses and long-video localisation
 - **Not for**: Users wanting a single-month trial (annual only)
 - **Official site**: speechify.com/pricing-studio/
-- **Last checked**: ${CHK}
+- **Last checked**: 2026-12-21
 
 [Visit official site ↗](https://speechify.com/pricing-studio/) [Compare per-second cost →](https://aividcost.com/en/pricing)
 
@@ -51,15 +53,27 @@ Speechify Studio sits in the "Audio & Music" layer: Audiobooks, courses and long
 
 #### How much does Speechify Studio cost?
 
-Free: 600 credits Starter $100/yr (86,400 credits with commercial use, voiceover and dubbing) Creator $300/yr (345,600 credits); annual billing only. Free tier: 600 credits.
+Free: 600 credits Starter $100/yr (86,400 credits with commercial use, voiceover and dubbing) Creator $300/yr (345,600 credits); annual billing only. Free tier: 600 credits. (checked 2026-12-21)
 
-#### What is Speechify Studio best for?
+#### Can I use Speechify Studio commercially on the free tier?
+
+The free tier (600 credits) is capped, watermarked or preview-only in practice; confirm commercial terms on the official site or upgrade to a paid plan. (checked 2026-12-21)
+
+#### How much can I use Speechify Studio for free?
+
+Free allowance: 600 credits. Checked 2026-12-21.
+
+#### Does Speechify Studio have a public API, and how is it billed?
+
+No standalone public API price is listed; billing runs through subscriptions or credits. Confirm developer or enterprise API terms with the vendor (checked 2026-12-21).
+
+#### What should I watch out for with Speechify Studio?
+
+Free 600 credits; Starter $100/yr (86,400 credits with commercial use, voiceover and dubbing), Creator $300/yr (345,600 credits); annual billing only — no single-month trial (checked 2026-12-21)
+
+#### What is Speechify Studio best for, and what is it not for?
 
 Best for: Audiobooks, courses and long-video localisation. Not for: Users wanting a single-month trial (annual only).
-
-#### What is the official site for Speechify Studio?
-
-speechify.com/pricing-studio/. Link tested reachable.
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.

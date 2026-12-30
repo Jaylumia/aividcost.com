@@ -37,6 +37,8 @@ Prices: Volcengine Ark and BytePlus ModelArk public list prices, checked 2026-12
 
 At 1080p official rates: the flagship at ~$0.622/s costs about $111.96 for a 3-minute (180s) episode, or about $279.90 with 2.5× retries; Flash at ~$0.204/s costs about $36.72 per 3-minute episode, or about $91.80 with 2.5× retries. A 30s clip: about $18.66 on the flagship, about $6.12 on Flash. At 720p, Flash is ~$0.102/s (3-min ≈ $18.36) and the flagship ~$0.253/s (3-min ≈ $45.54).
 
+Deciding between Seedance 2.6 and its subscription-first rival? [See the full Seedance vs Kling price comparison →](https://aividcost.com/en/vs/seedance-vs-kling)
+
 **Workflow tips:** Draft and test with 720p Flash, then finish in 1080p or 4K on the flagship. Text or image generation is billed on output length; edit and extend include video input and cost more. Pick the flagship for 4K, heavy reference use or video editing; pick Flash for batch drafts and social content.
 
 [Full pricing table and calculator →](https://aividcost.com/en/pricing) [Compare Seedance 2.5](https://aividcost.com/en/seedance/2-5/)

@@ -9,6 +9,8 @@ checked: 2026-12-19
 
 Seedance 2.5 and Kling 4.5 Preview are the two strongest Chinese video models right now, but they sell differently: Seedance is token-billed and expensive per second, Kling is subscription-first and cheaper per second via API.
 
+Head-to-head · USD · FX 1 USD = 6.7 CNY · Checked 2026-12-19
+
 - Seedance 2.5 | Kling 4.5 Preview
 - **Pricing** | ≈¥3.74/sec (token-billed; ~¥37 for 30s) | Subscription from ¥58/mo; API roughly ¥0.6–1.2/sec
 - **Single-shot length** | Up to 30s | 45s (4.5 Preview); 30s native + extension on 4.0

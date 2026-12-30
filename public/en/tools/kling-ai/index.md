@@ -9,7 +9,11 @@ checked: 2026-12-19
 
 The official Kling API bills 4.5 Preview (no input video) in Units: 0.42 Units/s at 480p and 1.57 Units/s at 1080p. At Package 1 pricing of $500 for 3,250 Units (about $0.15386 per Unit) that works out to roughly $0.065/s and $0.242/s. On the global subscription (kling.ai), Pro at $37/mo includes 3,000 credits — 4 credits/s at 480p (about $0.049/s) and 15 credits/s at 1080p (about $0.185/s); Standard starts at $10/mo. The China site (klingai.com) bills in CNY membership tiers with different plans. Note: Preview has no Reference-to-Video and no 720p or 4K tier.
 
-Video Generation Models · Kuaishou · Price From ~$8.7/mo · Verified · Checked ${CHK}
+**Direct answer:**Kling AI starts at ~$8.7/mo; free tier: Daily credits for non-members; best for long takes (checked 2026-12-19).
+
+Choosing between the two model families? [See the full Seedance vs Kling price comparison →](https://aividcost.com/en/vs/seedance-vs-kling)
+
+Video Generation Models · Kuaishou · Price From ~$8.7/mo · Verified · Checked 2026-12-19
 
 - **Pricing**: From ~$8.7/mo
 - **Free tier**: Daily credits for non-members
@@ -58,7 +62,7 @@ Kling AI sits in the "Video Generation Models" layer: Long takes, follow/orbit s
 - **Best for**: Long takes, follow/orbit shots, action scenes, ads, multilingual dialogue for short-drama export
 - **Not for**: Cross-episode project management; purely local deployment
 - **Official site**: klingai.com
-- **Last checked**: ${CHK}
+- **Last checked**: 2026-12-19
 
 [Visit official site ↗](https://klingai.com) [Compare per-second cost →](https://aividcost.com/en/pricing)
 
@@ -84,13 +88,29 @@ Only 480p and 1080p with 45s single takes; there is no Reference-to-Video and no
 
 Global kling.ai bills in USD (Standard from $10/mo, Pro $37/mo for 3,000 credits); China klingai.com bills in CNY membership credits (Gold from ¥58/mo). The API bills in Units on both.
 
-#### What is Kling AI best for?
+#### How much does Kling AI cost?
+
+Gold ~$8.7 · Platinum ~$34.9 · Diamond ~$87.5 · Black Diamond ~$604 per month. Free tier: Daily credits for non-members. (checked 2026-12-19)
+
+#### Can I use Kling AI commercially on the free tier?
+
+The free tier (Daily credits for non-members) is capped, watermarked or preview-only in practice; confirm commercial terms on the official site or upgrade to a paid plan. (checked 2026-12-19)
+
+#### How much can I use Kling AI for free?
+
+Free allowance: Daily credits for non-members. Checked 2026-12-19.
+
+#### Does Kling AI have a public API, and how is it billed?
+
+No standalone public API price is listed; billing runs through subscriptions or credits. Confirm developer or enterprise API terms with the vendor (checked 2026-12-19).
+
+#### What should I watch out for with Kling AI?
+
+Peak-hour queues; high-quality modes burn credits fast (checked 2026-12-19)
+
+#### What is Kling AI best for, and what is it not for?
 
 Best for: Long takes, follow/orbit shots, action scenes, ads, multilingual dialogue for short-drama export. Not for: Cross-episode project management; purely local deployment.
-
-#### What is the official site for Kling AI?
-
-klingai.com. Link tested reachable.
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.

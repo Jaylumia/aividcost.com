@@ -1,5 +1,5 @@
 ---
-title: "Fish Audio 是什么？价格、免费额度与适用场景 - aividcost"
+title: "Fish Audio 价格 2026：11 美元/月起（年付）、配音克隆｜aividcost"
 canonical: https://aividcost.com/tools/fish-audio/
 lang: zh-CN
 checked: 2026-12-19
@@ -9,10 +9,12 @@ checked: 2026-12-19
 
 开源起家的语音合成与声音克隆平台，支持多语言 TTS 与声音市场。Plus $15/月（年付 $11）、Pro $100/月（年付 $75）；API s2-pro 按 $15/M UTF-8 bytes 计费。
 
-AI 音频与音乐 · Fish Audio · 定价 $11/月起（年付） · 已核验 · 最后核对 ${CHK}
+**直接答案：**Fish Audio 起步价 11 美元/月起（年付），免费额度：Free 8,000 积分（约 7 分钟），适合配音（核对日期：2026-12-21）。
+
+AI 音频与音乐 · Fish Audio · 定价 $11/月起（年付） · 已核验 · 最后核对 2026-12-21
 
 - **定价**: $11/月起（年付）
-- **免费额度**: Free：8,000 积分，约 7 分钟
+- **免费额度**: Free 8,000 积分（约 7 分钟）
 - **最适合**: 配音
 - **不适合**: 预算敏感且以中文为主的大批量 API 调用（字节计费更贵）
 
@@ -31,11 +33,11 @@ Fish Audio 属于「AI 音频与音乐」一类，适合：配音、有声书、
 - **时长 / 上限**: 任意长度 TTS（按积分 / 字节）
 - **一致性 / 控制**: 声音克隆 · 多语言 · 声音市场
 - **定价**: Free：8,000 积分（约 7 分钟） / Plus $15/月（年付 $11，约 200 分钟） · Pro $100/月（年付 $75，约 1,620 分钟） / API s2-pro：$15 / M UTF-8 bytes（s1 于 2026-12-31 停用）
-- **免费额度**: Free：8,000 积分，约 7 分钟
+- **免费额度**: Free 8,000 积分（约 7 分钟）
 - **适合谁**: 配音、有声书、需要克隆音色的 API 集成
 - **不适合谁**: 预算敏感且以中文为主的大批量 API 调用（字节计费更贵）
 - **官网**: fish.audio
-- **最后核对**: ${CHK}
+- **最后核对**: 2026-12-21
 
 [访问官网 ↗](https://fish.audio) [看单价对照 →](https://aividcost.com/pricing)
 
@@ -43,7 +45,9 @@ Fish Audio 属于「AI 音频与音乐」一类，适合：配音、有声书、
 
 [ElevenLabs](https://aividcost.com/tools/elevenlabs/) [Suno](https://aividcost.com/tools/suno/) [Mureka](https://aividcost.com/tools/mureka/) [Google Flow Music](https://aividcost.com/tools/google-flow-music/) [Soundraw](https://aividcost.com/tools/soundraw/) [Stable Audio](https://aividcost.com/tools/stable-audio/) [Mubert](https://aividcost.com/tools/mubert/) [AIVA](https://aividcost.com/tools/aiva/) [Udio](https://aividcost.com/tools/udio/) [MiniMax Music 2.5 / 2.6](https://aividcost.com/tools/minimax-music/) [Vocuno](https://aividcost.com/tools/vocuno/) [Cartesia](https://aividcost.com/tools/cartesia/) [MiniMax Audio](https://aividcost.com/tools/minimax-audio/) [Speechify Studio](https://aividcost.com/tools/speechify-studio/) [Murf AI](https://aividcost.com/tools/murf-ai/) [Sonilo](https://aividcost.com/tools/sonilo/) [海绵音乐](https://aividcost.com/tools/haimian-music/) [天工 AI 音乐](https://aividcost.com/tools/tiangong-ai-music/) [魔音工坊](https://aividcost.com/tools/moyin/) [全部AI 音频与音乐 →](https://aividcost.com/category/audio-music)
 
-## 音频定价专题（英文）
+## 英文深度对比：音频定价专题
+
+以下英文专题按同一口径核对定价与免费额度（英文深度对比）。
 
 [cheapest TTS API comparison](https://aividcost.com/en/pricing/tts-api/) [ElevenLabs alternatives](https://aividcost.com/en/alternatives/elevenlabs/)
 
@@ -51,15 +55,27 @@ Fish Audio 属于「AI 音频与音乐」一类，适合：配音、有声书、
 
 #### Fish Audio 多少钱？
 
-Free：8,000 积分（约 7 分钟） Plus $15/月（年付 $11，约 200 分钟） · Pro $100/月（年付 $75，约 1,620 分钟） API s2-pro：$15 / M UTF-8 bytes（s1 于 2026-12-31 停用）。免费额度：Free：8,000 积分，约 7 分钟。
+Free：8,000 积分（约 7 分钟） Plus $15/月（年付 $11，约 200 分钟） · Pro $100/月（年付 $75，约 1,620 分钟） API s2-pro：$15 / M UTF-8 bytes（s1 于 2026-12-31 停用）。免费额度：Free 8,000 积分（约 7 分钟）。（核对日期：2026-12-21）
+
+#### Fish Audio 免费版能商用吗？
+
+免费档：Free 8,000 积分（约 7 分钟）；是否可商用及导出限制以官网当前条款为准。（核对日期：2026-12-21）
+
+#### Fish Audio 免费额度有多少？
+
+免费额度：Free 8,000 积分（约 7 分钟）。核对日期：2026-12-21。
+
+#### Fish Audio 有公开 API 吗、怎么计费？
+
+公开信息：API s2-pro：$15 / M UTF-8 bytes（s1 于 2026-12-31 停用）；API s2-pro $15/M UTF-8 bytes，中文每字 3 字节。批量接入与结算以官网开发者页为准（核对日期：2026-12-21）。
+
+#### 使用 Fish Audio需要注意什么？
+
+Free 8k 积分约 7 分钟；Plus $15/月（年付 $11，约 200 分钟）、Pro $100/月（年付 $75，约 1,620 分钟）；API s2-pro $15/M UTF-8 bytes，中文每字 3 字节，同字数约比英文贵 3 倍；s1 将于 2026-12-31 停用（核对日期：2026-12-21）
 
 #### Fish Audio 适合做什么，不适合什么？
 
 适合：配音、有声书、需要克隆音色的 API 集成。不适合：预算敏感且以中文为主的大批量 API 调用（字节计费更贵）。
-
-#### Fish Audio 官网是哪个？
-
-官网 fish.audio。链接已实测可访问。
 
 - **独立人工核验**: 价格与免费额度按官网公开页逐项核对，链接分「已核验 / 未检测 / 待核验」三态，不售卖排名。
 - **更新节奏**: Seedance 2.6 / 3.0 等版本变动 24 小时内更新；价格核对日期标注在每张卡片与价格页。

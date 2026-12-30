@@ -102,7 +102,7 @@ window.DETAIL = {
     cons: "声音克隆 · 重对口型配音 · ElevenLabs Music",
     fit: "配音、多语言本地化、有声内容与 AI 音乐",
     notFor: "画面生成（它并非视频模型）；需要免费商用授权的团队",
-    note: "elevenlabs.io。Starter $6/月（年付 $5，30,000 积分，含商用授权与 ElevenLabs Music 商用）/ Creator $22/月（121,000 积分）/ Pro $99（600k）/ Scale $299（1.8M）/ Business $990（6M）。ElevenLabs Music API 约 $0.15/分钟。联盟计划走 PartnerStack：Starter / Creator / Pro / Scale 前 12 个月 22% 复购，Business 11%；affUrl 占位待获批填入。Free 每月 10,000 积分（非商用）。"
+    note: "elevenlabs.io。Starter $6/月（年付 $5，30,000 积分，含商用授权与 ElevenLabs Music 商用）/ Creator $22/月（121,000 积分）/ Pro $99（600k）/ Scale $299（1.8M）/ Business $990（6M）。ElevenLabs Music API 约 $0.15/分钟。Free 每月 10,000 积分（非商用）。"
   },
   "Higgsfield": {
     slug: "higgsfield",
@@ -238,7 +238,7 @@ window.DETAIL = {
     cons: "一个订阅多模型 · 积分制 · WAV 档",
     fit: "同时比较多个音乐模型、需要月付额度的创作者",
     notFor: "只使用单一模型且追求最低单价的用户",
-    note: "vocuno.com。Starter 4,000 积分（约 160 首 Suno，年付 $15/月，$19/月）；Pro $49/月（年付 $34，含 WAV）；Studio $99/月（年付 $69）。预留 25% 复购联盟 affUrl 待接入。"
+    note: "vocuno.com。Starter 4,000 积分（约 160 首 Suno，年付 $15/月，$19/月）；Pro $49/月（年付 $34，含 WAV）；Studio $99/月（年付 $69）。无免费档，订阅前先确认可用模型与商用条款。"
   },
   "Fish Audio": {
     slug: "fish-audio",

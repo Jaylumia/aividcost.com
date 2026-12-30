@@ -2543,7 +2543,7 @@
     },
     "en": {
      "from": "Check site",
-     "plans": "Subscription + credits; the official site exposed no price figures in the 2026-12-19 snapshot (manual check pending)",
+     "plans": "Subscription + credits; the official site exposed no price figures in the 2026-12-19 snapshot",
      "free": "Check the site / in-app checkout"
     }
    },
@@ -2840,8 +2840,8 @@
     "en": "voice quality and cloning benchmark; Starter $6/mo with commercial rights"
    },
    "caveat": {
-    "zh": "配音按输出语言分别计费，多语种成倍消耗额度；联盟计划走 PartnerStack（Starter/Creator/Pro/Scale 前 12 个月 22% 复购，Business 11%），affUrl 占位待获批填入",
-    "en": "Dubbing bills per output language, multiplying usage; affiliate programme runs via PartnerStack (22% recurring for 12 months on Starter/Creator/Pro/Scale, 11% on Business), affUrl placeholder pending approval"
+    "zh": "配音按输出语言分别计费，多语种成倍消耗额度；免费档不可商用，商业发布需订阅 Starter 及以上",
+    "en": "Dubbing bills per output language, multiplying usage; the free tier is non-commercial, so commercial work needs Starter or higher"
    },
    "officialOffer": {
     "tier": "official-free",
@@ -3436,19 +3436,19 @@
     "en": "multi-model music aggregation with one subscription"
    },
    "caveat": {
-    "zh": "Starter 4,000 积分约 160 首 Suno；Pro $49/月（年付 $34，含 WAV）、Studio $99/月（年付 $69）；25% 复购联盟预留 affUrl 待接入",
-    "en": "Starter 4,000 credits ≈160 Suno tracks; Pro $49/mo (annual $34, WAV included), Studio $99/mo (annual $69); 25% recurring affiliate slot reserved (affUrl pending)"
+    "zh": "Starter 4,000 积分约 160 首 Suno；Pro $49/月（年付 $34，含 WAV）、Studio $99/月（年付 $69）；无免费档，订阅前先确认模型与商用条款",
+    "en": "Starter 4,000 credits ≈160 Suno tracks; Pro $49/mo (annual $34, WAV included), Studio $99/mo (annual $69); no free tier — confirm the model list and licence terms before subscribing"
    },
    "officialOffer": null,
    "pricing": {
     "zh": {
      "from": "$15/月起（年付）",
-     "plans": "Starter 4,000 积分（约 160 首 Suno），年付 $15/月 · Pro $49/月（年付 $34，含 WAV） · Studio $99/月（年付 $69） · 月付价 $19/月起；25% 复购联盟待接入",
+     "plans": "Starter 4,000 积分（约 160 首 Suno），年付 $15/月 · Pro $49/月（年付 $34，含 WAV） · Studio $99/月（年付 $69） · 月付价 $19/月起",
      "free": "无免费档"
     },
     "en": {
      "from": "From $15/mo (annual)",
-     "plans": "Starter 4,000 credits (~160 Suno tracks), annual $15/mo · Pro $49/mo (annual $34, WAV included) · Studio $99/mo (annual $69) · Monthly from $19/mo; 25% recurring affiliate pending",
+     "plans": "Starter 4,000 credits (~160 Suno tracks), annual $15/mo · Pro $49/mo (annual $34, WAV included) · Studio $99/mo (annual $69) · Monthly from $19/mo",
      "free": "No free tier"
     }
    },

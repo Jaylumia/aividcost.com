@@ -1,5 +1,5 @@
 ---
-title: "MiniMax Music 2.5 / 2.6: pricing, free tier and who it is (not) for - aividcost"
+title: "MiniMax Music 2.5 / 2.6 2026: ~$0.18/track | aividcost"
 canonical: https://aividcost.com/en/tools/minimax-music/
 lang: en
 checked: 2026-12-19
@@ -9,7 +9,9 @@ checked: 2026-12-19
 
 MiniMax music API: 2.6 up to ~6 min, 2.5 ~4 min; ~$0.18/track via Venice, MP3 only.
 
-Audio & Music · MiniMax · Price API ~$0.18/track · Verified · Checked ${CHK}
+**Direct answer:**MiniMax Music 2.5 / 2.6 starts at API ~$0.18/track; no permanent free tier (No permanent free tier); best for products integrating a music api or batch generation (checked 2026-12-21).
+
+Audio & Music · MiniMax · Price API ~$0.18/track · Verified · Checked 2026-12-21
 
 - **Pricing**: API ~$0.18/track
 - **Free tier**: No permanent free tier
@@ -35,7 +37,7 @@ MiniMax Music 2.5 / 2.6 sits in the "Audio & Music" layer: Products integrating 
 - **Best for**: Products integrating a music API or batch generation
 - **Not for**: Teams needing lossless WAV/FLAC or a free official tier
 - **Official site**: minimax.io
-- **Last checked**: ${CHK}
+- **Last checked**: 2026-12-21
 
 [Visit official site ↗](https://minimax.io) [Compare per-second cost →](https://aividcost.com/en/pricing)
 
@@ -51,15 +53,27 @@ MiniMax Music 2.5 / 2.6 sits in the "Audio & Music" layer: Products integrating 
 
 #### How much does MiniMax Music 2.5 / 2.6 cost?
 
-Official site: no permanent free tier, prepaid ~300 credits/run (estimated ~$0.075/track, verify in console; MP3 output) Venice API: 2.6 (up to ~6 min) and 2.5 (~4 min) both ~$0.18/track. Free tier: No permanent free tier.
+Official site: no permanent free tier, prepaid ~300 credits/run (estimated ~$0.075/track, verify in console; MP3 output) Venice API: 2.6 (up to ~6 min) and 2.5 (~4 min) both ~$0.18/track. Free tier: No permanent free tier. (checked 2026-12-21)
 
-#### What is MiniMax Music 2.5 / 2.6 best for?
+#### Can I use MiniMax Music 2.5 / 2.6 commercially on the free tier?
+
+There is no free tier (No permanent free tier); commercial use requires a paid plan under the vendor's licence terms. (checked 2026-12-21)
+
+#### How much can I use MiniMax Music 2.5 / 2.6 for free?
+
+There is no permanent free tier: No permanent free tier. Choose a paid plan for regular use.
+
+#### Does MiniMax Music 2.5 / 2.6 have a public API, and how is it billed?
+
+Public details: Venice API: 2.6 (up to ~6 min) and 2.5 (~4 min) both ~$0.18/track; MiniMax music API: 2.6 up to ~6 min, 2.5 ~4 min. Confirm volume tiers and billing on the vendor's developer page (checked 2026-12-21).
+
+#### What should I watch out for with MiniMax Music 2.5 / 2.6?
+
+No permanent free tier; prepaid credits ~300/run (estimated ~$0.075/track, verify in console); on Venice API both 2.6 (up to ~6 min) and 2.5 (~4 min) cost ~$0.18/track; official output is MP3 only, no WAV/FLAC (checked 2026-12-21)
+
+#### What is MiniMax Music 2.5 / 2.6 best for, and what is it not for?
 
 Best for: Products integrating a music API or batch generation. Not for: Teams needing lossless WAV/FLAC or a free official tier.
-
-#### What is the official site for MiniMax Music 2.5 / 2.6?
-
-minimax.io. Link tested reachable.
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.

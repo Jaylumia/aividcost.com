@@ -1,5 +1,5 @@
 ---
-title: "getimg.ai: pricing, free tier and who it is (not) for - aividcost"
+title: "getimg.ai 2026: $15/mo, Multi-model workbench | aividcost"
 canonical: https://aividcost.com/en/tools/getimg-ai/
 lang: en
 checked: 2026-12-19
@@ -9,7 +9,9 @@ checked: 2026-12-19
 
 Image-first multi-model workbench covering Veo 3.1, Kling, Seedance, Wan and MiniMax H3; from $15/mo.
 
-Video Generation Models · getimg.ai · Price From $15/mo · Verified · Checked ${CHK}
+**Direct answer:**getimg.ai starts at $15/mo; free tier: Free trial credits; best for mixed image-and-video workflows and users comparing several models (checked 2026-12-19).
+
+Video Generation Models · getimg.ai · Price From $15/mo · Verified · Checked 2026-12-19
 
 - **Pricing**: From $15/mo
 - **Free tier**: Free trial credits
@@ -35,7 +37,7 @@ getimg.ai sits in the "Video Generation Models" layer: Mixed image-and-video wor
 - **Best for**: Mixed image-and-video workflows and users comparing several models
 - **Not for**: Buyers expecting Entry to unlock every model; teams needing a script-to-episode timeline
 - **Official site**: getimg.ai
-- **Last checked**: ${CHK}
+- **Last checked**: 2026-12-19
 
 [Visit official site ↗](https://refer.getimg.ai/zhe-li) [Compare per-second cost →](https://aividcost.com/en/pricing)
 
@@ -47,15 +49,27 @@ getimg.ai sits in the "Video Generation Models" layer: Mixed image-and-video wor
 
 #### How much does getimg.ai cost?
 
-Entry $15/mo (8,000 credits; selected models) · Core $35/mo (19,000; all models) · Plus $79/mo (42,500) · Ultra $199/mo (107,500); Veo 3.1, Kling, Seedance, Wan, MiniMax H3. Free tier: Free trial credits.
+Entry $15/mo (8,000 credits; selected models) · Core $35/mo (19,000; all models) · Plus $79/mo (42,500) · Ultra $199/mo (107,500); Veo 3.1, Kling, Seedance, Wan, MiniMax H3. Free tier: Free trial credits. (checked 2026-12-19)
 
-#### What is getimg.ai best for?
+#### Can I use getimg.ai commercially on the free tier?
+
+The free tier (Free trial credits) is capped, watermarked or preview-only in practice; confirm commercial terms on the official site or upgrade to a paid plan. (checked 2026-12-19)
+
+#### How much can I use getimg.ai for free?
+
+Free allowance: Free trial credits. Checked 2026-12-19.
+
+#### Does getimg.ai have a public API, and how is it billed?
+
+No standalone public API price is listed; billing runs through subscriptions or credits. Confirm developer or enterprise API terms with the vendor (checked 2026-12-19).
+
+#### What should I watch out for with getimg.ai?
+
+Entry covers only selected models; the full roster starts at Core $35/mo (checked 2026-12-19)
+
+#### What is getimg.ai best for, and what is it not for?
 
 Best for: Mixed image-and-video workflows and users comparing several models. Not for: Buyers expecting Entry to unlock every model; teams needing a script-to-episode timeline.
-
-#### What is the official site for getimg.ai?
-
-getimg.ai. Link tested reachable.
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.
