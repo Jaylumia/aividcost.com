@@ -128,6 +128,9 @@ html = wrap("SECTIONS", `<div id="sections">${sections}</div>`);
 html = html.replace(/(id="giftN">)[^<]*(<\/span>)/, `$1 (${offerN})$2`);
 html = html.replace(/<title>[^<]*<\/title>/, `<title>AI 视频与音频创作平台导航｜${SITES.length} 个 AI 短剧 / 漫剧 / 音频工具（国内 + 海外）- aividcost</title>`);
 html = html.replace(/<meta name="description" content="[^"]*">/, `<meta name="description" content="收录 ${SITES.length} 个 AI 视频与音频创作平台：即梦、可灵、海螺、Seko、纳米漫剧流水线、Runway、LTX Studio、Suno、ElevenLabs 等，国内 ${cnN} 家 + 海外 ${intlN} 家，分模型层、一站式短剧平台、工业流水线、轻量成片、单点工具、AI 音频与音乐六类，标注真实报价与免费额度。">`);
+if (!/<meta http-equiv="content-language"/i.test(html)) {
+  html = html.replace(/<meta charset="UTF-8">/i, '<meta charset="UTF-8">\n<meta http-equiv="content-language" content="zh-CN">');
+}
 html = html.replace(/<meta property="og:title" content="[^"]*">/, `<meta property="og:title" content="AI 视频与音频创作平台导航｜${SITES.length} 个 AI 短剧 / 漫剧 / 音频工具">`);
 html = html.replace(/<meta property="og:description" content="[^"]*">/, `<meta property="og:description" content="国内 ${cnN} 家 + 海外 ${intlN} 家，按模型层、一站式平台、工业流水线、轻量成片、单点工具、AI 音频与音乐六类收录，标注真实报价与免费额度。">`);
 html = html.replace(/<meta name="twitter:description" content="[^"]*">/, `<meta name="twitter:description" content="${SITES.length} 个 AI 视频创作平台，国内 + 海外，带报价与核验状态。">`);

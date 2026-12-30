@@ -154,6 +154,7 @@ async function htmlResponse(request, env, url, extra) {
   applySecurity(headers, url);
   const ct = headers.get("content-type") || "";
   if (ct.includes("text/html")) {
+    headers.set("Content-Language", /^\/en(\/|$)/.test(url.pathname) ? "en" : "zh-CN");
     headers.set("Vary", "Accept");
     headers.set("Content-Signal", CONTENT_SIGNAL);
     const link = res.status === 200 && !/\.md$/i.test(url.pathname)

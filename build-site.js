@@ -132,6 +132,7 @@ function headMeta(p) {
   }
   return `<title>${esc(p.title)}</title>
 <meta name="description" content="${esc(p.desc)}">
+<meta http-equiv="content-language" content="${p.lang === "zh" ? "zh-CN" : "en"}">
 <link rel="canonical" href="${url}">
 ${hreflang}<meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#F3F3F5">

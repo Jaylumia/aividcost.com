@@ -2,6 +2,8 @@
 // 用法：node scripts/seo-audit.mjs
 // 检查：Title、Meta description、Canonical、Hreflang（按双语配对校验）、og:image 文件存在性、
 //       H1 数量、正文字数、站内死链、锚文本“蚕食”冲突（同一锚文本指向多个 URL）、sitemap 漏链/多余项。
+//       强制护栏（含 404.html）：Bing 4 项基础标签（title / description / html lang + content-language / h1）、
+//       旧 HTML 跳转壳检查、sitemap 禁止收录 .md/.txt/.json/.xml/.html 与错误页/空白跳转页。
 
 import fs from "node:fs";
 import path from "node:path";
@@ -83,8 +85,10 @@ function extractAttr(tag, attr) {
   return m ? m[2].trim() : "";
 }
 
-// 404.html 是错误页（noindex、无 canonical），不参与收录体检
-const htmlFiles = walkHtml(SITE_ROOT).filter((f) => !/[\\/]404\.html$/.test(f)).sort();
+// allHtmlFiles 含 404.html：基础 SEO 标签（Bing 4 项）全量强制校验；
+// htmlFiles 排除错误页：canonical / hreflang / sitemap 等收录类体检仍只针对正式页面
+const allHtmlFiles = walkHtml(SITE_ROOT).sort();
+const htmlFiles = allHtmlFiles.filter((f) => !/[\\/]404\.html$/.test(f));
 const sitemapPath = path.join(SITE_ROOT, "sitemap.xml");
 const sitemapUrls = new Set();
 
@@ -104,7 +108,10 @@ for (const f of htmlFiles) {
   const mdFile = f.endsWith(".html") ? f.slice(0, -5) + ".md" : f + ".md";
   if (!fs.existsSync(mdFile)) fixes.push(`[FIX] ${fileToUrl(f)} 缺少 Markdown 镜像: ${path.relative(SITE_ROOT, mdFile).split(path.sep).join("/")}`);
 }
-for (const sUrl of sitemapUrls) if (sUrl.toLowerCase().includes(".md")) fixes.push(`[FIX] sitemap.xml 不应包含 Markdown 镜像: ${sUrl}`);
+for (const sUrl of sitemapUrls) {
+  if (/\.(md|txt|json|xml|html)(?:\?|#|$)/i.test(sUrl)) fixes.push(`[FIX] sitemap.xml 不应包含机器可读或非规范扩展名页面: ${sUrl}`);
+  if (/\/404(?:\.html)?(?:\?|#|$)/i.test(sUrl)) fixes.push(`[FIX] sitemap.xml 不应包含错误页: ${sUrl}`);
+}
 
 // Agent Readiness：RFC 9727 API Catalog（.well-known/api-catalog，无扩展名）+ /api/pricing.json
 {
@@ -251,9 +258,53 @@ for (const file of htmlFiles) {
   );
 }
 
-// 1. Sitemap 指向不存在页面
+// 0. Bing Webmaster Tools 4 项基础标签强制校验（覆盖全部 HTML，含 404.html）
+for (const file of allHtmlFiles) {
+  const html = fs.readFileSync(file, "utf8");
+  const url = fileToUrl(file);
+  const wantLang = (/\/en\//.test(url) || url.endsWith("/en/")) ? "en" : "zh-CN";
+  const visible = html.replace(/<script[\s\S]*?<\/script>/gi, " ").replace(/<style[\s\S]*?<\/style>/gi, " ");
+  const title = (html.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1] || "").trim();
+  const descTag = html.match(/<meta[^>]*name=["']description["'][^>]*>/i)?.[0] || "";
+  const desc = extractAttr(descTag, "content");
+  const htmlLang = extractAttr(html.match(/<html[^>]*>/i)?.[0] || "", "lang");
+  const cl = extractAttr(html.match(/<meta[^>]*http-equiv=["']content-language["'][^>]*>/i)?.[0] || "", "content");
+  const h1s = [...visible.matchAll(/<h1[^>]*>([\s\S]*?)<\/h1>/gi)].map(m => stripTags(m[1]));
+
+  if (!title) fixes.push(`[FIX] ${url} -> 缺少 Title tag`);
+  if (!desc) fixes.push(`[FIX] ${url} -> 缺少 Meta Description tag`);
+  if (!htmlLang && !cl) fixes.push(`[FIX] ${url} -> 缺少 Meta Language tag（html lang 与 content-language 均无）`);
+  else {
+    if (htmlLang !== wantLang) fixes.push(`[FIX] ${url} -> html lang 应为 "${wantLang}"，实际 "${htmlLang || "缺失"}"`);
+    if (cl.toLowerCase() !== wantLang.toLowerCase()) fixes.push(`[FIX] ${url} -> meta content-language 应为 "${wantLang}"，实际 "${cl || "缺失"}"`);
+  }
+  if (h1s.length !== 1 || !h1s[0]) fixes.push(`[FIX] ${url} -> 缺少或重复 H1 tag（实际 ${h1s.length}）`);
+  if (/<meta[^>]*http-equiv=["']refresh["']/i.test(html) || /\b(?:window\.)?location\.(?:replace|href)\s*=/.test(visible)) {
+    fixes.push(`[FIX] ${url} -> 疑似旧 HTML 跳转壳，应移除并由 Worker 301 重定向`);
+  }
+}
+console.log(`\n=== Bing 4 项基础标签检查: ${allHtmlFiles.length} 个 HTML（含 404） ===`);
+
+// 1. Sitemap 指向不存在页面 / 空白跳转页
 for (const sUrl of sitemapUrls) {
-  if (!allPageUrls.has(sUrl)) fixes.push(`[FIX] sitemap.xml 包含不存在的本地页面: ${sUrl}`);
+  if (!allPageUrls.has(sUrl)) {
+    fixes.push(`[FIX] sitemap.xml 包含不存在的本地页面: ${sUrl}`);
+    continue;
+  }
+  const rel = sUrl.slice(DOMAIN.length).replace(/^\/+/, "");
+  const local = !rel
+    ? path.join(SITE_ROOT, "index.html")
+    : (fs.existsSync(path.join(SITE_ROOT, rel, "index.html"))
+        ? path.join(SITE_ROOT, rel, "index.html")
+        : path.join(SITE_ROOT, rel + ".html"));
+  if (!fs.existsSync(local)) continue;
+  const html = fs.readFileSync(local, "utf8");
+  const bodyText = stripTags(html.match(/<body[\s\S]*<\/body>/i)?.[0] || html);
+  const isEn = /^\/en(\/|$)/.test(sUrl.slice(DOMAIN.length));
+  const tooThin = isEn ? bodyText.split(/\s+/).filter(Boolean).length < 30 : bodyText.replace(/\s+/g, "").length < 60;
+  if (tooThin || /<meta[^>]*http-equiv=["']refresh["']/i.test(html)) {
+    fixes.push(`[FIX] sitemap.xml 收录了空白或跳转页: ${sUrl}`);
+  }
 }
 
 // 2. 必备页面（Seedance 2.6 / 3.0 双语）

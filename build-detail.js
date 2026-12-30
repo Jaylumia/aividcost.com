@@ -494,6 +494,7 @@ function buildPage(s, d, lang) {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
+<meta http-equiv="content-language" content="${isZh ? "zh-CN" : "en"}">
 <link rel="canonical" href="${canonical}">
 <link rel="alternate" hreflang="zh-CN" href="${DOM}/${zhPath}">
 <link rel="alternate" hreflang="en" href="${DOM}/${enPath}">
