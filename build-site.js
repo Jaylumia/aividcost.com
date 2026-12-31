@@ -23,6 +23,7 @@ const wb = require(path.join(dir, "workbench-lib.js"));
 const { cleanHtml } = require(path.join(dir, "clean-urls.js"));
 const { assertClean } = require(path.join(dir, "guard.js"));
 const { GUIDES: AUDIO_GUIDES, renderGuide: renderAudioGuide } = require(path.join(dir, "audio-guides.js"));
+const { GUIDES: VIDEO_GUIDES, renderVideoGuide, videoGuideJsonLd } = require(path.join(dir, "video-guides.js"));
 
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const S = SITES;
@@ -122,7 +123,16 @@ function footBlock(lang, pre) {
 </footer>`;
 }
 
+function clipText(s, max) {
+  const t = String(s || "").trim();
+  if (t.length <= max) return t;
+  const cut = t.slice(0, max);
+  const sp = cut.lastIndexOf(" ");
+  return (sp > max * 0.7 ? cut.slice(0, sp) : cut).replace(/[,;:\-–—\s]+$/, "");
+}
 function headMeta(p) {
+  const title = clipText(p.title, 65);
+  const desc = clipText(p.desc, 160);
   const url = absUrl(p.path);
   let hreflang = "";
   if (p.alt) {
@@ -130,8 +140,8 @@ function headMeta(p) {
     if (p.alt.en) hreflang += `<link rel="alternate" hreflang="en" href="${absUrl(p.alt.en)}">\n`;
     hreflang += `<link rel="alternate" hreflang="x-default" href="${absUrl(p.alt.en || p.alt.zh)}">\n`;
   }
-  return `<title>${esc(p.title)}</title>
-<meta name="description" content="${esc(p.desc)}">
+  return `<title>${esc(title)}</title>
+<meta name="description" content="${esc(desc)}">
 <meta http-equiv="content-language" content="${p.lang === "zh" ? "zh-CN" : "en"}">
 <link rel="canonical" href="${url}">
 ${hreflang}<meta name="robots" content="index,follow,max-image-preview:large">
@@ -140,15 +150,15 @@ ${hreflang}<meta name="robots" content="index,follow,max-image-preview:large">
 <meta property="og:type" content="${p.ogtype || "website"}">
 <meta property="og:site_name" content="aividcost">
 <meta property="og:locale" content="${p.lang === "zh" ? "zh_CN" : "en_US"}">
-<meta property="og:title" content="${esc(p.title)}">
-<meta property="og:description" content="${esc(p.desc)}">
+<meta property="og:title" content="${esc(title)}">
+<meta property="og:description" content="${esc(desc)}">
 <meta property="og:url" content="${url}">
 <meta property="og:image" content="${DOM}/assets/og/${p.og || "default"}-${p.lang}.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="${esc(p.title)}">
-<meta name="twitter:description" content="${esc(p.desc)}">
+<meta name="twitter:title" content="${esc(title)}">
+<meta name="twitter:description" content="${esc(desc)}">
 <meta name="twitter:image" content="${DOM}/assets/og/${p.og || "default"}-${p.lang}.png">
 ${(p.jsonld || []).map(j => `<script type="application/ld+json">\n${JSON.stringify(j, null, 1)}\n</script>`).join("\n")}`;
 }
@@ -241,7 +251,7 @@ CATS.forEach(c => {
   const en = {
     lang: "en", path: `en/category/${slug}.html`, og: "default", ogtype: "website",
     alt: { zh: `category/${slug}.html`, en: `en/category/${slug}.html` },
-    title: `${EN.cats[c.id].name}: ${list.length} ${c.id === "model" ? "video generation models" : "AI video creation platforms"} compared`,
+    title: `${EN.cats[c.id].name}: ${list.length} tools compared`,
     desc: `${EN.cats[c.id].name} — ${listEn.length} tools including ${listEn.slice(0, 5).map(s => (EN.tools[s.n] || {}).n || s.n).join(", ")}. Pricing, strengths and who each is not for.`,
     jsonld: [{ "@context": "https://schema.org", "@type": "CollectionPage", "name": EN.cats[c.id].name, "url": DOM + `/en/category/${slug}.html`, "inLanguage": "en", "mainEntity": { "@type": "ItemList", "numberOfItems": list.length, "itemListElement": listEn.map((s, i) => ({ "@type": "ListItem", "position": i + 1, "name": (EN.tools[s.n] || {}).n || s.n })) } }],
     body: pre => `
@@ -399,18 +409,18 @@ ${S.tableRows.map(r => `<tr><td><b>${esc(r[0])}</b></td><td>${esc(r[1])}</td><td
     build({ lang, path: lang === "zh" ? zhPath : enPath, og: "seedance", alt: { zh: zhPath, en: enPath }, title, desc, jsonld: withPage, body: () => fn(lang, vpre) });
   }
   verBuild("2-6",
-    lang === "zh" ? "Seedance 2.6 价格与参数：旗舰版 ¥1.5–6.0/秒，Flash ¥0.6/1.2｜aividcost" : "Seedance 2.6 Pricing & Specs (2026): Flagship vs Flash Cost per Second | aividcost",
+    lang === "zh" ? "Seedance 2.6 价格与参数：旗舰版 ¥1.5–6.0/秒，Flash ¥0.6/1.2｜aividcost" : "Seedance 2.6 Pricing: Flagship vs Flash $/sec | aividcost",
     lang === "zh" ? "Seedance 2.6 于 2026-12-16 发布、12-18 上线 API：旗舰版 720p ¥1.5/秒、1080p ¥3.7/秒、4K ¥6.0/秒；2.6 Flash 720p ¥0.6/秒、1080p ¥1.2/秒。4–30 秒带原生音频，取消 480p。" : "Seedance 2.6 (Dec 16, 2026; API Dec 18): flagship 720p ~$0.253/s, 1080p ~$0.622/s, 4K ~$1.011/s; Flash 720p ~$0.102/s, 1080p ~$0.204/s. 4–30s with native audio; 480p removed. Flash 1080p costs less than flagship 720p.",
     [
       { "@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Seedance 2.6", "applicationCategory": "MultimediaApplication", "operatingSystem": "Web", "description": PAGES.seedance[lang].s26.lead },
       { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": PAGES.seedance[lang].s26.faq.map(f => ({ "@type": "Question", "name": f[0], "acceptedAnswer": { "@type": "Answer", "text": f[1] } })) }
     ], seedance26);
   verBuild("3-0",
-    lang === "zh" ? "Seedance 3.0 什么时候发布？已确认信息与传闻核对｜aividcost" : "Seedance 3.0 release date: confirmed facts and rumours | aividcost",
+    lang === "zh" ? "Seedance 3.0 什么时候发布？已确认信息与传闻核对｜aividcost" : "Seedance 3.0 Release Date: Facts vs Rumours | aividcost",
     lang === "zh" ? "Seedance 3.0 尚未发布。2026-12-16 发布的是 Seedance 2.6 与 2.6 Flash；官方称 3.0 仍在开发中，或于 2027 年春节前后推出，规格与定价未公布。" : "Seedance 3.0 is not out yet. The Dec 16, 2026 launch was Seedance 2.6 and 2.6 Flash; the official line is 3.0 is still in development, expected around early 2027, with no specs or pricing.",
     [{ "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": PAGES.seedance[lang].s30.faq.map(f => ({ "@type": "Question", "name": f[0], "acceptedAnswer": { "@type": "Answer", "text": f[1] } })) }], seedance30);
   verBuild("2-5",
-    lang === "zh" ? "Seedance 2.5 是什么？价格（¥3.74/秒）与 2.0、2.6 对比｜aividcost" : "Seedance 2.5: Price (~$0.56/s), API Access & 2.6 Comparison | aividcost",
+    lang === "zh" ? "Seedance 2.5 是什么？价格（¥3.74/秒）与 2.0、2.6 对比｜aividcost" : "Seedance 2.5 Price (~$0.56/s) & 2.6 Comparison | aividcost",
     lang === "zh" ? "Seedance 2.5：30 秒直出、多镜头、原生音画同步，按 token 计费约 ¥3.74/秒。3 分钟成本约 ¥673；附与 2.6、2.0 的差别与替代。" : "Seedance 2.5: 30s output, multi-shot, native audio, token-billed at about $0.56/s (legacy snapshot). Same-condition supplier comparison, API access and differences vs 2.6 and 2.0.",
     [{ "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": PAGES.seedance[lang].faq.slice(0, 3).map(f => ({ "@type": "Question", "name": f[0], "acceptedAnswer": { "@type": "Answer", "text": f[1] } })) }],
     (l, p) => seedanceVersion(l, p, "2-5"));
@@ -443,7 +453,7 @@ ${w.steps.map(st => `<tr><td>${esc(st[0])}</td><td>${esc(st[1])}</td><td class="
 <section><h2>${lang === "zh" ? "用到的工具" : "Tools in this stack"}</h2><div class="grid">${cards}</div></section>
 <section><div class="rel"><a href="${pre}${lang === "zh" ? "workflows/free-stack.html" : "en/workflows/free-stack.html"}">${lang === "zh" ? "零成本流" : "Zero-budget"}</a><a href="${pre}${lang === "zh" ? "workflows/indie-budget.html" : "en/workflows/indie-budget.html"}">${lang === "zh" ? "独立性价比流" : "Indie budget"}</a><a href="${pre}${lang === "zh" ? "workflows/studio-pipeline.html" : "en/workflows/studio-pipeline.html"}">${lang === "zh" ? "工作室批量流" : "Studio pipeline"}</a><a href="${pre}${lang === "zh" ? "pricing.html" : "en/pricing.html"}">${lang === "zh" ? "价格对照 →" : "Pricing →"}</a></div></section>`;
     build({ lang, path: base + w.id + ".html", og: "default", alt: { zh: "workflows/" + w.id + ".html", en: "en/workflows/" + w.id + ".html" },
-      title: lang === "zh" ? `${w.name}：${w.tag}的 AI 视频制作流程｜aividcost` : `${w.name}: AI video production stack (${w.tag}) | aividcost`,
+      title: lang === "zh" ? `${w.name}：${w.tag}的 AI 视频制作流程｜aividcost` : `${w.name} (${w.tag}) | aividcost`,
       desc: lang === "zh" ? `${w.name}：${w.intro.slice(0, 60)} 总成本 ${w.total}，耗时 ${w.time}。` : `${w.name}: ${w.intro}`,
       body: () => body });
   });
@@ -464,12 +474,12 @@ const LEGAL = [
   ["disclaimer.html", "disclaimer", "免责声明与推广披露", "Disclaimer & Affiliate Disclosure", "返佣披露、价格误差与版权说明", "Affiliate disclosure, pricing accuracy, content rights",
     "免责声明与联盟推广披露：价格误差与版权说明｜aividcost",
     "部分外链为联盟返佣链接并标注 sponsored；价格按公开信息与基准汇率 6.7 换算，仅供选型参考，商用授权以各平台官网条款为准。",
-    "Disclaimer and affiliate disclosure: pricing accuracy and rights | aividcost",
+    "Disclaimer & Affiliate Disclosure | aividcost",
     "Some outbound links are affiliate links and labelled sponsored. Prices use a 6.7 CNY baseline for comparison only; verify rights on official sites."],
   ["contact.html", "contact", "联系我们", "Contact", "纠错、合作与隐私请求", "Corrections, partnerships, privacy requests",
     "联系我们：纠错、工具提交与商务合作｜aividcost",
     "发现死链、价格变动，或希望提交工具、洽谈合作，可发邮件至 hello@aividcost.com；请注明页面 URL 与具体问题，工作日回复。",
-    "Contact: corrections, tool submissions and partnerships | aividcost",
+    "Contact: Corrections & Partnerships | aividcost",
     "Report a dead link or price change, submit a tool, or discuss partnership: email hello@aividcost.com with the page URL. We reply on business days."]
 ];
 const ABOUT_TEAM = {
@@ -517,7 +527,7 @@ ${key === "about" ? ABOUT_TEAM.en : ""}` });
 <section>${catSel}${T.map(p => `<p>${esc(p)}</p>`).join("")}</section>
 <section><div class="rel"><a href="mailto:hello@aividcost.com">hello@aividcost.com</a><a href="${pre}${lang === "zh" ? "media-kit.html" : "en/media-kit.html"}">${lang === "zh" ? "商务合作与赞助刊例 →" : "Sponsorship & media kit →"}</a></div></section>`;
   build({ lang, path: pth, og: "default", alt: { zh: "submit.html", en: "en/submit.html" },
-    title: lang === "zh" ? "提交工具与认领收录：标准免费、24h 极速核验与首页赞助｜aividcost" : "Submit a tool or claim a listing: free, 24h fast-track & hero slot | aividcost",
+    title: lang === "zh" ? "提交工具与认领收录：标准免费、24h 极速核验与首页赞助｜aividcost" : "Submit a Tool or Claim a Listing | aividcost",
     desc: lang === "zh" ? "标准免费收录 3–7 个工作日核验上线；24h 极速核验 $19（约 ¥139）；首页顶部赞助位 $49/月早鸟价（约 ¥349/月）。付费不修改客观单价、避坑提示与价格排序。" : "Standard free listing in 3–7 business days; 24h fast-track $19; homepage hero sponsor slot $49/mo early-bird. Payment never changes rates, watch-out notes or price sorting.",
     body: () => body });
 });
@@ -579,7 +589,7 @@ ${pk.map(r => `      <tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td class="num">
   </table></div>
   <div class="note">${isZh
     ? "美元刊例，按 1 USD = 6.7 CNY 折算约 ¥139 / ¥349 / ¥1,333 / ¥2,003。付款方式与发票另行确认；上线初期一次仅接受 1 家核心赞助，以保持首页信息密度。"
-    : "Quoted in USD; at 1 USD = 6.7 CNY that is roughly ¥139 / ¥349 / ¥1,333 / ¥2,003. Invoicing and payment are confirmed case by case. Only one hero sponsor is accepted at a time to keep the homepage free of ad clutter."}</div>
+    : "All rates are quoted and billed in USD ($19 / $49 / $199 / $299). Local-currency equivalents are available on request; invoicing and payment are confirmed case by case. Only one hero sponsor is accepted at a time to keep the homepage free of ad clutter."}</div>
 </section>
 <section>
   <h2>${isZh ? "合作规则" : "Rules of engagement"}</h2>
@@ -627,7 +637,7 @@ function enCalcHTML() {
     const delta = i === 0 ? "Lowest" : "+" + money(r.min - base);
     return `<a class="cr${i === 0 ? " top" : ""}" href="${esc(r.it.href)}"><span class="cr-n">${esc(nm)}</span><span class="cr-d${i === 0 ? " low" : " up"}">${delta}</span><span class="cr-t">${total}</span><span class="cr-p">${esc(rate(r.it.ps))} × ${secTxt}s</span></a>`;
   }).join("");
-  return `<div class="calc-inner"><div class="calc-top"><div class="calc-tabs" role="tablist" aria-label="Instant Scene Cost">${tabs}</div><div class="calc-ctrl"><label for="retryRange">Retry multiplier</label><input id="retryRange" type="range" min="1" max="5" step="0.5" value="2.5" style="--pct:37.5%" aria-label="Retry multiplier"><output>2.5×</output></div><span class="cur-seg" role="group" aria-label="Currency"><button type="button" data-cur="CNY">CNY ¥</button><button type="button" class="on" data-cur="USD">USD $</button></span><a class="calc-more" href="pricing.html">Full calculator →</a></div><div class="calc-results" data-calc-results>${rowsHtml}</div></div>`;
+  return `<div class="calc-inner"><div class="calc-top"><div class="calc-tabs" role="tablist" aria-label="Instant Scene Cost">${tabs}</div><div class="calc-ctrl"><label for="retryRange">Retry multiplier</label><input id="retryRange" type="range" min="1" max="5" step="0.5" value="2.5" style="--pct:37.5%" aria-label="Retry multiplier"><output>2.5×</output></div><span class="cur-seg" role="group" aria-label="Currency"><span class="on">USD $</span></span><a class="calc-more" href="pricing.html">Full calculator →</a></div><div class="calc-results" data-calc-results>${rowsHtml}</div></div>`;
 }
 
 function enHome() {
@@ -681,8 +691,14 @@ ${wb.toolbarHTML("en")}
   <div class="deepnav">${DETAILS.map(n => `<a href="${R}en/tools/${DETAIL[n].slug}/">${esc((EN.tools[n] || {}).n || n)}</a>`).join("")}</div>
 </section>
 <section class="sec" id="guides">
-  <div class="sec-hd"><span class="idx">07</span><h2>Pricing Guides &amp; Comparisons</h2><span class="nt">Voice, music and API cost breakdowns — all checked Dec 21, 2026</span></div>
+  <div class="sec-hd"><span class="idx">07</span><h2>Pricing Guides &amp; Comparisons</h2><span class="nt">Video, voice, music and API cost breakdowns — checked Dec 21–30, 2026</span></div>
   <div class="gcards">
+    <a class="gcard" href="${R}en/guides/veo-3-1-pricing/"><b>Veo 3.1 pricing: Lite vs Fast cost guide</b><span>Gemini API Lite $0.05–$0.08/s, Fast $0.10–$0.30/s, Standard $0.40–$0.60/s with audio; 10s, 30s and 3-min bills at 1× and 2.5× retries.</span><em>Checked Dec 30, 2026</em></a>
+    <a class="gcard" href="${R}en/guides/muse-video-2-pricing/"><b>Muse Video 2 pricing &amp; API routes</b><span>Meta's 720p audio-native 4–30s model at $0.08/s, fal launch $0.04/s, Treza and Nereo credit routes, with input-video billing explained.</span><em>Checked Dec 30, 2026</em></a>
+    <a class="gcard" href="${R}en/alternatives/openai-sora/"><b>OpenAI Sora alternatives after shutdown</b><span>Seedance 2.6, Kling 4.5, Veo 3.1, Runway Gen-4.5, Hailuo and multi-model studios compared by $/sec, 2.5× retries and free tiers.</span><em>Checked Dec 30, 2026</em></a>
+    <a class="gcard" href="${R}en/compare/best-ai-ugc-ad-tools/"><b>Best AI UGC ad tools: Creatify vs HeyGen &amp; Arcads</b><span>Cost per 15–30s ad, seats and batch variants for e-commerce/DTC: Creatify $15/mo, HeyGen $29/mo, Arcads $88–$110/mo.</span><em>Checked Dec 30, 2026</em></a>
+    <a class="gcard" href="${R}en/alternatives/higgsfield/"><b>Higgsfield alternatives: credits vs OpenArt</b><span>Higgsfield credit plans and 3-hour promo anchor, OpenArt Starter $14 (no commercial rights) through Wonder $240, plus Pollo AI and WaveSpeedAI.</span><em>Checked Dec 30, 2026</em></a>
+    <a class="gcard" href="${R}en/compare/fal-ai-vs-replicate/"><b>fal.ai vs Replicate: 5s API price tests</b><span>Identical 5s runs on Seedance 2.5, Wan 3.0, Kling 3 Pro and H100 compute — plus WaveSpeedAI and direct vendor APIs as a third route.</span><em>Checked Dec 30, 2026</em></a>
     <a class="gcard" href="${R}en/pricing/elevenlabs/"><b>ElevenLabs pricing guide</b><span>Free 10k credits, Starter $6/mo, Creator $22/mo, Pro $99/mo; API $0.04–$0.08 per 1,000 characters and Music at $0.15/min.</span><em>Checked Dec 21, 2026</em></a>
     <a class="gcard" href="${R}en/pricing/tts-api/"><b>Cheapest TTS API comparison</b><span>Fish Audio, ElevenLabs, Cartesia, MiniMax Audio, Murf AI and Speechify Studio converted to per 1,000 characters and per minute for English and Chinese.</span><em>Checked Dec 21, 2026</em></a>
     <a class="gcard" href="${R}en/pricing/ai-music/"><b>AI music generator pricing</b><span>Suno, Mureka, Google Flow Music (Lyria), Soundraw, Stable Audio, Mubert, AIVA, Udio and Vocuno: plans, download caps and real cost per usable song.</span><em>Checked Dec 21, 2026</em></a>
@@ -775,6 +791,18 @@ ${tbl(T.subHead, T.subRows, true)}
 </section>
 
 <section id="faq"><h2>FAQ</h2><div class="faq">${T.faq.map(q => `<details><summary>${esc(q[0])}</summary><p>${esc(q[1])}</p></details>`).join("")}</div></section>
+<section id="video-guides">
+<h2>Video pricing, alternatives &amp; API comparisons</h2>
+<p>Six high-density English guides covering Veo 3.1, Muse Video 2, post-Sora migration, UGC ads, Higgsfield credits and fal.ai vs Replicate. All checked Dec 30, 2026.</p>
+<div class="gcards">
+<a class="gcard" href="${R}en/guides/veo-3-1-pricing/"><b>Veo 3.1 pricing: Lite vs Fast cost guide</b><span>Gemini API Lite $0.05–$0.08/s, Fast $0.10–$0.30/s, Standard $0.40–$0.60/s, with 10s/30s/3-min bills at 1× and 2.5× retries.</span><em>Checked Dec 30, 2026</em></a>
+<a class="gcard" href="${R}en/guides/muse-video-2-pricing/"><b>Muse Video 2 pricing &amp; API routes</b><span>Meta's $0.08/s 720p audio model, fal $0.04/s promo, Treza and Nereo, plus video-to-video input billing.</span><em>Checked Dec 30, 2026</em></a>
+<a class="gcard" href="${R}en/alternatives/openai-sora/"><b>OpenAI Sora alternatives after shutdown</b><span>Seedance 2.6, Kling 4.5, Veo 3.1, Runway Gen-4.5 and Hailuo compared at 2.5× retries with free-tier labels.</span><em>Checked Dec 30, 2026</em></a>
+<a class="gcard" href="${R}en/compare/best-ai-ugc-ad-tools/"><b>Best AI UGC ad tools: Creatify vs HeyGen &amp; Arcads</b><span>Cost per 15–30s ad, seat limits and batch variants for DTC teams, from 10 free credits to $220/mo.</span><em>Checked Dec 30, 2026</em></a>
+<a class="gcard" href="${R}en/alternatives/higgsfield/"><b>Higgsfield alternatives: credits vs OpenArt</b><span>Credit burn on 1080p retries, OpenArt's non-commercial Starter, plus Pollo AI, getimg.ai and per-second APIs.</span><em>Checked Dec 30, 2026</em></a>
+<a class="gcard" href="${R}en/compare/fal-ai-vs-replicate/"><b>fal.ai vs Replicate: 5s API price tests</b><span>Same-model 5s bills for Seedance 2.5, Wan 3.0 and Kling 3 Pro, H100 GPU hours and cheaper third routes.</span><em>Checked Dec 30, 2026</em></a>
+</div>
+</section>
 <section id="audio-guides">
 <h2>Voice, TTS and AI music pricing guides</h2>
 <p>Same-condition comparisons for audio tools, with per-1,000-character and per-song costs converted to one unit. All checked Dec 21, 2026.</p>
@@ -791,7 +819,7 @@ ${tbl(T.subHead, T.subRows, true)}
 }
 
 build({ lang: "en", path: "en/pricing.html", og: "pricing", alt: { zh: "pricing.html", en: "en/pricing.html" },
-  title: "AI Video Pricing 2026: Cost to Make an AI Video (10s, 30s, 3-min) | aividcost",
+  title: "AI Video Pricing 2026: 10s, 30s & 3-min Cost | aividcost",
   desc: "What AI video costs in 2026: 10-second, 30-second and 3-minute budgets at 1× and 2.5× retries, official API per-second rates, router markups and subscription credits, all in USD.",
   jsonld: [
     { "@context": "https://schema.org", "@type": "WebPage", "name": "AI Video Pricing 2026: Cost to Make an AI Video", "url": DOM + "/en/pricing", "inLanguage": "en", "dateModified": "2026-12-19", "isPartOf": { "@id": DOM + "/en/#website" } },
@@ -803,20 +831,25 @@ build({ lang: "en", path: "en/pricing.html", og: "pricing", alt: { zh: "pricing.
 function vsPage(o) {
   const pre = o.pre;
   return `<nav class="crumb"><a href="${pre}en/index.html">Home</a> / <span>${esc(o.crumb)}</span></nav>
-<header class="hero"><h1>${esc(o.title)}</h1><p class="lead">${esc(o.intro)}</p>
+<header class="hero"><h1>${esc(o.h1)}</h1><p class="lead">${esc(o.intro)}</p>
 <div class="meta"><span class="tag ac">Head-to-head</span><span class="tag">USD · FX 1 USD = 6.7 CNY</span><span class="tag">Checked 2026-12-19</span></div></header>
 <section><div style="overflow-x:auto"><table><thead><tr><th></th>${o.head.map(h => `<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>
 ${o.rows.map(r => `<tr><td><b>${esc(r[0])}</b></td>${r.slice(1).map(c => `<td>${c}</td>`).join("")}</tr>`).join("")}
 </tbody></table></div>
+<div class="note"><b>USD conversion baseline:</b> China-only CNY list prices are converted at 1 USD = 6.7 CNY for side-by-side orientation; buy global USD plans where USD billing is required. ${esc(o.note || "")}</div>
 <div class="note"><b>Verdict:</b> ${esc(o.verdict)}</div></section>
 <section><h2>Related</h2><div class="rel">${o.rel.map(([t, h]) => `<a href="${pre}en/${h}">${esc(t)}</a>`).join("")}</div></section>`;
 }
 const vs = PAGES.vs.seedanceVsKling.en;
 build({ lang: "en", path: "en/vs/seedance-vs-kling.html", og: "seedance", alt: { en: "en/vs/seedance-vs-kling.html" },
-  title: vs.title + " | aividcost", desc: vs.intro,
+  title: "Seedance 2.5 vs Kling 4.5: USD Cost & Length | aividcost",
+  desc: "Compare Seedance 2.5 ($0.56/s), Kling 4.5 ($10/mo; API $0.09–$0.18/s) and Seedance 2.6 Flash/Flagship in USD, with 10s, 30s and 3-min costs.",
   jsonld: [{ "@context": "https://schema.org", "@type": "Article", "headline": vs.title, "inLanguage": "en", "url": DOM + "/en/vs/seedance-vs-kling", "dateModified": "2026-12-19" }],
-  body: () => vsPage({ pre: "../../", crumb: "Seedance vs Kling", title: vs.title, intro: vs.intro, head: ["", "Seedance 2.5", "Kling 4.5 Preview"], rows: vs.rows, verdict: vs.verdict,
-    rel: [["Seedance hub", "seedance/index.html"], ["Seedance 2.5", "seedance/2-5.html"], ["Kling detail", "tools/kling-ai/"], ["Pricing", "pricing.html"]] }) });
+  body: () => vsPage({ pre: "../../", crumb: "Seedance vs Kling", h1: vs.title, intro: vs.intro,
+    head: ["", "Seedance 2.5", "Kling 4.5 Preview", "Seedance 2.6 Flash / Flagship"],
+    rows: vs.rows, verdict: vs.verdict,
+    note: "At 2.5× retries, a 30s Seedance 2.5 take is ~$42; 2.6 Flash 1080p is ~$0.204/s and 2.6 flagship 1080p ~$0.622/s.",
+    rel: [["Seedance hub", "seedance/index.html"], ["Seedance 2.5", "seedance/2-5.html"], ["Seedance 2.6", "seedance/2-6.html"], ["Kling detail", "tools/kling-ai/"], ["Pricing", "pricing.html"]] }) });
 
 function runwayAltPage() {
   const A = PAGES.vs.runwayAlternatives.en;
@@ -860,7 +893,7 @@ ${tblAll(A.scenarioHead, A.scenarioRows)}
 
 const alt = PAGES.vs.runwayAlternatives.en;
 build({ lang: "en", path: "en/alternatives/runway-alternatives.html", og: "pricing", alt: { en: "en/alternatives/runway-alternatives.html" },
-  title: "Cheaper Runway Alternatives 2026: Cost at 10s, 30s & 3-Min | aividcost",
+  title: "Cheaper Runway Alternatives: 10s / 30s / 3-Min Cost | aividcost",
   desc: "Runway Gen-4.5 costs $0.288/s on Standard, $0.096/s on Max annual and $0.12/s on the Dev API. Compare 10s, 30s and 3-minute costs against Kling 4.5, Seedance 2.6, HappyWan and MAGI-2, plus editing and quality trade-offs.",
   jsonld: [{ "@context": "https://schema.org", "@type": "Article", "headline": alt.h1, "inLanguage": "en", "dateModified": "2026-12-19" }],
   body: () => runwayAltPage() });
@@ -883,6 +916,15 @@ AUDIO_GUIDES.forEach(g => {
       ] }
     ],
     body: () => renderAudioGuide(g) });
+});
+
+/* ---------------- EN video SEO guides (6 directory pages, checked 2026-12-30) ---------------- */
+VIDEO_GUIDES.forEach(g => {
+  const pageUrl = DOM + "/" + g.path.replace(/index\.html$/, "");
+  build({ lang: "en", path: g.path, og: "pricing", alt: { en: g.path },
+    title: g.title, desc: g.desc,
+    jsonld: videoGuideJsonLd(g),
+    body: () => renderVideoGuide(g) });
 });
 
 /* ---------------- sitemap ---------------- */
@@ -913,6 +955,7 @@ PAGES.workflows.zh.forEach(w => addSm("workflows/" + w.id + ".html", "en/workflo
 addSm(null, "en/vs/seedance-vs-kling.html", LASTMOD);
 addSm(null, "en/alternatives/runway-alternatives.html", LASTMOD);
 AUDIO_GUIDES.forEach(g => addSm(null, g.path, "2026-12-21"));
+VIDEO_GUIDES.forEach(g => addSm(null, g.path, LASTMOD));
 
 fs.writeFileSync(path.join(dir, "public", "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">

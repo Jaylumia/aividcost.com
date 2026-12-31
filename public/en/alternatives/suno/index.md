@@ -1,5 +1,5 @@
 ---
-title: "Suno Alternatives 2026: Suno vs Mureka & Download Limits Compared | aividcost"
+title: "Suno Alternatives 2026: Mureka & Download Limits | aividcost"
 canonical: https://aividcost.com/en/alternatives/suno/
 lang: en
 checked: 2026-12-19

@@ -20,7 +20,7 @@ Video Generation Models · MiniMax · Price From $9.99/mo · Verified · Checked
 
 ## Hailuo AI in detail
 
-hailuoai.com. H3 launched Jul 31, 2026, open-sourced in August. Text, image, video and audio share one context; change character, background, line or voice in plain language. Global plans (USD): Standard $9.99/mo, Pro $34.99, Master $79.99, Ultra $124.99, Max $199.99; the China app bills in shells (Basic ¥105/mo, promo ¥55, 1,000 shells; Standard ¥385; Master ¥799).
+hailuoai.com. H3 launched Jul 31, 2026, open-sourced in August. Text, image, video and audio share one context; change character, background, line or voice in plain language. Global plans (USD): Standard $9.99/mo, Pro $34.99, Master $79.99, Ultra $124.99, Max $199.99; the China app uses a separate shell-based plan (Basic ~$15.7/mo list, promo ~$8.2 for 1,000 shells; Standard ~$57.5; Master ~$119.3 at FX 1 USD = 6.7 CNY).
 
 Hailuo AI sits in the "Video Generation Models" layer: Dialogue, voice and lip-sync together; stylized mood pieces. If your need is "Projects needing a longer single take", it is not the right fit.
 

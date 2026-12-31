@@ -1,5 +1,5 @@
 ---
-title: "Seedance 2.5: Price (~$0.56/s), API Access & 2.6 Comparison | aividcost"
+title: "Seedance 2.5 Price (~$0.56/s) & 2.6 Comparison | aividcost"
 canonical: https://aividcost.com/en/seedance/2-5/
 lang: en
 checked: 2026-12-19

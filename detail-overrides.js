@@ -38,9 +38,9 @@ window.DETAIL_PRICING = {
       ]
     },
     en: {
-      title: "Wan 3.0 & HappyWan API Pricing (2026): Cost per Second & Region Rates | aividcost",
+      title: "Wan 3.0 & HappyWan API Pricing: $/sec Rates | aividcost",
       h1: "Wan 3.0 & HappyWan API Pricing (2026): Cost per Second & Region Rates",
-      desc: "Wan 3.0 and HappyWan API pricing in USD: Singapore standard $0.05 / $0.10 / $0.20 per second (480p / 720p / 1080p), Prime $0.068 / $0.14 / $0.28, cheaper US East and Beijing rates, input video billed, 30s free for 90 days.",
+      desc: "Wan 3.0 / HappyWan API in USD: Singapore standard $0.05 / $0.10 / $0.20 per second (480p / 720p / 1080p), Prime $0.068 / $0.14 / $0.28; 30s free for 90 days.",
       lead: "Wan 3.0 is Alibaba's hosted video API on Model Studio — not open weights. In Singapore the standard price is $0.05 / $0.10 / $0.20 per second (480p / 720p / 1080p), and the Prime tier is $0.068 / $0.14 / $0.28. US East and Beijing regions cost less, input video is billed at the same per-second rate, and new accounts get 30 seconds free for 90 days. HappyWan (launched Dec 7, 2026) uses the same Singapore standard rates — $0.05 / $0.10 / $0.20 per second — and differs in maximum clip length (45s) and API surface.",
       extraHtml: `
 <section id="pricing">
@@ -75,7 +75,7 @@ window.DETAIL_PRICING = {
     zh: {
       title: "可灵 AI Kling 4.5 Preview 价格（2026）：API Units、积分与单条成本｜aividcost",
       h1: "Kling 4.5 Preview 价格（2026）：API Units、订阅积分与单条成本",
-      desc: "Kling 4.5 Preview 计费拆解：官方 API 480p 0.42 Units/s（约 $0.065/s）、1080p 1.57 Units/s（约 $0.242/s）；海外订阅（kling.ai）Pro $37/月含 3,000 积分，480p 4 积分/s（约 $0.049/s）、1080p 15 积分/s（约 $0.185/s），Standard $10/月起。",
+      desc: "Kling 4.5 Preview 计费拆解：官方 API 480p 0.42 Units/s（约 $0.065/s）、1080p 1.57 Units/s（约 $0.242/s）；海外 Pro $37/月含 3,000 积分，Standard $10/月起。",
       lead: "官方 Kling API 对 4.5 Preview（无输入视频）按 Units 计费：480p 0.42 Units/s、1080p 1.57 Units/s。按 Package 1 的 $500 / 3,250 Units（约 $0.15386/Unit）折算，约 $0.065/s 与 $0.242/s。海外订阅（kling.ai）Pro 档 $37/月含 3,000 积分：480p 4 积分/s（约 $0.049/s）、1080p 15 积分/s（约 $0.185/s），Standard $10/月起。国内站（klingai.com）以人民币会员与灵感值计费，档位不同。注意：Preview 不含 Reference-to-Video，也没有 720p 与 4K 档位。",
       extraHtml: `
 <section id="pricing">
@@ -106,9 +106,9 @@ window.DETAIL_PRICING = {
       ]
     },
     en: {
-      title: "Kling 4.5 Preview Pricing (2026): API Units, Credits & Cost per Clip | aividcost",
+      title: "Kling 4.5 Preview Pricing: API Units & Credits | aividcost",
       h1: "Kling 4.5 Preview Pricing (2026): API Units, Credits & Cost per Clip",
-      desc: "Kling 4.5 Preview cost in 2026: official API 0.42 Units/s at 480p (~$0.065/s) and 1.57 Units/s at 1080p (~$0.242/s); global Pro $37/mo for 3,000 credits (480p 4 credits/s ≈ $0.049/s; 1080p 15 credits/s ≈ $0.185/s); Standard from $10/mo.",
+      desc: "Kling 4.5 Preview cost in 2026: API 0.42 Units/s at 480p (~$0.065/s), 1.57 Units/s at 1080p (~$0.242/s); global Pro $37/mo for 3,000 credits; Standard from $10/mo.",
       lead: "The official Kling API bills 4.5 Preview (no input video) in Units: 0.42 Units/s at 480p and 1.57 Units/s at 1080p. At Package 1 pricing of $500 for 3,250 Units (about $0.15386 per Unit) that works out to roughly $0.065/s and $0.242/s. On the global subscription (kling.ai), Pro at $37/mo includes 3,000 credits — 4 credits/s at 480p (about $0.049/s) and 15 credits/s at 1080p (about $0.185/s); Standard starts at $10/mo. The China site (klingai.com) bills in CNY membership tiers with different plans. Note: Preview has no Reference-to-Video and no 720p or 4K tier.",
       extraHtml: `
 <section id="pricing">
@@ -124,18 +124,18 @@ window.DETAIL_PRICING = {
 <section>
 <h2>Global (kling.ai) vs China (klingai.com)</h2>
 <div style="overflow-x:auto"><table><thead><tr><th></th><th>Global — kling.ai</th><th>China — klingai.com</th></tr></thead><tbody>
-<tr><td><b>Currency &amp; tiers</b></td><td>USD: Standard from $10/mo; Pro $37/mo for 3,000 credits</td><td>CNY: Gold ¥58 (660 credits), Platinum ¥234 (3,000), Diamond ¥586 (8,000), Black Diamond ¥4,049 (57,000) per month</td></tr>
+<tr><td><b>Currency &amp; tiers</b></td><td>USD: Standard from $10/mo; Pro $37/mo for 3,000 credits</td><td>China plan (USD equivalents at FX 1 USD = 6.7 CNY): Gold ~$8.7 (660 credits), Platinum ~$34.9 (3,000), Diamond ~$87.5 (8,000), Black Diamond ~$604 (57,000) per month</td></tr>
 <tr><td><b>4.5 Preview credits</b></td><td>480p 4 credits/s; 1080p 15 credits/s</td><td>Deducted from CNY membership credits; per-second rates can differ from the global plan</td></tr>
 <tr><td><b>API billing</b></td><td>Official API bills Units/s: 480p 0.42, 1080p 1.57</td><td>Same Units-based API; settlement currency follows the account region</td></tr>
 <tr><td><b>Missing in Preview</b></td><td colspan="2">No Reference-to-Video, and no 720p or 4K tier — Preview offers 480p and 1080p only. Use Kling 4.0 or another model for those.</td></tr>
 </tbody></table></div>
-<div class="note">China tiers are quoted in CNY (¥) and global tiers in USD ($); do not mix them when comparing costs.</div>
+<div class="note">China tiers above are converted to USD at 1 USD = 6.7 CNY for orientation; global tiers are billed directly in USD. Do not treat converted equivalents as USD billing.</div>
 </section>`,
       faq: [
         ["How much does Kling 4.5 Preview cost?", "Official API with no input video: 480p 0.42 Units/s (about $0.065/s at $500/3,250 Units) and 1080p 1.57 Units/s (about $0.242/s). Global Pro at $37/mo includes 3,000 credits: 480p 4 credits/s (about $0.049/s), 1080p 15 credits/s (about $0.185/s). Checked 2026-12-19."],
         ["Does Kling 4.5 Preview have a free tier?", "Non-members get daily credits for basic generations; regular use needs a subscription or API top-up."],
         ["Which resolutions and features does Kling 4.5 Preview support?", "Only 480p and 1080p with 45s single takes; there is no Reference-to-Video and no 720p or 4K tier."],
-        ["What is the difference between Kling global and China?", "Global kling.ai bills in USD (Standard from $10/mo, Pro $37/mo for 3,000 credits); China klingai.com bills in CNY membership credits (Gold from ¥58/mo). The API bills in Units on both."]
+        ["What is the difference between Kling global and China?", "Global kling.ai bills in USD (Standard from $10/mo, Pro $37/mo for 3,000 credits); China klingai.com uses a separate membership-credit plan (Gold ~$8.7/mo equivalent at FX 1 USD = 6.7 CNY, billed locally). The API bills in Units on both."]
       ]
     }
   }

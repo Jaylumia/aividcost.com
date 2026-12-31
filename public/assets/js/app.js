@@ -326,6 +326,7 @@
     };
   }
   function curSeg() {
+    if (lang !== "zh") return '<span class="cur-seg" role="group" aria-label="Currency"><span class="on">USD $</span></span>';
     return '<span class="cur-seg" role="group" aria-label="Currency">' +
       '<button type="button" data-cur="CNY"' + (heroCalc.cur === "CNY" ? ' class="on"' : "") + '>CNY ¥</button>' +
       '<button type="button" data-cur="USD"' + (heroCalc.cur === "USD" ? ' class="on"' : "") + '>USD $</button></span>';

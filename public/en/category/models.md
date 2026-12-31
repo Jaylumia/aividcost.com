@@ -1,5 +1,5 @@
 ---
-title: "Video Generation Models: 28 video generation models compared"
+title: "Video Generation Models: 28 tools compared"
 canonical: https://aividcost.com/en/category/models
 lang: en
 checked: 2026-12-19

@@ -471,6 +471,12 @@ const llms = `# aividcost
 - [ElevenLabs alternatives](${DOM}/en/alternatives/elevenlabs/): ElevenLabs vs Fish Audio and vs Cartesia, plus MiniMax Audio, Speechify Studio and Murf AI (checked 2026-12-21). Markdown: ${DOM}/en/alternatives/elevenlabs/index.md
 - [Suno alternatives](${DOM}/en/alternatives/suno/): Suno download limits per month, Suno vs Mureka and cheaper generators (checked 2026-12-21). Markdown: ${DOM}/en/alternatives/suno/index.md
 - [Udio alternatives](${DOM}/en/alternatives/udio/): export-safe generators after Udio closed downloads (checked 2026-12-21). Markdown: ${DOM}/en/alternatives/udio/index.md
+- [Veo 3.1 pricing](${DOM}/en/guides/veo-3-1-pricing/): Lite $0.05–$0.08/s, Fast $0.10–$0.30/s, Standard $0.40–$0.60/s, 10s/30s/3-min bills at 1×/2.5× retries (checked 2026-12-30). Markdown: ${DOM}/en/guides/veo-3-1-pricing/index.md
+- [Muse Video 2 pricing](${DOM}/en/guides/muse-video-2-pricing/): Meta $0.08/s 720p audio API, fal $0.04/s promo, Treza and Nereo routes, input-video billing (checked 2026-12-30). Markdown: ${DOM}/en/guides/muse-video-2-pricing/index.md
+- [OpenAI Sora alternatives](${DOM}/en/alternatives/openai-sora/): post-shutdown migration to Seedance 2.6, Kling 4.5, Veo 3.1, Runway Gen-4.5, Hailuo and aggregators (checked 2026-12-30). Markdown: ${DOM}/en/alternatives/openai-sora/index.md
+- [Best AI UGC ad tools](${DOM}/en/compare/best-ai-ugc-ad-tools/): Creatify vs HeyGen vs Arcads cost per 15–30s ad, seats and batch variants (checked 2026-12-30). Markdown: ${DOM}/en/compare/best-ai-ugc-ad-tools/index.md
+- [Higgsfield alternatives](${DOM}/en/alternatives/higgsfield/): credit burn, Higgsfield vs OpenArt, Pollo AI, getimg.ai and WaveSpeedAI (checked 2026-12-30). Markdown: ${DOM}/en/alternatives/higgsfield/index.md
+- [fal.ai vs Replicate](${DOM}/en/compare/fal-ai-vs-replicate/): identical 5s model runs, H100 GPU hours and WaveSpeedAI/direct API routes (checked 2026-12-30). Markdown: ${DOM}/en/compare/fal-ai-vs-replicate/index.md
 
 ## Notes
 

@@ -1,5 +1,5 @@
 ---
-title: "AI Video Pricing 2026: Cost to Make an AI Video (10s, 30s, 3-min) | aividcost"
+title: "AI Video Pricing 2026: 10s, 30s & 3-min Cost | aividcost"
 canonical: https://aividcost.com/en/pricing
 lang: en
 checked: 2026-12-19
@@ -93,6 +93,12 @@ Draft at 480p or 720p on the cheapest model, keep retries low, and pay for 1080p
 #### What is the best low-cost AI video generator?
 
 For the lowest per-second API rate, HappyWan / Wan 3.0 at $0.05/s (480p) and MAGI-2 at ~$0.075/s (1080p). For quality per dollar with native audio, Seedance 2.6 Flash at ~$0.102/s (720p). If you need frame-level editing, Runway Standard at $15/mo is the cheapest entry.
+
+## Video pricing, alternatives & API comparisons
+
+Six high-density English guides covering Veo 3.1, Muse Video 2, post-Sora migration, UGC ads, Higgsfield credits and fal.ai vs Replicate. All checked Dec 30, 2026.
+
+[**Veo 3.1 pricing: Lite vs Fast cost guide**Gemini API Lite $0.05–$0.08/s, Fast $0.10–$0.30/s, Standard $0.40–$0.60/s, with 10s/30s/3-min bills at 1× and 2.5× retries.Checked Dec 30, 2026](https://aividcost.com/en/guides/veo-3-1-pricing/) [**Muse Video 2 pricing & API routes**Meta's $0.08/s 720p audio model, fal $0.04/s promo, Treza and Nereo, plus video-to-video input billing.Checked Dec 30, 2026](https://aividcost.com/en/guides/muse-video-2-pricing/) [**OpenAI Sora alternatives after shutdown**Seedance 2.6, Kling 4.5, Veo 3.1, Runway Gen-4.5 and Hailuo compared at 2.5× retries with free-tier labels.Checked Dec 30, 2026](https://aividcost.com/en/alternatives/openai-sora/) [**Best AI UGC ad tools: Creatify vs HeyGen & Arcads**Cost per 15–30s ad, seat limits and batch variants for DTC teams, from 10 free credits to $220/mo.Checked Dec 30, 2026](https://aividcost.com/en/compare/best-ai-ugc-ad-tools/) [**Higgsfield alternatives: credits vs OpenArt**Credit burn on 1080p retries, OpenArt's non-commercial Starter, plus Pollo AI, getimg.ai and per-second APIs.Checked Dec 30, 2026](https://aividcost.com/en/alternatives/higgsfield/) [**fal.ai vs Replicate: 5s API price tests**Same-model 5s bills for Seedance 2.5, Wan 3.0 and Kling 3 Pro, H100 GPU hours and cheaper third routes.Checked Dec 30, 2026](https://aividcost.com/en/compare/fal-ai-vs-replicate/)
 
 ## Voice, TTS and AI music pricing guides
 

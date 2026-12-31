@@ -70,6 +70,10 @@ function localPathExists(urlPath) {
   return false;
 }
 
+const decodeEnt = (s) => String(s || "")
+  .replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">")
+  .replace(/&quot;/g, "\u0022").replace(/&#39;/g, "\u0027").trim();
+
 function stripTags(html) {
   return html
     .replace(/<script[\s\S]*?<\/script>/gi, " ")
@@ -169,7 +173,7 @@ for (const file of htmlFiles) {
   const expectedUrl = fileToUrl(file);
   const lang = /\/en\//.test(expectedUrl) || expectedUrl.endsWith("/en/") ? "en" : "zh";
 
-  const title = (html.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1] || "").trim();
+  const title = decodeEnt((html.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1] || ""));
   const metaDescTag = html.match(/<meta[^>]*name=["']description["'][^>]*>/i)?.[0] || "";
   const metaDesc = extractAttr(metaDescTag, "content");
   const canonicalTag = html.match(/<link[^>]*rel=["']canonical["'][^>]*>/i)?.[0] || "";
@@ -258,32 +262,76 @@ for (const file of htmlFiles) {
   );
 }
 
-// 0. Bing Webmaster Tools 4 项基础标签强制校验（覆盖全部 HTML，含 404.html）
+// 0. Bing Site Scan / 4 项基础标签 + 标题/描述长度、img alt、H1 去重、英文页纯 USD（覆盖全部 HTML，含 404.html）
+const VIDEO_GUIDE_PATHS = [
+  "/en/guides/veo-3-1-pricing/",
+  "/en/guides/muse-video-2-pricing/",
+  "/en/alternatives/openai-sora/",
+  "/en/compare/best-ai-ugc-ad-tools/",
+  "/en/alternatives/higgsfield/",
+  "/en/compare/fal-ai-vs-replicate/"
+];
 for (const file of allHtmlFiles) {
   const html = fs.readFileSync(file, "utf8");
   const url = fileToUrl(file);
-  const wantLang = (/\/en\//.test(url) || url.endsWith("/en/")) ? "en" : "zh-CN";
+  const isEn = (/\/en\//.test(url) || url.endsWith("/en/"));
+  const wantLang = isEn ? "en" : "zh-CN";
   const visible = html.replace(/<script[\s\S]*?<\/script>/gi, " ").replace(/<style[\s\S]*?<\/style>/gi, " ");
-  const title = (html.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1] || "").trim();
+  const title = decodeEnt((html.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1] || ""));
   const descTag = html.match(/<meta[^>]*name=["']description["'][^>]*>/i)?.[0] || "";
-  const desc = extractAttr(descTag, "content");
+  const desc = decodeEnt(extractAttr(descTag, "content"));
   const htmlLang = extractAttr(html.match(/<html[^>]*>/i)?.[0] || "", "lang");
   const cl = extractAttr(html.match(/<meta[^>]*http-equiv=["']content-language["'][^>]*>/i)?.[0] || "", "content");
-  const h1s = [...visible.matchAll(/<h1[^>]*>([\s\S]*?)<\/h1>/gi)].map(m => stripTags(m[1]));
+  const h1s = [...visible.matchAll(/<h1[^>]*>([\s\S]*?)<\/h1>/gi)].map(m => decodeEnt(stripTags(m[1])));
 
   if (!title) fixes.push(`[FIX] ${url} -> 缺少 Title tag`);
+  else if (title.length > 65) fixes.push(`[FIX] ${url} -> Title 超过 65 字符（${title.length}）`);
   if (!desc) fixes.push(`[FIX] ${url} -> 缺少 Meta Description tag`);
+  else if (desc.length > 160) fixes.push(`[FIX] ${url} -> Meta Description 超过 160 字符（${desc.length}）`);
   if (!htmlLang && !cl) fixes.push(`[FIX] ${url} -> 缺少 Meta Language tag（html lang 与 content-language 均无）`);
   else {
     if (htmlLang !== wantLang) fixes.push(`[FIX] ${url} -> html lang 应为 "${wantLang}"，实际 "${htmlLang || "缺失"}"`);
     if (cl.toLowerCase() !== wantLang.toLowerCase()) fixes.push(`[FIX] ${url} -> meta content-language 应为 "${wantLang}"，实际 "${cl || "缺失"}"`);
   }
   if (h1s.length !== 1 || !h1s[0]) fixes.push(`[FIX] ${url} -> 缺少或重复 H1 tag（实际 ${h1s.length}）`);
+  else if (title === h1s[0]) fixes.push(`[FIX] ${url} -> H1 与 Title 逐字重复`);
+  for (const imgTag of visible.matchAll(/<img\b[^>]*>/gi)) {
+    if (!/\balt\s*=/i.test(imgTag[0])) fixes.push(`[FIX] ${url} -> <img> 缺少 alt 属性: ${imgTag[0].slice(0, 120)}`);
+  }
+  if (isEn && /¥/.test(html)) fixes.push(`[FIX] ${url} -> 英文页残留 ¥ 符号（应统一 USD）`);
   if (/<meta[^>]*http-equiv=["']refresh["']/i.test(html) || /\b(?:window\.)?location\.(?:replace|href)\s*=/.test(visible)) {
     fixes.push(`[FIX] ${url} -> 疑似旧 HTML 跳转壳，应移除并由 Worker 301 重定向`);
   }
+  if (VIDEO_GUIDE_PATHS.includes(url.slice(DOMAIN.length))) {
+    if (desc.length < 120 || desc.length > 155) fixes.push(`[FIX] ${url} -> 高密度视频专题 Meta Description 应为 120–155 字符（实际 ${desc.length}）`);
+    if (!/Last checked:\s*Dec 30, 2026/.test(visible)) fixes.push(`[FIX] ${url} -> 缺少 Last checked: Dec 30, 2026`);
+    for (const type of ["BreadcrumbList", "FAQPage", "Article"]) {
+      if (!html.includes(`"@type": "${type}"`)) fixes.push(`[FIX] ${url} -> JSON-LD 缺少 ${type}`);
+    }
+    if (!/"dateModified"\s*:\s*"2026-12-30"/.test(html)) fixes.push(`[FIX] ${url} -> JSON-LD 缺少 dateModified`);
+  }
 }
-console.log(`\n=== Bing 4 项基础标签检查: ${allHtmlFiles.length} 个 HTML（含 404） ===`);
+// 英文 .md 镜像同样保持纯 USD
+{
+  const enDir = path.join(SITE_ROOT, "en");
+  const enMd = (function walk(dir, list = []) {
+    for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+      const full = path.join(dir, entry.name);
+      if (entry.isDirectory()) walk(full, list);
+      else if (entry.isFile() && entry.name.endsWith(".md")) list.push(full);
+    }
+    return list;
+  })(enDir);
+  let mdYen = 0;
+  for (const f of enMd) {
+    if (/¥/.test(fs.readFileSync(f, "utf8"))) {
+      mdYen++;
+      fixes.push(`[FIX] 英文 Markdown 镜像残留 ¥: ${path.relative(SITE_ROOT, f).split(path.sep).join("/")}`);
+    }
+  }
+  console.log(`\n=== 英文币种隔离检查: ${enMd.length} 个 .md 镜像，¥ 残留 ${mdYen} 处 ===`);
+}
+console.log(`\n=== Bing 4 项基础标签 + 标题/描述/alt/H1 检查: ${allHtmlFiles.length} 个 HTML（含 404） ===`);
 
 // 1. Sitemap 指向不存在页面 / 空白跳转页
 for (const sUrl of sitemapUrls) {
@@ -321,7 +369,8 @@ const requiredUrls = [
   `${DOMAIN}/en/alternatives/elevenlabs/`,
   `${DOMAIN}/en/alternatives/suno/`,
   `${DOMAIN}/en/alternatives/udio/`,
-  `${DOMAIN}/en/vs/seedance-vs-kling`
+  `${DOMAIN}/en/vs/seedance-vs-kling`,
+  ...VIDEO_GUIDE_PATHS.map(p => DOMAIN + p)
 ];
 for (const reqUrl of requiredUrls) {
   if (!allPageUrls.has(reqUrl)) fixes.push(`[FIX] 缺少目标页面: ${reqUrl}`);

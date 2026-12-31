@@ -1,5 +1,5 @@
 ---
-title: "Wan 3.0 & HappyWan API Pricing (2026): Cost per Second & Region Rates | aividcost"
+title: "Wan 3.0 & HappyWan API Pricing: $/sec Rates | aividcost"
 canonical: https://aividcost.com/en/tools/tongyi-wanxiang/
 lang: en
 checked: 2026-12-19
@@ -40,7 +40,7 @@ Checked 2026-12-19. Prices are USD on Alibaba Cloud Model Studio. New accounts g
 
 ## Tongyi Wanxiang in detail
 
-tongyi.aliyun.com. Open API and private deployment. HappyWan (launched Dec 8) supports 45s output and 70 multimodal references at ¥0.3 / 0.6 / 1.2 per second (480p / 720p / 1080p).
+tongyi.aliyun.com. Open API and private deployment. HappyWan (launched Dec 8) supports 45s output and 70 multimodal references; Singapore standard API is $0.05 / $0.10 / $0.20 per second (480p / 720p / 1080p), with China CNY list prices converted at FX 1 USD = 6.7 CNY (~$0.045 / $0.090 / $0.18/s).
 
 Tongyi Wanxiang sits in the "Video Generation Models" layer: E-commerce, enterprise marketing, teams needing API or on-prem deployment. If your need is "Non-technical users who want one-click finished clips", it is not the right fit.
 

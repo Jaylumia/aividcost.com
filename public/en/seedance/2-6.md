@@ -1,5 +1,5 @@
 ---
-title: "Seedance 2.6 Pricing & Specs (2026): Flagship vs Flash Cost per Second | aividcost"
+title: "Seedance 2.6 Pricing: Flagship vs Flash $/sec | aividcost"
 canonical: https://aividcost.com/en/seedance/2-6/
 lang: en
 checked: 2026-12-19

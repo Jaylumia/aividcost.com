@@ -1,5 +1,5 @@
 ---
-title: "Disclaimer and affiliate disclosure: pricing accuracy and rights | aividcost"
+title: "Disclaimer & Affiliate Disclosure | aividcost"
 canonical: https://aividcost.com/en/disclaimer
 lang: en
 checked: 2026-12-19

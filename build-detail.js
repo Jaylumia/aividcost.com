@@ -1,3 +1,10 @@
+function clipMeta(s, max) {
+  const t = String(s || "").trim();
+  if (t.length <= max) return t;
+  const cut = t.slice(0, max);
+  const sp = cut.lastIndexOf(" ");
+  return (sp > max * 0.7 ? cut.slice(0, sp) : cut).replace(/[,;:\-–—\s]+$/, "");
+}
 /**
  * 双语详情页：node build-detail.js
  * 输出 tools/<slug>/index.html（zh）与 en/tools/<slug>/index.html（en），共 70 页。
@@ -113,7 +120,7 @@ const EN_POINT = {
 /* 显式标题覆盖（与用户指定一致；其余按规则动态生成） */
 const TITLE_OVERRIDE = {
   "ElevenLabs": {
-    en: "ElevenLabs Overview & Free Tier (2026): From $6/mo, Commercial Rules | aividcost"
+    en: "ElevenLabs Pricing & Free Tier: From $6/mo | aividcost"
   },
   "天工 AI 音乐": {
     en: "Tiangong AI Music (2026): Plans & Mureka | aividcost"
@@ -430,9 +437,10 @@ function buildPage(s, d, lang) {
   const autoZh = zhToolTitle(s, s.n, s.n, pr);
   const autoEn = enToolTitle(s.n, name, enPriceHead(pr.s), enPointFor(s.n, enTool));
   const title = (ov && ov.title) || (TITLE_OVERRIDE[s.n] && TITLE_OVERRIDE[s.n][lang]) || (isZh ? autoZh : autoEn);
+  const orgPart = (ORG && ORG !== name && !name.includes(ORG)) ? (isZh ? `（${ORG}）` : ` (${ORG})`) : "";
   const desc = (ov && ov.desc) || (isZh
-    ? `${name}（${ORG}）：${tagline} 查看${CHK}核验的定价、免费额度、适用场景与同类对比。`
-    : `${name} (${ORG}): ${tagline} Pricing, free tier, API and alternatives checked ${CHK}.`);
+    ? `${name}${orgPart}：${tagline} 定价、免费额度与同类对比（${CHK}核验）。`
+    : `${name}${orgPart}: ${tagline} Pricing and free tier checked ${CHK}.`);
   const ogTitle = String(title).replace(/\s*[｜|]\s*aividcost$/, "");
 
   const ld = {
@@ -492,8 +500,8 @@ function buildPage(s, d, lang) {
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${esc(title)}</title>
-<meta name="description" content="${esc(desc)}">
+<title>${esc(clipMeta(title, 65))}</title>
+<meta name="description" content="${esc(clipMeta(desc, 160))}">
 <meta http-equiv="content-language" content="${isZh ? "zh-CN" : "en"}">
 <link rel="canonical" href="${canonical}">
 <link rel="alternate" hreflang="zh-CN" href="${DOM}/${zhPath}">

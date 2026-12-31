@@ -1,5 +1,5 @@
 ---
-title: "Audio & Music: 20 AI video creation platforms compared"
+title: "Audio & Music: 20 tools compared"
 canonical: https://aividcost.com/en/category/audio-music
 lang: en
 checked: 2026-12-19

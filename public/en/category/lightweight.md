@@ -1,5 +1,5 @@
 ---
-title: "Lightweight One-click: 9 AI video creation platforms compared"
+title: "Lightweight One-click: 9 tools compared"
 canonical: https://aividcost.com/en/category/lightweight
 lang: en
 checked: 2026-12-19

@@ -1,5 +1,5 @@
 ---
-title: "ElevenLabs Overview & Free Tier (2026): From $6/mo, Commercial Rules | aividcost"
+title: "ElevenLabs Pricing & Free Tier: From $6/mo | aividcost"
 canonical: https://aividcost.com/en/tools/elevenlabs/
 lang: en
 checked: 2026-12-19

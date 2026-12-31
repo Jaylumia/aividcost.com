@@ -1,5 +1,5 @@
 ---
-title: "Cheaper Runway Alternatives 2026: Cost at 10s, 30s & 3-Min | aividcost"
+title: "Cheaper Runway Alternatives: 10s / 30s / 3-Min Cost | aividcost"
 canonical: https://aividcost.com/en/alternatives/runway-alternatives
 lang: en
 checked: 2026-12-19

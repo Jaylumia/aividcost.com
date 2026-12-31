@@ -20,7 +20,7 @@ Video Generation Models · ByteDance · Price From ~$10.3/mo · Verified · Chec
 
 ## Jimeng (Dreamina) in detail
 
-jimeng.jianying.com. 13.5M monthly actives in Q1 2026, #1 in video generation in China. Membership (Dec 2026): Basic ¥69/mo (725 credits), Standard ¥199/mo (2,210), Advanced ¥998/mo (12,320), Super ¥4,299/mo (54,600); Basic and Standard include unlimited Seedance 2.0 Fast / Mini. Seedance queues can reach tens of hours at peak.
+jimeng.jianying.com. 13.5M monthly actives in Q1 2026, #1 in video generation in China. Membership (Dec 2026, USD equivalents at FX 1 USD = 6.7 CNY): Basic ~$10.3/mo (725 credits), Standard ~$29.7/mo (2,210), Advanced ~$149/mo (12,320), Super ~$642/mo (54,600); Basic and Standard include unlimited Seedance 2.0 Fast / Mini. Seedance queues can reach tens of hours at peak.
 
 Jimeng (Dreamina) sits in the "Video Generation Models" layer: Cinematic shorts, multi-shot stories, storyboard previz, short-form social video. If your need is "Season-long serials (quota is tight)", it is not the right fit.
 

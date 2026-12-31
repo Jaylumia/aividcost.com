@@ -1,5 +1,5 @@
 ---
-title: "Kling 4.5 Preview Pricing (2026): API Units, Credits & Cost per Clip | aividcost"
+title: "Kling 4.5 Preview Pricing: API Units & Credits | aividcost"
 canonical: https://aividcost.com/en/tools/kling-ai/
 lang: en
 checked: 2026-12-19
@@ -35,17 +35,17 @@ Checked 2026-12-19. Subscription cost per second = monthly price ÷ credits × c
 
 |   | Global — kling.ai | China — klingai.com |
 | --- | --- | --- |
-| **Currency & tiers** | USD: Standard from $10/mo; Pro $37/mo for 3,000 credits | CNY: Gold ¥58 (660 credits), Platinum ¥234 (3,000), Diamond ¥586 (8,000), Black Diamond ¥4,049 (57,000) per month |
+| **Currency & tiers** | USD: Standard from $10/mo; Pro $37/mo for 3,000 credits | China plan (USD equivalents at FX 1 USD = 6.7 CNY): Gold ~$8.7 (660 credits), Platinum ~$34.9 (3,000), Diamond ~$87.5 (8,000), Black Diamond ~$604 (57,000) per month |
 | **4.5 Preview credits** | 480p 4 credits/s; 1080p 15 credits/s | Deducted from CNY membership credits; per-second rates can differ from the global plan |
 | **API billing** | Official API bills Units/s: 480p 0.42, 1080p 1.57 | Same Units-based API; settlement currency follows the account region |
 
 **Missing in Preview** No Reference-to-Video, and no 720p or 4K tier — Preview offers 480p and 1080p only. Use Kling 4.0 or another model for those.
 
-China tiers are quoted in CNY (¥) and global tiers in USD ($); do not mix them when comparing costs.
+China tiers above are converted to USD at 1 USD = 6.7 CNY for orientation; global tiers are billed directly in USD. Do not treat converted equivalents as USD billing.
 
 ## Kling AI in detail
 
-klingai.com. 4.5 Preview shipped Dec 14: 45s single shot, dozens of languages and dialects, sample mode (480p first, then 1080p). 4.0 went fully live Oct 15. 45M+ users. Membership tiers: Gold ¥58, Platinum ¥234, Diamond ¥586, Black Diamond ¥4,049 per month.
+klingai.com. 4.5 Preview shipped Dec 14: 45s single shot, dozens of languages and dialects, sample mode (480p first, then 1080p). 4.0 went fully live Oct 15. 45M+ users. China membership tiers converted at FX 1 USD = 6.7 CNY: Gold ~$8.7, Platinum ~$34.9, Diamond ~$87.5, Black Diamond ~$604 per month; global kling.ai bills directly in USD.
 
 Kling AI sits in the "Video Generation Models" layer: Long takes, follow/orbit shots, action scenes, ads, multilingual dialogue for short-drama export. If your need is "Cross-episode project management", it is not the right fit.
 
@@ -86,7 +86,7 @@ Only 480p and 1080p with 45s single takes; there is no Reference-to-Video and no
 
 #### What is the difference between Kling global and China?
 
-Global kling.ai bills in USD (Standard from $10/mo, Pro $37/mo for 3,000 credits); China klingai.com bills in CNY membership credits (Gold from ¥58/mo). The API bills in Units on both.
+Global kling.ai bills in USD (Standard from $10/mo, Pro $37/mo for 3,000 credits); China klingai.com uses a separate membership-credit plan (Gold ~$8.7/mo equivalent at FX 1 USD = 6.7 CNY, billed locally). The API bills in Units on both.
 
 #### How much does Kling AI cost?
 

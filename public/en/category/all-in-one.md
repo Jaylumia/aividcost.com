@@ -1,5 +1,5 @@
 ---
-title: "All-in-one AI Drama Platforms: 19 AI video creation platforms compared"
+title: "All-in-one AI Drama Platforms: 19 tools compared"
 canonical: https://aividcost.com/en/category/all-in-one
 lang: en
 checked: 2026-12-19

@@ -22,7 +22,7 @@ const GUIDES = [
     path: "en/pricing/elevenlabs/index.html",
     crumb: "ElevenLabs pricing",
     title: "ElevenLabs Pricing 2026: Starter $6/mo, Credits & API | aividcost",
-    desc: "ElevenLabs pricing checked Dec 21, 2026: Free 10k credits, Starter $6/mo ($5 annual) with 30k credits and commercial licence, Creator $22/mo, Pro $99/mo, Scale $299, Business $990; API $0.04-$0.08 per 1,000 characters and Music at $0.15/min.",
+    desc: "ElevenLabs pricing checked Dec 21, 2026: Free 10k credits, Starter $6/mo ($5 annual) with commercial licence, Creator $22/mo, Pro $99/mo, Business $990; API $0.04-$0.08 per 1k chars.",
     h1: "ElevenLabs Pricing (2026): Plans, Credits and Cost per 1,000 Characters",
     lead: `<b>Direct answer:</b> ElevenLabs starts at <b>Free</b> (10,000 credits/month, non-commercial) and <b>Starter $6/mo</b> — $5/mo when billed yearly ($60/year) — which includes 30,000 credits and a commercial licence covering ElevenLabs Music commercial use. <b>Creator</b> is $22/mo (121,000 credits, professional voice cloning), <b>Pro</b> $99/mo (600,000), <b>Scale</b> $299/mo (1.8M) and <b>Business</b> $990/mo (6M). On the API, Flash/Turbo and v4 Turbo cost <b>$0.04 per 1,000 characters</b>, while v2 Multilingual, v3 and v4 cost <b>$0.08</b>; ElevenLabs Music is <b>$0.15/min</b>. Effective subscription cost is about <b>$0.17–$0.20 per 1,000 characters</b> and $0.18–$0.20/min.`,
     sections: [
@@ -113,8 +113,8 @@ const GUIDES = [
     key: "tts-api",
     path: "en/pricing/tts-api/index.html",
     crumb: "Cheapest TTS API",
-    title: "Cheapest TTS API 2026: Cost per 1,000 Characters & per Minute | aividcost",
-    desc: "Cheapest TTS API 2026: Fish Audio s2-pro $0.015 per 1,000 English characters (3x for Chinese bytes), ElevenLabs $0.04-$0.08, Cartesia $5/mo, MiniMax Audio $0.06-$0.10, Murf $0.01-$0.03, Speechify annual credits. English vs Chinese per-minute costs and free tiers.",
+    title: "Cheapest TTS API 2026: Cost per 1,000 Characters | aividcost",
+    desc: "Cheapest TTS API 2026: Fish Audio $0.015 per 1,000 English chars, ElevenLabs $0.04-$0.08, Cartesia $5/mo, MiniMax Audio $0.06-$0.10, Murf $0.01-$0.03; English vs Chinese costs.",
     h1: "Cheapest TTS API (2026): Cost per 1,000 Characters and per Minute",
     lead: `<b>Direct answer:</b> For English, <b>Fish Audio s2-pro</b> is the cheapest metered TTS API at <b>$15 per 1M UTF-8 bytes = $0.015 per 1,000 English characters</b> (~$0.011/min at 750 chars/min). For <b>Chinese</b>, each character is 3 UTF-8 bytes, so Fish Audio becomes <b>$0.045 per 1,000 Chinese characters</b> — almost 3× more — and the cheapest per-character options become <b>ElevenLabs Flash/Turbo or v4 Turbo at $0.04 per 1,000 characters</b>, then <b>Cartesia at ~$0.05 per 1,000 credits</b> and <b>MiniMax Audio Turbo at $0.06 per 1,000 characters</b> ($60 per 1M chars). Murf AI lists the lowest API headline at <b>$0.01-$0.03 per 1,000 characters</b>, but its free tier is a 10-minute trial only.`,
     sections: [
@@ -204,8 +204,8 @@ const GUIDES = [
     key: "ai-music",
     path: "en/pricing/ai-music/index.html",
     crumb: "AI music pricing",
-    title: "AI Music Generator Pricing 2026: Cheapest Plans, Downloads & API Costs | aividcost",
-    desc: "AI music generator pricing checked Dec 21, 2026: Suno $10/mo (20 downloads = $0.50/song), Mureka $10/mo (~500 MP3), Google Flow Music $8/mo with Lyria 4 $0.10/song and Lyria 3.5 $0.08/song, Soundraw from $11.04/mo, Stable Audio $12/mo, Mubert, AIVA, Vocuno, Udio and MiniMax. Real download limits and cost per usable song.",
+    title: "AI Music Generator Pricing 2026: Plans & Downloads | aividcost",
+    desc: "AI music generator pricing checked Dec 21, 2026: Suno $10/mo (20 downloads = $0.50/song), Mureka $10/mo (~500 MP3), Google Flow Music $8/mo, Soundraw $11.04/mo annual, Stable Audio $12/mo and more.",
     h1: "AI Music Generator Pricing (2026): Cheapest Plans, Downloads and Cost per Song",
     lead: `<b>Direct answer:</b> The cheapest paid entry points in December 2026 are <b>Google Flow Music (Lyria) Starter $8/mo</b> ($6/mo annual), <b>Suno Pro $10/mo</b> ($8/mo annual), <b>Mureka Pro $10/mo</b> ($8/mo annual), <b>Soundraw Creator $11.04/mo</b> (annual; $16.99 monthly) and <b>Stable Audio Solo $12/mo</b>. But entry price is not cost per usable song: <b>Mureka Pro includes about 500 MP3 tracks (~$0.02 each)</b>, while <b>Suno Pro caps downloads at 20/month, making each downloadable song cost $0.50 ($0.40 annual)</b>. If you only need background instrumentals, Soundraw is unlimited MP3 from $11.04/mo; if you need an API, Google's <b>Lyria 3.5 is $0.08/song and Lyria 4 is $0.10/song, with every edit adding $0.10</b>, and there is no free Gemini API tier.`,
     sections: [
@@ -339,8 +339,8 @@ const GUIDES = [
     key: "elevenlabs-alternatives",
     path: "en/alternatives/elevenlabs/index.html",
     crumb: "ElevenLabs alternatives",
-    title: "ElevenLabs Alternatives 2026: Cheaper TTS & Voice Cloning Options Compared | aividcost",
-    desc: "Cheaper alternatives to ElevenLabs: Fish Audio $15/mo (API $15/M bytes = $0.015 per 1,000 English chars), Cartesia $5/mo for realtime <90ms, MiniMax Audio $5/mo, Speechify Studio $100/yr and Murf AI $19/mo. ElevenLabs vs Fish Audio and vs Cartesia by use case, checked Dec 21, 2026.",
+    title: "ElevenLabs Alternatives 2026: Cheaper TTS & Voice Cloning | aividcost",
+    desc: "Cheaper ElevenLabs alternatives: Fish Audio $15/mo ($0.015/1k English chars), Cartesia $5/mo (<90ms), MiniMax Audio $5/mo, Murf $19/mo. Compared by use case, checked Dec 21, 2026.",
     h1: "ElevenLabs Alternatives (2026): Cheaper TTS, Voice Cloning and Realtime APIs",
     lead: `<b>Direct answer:</b> If you primarily need <b>English narration or dubbing on a budget</b>, <b>Fish Audio</b> is the cheapest mainstream drop-in: s2-pro costs <b>$15 per 1M UTF-8 bytes = $0.015 per 1,000 English characters</b> (~$0.011/min), and Plus is $15/mo ($11/mo annual, ~200 min) versus ElevenLabs Starter at $6/mo for 30,000 credits (≈30 min). If you are building <b>realtime voice agents</b>, <b>Cartesia</b> is cheaper and faster: Pro is <b>$5/mo for 100,000 credits (~133 min, ≈$0.038/min)</b> with a sub-90ms first byte, versus ElevenLabs Starter $6/mo (~30 min, ~$0.20/min). But for <b>Chinese and other multi-byte languages</b>, Fish Audio's UTF-8 byte billing makes 1,000 Chinese characters cost <b>$0.045</b> — nearly three times English and above ElevenLabs Flash/Turbo at $0.04 per 1,000 characters — so the price gap narrows sharply.`,
     sections: [
@@ -444,8 +444,8 @@ const GUIDES = [
     key: "suno-alternatives",
     path: "en/alternatives/suno/index.html",
     crumb: "Suno alternatives",
-    title: "Suno Alternatives 2026: Suno vs Mureka & Download Limits Compared | aividcost",
-    desc: "Suno alternatives 2026: Suno Pro $10/mo allows 20 downloads ($0.50/song), Mureka Pro $10/mo lists ~500 MP3 (~$0.02), Google Flow Music from $8/mo, Soundraw $11.04/mo annual, Stable Audio $12/mo, Vocuno $15/mo. Suno vs Mureka, Suno download limits per month and per day, free options, checked Dec 21, 2026.",
+    title: "Suno Alternatives 2026: Mureka & Download Limits | aividcost",
+    desc: "Suno alternatives 2026: Suno Pro $10/mo allows 20 downloads ($0.50/song), Mureka $10/mo ~500 MP3, Google Flow Music $8/mo, Stable Audio $12/mo. Download limits and free options checked Dec 21, 2026.",
     h1: "Suno Alternatives (2026): Suno vs Mureka, Download Limits and Cost per Song",
     lead: `<b>Direct answer:</b> Suno Pro is $10/mo ($8/mo annual) but caps downloads at <b>20 per month</b> — a real cost of <b>$0.50 per usable song</b> ($0.40 annual) — and since <b>September 3, 2026</b> the free tier has <b>no monthly downloads</b> (only 7 trial downloads total). If download volume is your bottleneck, the closest alternative is <b>Mureka Pro at $10/mo ($8 annual), which lists about 500 MP3 tracks (~$0.02 each)</b>, with WAV and studio-style exports on paid tiers and an official API. Other options: <b>Google Flow Music</b> from $8/mo ($6 annual, Lyria 4; API $0.08–$0.10/song), <b>Soundraw</b> from $11.04/mo annual for unlimited instrumental MP3s, <b>Stable Audio</b> $12/mo (~250 instrumental/SFX tracks) and <b>Vocuno</b> $15/mo annual (~160 Suno tracks in one aggregator).`,
     sections: [
@@ -550,8 +550,8 @@ const GUIDES = [
     key: "udio-alternatives",
     path: "en/alternatives/udio/index.html",
     crumb: "Udio alternatives",
-    title: "Udio Alternatives 2026: Best AI Music Generators After Download Limits | aividcost",
-    desc: "Udio downloads have been closed since the Oct 29, 2025 UMG partnership (only a 48-hour window in Nov 2025), blocking exports for release. Export-safe Udio alternatives compared Dec 21, 2026: Mureka (~500 MP3 for $10/mo), Suno ($10/mo, 20 downloads), Google Flow Music/Lyria ($8/mo; $0.08-$0.10/song), Stable Audio $12/mo, Vocuno $15/mo, Soundraw and free options.",
+    title: "Udio Alternatives 2026: Export-Safe Music Tools | aividcost",
+    desc: "Udio exports remain blocked after the UMG deal. Export-safe alternatives checked Dec 21, 2026: Mureka (~500 MP3 for $10/mo), Suno (20 downloads), Google Flow Music ($8/mo) and Stable Audio ($12/mo).",
     h1: "Udio Alternatives (2026): Export-Safe AI Music Generators Compared",
     lead: `<b>Direct answer:</b> Udio is not a safe pick for projects that need downloadable, releasable tracks. Since <b>October 29, 2025</b>, when Udio announced its partnership with UMG, audio/video and stem downloads have been closed (apart from a brief 48-hour reopening window in November 2025), and the transition agreement blocks exporting music for release; Sony Music filed a second lawsuit in July 2026. Export-safe alternatives in December 2026: <b>Mureka Pro at $10/mo ($8 annual) for ~500 MP3 tracks (~$0.02 each)</b> with WAV/stems/MIDI on paid tiers; <b>Suno Pro at $10/mo ($8 annual) for 20 downloads/month ($0.50/song)</b>; <b>Google Flow Music Starter $8/mo ($6 annual)</b> with Lyria 4 and an API at $0.08–$0.10/song (+$0.10 per edit); <b>Stable Audio Solo $12/mo</b> (~250 instrumental/SFX tracks); <b>Soundraw $11.04/mo annual</b> (unlimited instrumental MP3s); and <b>Vocuno Starter $15/mo annual</b> (~160 Suno tracks, WAV on Pro).`,
     sections: [

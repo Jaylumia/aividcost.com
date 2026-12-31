@@ -1,5 +1,5 @@
 ---
-title: "Industrial Pipelines: 5 AI video creation platforms compared"
+title: "Industrial Pipelines: 5 tools compared"
 canonical: https://aividcost.com/en/category/pipeline
 lang: en
 checked: 2026-12-19

@@ -20,7 +20,7 @@ aividcost lists **creation-side** AI video and short-drama tools only — no dis
 | **Category / topic top slot (monthly)** | Pinned #1 card on one category page or one high-intent hub (e.g. Seedance, Runway alternatives), labelled Sponsored | **$199 / month** |   |
 | **Pricing-page partner slot (monthly)** | Dedicated callout directly under the per-episode cost calculator, shown on both language versions | **$299 / month** |   |
 
-Quoted in USD; at 1 USD = 6.7 CNY that is roughly ¥139 / ¥349 / ¥1,333 / ¥2,003. Invoicing and payment are confirmed case by case. Only one hero sponsor is accepted at a time to keep the homepage free of ad clutter.
+All rates are quoted and billed in USD ($19 / $49 / $199 / $299). Local-currency equivalents are available on request; invoicing and payment are confirmed case by case. Only one hero sponsor is accepted at a time to keep the homepage free of ad clutter.
 
 ## Rules of engagement
 

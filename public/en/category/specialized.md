@@ -1,5 +1,5 @@
 ---
-title: "Single-step Tools: 11 AI video creation platforms compared"
+title: "Single-step Tools: 11 tools compared"
 canonical: https://aividcost.com/en/category/specialized
 lang: en
 checked: 2026-12-19

@@ -217,17 +217,17 @@ window.PAGES = {
         warn: "企业定制无公开价目表，签约前需确认：集数上限、算力是否单独计费、导出是否可商用、数据归属。" }
     ],
     en: [
-      { id: "free-stack", name: "Zero-budget stack", tag: "First clip at $0", total: "¥0 per episode (within free tiers)", time: "First clip: 1–2 hours",
+      { id: "free-stack", name: "Zero-budget stack", tag: "First clip at $0", total: "$0 per episode (within free tiers)", time: "First clip: 1–2 hours",
         intro: "Everything on free credits: sign-up grants and daily free tiers are enough to finish one 30–60s sample.",
-        steps: [["Script", "Expand with built-in tools or a free chat model", "¥0"], ["Character sheets", "Jimeng: 260 sign-up credits", "¥0"], ["Video", "Zhipu Qingying (basic free) → Hailuo AI (daily credits)", "¥0"], ["Voice", "Built-in TTS, or ElevenLabs 10k free credits", "¥0"], ["Edit", "CapCut free tier", "¥0"]],
+        steps: [["Script", "Expand with built-in tools or a free chat model", "$0"], ["Character sheets", "Jimeng: 260 sign-up credits", "$0"], ["Video", "Zhipu Qingying (basic free) → Hailuo AI (daily credits)", "$0"], ["Voice", "Built-in TTS, or ElevenLabs 10k free credits", "$0"], ["Edit", "CapCut free tier", "$0"]],
         warn: "Free tiers add watermarks or cap at 720p — check commercial terms before publishing; queues are long at peak." },
-      { id: "indie-budget", name: "Indie budget stack", tag: "¥100–200 / month", total: "≈¥3–20 per episode", time: "2–4 hours per clip",
+      { id: "indie-budget", name: "Indie budget stack", tag: "$15–30 / month", total: "≈$0.45–3 per episode", time: "2–4 hours per clip",
         intro: "One or two people paying subscriptions for reliable output: Kling for hero shots, Daydream or Xiaoyunque for script-to-episode shortcuts.",
-        steps: [["Script / board", "Xiaoyunque ¥39/mo (1,200 credits) or Daydream from ¥29/mo", "¥29–39 / mo"], ["Video", "Kling AI Gold ¥58/mo (660 credits)", "¥58 / mo"], ["Voice", "Built-in, or Hailuo credits", "metered"], ["Edit", "CapCut", "free"]],
-        warn: "Draft at 720p before spending credits at 1080p; credits reset monthly and do not roll over." },
+        steps: [["Script / board", "Xiaoyunque ~$5.8/mo (1,200 credits) or Daydream from ~$4.3/mo", "$4.3–5.8 / mo"], ["Video", "Kling AI Gold ~$8.7/mo (660 credits)", "~$8.7 / mo"], ["Voice", "Built-in, or Hailuo credits", "metered"], ["Edit", "CapCut", "free"]],
+        warn: "Draft at 720p before spending credits at 1080p; credits reset monthly and do not roll over. CNY list prices converted at 1 USD = 6.7 CNY." },
       { id: "studio-pipeline", name: "Studio pipeline", tag: "Enterprise / quote", total: "Quoted by episode count and compute", time: "30–60 min per episode (vendor claim)",
         intro: "For serials and batch delivery: asset libraries, cross-episode consistency and team roles handled by a pipeline; finish in CapCut / Wondershare Filmora.",
-        steps: [["Full-chain production", "Nami Drama Pipeline / Wondershare ReelMate / WorkRally / Chengxing Dream Factory", "custom quote"], ["Team seats", "AniShort (¥888–5,888/yr) or main/sub accounts of the above", "per seat"], ["Post", "CapCut / Filmora", "free+"]],
+        steps: [["Full-chain production", "Nami Drama Pipeline / Wondershare ReelMate / WorkRally / Chengxing Dream Factory", "custom quote"], ["Team seats", "AniShort (~$133–879/yr) or main/sub accounts of the above", "per seat"], ["Post", "CapCut / Filmora", "free+"]],
         warn: "Enterprise tiers publish no price list. Before signing confirm: episode cap, whether compute is metered separately, commercial export rights, data ownership." }
     ]
   },
@@ -261,12 +261,12 @@ window.PAGES = {
         title: "Seedance 2.5 vs Kling 4.5: pricing, output length and when to pick each",
         intro: "Seedance 2.5 and Kling 4.5 Preview are the two strongest Chinese video models right now, but they sell differently: Seedance is token-billed and expensive per second, Kling is subscription-first and cheaper per second via API.",
         rows: [
-          ["Pricing", "≈¥3.74/sec (token-billed; ~¥37 for 30s)", "Subscription from ¥58/mo; API roughly ¥0.6–1.2/sec"],
-          ["Single-shot length", "Up to 30s", "45s (4.5 Preview); 30s native + extension on 4.0"],
-          ["Multi-shot storytelling", "Native multi-shot with synchronous audio in one pass", "Best single-take camera moves; multi-shot via storyboard"],
-          ["Audio / dialogue", "Native audio, wide language set", "Dozens of languages and dialects, lip-sync; 16k-token prompts"],
-          ["Entry route", "Jimeng / Volcengine Ark / LibTV", "klingai.com membership, direct or API"],
-          ["Best for", "Multi-shot scenes with dialogue, storyboard previz", "Long takes, action, follow/orbit shots, export dialogue"]
+          ["Pricing", "≈$0.56/sec (token-billed; ~$17 for 30s; CNY 3.74/s at FX 6.7)", "Global from $10/mo; China plan ~$8.7/mo eq.; API ~$0.09–$0.18/sec", "Flash ~$0.102/s (720p), ~$0.204/s (1080p); Flagship ~$0.253 / $0.622 / $1.011/s (720p / 1080p / 4K)"],
+          ["Single-shot length", "Up to 30s", "45s (4.5 Preview); 30s native + extension on 4.0", "4–30s; 480p removed"],
+          ["Multi-shot storytelling", "Native multi-shot with synchronous audio in one pass", "Best single-take camera moves; multi-shot via storyboard", "Native multi-shot with reference-to-video and editing"],
+          ["Audio / dialogue", "Native audio, wide language set", "Dozens of languages and dialects, lip-sync; 16k-token prompts", "Native synchronized audio and dialogue"],
+          ["Entry route", "Jimeng / Volcengine Ark / LibTV", "klingai.com membership, direct or API", "Jimeng / BytePlus ModelArk / Volcengine Ark"],
+          ["Best for", "Multi-shot scenes with dialogue, storyboard previz", "Long takes, action, follow/orbit shots, export dialogue", "New productions needing 1080p Flash or native 4K Flagship"]
         ],
         verdict: "Choose Seedance when a single generation must contain shots and dialogue. Choose Kling when you need long continuous action or the lowest cost per shot; at API rates Kling is roughly one-third to one-fifth the price."
       }

@@ -1,5 +1,5 @@
 ---
-title: "Indie budget stack: AI video production stack (¥100–200 / month) | aividcost"
+title: "Indie budget stack ($15–30 / month) | aividcost"
 canonical: https://aividcost.com/en/workflows/indie-budget
 lang: en
 checked: 2026-12-19
@@ -9,18 +9,18 @@ checked: 2026-12-19
 
 One or two people paying subscriptions for reliable output: Kling for hero shots, Daydream or Xiaoyunque for script-to-episode shortcuts.
 
-¥100–200 / month · ≈¥3–20 per episode · 2–4 hours per clip
+$15–30 / month · ≈$0.45–3 per episode · 2–4 hours per clip
 
 ## Pipeline
 
 | Step | What to use | Cost |
 | --- | --- | --- |
-| Script / board | Xiaoyunque ¥39/mo (1,200 credits) or Daydream from ¥29/mo | ¥29–39 / mo |
-| Video | Kling AI Gold ¥58/mo (660 credits) | ¥58 / mo |
+| Script / board | Xiaoyunque ~$5.8/mo (1,200 credits) or Daydream from ~$4.3/mo | $4.3–5.8 / mo |
+| Video | Kling AI Gold ~$8.7/mo (660 credits) | ~$8.7 / mo |
 | Voice | Built-in, or Hailuo credits | metered |
 | Edit | CapCut | free |
 
-**Heads up：**Draft at 720p before spending credits at 1080p; credits reset monthly and do not roll over.
+**Heads up：**Draft at 720p before spending credits at 1080p; credits reset monthly and do not roll over. CNY list prices converted at 1 USD = 6.7 CNY.
 
 ## Tools in this stack
 

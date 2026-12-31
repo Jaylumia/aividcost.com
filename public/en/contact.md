@@ -1,5 +1,5 @@
 ---
-title: "Contact: corrections, tool submissions and partnerships | aividcost"
+title: "Contact: Corrections & Partnerships | aividcost"
 canonical: https://aividcost.com/en/contact
 lang: en
 checked: 2026-12-19

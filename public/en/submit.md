@@ -1,5 +1,5 @@
 ---
-title: "Submit a tool or claim a listing: free, 24h fast-track & hero slot | aividcost"
+title: "Submit a Tool or Claim a Listing | aividcost"
 canonical: https://aividcost.com/en/submit
 lang: en
 checked: 2026-12-19

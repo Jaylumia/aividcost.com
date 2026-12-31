@@ -1,5 +1,5 @@
 ---
-title: "Studio pipeline: AI video production stack (Enterprise / quote) | aividcost"
+title: "Studio pipeline (Enterprise / quote) | aividcost"
 canonical: https://aividcost.com/en/workflows/studio-pipeline
 lang: en
 checked: 2026-12-19
@@ -16,7 +16,7 @@ Enterprise / quote · Quoted by episode count and compute · 30–60 min per epi
 | Step | What to use | Cost |
 | --- | --- | --- |
 | Full-chain production | Nami Drama Pipeline / Wondershare ReelMate / WorkRally / Chengxing Dream Factory | custom quote |
-| Team seats | AniShort (¥888–5,888/yr) or main/sub accounts of the above | per seat |
+| Team seats | AniShort (~$133–879/yr) or main/sub accounts of the above | per seat |
 | Post | CapCut / Filmora | free+ |
 
 **Heads up：**Enterprise tiers publish no price list. Before signing confirm: episode cap, whether compute is metered separately, commercial export rights, data ownership.

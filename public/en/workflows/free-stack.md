@@ -1,5 +1,5 @@
 ---
-title: "Zero-budget stack: AI video production stack (First clip at $0) | aividcost"
+title: "Zero-budget stack (First clip at $0) | aividcost"
 canonical: https://aividcost.com/en/workflows/free-stack
 lang: en
 checked: 2026-12-19
@@ -9,17 +9,17 @@ checked: 2026-12-19
 
 Everything on free credits: sign-up grants and daily free tiers are enough to finish one 30–60s sample.
 
-First clip at $0 · ¥0 per episode (within free tiers) · First clip: 1–2 hours
+First clip at $0 · $0 per episode (within free tiers) · First clip: 1–2 hours
 
 ## Pipeline
 
 | Step | What to use | Cost |
 | --- | --- | --- |
-| Script | Expand with built-in tools or a free chat model | ¥0 |
-| Character sheets | Jimeng: 260 sign-up credits | ¥0 |
-| Video | Zhipu Qingying (basic free) → Hailuo AI (daily credits) | ¥0 |
-| Voice | Built-in TTS, or ElevenLabs 10k free credits | ¥0 |
-| Edit | CapCut free tier | ¥0 |
+| Script | Expand with built-in tools or a free chat model | $0 |
+| Character sheets | Jimeng: 260 sign-up credits | $0 |
+| Video | Zhipu Qingying (basic free) → Hailuo AI (daily credits) | $0 |
+| Voice | Built-in TTS, or ElevenLabs 10k free credits | $0 |
+| Edit | CapCut free tier | $0 |
 
 **Heads up：**Free tiers add watermarks or cap at 720p — check commercial terms before publishing; queues are long at peak.
 

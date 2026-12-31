@@ -1,5 +1,5 @@
 ---
-title: "Seedance 3.0 release date: confirmed facts and rumours | aividcost"
+title: "Seedance 3.0 Release Date: Facts vs Rumours | aividcost"
 canonical: https://aividcost.com/en/seedance/3-0/
 lang: en
 checked: 2026-12-19
