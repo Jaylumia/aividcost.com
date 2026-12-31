@@ -856,6 +856,15 @@ checked: 2026-12-19
 
 解决单一环节的补位工具。共 **12** 个平台，按收录顺序排列。
 
+### AKOOL — AKOOL · $12/月起
+- 官网新人: Free：$0 免费档（全屏水印、慢速队列、720p 10 分钟、实时数字人/换脸各 5 分钟、TTS 总计限 5 次，无商用、无 API）
+- 能力标签: 数字人 / 换脸 / 免费额度
+- 擅长: 数字人 / 换脸 / 155+ 语种翻译 / 多模型
+- 避坑: 免费档全屏水印、慢速队列且无商用与 API；商用授权自 Business 档起步；所有付费档均按席位计费，API 自 Pro Max 档解锁
+- 定价: Free：$0（全屏水印、慢速队列、720p 10 分钟、实时数字人/换脸各 5 分钟、TTS 总计 5 次，无商用、无 API） / Starter $12/席位/月（200 积分，1080p，去水印） / Pro $30/席位/月（年付 $21，600 积分，4K，部分模型 Unlimited Mode） / Pro Max $59/席位/月（年付 $41.30，1,200 积分，8K，解锁 API） / Business $249/席位/月（年付 $174.30，6,000 积分，16K，商用授权自此档起步） / Enterprise 定制（积分永不过期）
+- 免费额度: Free web generation：$0 免费档（全屏水印、慢速队列、无商用、无 API）
+- 链接: [完整评测与算账](https://aividcost.com/tools/akool/) · [akool.com](https://akool.com/?via=zhe)
+
 ### OpusClip — OpusClip · $15/月起
 - 官网新人: Free：每月 60 积分（带水印，3 天后不可导出）
 - 能力标签: 长转短 / 自动字幕 / 免费额度
@@ -864,15 +873,6 @@ checked: 2026-12-19
 - 定价: Free 60 积分/月（带水印，3 天后不可导出） · Starter $15/月（150 积分，仅月付） / Pro $29/月（年付折合 $14.50/月，300 积分可结转 2 个月） · Business 定制
 - 免费额度: Free：每月 60 积分（带水印）
 - 链接: [完整评测与算账](https://aividcost.com/pricing) · [opus.pro](https://opus.pro/?via=zhe)
-
-### AKOOL — AKOOL · $12/席位/月起
-- 官网新人: Free：$0 免费档（全屏水印、慢速队列、720p 10 分钟、实时数字人/换脸各 5 分钟、TTS 总计限 5 次，无商用、无 API）
-- 能力标签: 数字人 / 换脸 / 免费额度
-- 擅长: 数字人 / 换脸 / 155+ 语种翻译 / 多模型
-- 避坑: 免费档全屏水印、慢速队列且无商用与 API；商用授权自 Business 档起步；所有付费档均按席位计费，API 自 Pro Max 档解锁
-- 定价: Free：$0（全屏水印、慢速队列、720p 10 分钟、实时数字人/换脸各 5 分钟、TTS 总计 5 次，无商用、无 API） / Starter $12/席位/月（200 积分，1080p，去水印） / Pro $30/席位/月（年付 $21，600 积分，4K，部分模型 Unlimited Mode） / Pro Max $59/席位/月（年付 $41.30，1,200 积分，8K，解锁 API） / Business $249/席位/月（年付 $174.30，6,000 积分，16K，商用授权自此档起步） / Enterprise 定制（积分永不过期）
-- 免费额度: Free web generation：$0 免费档（全屏水印、慢速队列、无商用、无 API）
-- 链接: [完整评测与算账](https://aividcost.com/tools/akool/) · [akool.com](https://akool.com/?via=zhe)
 
 ### RunningHub — 海马云 · 按算力
 - 官网新人: 注册赠送算力
@@ -2619,6 +2619,15 @@ checked: 2026-12-19
 
 Tools that cover a single step of the chain. **12** tools in this layer.
 
+### AKOOL — AKOOL · From $12/mo
+- Site Perk: Free web generation: $0 tier (full-screen watermark, slow queue, 720p 10 min, 5 min each realtime avatar/face swap, 5 TTS runs total; no commercial use, no API)
+- Tags: Avatars / Face Swap / Free tier
+- Strength: Avatars, face swap and 155+ language lip-sync dubbing in a multi-model workspace
+- Watch out: Free tier carries a full-screen watermark, slow queue, no commercial use and no API; the commercial licence starts at Business; all paid tiers are per seat, and API access unlocks at Pro Max
+- Pricing: Free web generation: $0 tier (full-screen watermark, slow queue, 720p 10 min, 5 min each realtime avatar/face swap, 5 TTS runs total; no commercial use, no API) / Starter $12/seat/mo (200 credits, 1080p, watermark removed) / Pro $30/seat/mo ($21/seat/mo annual, 600 credits, 4K, unlimited mode on selected models) / Pro Max $59/seat/mo ($41.30/seat/mo annual, 1,200 credits, 8K, API unlocked) / Business $249/seat/mo ($174.30/seat/mo annual, 6,000 credits, 16K, commercial licence starts here) / Enterprise custom (credits never expire)
+- Free tier: Free web generation: $0 tier, full-screen watermark, slow queue, no commercial use, no API
+- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/akool/) · [akool.com](https://akool.com/?via=zhe)
+
 ### OpusClip — OpusClip · From $15/mo
 - Site Perk: Free: 60 credits/mo (watermarked; not exportable after 3 days)
 - Tags: Long to Shorts / Auto Captions / Free tier
@@ -2627,15 +2636,6 @@ Tools that cover a single step of the chain. **12** tools in this layer.
 - Pricing: Free 60 credits/mo (watermarked, not exportable after 3 days) · Starter $15/mo (150 credits, monthly billing only) · Pro $29/mo (annual $14.50/mo, 300 credits rolling over 2 months) · Business custom
 - Free tier: Free: 60 credits/mo (watermarked)
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [opus.pro](https://opus.pro/?via=zhe)
-
-### AKOOL — AKOOL · From $12/seat/mo
-- Site Perk: Free web generation: $0 tier (full-screen watermark, slow queue, 720p 10 min, 5 min each realtime avatar/face swap, 5 TTS runs total; no commercial use, no API)
-- Tags: Avatars / Face Swap / Free tier
-- Strength: Avatars, face swap and 155+ language lip-sync dubbing in a multi-model workspace
-- Watch out: Free tier carries a full-screen watermark, slow queue, no commercial use and no API; the commercial licence starts at Business; all paid tiers are per seat, and API access unlocks at Pro Max
-- Pricing: Free web generation: $0 tier (full-screen watermark, slow queue, 720p 10 min, 5 min each realtime avatar/face swap, 5 TTS runs total; no commercial use, no API) / Starter $12/seat/mo (200 credits, 1080p, watermark removed) / Pro $30/seat/mo ($21/seat/mo annual, 600 credits, 4K, unlimited mode on selected models) / Pro Max $59/seat/mo ($41.30/seat/mo annual, 1,200 credits, 8K, API unlocked) / Business $249/seat/mo ($174.30/seat/mo annual, 6,000 credits, 16K, commercial licence starts here) / Enterprise custom (credits never expire)
-- Free tier: Free web generation: $0 tier, full-screen watermark, slow queue, no commercial use, no API
-- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/akool/) · [akool.com](https://akool.com/?via=zhe)
 
 ### Synthesia — Synthesia · From $29/mo
 - Site Perk: Basic: ~10 free minutes/mo (watermarked)
@@ -2752,7 +2752,7 @@ Last checked: Dec 30, 2026 · USD · $/sec · 1× & 2.5× retries
 | **[Creatify](https://creatify.ai/?via=zhe)** | Free 10 credits/mo; Starter $15/mo (annual ~$10); Pro $55; Ultra $95; Business from $195 | ~5 credits per 15s ad = 2 ads on Free; lowest paid entry at $15/mo | Single seat on Starter/Pro; team seats on Business | Templates + product URL variants; multi-platform ad manager | Yes — product URL to talking-head ad | Free monthly credits (10 credits/mo) |
 | **[HeyGen](https://aividcost.com/en/tools/heygen/)** | Creator $29/mo (600 credits); Pro $49 (1,000); Business $149 (1,500 + $20/extra seat); annual = 2 months free | Credit-metered by avatar/lip-sync length; Pro unlocks Seedance 2.5, Veo 3.1 and 4K | Business adds paid seats at $20/seat | Avatar and script variations; strong 175+ language translation | No — avatar/avatar-clone workflow | Free web generation (3 watermarked videos/mo, ≤1 min) |
 | **Arcads** | Starter $110/mo (annual $88); Creator $220/mo; Pro/custom tiers | ~10 ads on Starter ≈ $11/ad at annual billing; Creator adds Workflows batch variants | Team-oriented; seats by plan (confirm in app) | Strongest batch hook/actor/angle testing on Creator+ | No — actor-led scripts and product showcases | Trial only (72-hour trial, 1,000 credits; no permanent free tier) |
-| **[AKOOL](https://akool.com/?via=zhe)** | Starter $12/seat/mo (200 credits, 1080p); Pro $30 ($21 annual, 4K); Pro Max $59 ($41.30 annual, 8K, API); Business $249 ($174.30 annual, commercial licence) | Seat + credit metered; avatar/face-swap and 155+ language lip-sync dubbing for localised ad variants | All paid tiers per seat | Avatar, face swap and multi-model (Seedance 2.6, Kling 4.5, Wan 3.0, MAGI-2) variants | No — avatar and face-swap workflow | Free web generation ($0 tier, full-screen watermark, slow queue, no commercial use, no API) |
+| **[akool.com](https://akool.com/?via=zhe)** | Starter $12/seat/mo (200 credits, 1080p); Pro $30 ($21 annual, 4K); Pro Max $59 ($41.30 annual, 8K, API); Business $249 ($174.30 annual, commercial licence) | Seat + credit metered; avatar/face-swap and 155+ language lip-sync dubbing for localised ad variants | All paid tiers per seat | Avatar, face swap and multi-model (Seedance 2.6, Kling 4.5, Wan 3.0, MAGI-2) variants | No — avatar and face-swap workflow | Free web generation ($0 tier, full-screen watermark, slow queue, no commercial use, no API) |
 | **[OpusClip](https://opus.pro/?via=zhe)** | Free tier; paid plans from ~$15/mo | Not a generator — repurposes long videos into short ad cuts | 1 seat on entry plans | Auto clip + caption variants from one source | No — link/video-to-clips | Free web generation (limited monthly minutes) |
 
 Cost-per-ad figures use each vendor's published credit or plan allowance; Arcads currently displays some plan prices in-app, so confirm the live Starter/Creator tiers before purchase. Prices and limits checked Dec 30, 2026.
@@ -3386,7 +3386,7 @@ _Six categories · Recommended sort (approved affiliate partners first)_
 - Free tier: Free: 8,000 credits, ~7 min
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/fish-audio/) · [fish.audio](https://fish.audio/?fpr=2zt6ye)
 
-### AKOOL — AKOOL · From $12/seat/mo
+### AKOOL — AKOOL · From $12/mo
 - Site Perk: Free web generation: $0 tier (full-screen watermark, slow queue, 720p 10 min, 5 min each realtime avatar/face swap, 5 TTS runs total; no commercial use, no API)
 - Tags: Avatars / Face Swap / Free tier
 - Strength: Avatars, face swap and 155+ language lip-sync dubbing in a multi-model workspace
@@ -5245,9 +5245,9 @@ AKOOL is an avatar, face-swap and 155+ language lip-sync dubbing workspace that 
 
 **Direct answer:**AKOOL bills per seat from Starter $12/seat/mo (200 credits, 1080p, watermark removed); API access unlocks at Pro Max ($41.30/seat/mo annual) and the commercial licence starts at Business ($174.30/seat/mo annual). The $0 Free tier has a full-screen watermark, slow queue, no commercial use and no API (checked 2026-12-30).
 
-Single-step Tools · AKOOL · Price From $12/seat/mo · Verified · Checked 2026-12-30
+Single-step Tools · AKOOL · Price From $12/mo · Verified · Checked 2026-12-30
 
-- **Pricing**: From $12/seat/mo
+- **Pricing**: From $12/mo
 - **Free tier**: Free web generation: $0 tier (full-screen watermark, slow queue, 720p 10 min, 5 min each realtime avatar/face swap, 5 TTS runs total; no commercial use, no API)
 - **Best for**: Localised presenter videos
 - **Not for**: Single-model buyers chasing the lowest unit price
@@ -8891,7 +8891,7 @@ _六大分类 · 默认推荐排序（已获批联盟工具置顶）_
 - 免费额度: Free：8,000 积分，约 7 分钟
 - 链接: [完整评测与算账](https://aividcost.com/tools/fish-audio/) · [fish.audio](https://fish.audio/?fpr=2zt6ye)
 
-### AKOOL — AKOOL · $12/席位/月起
+### AKOOL — AKOOL · $12/月起
 - 官网新人: Free：$0 免费档（全屏水印、慢速队列、720p 10 分钟、实时数字人/换脸各 5 分钟、TTS 总计限 5 次，无商用、无 API）
 - 能力标签: 数字人 / 换脸 / 免费额度
 - 擅长: 数字人 / 换脸 / 155+ 语种翻译 / 多模型
@@ -10360,9 +10360,9 @@ AKOOL 是数字人、换脸与 155+ 语种口型同步翻译工作台，并接�
 
 **直接答案：**AKOOL 按席位计费，Starter $12/席位/月起（200 积分、1080p、去水印）；API 自 Pro Max 年付 $41.30/席位/月解锁，商用授权自 Business 年付 $174.30/席位/月起步；Free $0 档全屏水印、慢速队列且无商用（核对日期：2026-12-30）。
 
-单点补位工具 · AKOOL · 定价 $12/席位/月起 · 已核验 · 最后核对 2026-12-30
+单点补位工具 · AKOOL · 定价 $12/月起 · 已核验 · 最后核对 2026-12-30
 
-- **定价**: $12/席位/月起
+- **定价**: $12/月起
 - **免费额度**: $0 免费档（全屏水印、慢速队列、720p 10 分钟、实时数字人/换脸各 5 分钟、TTS 总计限 5 次，无商用、无 API）
 - **最适合**: 出海口播
 - **不适合**: 只做单一模型最低单价、或需要免费商用的个人创作者

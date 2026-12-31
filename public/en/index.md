@@ -92,7 +92,7 @@ _Six categories · Recommended sort (approved affiliate partners first)_
 - Free tier: Free: 8,000 credits, ~7 min
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/fish-audio/) · [fish.audio](https://fish.audio/?fpr=2zt6ye)
 
-### AKOOL — AKOOL · From $12/seat/mo
+### AKOOL — AKOOL · From $12/mo
 - Site Perk: Free web generation: $0 tier (full-screen watermark, slow queue, 720p 10 min, 5 min each realtime avatar/face swap, 5 TTS runs total; no commercial use, no API)
 - Tags: Avatars / Face Swap / Free tier
 - Strength: Avatars, face swap and 155+ language lip-sync dubbing in a multi-model workspace

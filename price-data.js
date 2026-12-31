@@ -58,7 +58,7 @@ module.exports = {
   "CapCut":{s:"$19.99/月",p:"Pro $19.99（1,200 积分，年付 $179.99）<br>Ultra $79（8,645 积分） · Teams 约 $12.49/席",f:"Free：基础剪辑与模板，注册送 200 积分"},
   "Captions":{s:"订阅制",p:"订阅制，按功能档位",f:"有免费档"},
   "Synthesia":{s:"$29/月起",p:"Basic $0（500 积分/月，带水印）<br>Starter $29（年付 $18） · Pro $89（年付 $48）；140+ 语言",f:"Basic：每月 500 积分、约 10 分钟，带水印"},
-  "AKOOL": {"s":"$12/席位/月起","p":"Free：$0（全屏水印、慢速队列、720p 10 分钟、实时数字人/换脸各 5 分钟、TTS 总计 5 次，无商用、无 API）<br>Starter $12/席位/月（200 积分，1080p，去水印）<br>Pro $30/席位/月（年付 $21，600 积分，4K，部分模型 Unlimited Mode）<br>Pro Max $59/席位/月（年付 $41.30，1,200 积分，8K，解锁 API）<br>Business $249/席位/月（年付 $174.30，6,000 积分，16K，商用授权自此档起步）<br>Enterprise 定制（积分永不过期）","f":"Free web generation：$0 免费档（全屏水印、慢速队列、无商用、无 API）"},
+  "AKOOL": {"s":"$12/月起","p":"Free：$0（全屏水印、慢速队列、720p 10 分钟、实时数字人/换脸各 5 分钟、TTS 总计 5 次，无商用、无 API）<br>Starter $12/席位/月（200 积分，1080p，去水印）<br>Pro $30/席位/月（年付 $21，600 积分，4K，部分模型 Unlimited Mode）<br>Pro Max $59/席位/月（年付 $41.30，1,200 积分，8K，解锁 API）<br>Business $249/席位/月（年付 $174.30，6,000 积分，16K，商用授权自此档起步）<br>Enterprise 定制（积分永不过期）","f":"Free web generation：$0 免费档（全屏水印、慢速队列、无商用、无 API）"},
   "HeyGen":{"s":"$29/月","p":"Creator $29（600 积分） · Pro $49（1,000 积分；Seedance 2.5 / Veo 3.1 / 4K 导出）<br>Business $149（1,500 积分，另加席位 $20）；年付送 2 个月","f":"Free：每月 3 条带水印视频（单条 1 分钟）"},
   "D-ID":{s:"按量",p:"API 按次计费，适合嵌入自有系统",f:"有试用额度"},
   "ElevenLabs":{"s":"$6/月起","p":"Starter $6/月（年付 $5，30,000 积分，含商用授权与 ElevenLabs Music 商用） · Creator $22/月（121,000 积分）<br>Pro $99（600k） · Scale $299（1.8M） · Business $990（6M）<br>ElevenLabs Music API 约 $0.15/分钟","f":"Free：每月 10,000 积分（非商用）"},

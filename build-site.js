@@ -41,8 +41,12 @@ const affActive = s => !!(s.affApproved || (s.affUrl && String(s.affUrl).trim())
 /* 已获批联盟工具置顶顺序（中英文统一 1–9 位） */
 const AFF_ORDER = ["WaveSpeedAI", "Pollo AI", "getimg.ai", "Creatify", "Higgsfield", "OpusClip", "Vocuno", "Fish Audio", "AKOOL"];
 const affRank = s => affActive(s) ? (AFF_ORDER.indexOf(s.n) >= 0 ? AFF_ORDER.indexOf(s.n) + 1 : 99) : 100;
-function pinFirstEn(list) {
+function pinFirstEn(list, catLead) {
   return list.map((s, i) => ({ s, i })).sort((a, b) => {
+    if (catLead) {
+      const la = a.s.n === catLead ? 0 : 1, lb = b.s.n === catLead ? 0 : 1;
+      if (la !== lb) return la - lb;
+    }
     const ra = affRank(a.s), rb = affRank(b.s);
     if (ra !== rb) return ra - rb;
     const pa = (a.s.sponsored || PINNED_EN.indexOf(a.s.n) !== -1) ? 1 : 0, pb = (b.s.sponsored || PINNED_EN.indexOf(b.s.n) !== -1) ? 1 : 0;
@@ -50,8 +54,12 @@ function pinFirstEn(list) {
     return a.i - b.i;
   }).map(x => x.s);
 }
-function pinFirstZh(list) {
+function pinFirstZh(list, catLead) {
   return list.map((s, i) => ({ s, i })).sort((a, b) => {
+    if (catLead) {
+      const la = a.s.n === catLead ? 0 : 1, lb = b.s.n === catLead ? 0 : 1;
+      if (la !== lb) return la - lb;
+    }
     const ra = affRank(a.s), rb = affRank(b.s);
     if (ra !== rb) return ra - rb;
     const pa = (a.s.sponsored || PINNED_ZH.indexOf(a.s.n) !== -1) ? 1 : 0, pb = (b.s.sponsored || PINNED_ZH.indexOf(b.s.n) !== -1) ? 1 : 0;
@@ -232,8 +240,10 @@ function build(p) { write(p.path, shell(p, p.body(p.pre || "../".repeat(p.path.s
 
 /* ---------------- category pages ---------------- */
 CATS.forEach(c => {
-  const list = pinFirstZh(SITES.filter(s => s.c === c.id));
-  const listEn = pinFirstEn(orderEn(SITES.filter(s => s.c === c.id)));
+  /* 单点补位工具 / Single-step Tools 分类：AKOOL 固定置首；其余分类与全站推荐维持统一 AFF_ORDER */
+  const catLead = c.id === "single" ? "AKOOL" : "";
+  const list = pinFirstZh(SITES.filter(s => s.c === c.id), catLead);
+  const listEn = pinFirstEn(orderEn(SITES.filter(s => s.c === c.id)), catLead);
   const slug = CAT_SLUG[c.id];
   const zh = {
     lang: "zh", path: `category/${slug}.html`, og: "default", ogtype: "website",

@@ -2980,12 +2980,12 @@
    },
    "pricing": {
     "zh": {
-     "from": "$12/席位/月起",
+     "from": "$12/月起",
      "plans": "Free：$0（全屏水印、慢速队列、720p 10 分钟、实时数字人/换脸各 5 分钟、TTS 总计 5 次，无商用、无 API） · Starter $12/席位/月（200 积分，1080p，去水印） · Pro $30/席位/月（年付 $21，600 积分，4K，部分模型 Unlimited Mode） · Pro Max $59/席位/月（年付 $41.30，1,200 积分，8K，解锁 API） · Business $249/席位/月（年付 $174.30，6,000 积分，16K，商用授权自此档起步） · Enterprise 定制（积分永不过期）",
      "free": "Free web generation：$0 免费档（全屏水印、慢速队列、无商用、无 API）"
     },
     "en": {
-     "from": "From $12/seat/mo",
+     "from": "From $12/mo",
      "plans": "Free web generation: $0 tier (full-screen watermark, slow queue, 720p 10 min, 5 min each realtime avatar/face swap, 5 TTS runs total; no commercial use, no API) · Starter $12/seat/mo (200 credits, 1080p, watermark removed) · Pro $30/seat/mo ($21/seat/mo annual, 600 credits, 4K, unlimited mode on selected models) · Pro Max $59/seat/mo ($41.30/seat/mo annual, 1,200 credits, 8K, API unlocked) · Business $249/seat/mo ($174.30/seat/mo annual, 6,000 credits, 16K, commercial licence starts here) · Enterprise custom (credits never expire)",
      "free": "Free web generation: $0 tier, full-screen watermark, slow queue, no commercial use, no API"
     }

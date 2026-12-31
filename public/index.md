@@ -92,7 +92,7 @@ _六大分类 · 默认推荐排序（已获批联盟工具置顶）_
 - 免费额度: Free：8,000 积分，约 7 分钟
 - 链接: [完整评测与算账](https://aividcost.com/tools/fish-audio/) · [fish.audio](https://fish.audio/?fpr=2zt6ye)
 
-### AKOOL — AKOOL · $12/席位/月起
+### AKOOL — AKOOL · $12/月起
 - 官网新人: Free：$0 免费档（全屏水印、慢速队列、720p 10 分钟、实时数字人/换脸各 5 分钟、TTS 总计限 5 次，无商用、无 API）
 - 能力标签: 数字人 / 换脸 / 免费额度
 - 擅长: 数字人 / 换脸 / 155+ 语种翻译 / 多模型

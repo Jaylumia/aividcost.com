@@ -145,6 +145,10 @@
       if (!cards.length) return;
       cards.sort(function (a, b) {
         if (state.sort === "rec") {
+          if (state.cat !== "all") {
+            var ca = a.getAttribute("data-catlead") === state.cat ? 0 : 1, cb = b.getAttribute("data-catlead") === state.cat ? 0 : 1;
+            if (ca !== cb) return ca - cb;
+          }
           var aa = a.getAttribute("data-aff") === "1" ? 0 : 1, ab = b.getAttribute("data-aff") === "1" ? 0 : 1;
           if (aa !== ab) return aa - ab;
           if (aa === 0) {

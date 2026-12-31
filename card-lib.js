@@ -243,6 +243,7 @@ module.exports = function makeCard(cfg) {
       'data-sp="' + priceKey(zpr) + '"', 'data-lu="' + esc(luDate) + '"',
       isPinned ? 'data-sponsored="1"' : "",
       affActive ? 'data-aff="1"' : "", 'data-affr="' + affRankVal + '"',
+      s.n === "AKOOL" ? 'data-catlead="single"' : "",
       'data-q="' + esc(q) + '"'
     ].filter(Boolean).join(" ");
 

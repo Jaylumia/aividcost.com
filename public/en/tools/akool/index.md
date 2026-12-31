@@ -11,9 +11,9 @@ AKOOL is an avatar, face-swap and 155+ language lip-sync dubbing workspace that 
 
 **Direct answer:**AKOOL bills per seat from Starter $12/seat/mo (200 credits, 1080p, watermark removed); API access unlocks at Pro Max ($41.30/seat/mo annual) and the commercial licence starts at Business ($174.30/seat/mo annual). The $0 Free tier has a full-screen watermark, slow queue, no commercial use and no API (checked 2026-12-30).
 
-Single-step Tools · AKOOL · Price From $12/seat/mo · Verified · Checked 2026-12-30
+Single-step Tools · AKOOL · Price From $12/mo · Verified · Checked 2026-12-30
 
-- **Pricing**: From $12/seat/mo
+- **Pricing**: From $12/mo
 - **Free tier**: Free web generation: $0 tier (full-screen watermark, slow queue, 720p 10 min, 5 min each realtime avatar/face swap, 5 TTS runs total; no commercial use, no API)
 - **Best for**: Localised presenter videos
 - **Not for**: Single-model buyers chasing the lowest unit price
