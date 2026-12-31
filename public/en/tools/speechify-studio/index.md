@@ -2,7 +2,7 @@
 title: "Speechify Studio 2026: $100/yr, Long-form TTS | aividcost"
 canonical: https://aividcost.com/en/tools/speechify-studio/
 lang: en
-checked: 2026-12-19
+checked: 2026-12-21
 ---
 
 # What is Speechify Studio?

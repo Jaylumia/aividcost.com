@@ -2,7 +2,7 @@
 title: "Cartesia Pricing 2026: $5/mo, Realtime TTS API | aividcost"
 canonical: https://aividcost.com/en/tools/cartesia/
 lang: en
-checked: 2026-12-19
+checked: 2026-12-21
 ---
 
 # What is Cartesia?

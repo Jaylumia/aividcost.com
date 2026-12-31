@@ -2,7 +2,7 @@
 title: "Haimian Music 2026: Free web songs, licence req. | aividcost"
 canonical: https://aividcost.com/en/tools/haimian-music/
 lang: en
-checked: 2026-12-19
+checked: 2026-12-21
 ---
 
 # What is Haimian Music?

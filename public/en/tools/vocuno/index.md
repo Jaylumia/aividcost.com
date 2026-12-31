@@ -2,7 +2,7 @@
 title: "Vocuno 2026: $15/mo, Suno & more, one bill | aividcost"
 canonical: https://aividcost.com/en/tools/vocuno/
 lang: en
-checked: 2026-12-19
+checked: 2026-12-21
 ---
 
 # What is Vocuno?

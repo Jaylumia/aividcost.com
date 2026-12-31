@@ -2,7 +2,7 @@
 title: "Suno 价格 2026：10 美元/月起、免费额度与人声歌曲｜aividcost"
 canonical: https://aividcost.com/tools/suno/
 lang: zh-CN
-checked: 2026-12-19
+checked: 2026-12-21
 ---
 
 # Suno 是什么？

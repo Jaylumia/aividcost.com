@@ -393,13 +393,15 @@ function convert(html, relPath) {
   const tree = parseHTML(body);
   let md = blocks(tree.children);
   md = md.replace(/[ \t]+\n/g, "\n").replace(/\n{3,}/g, "\n\n").trim() + "\n";
-  const checked = (md.match(/2026-12-(19|18)/) || [])[0] || CHECKED;
+  const checked = (html.match(/"dateModified"\s*:\s*"(2026-\d{2}-\d{2})"/) || [])[1]
+    || (md.match(/2026-12-(?:18|19|21|30)/) || [])[0]
+    || CHECKED;
   const fm = [
     "---",
     `title: ${JSON.stringify(title)}`,
     `canonical: ${CANON}`,
     `lang: ${lang}`,
-    `checked: ${CHECKED}`,
+    `checked: ${checked}`,
     "---",
     ""
   ].join("\n");

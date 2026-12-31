@@ -2,7 +2,7 @@
 title: "AIVA 2026: €11/mo, Film-score composition | aividcost"
 canonical: https://aividcost.com/en/tools/aiva/
 lang: en
-checked: 2026-12-19
+checked: 2026-12-21
 ---
 
 # What is AIVA?

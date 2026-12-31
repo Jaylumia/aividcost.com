@@ -2,7 +2,7 @@
 title: "ElevenLabs Pricing & Free Tier: From $6/mo | aividcost"
 canonical: https://aividcost.com/en/tools/elevenlabs/
 lang: en
-checked: 2026-12-19
+checked: 2026-12-21
 ---
 
 # What is ElevenLabs?

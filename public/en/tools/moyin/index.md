@@ -2,7 +2,7 @@
 title: "Moyin Pricing 2026: ~$7/mo est. (CNY, verify) | aividcost"
 canonical: https://aividcost.com/en/tools/moyin/
 lang: en
-checked: 2026-12-19
+checked: 2026-12-21
 ---
 
 # What is Moyin?

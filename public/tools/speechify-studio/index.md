@@ -2,7 +2,7 @@
 title: "Speechify Studio 价格 2026：$100/年起、长配音｜aividcost"
 canonical: https://aividcost.com/tools/speechify-studio/
 lang: zh-CN
-checked: 2026-12-19
+checked: 2026-12-21
 ---
 
 # Speechify Studio 是什么？

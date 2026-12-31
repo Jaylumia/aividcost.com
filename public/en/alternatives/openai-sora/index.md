@@ -2,7 +2,7 @@
 title: "OpenAI Sora Alternatives 2026: Seedance, Kling, Veo | aividcost"
 canonical: https://aividcost.com/en/alternatives/openai-sora/
 lang: en
-checked: 2026-12-19
+checked: 2026-12-30
 ---
 
 # OpenAI Sora Alternatives (2026): Where to Move After the Shutdown

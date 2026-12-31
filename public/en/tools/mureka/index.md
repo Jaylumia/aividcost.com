@@ -2,7 +2,7 @@
 title: "Mureka Pricing 2026: $10/mo, Vocal songs & API | aividcost"
 canonical: https://aividcost.com/en/tools/mureka/
 lang: en
-checked: 2026-12-19
+checked: 2026-12-21
 ---
 
 # What is Mureka?

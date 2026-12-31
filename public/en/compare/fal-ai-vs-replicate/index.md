@@ -2,7 +2,7 @@
 title: "fal.ai vs Replicate 2026: Same-Model 5s API Costs | aividcost"
 canonical: https://aividcost.com/en/compare/fal-ai-vs-replicate/
 lang: en
-checked: 2026-12-19
+checked: 2026-12-30
 ---
 
 # fal.ai vs Replicate (2026): Same-Model, Same-Length API Costs

@@ -2,7 +2,7 @@
 title: "Udio 2026: $10/mo, High-fidelity vocal songs | aividcost"
 canonical: https://aividcost.com/en/tools/udio/
 lang: en
-checked: 2026-12-19
+checked: 2026-12-21
 ---
 
 # What is Udio?

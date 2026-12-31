@@ -2,7 +2,7 @@
 title: "Fish Audio 2026: $11/mo, Voice cloning & TTS API | aividcost"
 canonical: https://aividcost.com/en/tools/fish-audio/
 lang: en
-checked: 2026-12-19
+checked: 2026-12-21
 ---
 
 # What is Fish Audio?

@@ -2,7 +2,7 @@
 title: "Stable Audio 价格 2026：12 美元/月起、纯音乐音效｜aividcost"
 canonical: https://aividcost.com/tools/stable-audio/
 lang: zh-CN
-checked: 2026-12-19
+checked: 2026-12-21
 ---
 
 # Stable Audio 是什么？

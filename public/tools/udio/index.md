@@ -2,7 +2,7 @@
 title: "Udio 价格 2026：10 美元/月起、人声歌曲与替代选择｜aividcost"
 canonical: https://aividcost.com/tools/udio/
 lang: zh-CN
-checked: 2026-12-19
+checked: 2026-12-21
 ---
 
 # Udio 是什么？

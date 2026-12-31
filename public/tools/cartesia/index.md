@@ -2,7 +2,7 @@
 title: "Cartesia 价格 2026：5 美元/月起、免费额度与实时语音｜aividcost"
 canonical: https://aividcost.com/tools/cartesia/
 lang: zh-CN
-checked: 2026-12-19
+checked: 2026-12-21
 ---
 
 # Cartesia 是什么？

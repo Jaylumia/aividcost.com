@@ -2,7 +2,7 @@
 title: "Google Flow Music 价格 2026：8 美元/月起｜aividcost"
 canonical: https://aividcost.com/tools/google-flow-music/
 lang: zh-CN
-checked: 2026-12-19
+checked: 2026-12-21
 ---
 
 # Google Flow Music 是什么？

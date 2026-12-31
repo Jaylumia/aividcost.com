@@ -2,7 +2,7 @@
 title: "天工 AI 音乐价格 2026：订阅与免费额度｜aividcost"
 canonical: https://aividcost.com/tools/tiangong-ai-music/
 lang: zh-CN
-checked: 2026-12-19
+checked: 2026-12-21
 ---
 
 # 天工 AI 音乐 是什么？

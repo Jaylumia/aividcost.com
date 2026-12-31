@@ -2,7 +2,7 @@
 title: "Fish Audio 价格 2026：11 美元/月起（年付）、配音克隆｜aividcost"
 canonical: https://aividcost.com/tools/fish-audio/
 lang: zh-CN
-checked: 2026-12-19
+checked: 2026-12-21
 ---
 
 # Fish Audio 是什么？

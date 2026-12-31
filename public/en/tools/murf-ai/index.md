@@ -2,7 +2,7 @@
 title: "Murf AI 2026: $19/mo, Voiceover for courses | aividcost"
 canonical: https://aividcost.com/en/tools/murf-ai/
 lang: en
-checked: 2026-12-19
+checked: 2026-12-21
 ---
 
 # What is Murf AI?

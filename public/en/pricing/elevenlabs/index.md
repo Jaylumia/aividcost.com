@@ -2,7 +2,7 @@
 title: "ElevenLabs Pricing 2026: Starter $6/mo, Credits & API | aividcost"
 canonical: https://aividcost.com/en/pricing/elevenlabs/
 lang: en
-checked: 2026-12-19
+checked: 2026-12-21
 ---
 
 # ElevenLabs Pricing (2026): Plans, Credits and Cost per 1,000 Characters

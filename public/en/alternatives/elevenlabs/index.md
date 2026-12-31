@@ -2,7 +2,7 @@
 title: "ElevenLabs Alternatives 2026: Cheaper TTS & Voice Cloning |"
 canonical: https://aividcost.com/en/alternatives/elevenlabs/
 lang: en
-checked: 2026-12-19
+checked: 2026-12-21
 ---
 
 # ElevenLabs Alternatives (2026): Cheaper TTS, Voice Cloning and Realtime APIs

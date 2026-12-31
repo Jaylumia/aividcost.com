@@ -2,7 +2,7 @@
 title: "Mubert Pricing 2026: $14/mo, Background music | aividcost"
 canonical: https://aividcost.com/en/tools/mubert/
 lang: en
-checked: 2026-12-19
+checked: 2026-12-21
 ---
 
 # What is Mubert?

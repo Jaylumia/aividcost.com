@@ -2,7 +2,7 @@
 title: "Google Flow Music Pricing 2026: $8/mo, Lyria 4 | aividcost"
 canonical: https://aividcost.com/en/tools/google-flow-music/
 lang: en
-checked: 2026-12-19
+checked: 2026-12-21
 ---
 
 # What is Google Flow Music?

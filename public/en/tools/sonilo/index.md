@@ -2,7 +2,7 @@
 title: "Sonilo 2026: API $0.01125/s, Video-to-music API | aividcost"
 canonical: https://aividcost.com/en/tools/sonilo/
 lang: en
-checked: 2026-12-19
+checked: 2026-12-21
 ---
 
 # What is Sonilo?

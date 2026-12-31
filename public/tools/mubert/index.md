@@ -2,7 +2,7 @@
 title: "Mubert 价格 2026：14 美元/月起、免费额度与背景纯乐｜aividcost"
 canonical: https://aividcost.com/tools/mubert/
 lang: zh-CN
-checked: 2026-12-19
+checked: 2026-12-21
 ---
 
 # Mubert 是什么？

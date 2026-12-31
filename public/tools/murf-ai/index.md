@@ -2,7 +2,7 @@
 title: "Murf AI 价格 2026：19 美元/月起（年付）、免费额度与课件配音｜aividcost"
 canonical: https://aividcost.com/tools/murf-ai/
 lang: zh-CN
-checked: 2026-12-19
+checked: 2026-12-21
 ---
 
 # Murf AI 是什么？

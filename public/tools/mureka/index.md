@@ -2,7 +2,7 @@
 title: "Mureka 价格 2026：10 美元/月起、人声歌曲与替代选择｜aividcost"
 canonical: https://aividcost.com/tools/mureka/
 lang: zh-CN
-checked: 2026-12-19
+checked: 2026-12-21
 ---
 
 # Mureka 是什么？

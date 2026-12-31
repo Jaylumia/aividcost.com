@@ -2,7 +2,7 @@
 title: "Vocuno 价格 2026：15 美元/月起（年付）、音乐聚合与替代选择｜aividcost"
 canonical: https://aividcost.com/tools/vocuno/
 lang: zh-CN
-checked: 2026-12-19
+checked: 2026-12-21
 ---
 
 # Vocuno 是什么？

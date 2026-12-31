@@ -2,7 +2,7 @@
 title: "MiniMax Music 2.5 / 2.6 2026: ~$0.18/track | aividcost"
 canonical: https://aividcost.com/en/tools/minimax-music/
 lang: en
-checked: 2026-12-19
+checked: 2026-12-21
 ---
 
 # What is MiniMax Music 2.5 / 2.6?

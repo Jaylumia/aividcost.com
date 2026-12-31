@@ -2,7 +2,7 @@
 title: "AIVA 价格 2026：€11/月起（年付）、免费额度与配乐｜aividcost"
 canonical: https://aividcost.com/tools/aiva/
 lang: zh-CN
-checked: 2026-12-19
+checked: 2026-12-21
 ---
 
 # AIVA 是什么？

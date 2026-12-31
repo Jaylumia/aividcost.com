@@ -2,7 +2,7 @@
 title: "Sonilo 价格 2026：API $0.01125/秒、视频配音效｜aividcost"
 canonical: https://aividcost.com/tools/sonilo/
 lang: zh-CN
-checked: 2026-12-19
+checked: 2026-12-21
 ---
 
 # Sonilo 是什么？

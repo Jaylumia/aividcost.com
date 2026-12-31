@@ -2,7 +2,7 @@
 title: "MiniMax Audio 价格 2026：5 美元/月起、配音克隆｜aividcost"
 canonical: https://aividcost.com/tools/minimax-audio/
 lang: zh-CN
-checked: 2026-12-19
+checked: 2026-12-21
 ---
 
 # MiniMax Audio 是什么？

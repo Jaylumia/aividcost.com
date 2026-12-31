@@ -2,7 +2,7 @@
 title: "Soundraw 价格 2026：11.04 美元/月起（年付）、纯伴奏｜aividcost"
 canonical: https://aividcost.com/tools/soundraw/
 lang: zh-CN
-checked: 2026-12-19
+checked: 2026-12-21
 ---
 
 # Soundraw 是什么？

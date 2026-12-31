@@ -2,7 +2,7 @@
 title: "Stable Audio 2026: $12/mo, Instrumental & SFX | aividcost"
 canonical: https://aividcost.com/en/tools/stable-audio/
 lang: en
-checked: 2026-12-19
+checked: 2026-12-21
 ---
 
 # What is Stable Audio?

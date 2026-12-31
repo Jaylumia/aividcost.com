@@ -2,7 +2,7 @@
 title: "Muse Video 2 Pricing 2026: $0.08/s API & Routes | aividcost"
 canonical: https://aividcost.com/en/guides/muse-video-2-pricing/
 lang: en
-checked: 2026-12-19
+checked: 2026-12-30
 ---
 
 # Muse Video 2 Pricing (2026): Meta API, fal and Consumer Access

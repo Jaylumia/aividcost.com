@@ -2,7 +2,7 @@
 title: "Cheapest TTS API 2026: Cost per 1,000 Characters | aividcost"
 canonical: https://aividcost.com/en/pricing/tts-api/
 lang: en
-checked: 2026-12-19
+checked: 2026-12-21
 ---
 
 # Cheapest TTS API (2026): Cost per 1,000 Characters and per Minute

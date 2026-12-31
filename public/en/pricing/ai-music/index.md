@@ -2,7 +2,7 @@
 title: "AI Music Generator Pricing 2026: Plans & Downloads | aividcost"
 canonical: https://aividcost.com/en/pricing/ai-music/
 lang: en
-checked: 2026-12-19
+checked: 2026-12-21
 ---
 
 # AI Music Generator Pricing (2026): Cheapest Plans, Downloads and Cost per Song

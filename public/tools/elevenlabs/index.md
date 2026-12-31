@@ -2,7 +2,7 @@
 title: "ElevenLabs 价格 2026：6 美元/月起、免费额度与配音标准｜aividcost"
 canonical: https://aividcost.com/tools/elevenlabs/
 lang: zh-CN
-checked: 2026-12-19
+checked: 2026-12-21
 ---
 
 # ElevenLabs 是什么？

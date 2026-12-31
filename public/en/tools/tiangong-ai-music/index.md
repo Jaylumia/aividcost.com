@@ -2,7 +2,7 @@
 title: "Tiangong AI Music (2026): Plans & Mureka | aividcost"
 canonical: https://aividcost.com/en/tools/tiangong-ai-music/
 lang: en
-checked: 2026-12-19
+checked: 2026-12-21
 ---
 
 # What is Tiangong AI Music?

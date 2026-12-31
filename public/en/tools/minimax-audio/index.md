@@ -2,7 +2,7 @@
 title: "MiniMax Audio 2026: $5/mo, TTS & voice cloning | aividcost"
 canonical: https://aividcost.com/en/tools/minimax-audio/
 lang: en
-checked: 2026-12-19
+checked: 2026-12-21
 ---
 
 # What is MiniMax Audio?

@@ -2,7 +2,7 @@
 title: "MiniMax Music 2.5 / 2.6 价格 2026：API 约 $0.18/首｜aividcost"
 canonical: https://aividcost.com/tools/minimax-music/
 lang: zh-CN
-checked: 2026-12-19
+checked: 2026-12-21
 ---
 
 # MiniMax Music 2.5 / 2.6 是什么？

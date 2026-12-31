@@ -2,7 +2,7 @@
 title: "Suno 2026: $10/mo, Full songs with vocals | aividcost"
 canonical: https://aividcost.com/en/tools/suno/
 lang: en
-checked: 2026-12-19
+checked: 2026-12-21
 ---
 
 # What is Suno?

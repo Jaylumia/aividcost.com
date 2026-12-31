@@ -2,7 +2,7 @@
 title: "海绵音乐价格 2026：免费（商用需授权）、人声歌曲｜aividcost"
 canonical: https://aividcost.com/tools/haimian-music/
 lang: zh-CN
-checked: 2026-12-19
+checked: 2026-12-21
 ---
 
 # 海绵音乐 是什么？

@@ -2,7 +2,7 @@
 title: "Veo 3.1 Pricing 2026: Lite vs Fast & Standard $/sec | aividcost"
 canonical: https://aividcost.com/en/guides/veo-3-1-pricing/
 lang: en
-checked: 2026-12-19
+checked: 2026-12-30
 ---
 
 # Veo 3.1 Pricing (2026): Lite, Fast and Standard Cost per Second

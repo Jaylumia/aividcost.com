@@ -2,7 +2,7 @@
 title: "魔音工坊价格 2026：约 48 元/月起、短视频配音与替代选择｜aividcost"
 canonical: https://aividcost.com/tools/moyin/
 lang: zh-CN
-checked: 2026-12-19
+checked: 2026-12-21
 ---
 
 # 魔音工坊 是什么？
