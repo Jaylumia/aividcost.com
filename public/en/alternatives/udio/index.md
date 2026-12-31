@@ -107,6 +107,10 @@ That depends on the terms in force when you generated it and on Udio's transitio
 
 **Last checked: Dec 21, 2026.** Figures may change; verify on the official pricing pages linked above before purchasing.
 
+## Official route
+
+**Vocuno:** [vocuno.com ↗](https://vocuno.com/?via=partners) Sponsored — official pricing and signup, at no extra cost to you.
+
 ## Related guides
 
 [AI music generator pricing](https://aividcost.com/en/pricing/ai-music/) [Suno alternatives](https://aividcost.com/en/alternatives/suno/) [Udio profile](https://aividcost.com/en/tools/udio/) [Mureka profile](https://aividcost.com/en/tools/mureka/) [Google Flow Music profile](https://aividcost.com/en/tools/google-flow-music/)

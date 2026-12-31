@@ -9,6 +9,23 @@ checked: 2026-12-19
 
 AI music, vocals, voiceover, TTS and voice cloning. **20** tools in this layer.
 
+### Vocuno — Vocuno · From $15/mo (annual)
+- Tags: Music Aggregator / Multi-model
+- Strength: Multi-model music aggregation with one subscription
+- Watch out: Starter 4,000 credits ≈160 Suno tracks; Pro $49/mo (annual $34, WAV included), Studio $99/mo (annual $69); no free tier — confirm the model list and licence terms before subscribing
+- Pricing: Starter 4,000 credits (~160 Suno tracks), annual $15/mo / Pro $49/mo (annual $34, WAV included) · Studio $99/mo (annual $69) / Monthly from $19/mo
+- Free tier: No free tier
+- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/vocuno/) · [vocuno.com](https://vocuno.com/?via=partners)
+
+### Fish Audio — Fish Audio · From $11/mo (annual)
+- Site Perk: Free: 8,000 credits (~7 min)
+- Tags: TTS & Clone / API / Free tier
+- Strength: Voice cloning and multilingual TTS with byte-metered API
+- Watch out: Free 8k credits ≈7 minutes; Plus $15/mo (annual $11, ~200 min), Pro $100/mo (annual $75, ~1,620 min); API s2-pro bills $15 per M UTF-8 bytes — Chinese is 3 bytes/char, roughly 3× English cost per character; s1 retires Dec 31, 2026
+- Pricing: Free: 8,000 credits (~7 min) / Plus $15/mo (annual $11, ~200 min) · Pro $100/mo (annual $75, ~1,620 min) / API s2-pro: $15 per M UTF-8 bytes (s1 retires Dec 31, 2026)
+- Free tier: Free: 8,000 credits, ~7 min
+- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/fish-audio/) · [fish.audio](https://fish.audio/?fpr=2zt6ye)
+
 ### ElevenLabs — ElevenLabs · From $6/mo
 - Site Perk: 10,000 credits per month (non-commercial)
 - Tags: Free tier
@@ -94,23 +111,6 @@ AI music, vocals, voiceover, TTS and voice cloning. **20** tools in this layer.
 - Free tier: No permanent free tier
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/minimax-music/) · [minimax.io](https://minimax.io)
 
-### Vocuno — Vocuno · From $15/mo (annual)
-- Tags: Music Aggregator / Multi-model
-- Strength: Multi-model music aggregation with one subscription
-- Watch out: Starter 4,000 credits ≈160 Suno tracks; Pro $49/mo (annual $34, WAV included), Studio $99/mo (annual $69); no free tier — confirm the model list and licence terms before subscribing
-- Pricing: Starter 4,000 credits (~160 Suno tracks), annual $15/mo / Pro $49/mo (annual $34, WAV included) · Studio $99/mo (annual $69) / Monthly from $19/mo
-- Free tier: No free tier
-- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/vocuno/) · [vocuno.com](https://vocuno.com)
-
-### Fish Audio — Fish Audio · From $11/mo (annual)
-- Site Perk: Free: 8,000 credits (~7 min)
-- Tags: TTS & Clone / API / Free tier
-- Strength: Voice cloning and multilingual TTS with byte-metered API
-- Watch out: Free 8k credits ≈7 minutes; Plus $15/mo (annual $11, ~200 min), Pro $100/mo (annual $75, ~1,620 min); API s2-pro bills $15 per M UTF-8 bytes — Chinese is 3 bytes/char, roughly 3× English cost per character; s1 retires Dec 31, 2026
-- Pricing: Free: 8,000 credits (~7 min) / Plus $15/mo (annual $11, ~200 min) · Pro $100/mo (annual $75, ~1,620 min) / API s2-pro: $15 per M UTF-8 bytes (s1 retires Dec 31, 2026)
-- Free tier: Free: 8,000 credits, ~7 min
-- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/fish-audio/) · [fish.audio](https://fish.audio)
-
 ### Cartesia — Cartesia · From $5/mo
 - Site Perk: Free: 20,000 credits (~27 min, non-commercial)
 - Tags: Realtime TTS / API / Free tier
@@ -182,7 +182,7 @@ AI music, vocals, voiceover, TTS and voice cloning. **20** tools in this layer.
 
 ## Keep reading
 
-[All 92 tools →](https://aividcost.com/en/) [Pricing comparison →](https://aividcost.com/en/pricing) [Seedance hub →](https://aividcost.com/en/seedance/) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack)
+[All 93 tools →](https://aividcost.com/en/) [Pricing comparison →](https://aividcost.com/en/pricing) [Seedance hub →](https://aividcost.com/en/seedance/) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack)
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.

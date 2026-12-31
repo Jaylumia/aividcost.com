@@ -39,7 +39,7 @@ Fish Audio sits in the "Audio & Music" layer: Voiceover, audiobooks and API inte
 - **Official site**: fish.audio
 - **Last checked**: 2026-12-21
 
-[Visit official site ↗](https://fish.audio) [Compare per-second cost →](https://aividcost.com/en/pricing)
+[fish.audio ↗](https://fish.audio/?fpr=2zt6ye) [Compare per-second cost →](https://aividcost.com/en/pricing)
 
 ## Same category
 

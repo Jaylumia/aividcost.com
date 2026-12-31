@@ -1,5 +1,5 @@
 ---
-title: "单点补位工具：11 个平台收录与选型｜aividcost"
+title: "单点补位工具：12 个平台收录与选型｜aividcost"
 canonical: https://aividcost.com/category/specialized
 lang: zh-CN
 checked: 2026-12-19
@@ -7,7 +7,7 @@ checked: 2026-12-19
 
 # 单点补位工具
 
-解决单一环节的补位工具。共 **11** 个平台，按收录顺序排列。
+解决单一环节的补位工具。共 **12** 个平台，按收录顺序排列。
 
 ### OpusClip — OpusClip · $15/月起
 - 官网新人: Free：每月 60 积分（带水印，3 天后不可导出）
@@ -17,6 +17,15 @@ checked: 2026-12-19
 - 定价: Free 60 积分/月（带水印，3 天后不可导出） · Starter $15/月（150 积分，仅月付） / Pro $29/月（年付折合 $14.50/月，300 积分可结转 2 个月） · Business 定制
 - 免费额度: Free：每月 60 积分（带水印）
 - 链接: [完整评测与算账](https://aividcost.com/pricing) · [opus.pro](https://opus.pro/?via=zhe)
+
+### AKOOL — AKOOL · $12/席位/月起
+- 官网新人: Free：$0 免费档（全屏水印、慢速队列、720p 10 分钟、实时数字人/换脸各 5 分钟、TTS 总计限 5 次，无商用、无 API）
+- 能力标签: 数字人 / 换脸 / 免费额度
+- 擅长: 数字人 / 换脸 / 155+ 语种翻译 / 多模型
+- 避坑: 免费档全屏水印、慢速队列且无商用与 API；商用授权自 Business 档起步；所有付费档均按席位计费，API 自 Pro Max 档解锁
+- 定价: Free：$0（全屏水印、慢速队列、720p 10 分钟、实时数字人/换脸各 5 分钟、TTS 总计 5 次，无商用、无 API） / Starter $12/席位/月（200 积分，1080p，去水印） / Pro $30/席位/月（年付 $21，600 积分，4K，部分模型 Unlimited Mode） / Pro Max $59/席位/月（年付 $41.30，1,200 积分，8K，解锁 API） / Business $249/席位/月（年付 $174.30，6,000 积分，16K，商用授权自此档起步） / Enterprise 定制（积分永不过期）
+- 免费额度: Free web generation：$0 免费档（全屏水印、慢速队列、无商用、无 API）
+- 链接: [完整评测与算账](https://aividcost.com/tools/akool/) · [akool.com](https://akool.com/?via=zhe)
 
 ### RunningHub — 海马云 · 按算力
 - 官网新人: 注册赠送算力
@@ -99,7 +108,7 @@ checked: 2026-12-19
 
 ## 相关阅读
 
-[全部 92 个平台 →](https://aividcost.com/) [价格对照 →](https://aividcost.com/pricing) [Seedance 专题 →](https://aividcost.com/seedance/) [三套工作流 →](https://aividcost.com/workflows/free-stack)
+[全部 93 个平台 →](https://aividcost.com/) [价格对照 →](https://aividcost.com/pricing) [Seedance 专题 →](https://aividcost.com/seedance/) [三套工作流 →](https://aividcost.com/workflows/free-stack)
 
 - **独立人工核验**: 价格与免费额度按官网公开页逐项核对，链接分「已核验 / 未检测 / 待核验」三态，不售卖排名。
 - **更新节奏**: Seedance 2.6 / 3.0 等版本变动 24 小时内更新；价格核对日期标注在每张卡片与价格页。

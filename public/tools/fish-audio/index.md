@@ -39,7 +39,7 @@ Fish Audio 属于「AI 音频与音乐」一类，适合：配音、有声书、
 - **官网**: fish.audio
 - **最后核对**: 2026-12-21
 
-[访问官网 ↗](https://fish.audio) [看单价对照 →](https://aividcost.com/pricing)
+[fish.audio ↗](https://fish.audio/?fpr=2zt6ye) [看单价对照 →](https://aividcost.com/pricing)
 
 ## 同类对比
 

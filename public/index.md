@@ -1,5 +1,5 @@
 ---
-title: "AI 视频与音频创作平台导航｜92 个 AI 短剧 / 漫剧 / 音频工具（国内 + 海外）- aividcost"
+title: "AI 视频与音频创作平台导航｜93 个 AI 短剧 / 漫剧 / 音频工具（国内 + 海外）- aividcost"
 canonical: https://aividcost.com/
 lang: zh-CN
 checked: 2026-12-19
@@ -19,7 +19,7 @@ checked: 2026-12-19
 - 12-16 · **Muse** Muse Video 2 / Muse Image 2 发布
 - 12-14 · **可灵 AI** Kling 4.5 Preview 发布
 
-## 全部工具（92 个站点）
+## 全部工具（93 个站点）
 
 _六大分类 · 默认推荐排序（已获批联盟工具置顶）_
 
@@ -74,6 +74,32 @@ _六大分类 · 默认推荐排序（已获批联盟工具置顶）_
 - 定价: Free 60 积分/月（带水印，3 天后不可导出） · Starter $15/月（150 积分，仅月付） / Pro $29/月（年付折合 $14.50/月，300 积分可结转 2 个月） · Business 定制
 - 免费额度: Free：每月 60 积分（带水印）
 - 链接: [完整评测与算账](https://aividcost.com/pricing) · [opus.pro](https://opus.pro/?via=zhe)
+
+### Vocuno — Vocuno · $15/月起（年付）
+- 能力标签: 音乐聚合 / 多模型
+- 擅长: 多模型音乐聚合，一次订阅调用 Suno 等
+- 避坑: Starter 4,000 积分约 160 首 Suno；Pro $49/月（年付 $34，含 WAV）、Studio $99/月（年付 $69）；无免费档，订阅前先确认模型与商用条款
+- 定价: Starter 4,000 积分（约 160 首 Suno），年付 $15/月 / Pro $49/月（年付 $34，含 WAV） · Studio $99/月（年付 $69） / 月付价 $19/月起
+- 免费额度: 无免费档
+- 链接: [完整评测与算账](https://aividcost.com/tools/vocuno/) · [vocuno.com](https://vocuno.com/?via=partners)
+
+### Fish Audio — Fish Audio · $11/月起（年付）
+- 官网新人: Free 8,000 积分（约 7 分钟）
+- 能力标签: 配音克隆 / API / 免费额度
+- 擅长: 声音克隆与多语言 TTS，API 按字节约计费
+- 避坑: Free 8k 积分约 7 分钟；Plus $15/月（年付 $11，约 200 分钟）、Pro $100/月（年付 $75，约 1,620 分钟）；API s2-pro $15/M UTF-8 bytes，中文每字 3 字节，同字数约比英文贵 3 倍；s1 将于 2026-12-31 停用
+- 定价: Free：8,000 积分（约 7 分钟） / Plus $15/月（年付 $11，约 200 分钟） · Pro $100/月（年付 $75，约 1,620 分钟） / API s2-pro：$15 / M UTF-8 bytes（s1 于 2026-12-31 停用）
+- 免费额度: Free：8,000 积分，约 7 分钟
+- 链接: [完整评测与算账](https://aividcost.com/tools/fish-audio/) · [fish.audio](https://fish.audio/?fpr=2zt6ye)
+
+### AKOOL — AKOOL · $12/席位/月起
+- 官网新人: Free：$0 免费档（全屏水印、慢速队列、720p 10 分钟、实时数字人/换脸各 5 分钟、TTS 总计限 5 次，无商用、无 API）
+- 能力标签: 数字人 / 换脸 / 免费额度
+- 擅长: 数字人 / 换脸 / 155+ 语种翻译 / 多模型
+- 避坑: 免费档全屏水印、慢速队列且无商用与 API；商用授权自 Business 档起步；所有付费档均按席位计费，API 自 Pro Max 档解锁
+- 定价: Free：$0（全屏水印、慢速队列、720p 10 分钟、实时数字人/换脸各 5 分钟、TTS 总计 5 次，无商用、无 API） / Starter $12/席位/月（200 积分，1080p，去水印） / Pro $30/席位/月（年付 $21，600 积分，4K，部分模型 Unlimited Mode） / Pro Max $59/席位/月（年付 $41.30，1,200 积分，8K，解锁 API） / Business $249/席位/月（年付 $174.30，6,000 积分，16K，商用授权自此档起步） / Enterprise 定制（积分永不过期）
+- 免费额度: Free web generation：$0 免费档（全屏水印、慢速队列、无商用、无 API）
+- 链接: [完整评测与算账](https://aividcost.com/tools/akool/) · [akool.com](https://akool.com/?via=zhe)
 
 ### 即梦 — 字节跳动 · ¥69/月起
 - 官网新人: 注册赠送积分（720P 带水印）
@@ -692,23 +718,6 @@ _六大分类 · 默认推荐排序（已获批联盟工具置顶）_
 - 定价: 官网：无永久免费档，预充值约 300 积分/次（估算约 $0.075/首，待控制台复核，MP3 输出） / Venice API：2.6（最长约 6 分钟）与 2.5（约 4 分钟）均约 $0.18/首
 - 免费额度: 无永久免费档
 - 链接: [完整评测与算账](https://aividcost.com/tools/minimax-music/) · [minimax.io](https://minimax.io)
-
-### Vocuno — Vocuno · $15/月起（年付）
-- 能力标签: 音乐聚合 / 多模型
-- 擅长: 多模型音乐聚合，一次订阅调用 Suno 等
-- 避坑: Starter 4,000 积分约 160 首 Suno；Pro $49/月（年付 $34，含 WAV）、Studio $99/月（年付 $69）；无免费档，订阅前先确认模型与商用条款
-- 定价: Starter 4,000 积分（约 160 首 Suno），年付 $15/月 / Pro $49/月（年付 $34，含 WAV） · Studio $99/月（年付 $69） / 月付价 $19/月起
-- 免费额度: 无免费档
-- 链接: [完整评测与算账](https://aividcost.com/tools/vocuno/) · [vocuno.com](https://vocuno.com)
-
-### Fish Audio — Fish Audio · $11/月起（年付）
-- 官网新人: Free 8,000 积分（约 7 分钟）
-- 能力标签: 配音克隆 / API / 免费额度
-- 擅长: 声音克隆与多语言 TTS，API 按字节约计费
-- 避坑: Free 8k 积分约 7 分钟；Plus $15/月（年付 $11，约 200 分钟）、Pro $100/月（年付 $75，约 1,620 分钟）；API s2-pro $15/M UTF-8 bytes，中文每字 3 字节，同字数约比英文贵 3 倍；s1 将于 2026-12-31 停用
-- 定价: Free：8,000 积分（约 7 分钟） / Plus $15/月（年付 $11，约 200 分钟） · Pro $100/月（年付 $75，约 1,620 分钟） / API s2-pro：$15 / M UTF-8 bytes（s1 于 2026-12-31 停用）
-- 免费额度: Free：8,000 积分，约 7 分钟
-- 链接: [完整评测与算账](https://aividcost.com/tools/fish-audio/) · [fish.audio](https://fish.audio)
 
 ### Cartesia — Cartesia · $5/月起
 - 官网新人: Free 20,000 积分（约 27 分钟，非商用）

@@ -1,5 +1,5 @@
 ---
-title: "AI Video & Audio Tool Pricing: 92 Tools Compared | aividcost"
+title: "AI Video & Audio Tool Pricing: 93 Tools Compared | aividcost"
 canonical: https://aividcost.com/en/
 lang: en
 checked: 2026-12-19
@@ -19,7 +19,7 @@ Lowest per-second rate: HappyWan 480p from $0.04/s (1080p floor: MAGI-2 $0.07/s)
 - 12-16 · **Muse** Muse Video 2 and Muse Image 2 launched
 - 12-14 · **Kling AI** Kling 4.5 Preview released
 
-## All tools（92 tools）
+## All tools（93 tools）
 
 _Six categories · Recommended sort (approved affiliate partners first)_
 
@@ -74,6 +74,32 @@ _Six categories · Recommended sort (approved affiliate partners first)_
 - Pricing: Free 60 credits/mo (watermarked, not exportable after 3 days) · Starter $15/mo (150 credits, monthly billing only) · Pro $29/mo (annual $14.50/mo, 300 credits rolling over 2 months) · Business custom
 - Free tier: Free: 60 credits/mo (watermarked)
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [opus.pro](https://opus.pro/?via=zhe)
+
+### Vocuno — Vocuno · From $15/mo (annual)
+- Tags: Music Aggregator / Multi-model
+- Strength: Multi-model music aggregation with one subscription
+- Watch out: Starter 4,000 credits ≈160 Suno tracks; Pro $49/mo (annual $34, WAV included), Studio $99/mo (annual $69); no free tier — confirm the model list and licence terms before subscribing
+- Pricing: Starter 4,000 credits (~160 Suno tracks), annual $15/mo / Pro $49/mo (annual $34, WAV included) · Studio $99/mo (annual $69) / Monthly from $19/mo
+- Free tier: No free tier
+- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/vocuno/) · [vocuno.com](https://vocuno.com/?via=partners)
+
+### Fish Audio — Fish Audio · From $11/mo (annual)
+- Site Perk: Free: 8,000 credits (~7 min)
+- Tags: TTS & Clone / API / Free tier
+- Strength: Voice cloning and multilingual TTS with byte-metered API
+- Watch out: Free 8k credits ≈7 minutes; Plus $15/mo (annual $11, ~200 min), Pro $100/mo (annual $75, ~1,620 min); API s2-pro bills $15 per M UTF-8 bytes — Chinese is 3 bytes/char, roughly 3× English cost per character; s1 retires Dec 31, 2026
+- Pricing: Free: 8,000 credits (~7 min) / Plus $15/mo (annual $11, ~200 min) · Pro $100/mo (annual $75, ~1,620 min) / API s2-pro: $15 per M UTF-8 bytes (s1 retires Dec 31, 2026)
+- Free tier: Free: 8,000 credits, ~7 min
+- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/fish-audio/) · [fish.audio](https://fish.audio/?fpr=2zt6ye)
+
+### AKOOL — AKOOL · From $12/seat/mo
+- Site Perk: Free web generation: $0 tier (full-screen watermark, slow queue, 720p 10 min, 5 min each realtime avatar/face swap, 5 TTS runs total; no commercial use, no API)
+- Tags: Avatars / Face Swap / Free tier
+- Strength: Avatars, face swap and 155+ language lip-sync dubbing in a multi-model workspace
+- Watch out: Free tier carries a full-screen watermark, slow queue, no commercial use and no API; the commercial licence starts at Business; all paid tiers are per seat, and API access unlocks at Pro Max
+- Pricing: Free web generation: $0 tier (full-screen watermark, slow queue, 720p 10 min, 5 min each realtime avatar/face swap, 5 TTS runs total; no commercial use, no API) / Starter $12/seat/mo (200 credits, 1080p, watermark removed) / Pro $30/seat/mo ($21/seat/mo annual, 600 credits, 4K, unlimited mode on selected models) / Pro Max $59/seat/mo ($41.30/seat/mo annual, 1,200 credits, 8K, API unlocked) / Business $249/seat/mo ($174.30/seat/mo annual, 6,000 credits, 16K, commercial licence starts here) / Enterprise custom (credits never expire)
+- Free tier: Free web generation: $0 tier, full-screen watermark, slow queue, no commercial use, no API
+- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/akool/) · [akool.com](https://akool.com/?via=zhe)
 
 ### Runway — Runway AI · $15/mo
 - Site Perk: Free tier: 125 credits once
@@ -366,23 +392,6 @@ _Six categories · Recommended sort (approved affiliate partners first)_
 - Pricing: Official site: no permanent free tier, prepaid ~300 credits/run (estimated ~$0.075/track, verify in console; MP3 output) / Venice API: 2.6 (up to ~6 min) and 2.5 (~4 min) both ~$0.18/track
 - Free tier: No permanent free tier
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/minimax-music/) · [minimax.io](https://minimax.io)
-
-### Vocuno — Vocuno · From $15/mo (annual)
-- Tags: Music Aggregator / Multi-model
-- Strength: Multi-model music aggregation with one subscription
-- Watch out: Starter 4,000 credits ≈160 Suno tracks; Pro $49/mo (annual $34, WAV included), Studio $99/mo (annual $69); no free tier — confirm the model list and licence terms before subscribing
-- Pricing: Starter 4,000 credits (~160 Suno tracks), annual $15/mo / Pro $49/mo (annual $34, WAV included) · Studio $99/mo (annual $69) / Monthly from $19/mo
-- Free tier: No free tier
-- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/vocuno/) · [vocuno.com](https://vocuno.com)
-
-### Fish Audio — Fish Audio · From $11/mo (annual)
-- Site Perk: Free: 8,000 credits (~7 min)
-- Tags: TTS & Clone / API / Free tier
-- Strength: Voice cloning and multilingual TTS with byte-metered API
-- Watch out: Free 8k credits ≈7 minutes; Plus $15/mo (annual $11, ~200 min), Pro $100/mo (annual $75, ~1,620 min); API s2-pro bills $15 per M UTF-8 bytes — Chinese is 3 bytes/char, roughly 3× English cost per character; s1 retires Dec 31, 2026
-- Pricing: Free: 8,000 credits (~7 min) / Plus $15/mo (annual $11, ~200 min) · Pro $100/mo (annual $75, ~1,620 min) / API s2-pro: $15 per M UTF-8 bytes (s1 retires Dec 31, 2026)
-- Free tier: Free: 8,000 credits, ~7 min
-- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/fish-audio/) · [fish.audio](https://fish.audio)
 
 ### Cartesia — Cartesia · From $5/mo
 - Site Perk: Free: 20,000 credits (~27 min, non-commercial)
@@ -724,7 +733,7 @@ No tools match these filters. Clear a filter and try again.
 
 ## Featured deep dives
 
-_35 in-depth reviews: capability, pricing and who each is not for_
+_36 in-depth reviews: capability, pricing and who each is not for_
 
 ## Pricing Guides & Comparisons
 
@@ -750,7 +759,7 @@ Seedance 2.6 produces multi-shot scenes with dialogue in one pass; Kling 4.5 Pre
 
 #### What does the link status mean?
 
-Verified: the official URL was reachable from our test network; the check date is stamped in each row's hover panel. Unchecked: overseas sites our network could not reach; the URL comes from official sources. Pending is reserved for products whose official domain is not yet confirmed — as of 2026-12-19 all 92 listed tools have a confirmed official domain.
+Verified: the official URL was reachable from our test network; the check date is stamped in each row's hover panel. Unchecked: overseas sites our network could not reach; the URL comes from official sources. Pending is reserved for products whose official domain is not yet confirmed — as of 2026-12-19 all 93 listed tools have a confirmed official domain.
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on rows and pricing tables.

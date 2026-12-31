@@ -1,6 +1,6 @@
 {
  "name": "aividcost pricing index",
- "description": "Machine-readable index of 92 AI video & audio creation tools (China 47 / global 45): pricing, official signup offers, strengths, caveats and link verification status.",
+ "description": "Machine-readable index of 93 AI video & audio creation tools (China 47 / global 46): pricing, official signup offers, strengths, caveats and link verification status.",
  "url": "https://aividcost.com/api/pricing.json",
  "site": "https://aividcost.com/",
  "license": "Free to use with attribution to https://aividcost.com",
@@ -14,12 +14,12 @@
   "to": "CNY",
   "rate": 6.7
  },
- "count": 92,
+ "count": 93,
  "counts": {
   "cn": 47,
-  "intl": 45,
-  "verifiedLinks": 83,
-  "officialOffers": 40
+  "intl": 46,
+  "verifiedLinks": 84,
+  "officialOffers": 41
  },
  "notes": [
   "Prices are checked against each vendor's public pages; checkedAt is the check date. FX baseline 1 USD = 6.7 CNY.",
@@ -2939,6 +2939,60 @@
    "latestUpdate": null,
    "detailPage": null,
    "detailPageEn": null
+  },
+  {
+   "name": "AKOOL",
+   "nameEn": "AKOOL",
+   "org": "AKOOL",
+   "orgEn": "AKOOL",
+   "region": "intl",
+   "category": "single",
+   "categoryZh": "单点补位工具",
+   "categoryEn": "Single-step Tools",
+   "url": "https://akool.com",
+   "linkStatus": "verified",
+   "tags": [
+    "数字人",
+    "换脸",
+    "155+ 语种翻译",
+    "多模型"
+   ],
+   "tagsEn": [
+    "Avatars",
+    "Face Swap",
+    "155+ Lang Dubbing",
+    "Multi-model"
+   ],
+   "strength": {
+    "zh": "数字人 / 换脸 / 155+ 语种翻译 / 多模型",
+    "en": "avatars, face swap and 155+ language lip-sync dubbing in a multi-model workspace"
+   },
+   "caveat": {
+    "zh": "免费档全屏水印、慢速队列且无商用与 API；商用授权自 Business 档起步；所有付费档均按席位计费，API 自 Pro Max 档解锁",
+    "en": "Free tier carries a full-screen watermark, slow queue, no commercial use and no API; the commercial licence starts at Business; all paid tiers are per seat, and API access unlocks at Pro Max"
+   },
+   "officialOffer": {
+    "tier": "official-free",
+    "zh": "Free：$0 免费档（全屏水印、慢速队列、720p 10 分钟、实时数字人/换脸各 5 分钟、TTS 总计限 5 次，无商用、无 API）",
+    "en": "Free web generation: $0 tier (full-screen watermark, slow queue, 720p 10 min, 5 min each realtime avatar/face swap, 5 TTS runs total; no commercial use, no API)",
+    "verifiedAt": "2026-12-30",
+    "expiresAt": null
+   },
+   "pricing": {
+    "zh": {
+     "from": "$12/席位/月起",
+     "plans": "Free：$0（全屏水印、慢速队列、720p 10 分钟、实时数字人/换脸各 5 分钟、TTS 总计 5 次，无商用、无 API） · Starter $12/席位/月（200 积分，1080p，去水印） · Pro $30/席位/月（年付 $21，600 积分，4K，部分模型 Unlimited Mode） · Pro Max $59/席位/月（年付 $41.30，1,200 积分，8K，解锁 API） · Business $249/席位/月（年付 $174.30，6,000 积分，16K，商用授权自此档起步） · Enterprise 定制（积分永不过期）",
+     "free": "Free web generation：$0 免费档（全屏水印、慢速队列、无商用、无 API）"
+    },
+    "en": {
+     "from": "From $12/seat/mo",
+     "plans": "Free web generation: $0 tier (full-screen watermark, slow queue, 720p 10 min, 5 min each realtime avatar/face swap, 5 TTS runs total; no commercial use, no API) · Starter $12/seat/mo (200 credits, 1080p, watermark removed) · Pro $30/seat/mo ($21/seat/mo annual, 600 credits, 4K, unlimited mode on selected models) · Pro Max $59/seat/mo ($41.30/seat/mo annual, 1,200 credits, 8K, API unlocked) · Business $249/seat/mo ($174.30/seat/mo annual, 6,000 credits, 16K, commercial licence starts here) · Enterprise custom (credits never expire)",
+     "free": "Free web generation: $0 tier, full-screen watermark, slow queue, no commercial use, no API"
+    }
+   },
+   "latestUpdate": null,
+   "detailPage": "https://aividcost.com/tools/akool/",
+   "detailPageEn": "https://aividcost.com/en/tools/akool/"
   },
   {
    "name": "OpusClip",

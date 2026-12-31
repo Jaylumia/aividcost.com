@@ -105,6 +105,10 @@ ElevenLabs is the reference for expressiveness, 90+ languages and voice cloning 
 
 **Last checked: Dec 21, 2026.** Figures may change; verify on the official pricing pages linked above before purchasing.
 
+## Official route
+
+**Fish Audio:** [fish.audio ↗](https://fish.audio/?fpr=2zt6ye) Sponsored — official pricing and signup, at no extra cost to you.
+
 ## Related guides
 
 [ElevenLabs pricing guide](https://aividcost.com/en/pricing/elevenlabs/) [ElevenLabs alternatives](https://aividcost.com/en/alternatives/elevenlabs/) [Fish Audio profile](https://aividcost.com/en/tools/fish-audio/) [Cartesia profile](https://aividcost.com/en/tools/cartesia/)

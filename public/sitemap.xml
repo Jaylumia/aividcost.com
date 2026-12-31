@@ -155,6 +155,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aividcost.com/en/tools/runway/"/>
   </url>
   <url>
+    <loc>https://aividcost.com/tools/akool/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://aividcost.com/tools/akool/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aividcost.com/en/tools/akool/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aividcost.com/en/tools/akool/"/>
+  </url>
+  <url>
+    <loc>https://aividcost.com/en/tools/akool/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://aividcost.com/tools/akool/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aividcost.com/en/tools/akool/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aividcost.com/en/tools/akool/"/>
+  </url>
+  <url>
     <loc>https://aividcost.com/tools/heygen/</loc>
     <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://aividcost.com/tools/heygen/"/>

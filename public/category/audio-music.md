@@ -9,6 +9,23 @@ checked: 2026-12-19
 
 AI 音乐、人声歌曲、配音与声音克隆。共 **20** 个平台，按收录顺序排列。
 
+### Vocuno — Vocuno · $15/月起（年付）
+- 能力标签: 音乐聚合 / 多模型
+- 擅长: 多模型音乐聚合，一次订阅调用 Suno 等
+- 避坑: Starter 4,000 积分约 160 首 Suno；Pro $49/月（年付 $34，含 WAV）、Studio $99/月（年付 $69）；无免费档，订阅前先确认模型与商用条款
+- 定价: Starter 4,000 积分（约 160 首 Suno），年付 $15/月 / Pro $49/月（年付 $34，含 WAV） · Studio $99/月（年付 $69） / 月付价 $19/月起
+- 免费额度: 无免费档
+- 链接: [完整评测与算账](https://aividcost.com/tools/vocuno/) · [vocuno.com](https://vocuno.com/?via=partners)
+
+### Fish Audio — Fish Audio · $11/月起（年付）
+- 官网新人: Free 8,000 积分（约 7 分钟）
+- 能力标签: 配音克隆 / API / 免费额度
+- 擅长: 声音克隆与多语言 TTS，API 按字节约计费
+- 避坑: Free 8k 积分约 7 分钟；Plus $15/月（年付 $11，约 200 分钟）、Pro $100/月（年付 $75，约 1,620 分钟）；API s2-pro $15/M UTF-8 bytes，中文每字 3 字节，同字数约比英文贵 3 倍；s1 将于 2026-12-31 停用
+- 定价: Free：8,000 积分（约 7 分钟） / Plus $15/月（年付 $11，约 200 分钟） · Pro $100/月（年付 $75，约 1,620 分钟） / API s2-pro：$15 / M UTF-8 bytes（s1 于 2026-12-31 停用）
+- 免费额度: Free：8,000 积分，约 7 分钟
+- 链接: [完整评测与算账](https://aividcost.com/tools/fish-audio/) · [fish.audio](https://fish.audio/?fpr=2zt6ye)
+
 ### 海绵音乐 — 字节跳动 / 抖音 · 免费（商用需授权）
 - 官网新人: 网页版免费使用（商用需授权）
 - 能力标签: 人声歌曲 / 免费试用 / 免费额度
@@ -119,23 +136,6 @@ AI 音乐、人声歌曲、配音与声音克隆。共 **20** 个平台，按收
 - 免费额度: 无永久免费档
 - 链接: [完整评测与算账](https://aividcost.com/tools/minimax-music/) · [minimax.io](https://minimax.io)
 
-### Vocuno — Vocuno · $15/月起（年付）
-- 能力标签: 音乐聚合 / 多模型
-- 擅长: 多模型音乐聚合，一次订阅调用 Suno 等
-- 避坑: Starter 4,000 积分约 160 首 Suno；Pro $49/月（年付 $34，含 WAV）、Studio $99/月（年付 $69）；无免费档，订阅前先确认模型与商用条款
-- 定价: Starter 4,000 积分（约 160 首 Suno），年付 $15/月 / Pro $49/月（年付 $34，含 WAV） · Studio $99/月（年付 $69） / 月付价 $19/月起
-- 免费额度: 无免费档
-- 链接: [完整评测与算账](https://aividcost.com/tools/vocuno/) · [vocuno.com](https://vocuno.com)
-
-### Fish Audio — Fish Audio · $11/月起（年付）
-- 官网新人: Free 8,000 积分（约 7 分钟）
-- 能力标签: 配音克隆 / API / 免费额度
-- 擅长: 声音克隆与多语言 TTS，API 按字节约计费
-- 避坑: Free 8k 积分约 7 分钟；Plus $15/月（年付 $11，约 200 分钟）、Pro $100/月（年付 $75，约 1,620 分钟）；API s2-pro $15/M UTF-8 bytes，中文每字 3 字节，同字数约比英文贵 3 倍；s1 将于 2026-12-31 停用
-- 定价: Free：8,000 积分（约 7 分钟） / Plus $15/月（年付 $11，约 200 分钟） · Pro $100/月（年付 $75，约 1,620 分钟） / API s2-pro：$15 / M UTF-8 bytes（s1 于 2026-12-31 停用）
-- 免费额度: Free：8,000 积分，约 7 分钟
-- 链接: [完整评测与算账](https://aividcost.com/tools/fish-audio/) · [fish.audio](https://fish.audio)
-
 ### Cartesia — Cartesia · $5/月起
 - 官网新人: Free 20,000 积分（约 27 分钟，非商用）
 - 能力标签: 实时语音 / API / 免费额度
@@ -182,7 +182,7 @@ AI 音乐、人声歌曲、配音与声音克隆。共 **20** 个平台，按收
 
 ## 相关阅读
 
-[全部 92 个平台 →](https://aividcost.com/) [价格对照 →](https://aividcost.com/pricing) [Seedance 专题 →](https://aividcost.com/seedance/) [三套工作流 →](https://aividcost.com/workflows/free-stack)
+[全部 93 个平台 →](https://aividcost.com/) [价格对照 →](https://aividcost.com/pricing) [Seedance 专题 →](https://aividcost.com/seedance/) [三套工作流 →](https://aividcost.com/workflows/free-stack)
 
 - **独立人工核验**: 价格与免费额度按官网公开页逐项核对，链接分「已核验 / 未检测 / 待核验」三态，不售卖排名。
 - **更新节奏**: Seedance 2.6 / 3.0 等版本变动 24 小时内更新；价格核对日期标注在每张卡片与价格页。

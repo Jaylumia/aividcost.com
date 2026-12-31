@@ -39,7 +39,7 @@ WaveSpeedAI 属于「视频生成模型」一类，适合：开发者与团队�
 - **官网**: wavespeed.ai
 - **最后核对**: 2026-12-19
 
-[访问官网 ↗](https://wavespeed.ai/?ref=zhe) [看单价对照 →](https://aividcost.com/pricing)
+[wavespeed.ai ↗](https://wavespeed.ai/?ref=zhe) [看单价对照 →](https://aividcost.com/pricing)
 
 ## 同类对比
 

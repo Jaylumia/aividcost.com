@@ -1,5 +1,5 @@
 ---
-title: "Single-step Tools: 11 tools compared"
+title: "Single-step Tools: 12 tools compared"
 canonical: https://aividcost.com/en/category/specialized
 lang: en
 checked: 2026-12-19
@@ -7,7 +7,7 @@ checked: 2026-12-19
 
 # Single-step Tools
 
-Tools that cover a single step of the chain. **11** tools in this layer.
+Tools that cover a single step of the chain. **12** tools in this layer.
 
 ### OpusClip — OpusClip · From $15/mo
 - Site Perk: Free: 60 credits/mo (watermarked; not exportable after 3 days)
@@ -17,6 +17,15 @@ Tools that cover a single step of the chain. **11** tools in this layer.
 - Pricing: Free 60 credits/mo (watermarked, not exportable after 3 days) · Starter $15/mo (150 credits, monthly billing only) · Pro $29/mo (annual $14.50/mo, 300 credits rolling over 2 months) · Business custom
 - Free tier: Free: 60 credits/mo (watermarked)
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [opus.pro](https://opus.pro/?via=zhe)
+
+### AKOOL — AKOOL · From $12/seat/mo
+- Site Perk: Free web generation: $0 tier (full-screen watermark, slow queue, 720p 10 min, 5 min each realtime avatar/face swap, 5 TTS runs total; no commercial use, no API)
+- Tags: Avatars / Face Swap / Free tier
+- Strength: Avatars, face swap and 155+ language lip-sync dubbing in a multi-model workspace
+- Watch out: Free tier carries a full-screen watermark, slow queue, no commercial use and no API; the commercial licence starts at Business; all paid tiers are per seat, and API access unlocks at Pro Max
+- Pricing: Free web generation: $0 tier (full-screen watermark, slow queue, 720p 10 min, 5 min each realtime avatar/face swap, 5 TTS runs total; no commercial use, no API) / Starter $12/seat/mo (200 credits, 1080p, watermark removed) / Pro $30/seat/mo ($21/seat/mo annual, 600 credits, 4K, unlimited mode on selected models) / Pro Max $59/seat/mo ($41.30/seat/mo annual, 1,200 credits, 8K, API unlocked) / Business $249/seat/mo ($174.30/seat/mo annual, 6,000 credits, 16K, commercial licence starts here) / Enterprise custom (credits never expire)
+- Free tier: Free web generation: $0 tier, full-screen watermark, slow queue, no commercial use, no API
+- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/akool/) · [akool.com](https://akool.com/?via=zhe)
 
 ### Synthesia — Synthesia · From $29/mo
 - Site Perk: Basic: ~10 free minutes/mo (watermarked)
@@ -94,7 +103,7 @@ Tools that cover a single step of the chain. **11** tools in this layer.
 
 ## Keep reading
 
-[All 92 tools →](https://aividcost.com/en/) [Pricing comparison →](https://aividcost.com/en/pricing) [Seedance hub →](https://aividcost.com/en/seedance/) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack)
+[All 93 tools →](https://aividcost.com/en/) [Pricing comparison →](https://aividcost.com/en/pricing) [Seedance hub →](https://aividcost.com/en/seedance/) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack)
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.

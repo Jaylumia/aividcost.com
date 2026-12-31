@@ -39,7 +39,7 @@ Vocuno 属于「AI 音频与音乐」一类，适合：同时比较多个音乐�
 - **官网**: vocuno.com
 - **最后核对**: 2026-12-21
 
-[访问官网 ↗](https://vocuno.com) [看单价对照 →](https://aividcost.com/pricing)
+[vocuno.com ↗](https://vocuno.com/?via=partners) [看单价对照 →](https://aividcost.com/pricing)
 
 ## 同类对比
 

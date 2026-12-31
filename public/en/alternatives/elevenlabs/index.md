@@ -117,6 +117,10 @@ Score by cost per minute: Fish Audio Plus ($11 annual / $15 monthly, ~200 min) o
 
 **Last checked: Dec 21, 2026.** Figures may change; verify on the official pricing pages linked above before purchasing.
 
+## Official route
+
+**Fish Audio:** [fish.audio ↗](https://fish.audio/?fpr=2zt6ye) Sponsored — official pricing and signup, at no extra cost to you.
+
 ## Related guides
 
 [ElevenLabs pricing guide](https://aividcost.com/en/pricing/elevenlabs/) [Cheapest TTS API comparison](https://aividcost.com/en/pricing/tts-api/) [ElevenLabs profile](https://aividcost.com/en/tools/elevenlabs/) [Fish Audio profile](https://aividcost.com/en/tools/fish-audio/) [Cartesia profile](https://aividcost.com/en/tools/cartesia/)

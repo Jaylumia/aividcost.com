@@ -39,7 +39,7 @@ Higgsfield sits in the "Video Generation Models" layer: Ads and short films, tea
 - **Official site**: higgsfield.ai
 - **Last checked**: 2026-12-19
 
-[Visit official site ↗](https://higgsfield.ai?fpr=zhe-e39986) [Compare per-second cost →](https://aividcost.com/en/pricing)
+[higgsfield.ai ↗](https://higgsfield.ai?fpr=zhe-e39986) [Compare per-second cost →](https://aividcost.com/en/pricing)
 
 ## Same category
 

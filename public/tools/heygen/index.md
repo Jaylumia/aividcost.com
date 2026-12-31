@@ -43,7 +43,7 @@ HeyGen 属于「单点补位工具」一类，适合：口播、出海投放、�
 
 ## 同类对比
 
-[全部单点补位工具 →](https://aividcost.com/category/specialized)
+[AKOOL](https://aividcost.com/tools/akool/) [全部单点补位工具 →](https://aividcost.com/category/specialized)
 
 ## 常见问题
 

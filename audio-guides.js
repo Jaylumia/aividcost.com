@@ -7,6 +7,13 @@ const CHECKED = "Dec 21, 2026";
 
 const a = (href, label, ext) => `<a href="${href}"${ext ? ' target="_blank" rel="noopener"' : ""}>${label}</a>`;
 const tool = (slug, label) => a(`/en/tools/${slug}/`, label);
+/* 已获批联盟外链统一从 data.js 读取，正文仅展示干净官方域名 */
+const SITES = (global.window && global.window.SITES) || [];
+function affCta(name) {
+  const s = SITES.find(x => x.n === name);
+  if (!s || !s.affUrl) return "";
+  return `<a href="${s.affUrl}" target="_blank" rel="noopener nofollow sponsored">${s.u} ↗</a>`;
+}
 const guide = (path, label) => a(`/${String(path).replace(/^\/+|\/+$/g, "")}/`, label);
 const tbl = (head, rows) => `<div class="tbl-wrap" style="overflow-x:auto;margin:8px 0 12px"><table><thead><tr>${head.map(h => `<th>${h}</th>`).join("")}</tr></thead><tbody>${rows.map(r => `<tr>${r.map((c, i) => i === 0 ? `<td><b>${c}</b></td>` : `<td>${c}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
 const ul = arr => `<ul style="margin:8px 0;padding-left:18px;line-height:1.8">${arr.map(x => `<li>${x}</li>`).join("")}</ul>`;
@@ -111,6 +118,7 @@ const GUIDES = [
   /* ------------------------------------------------------------------ 2. Cheapest TTS API */
   {
     key: "tts-api",
+    partner: "Fish Audio",
     path: "en/pricing/tts-api/index.html",
     crumb: "Cheapest TTS API",
     title: "Cheapest TTS API 2026: Cost per 1,000 Characters | aividcost",
@@ -202,6 +210,7 @@ const GUIDES = [
   /* ------------------------------------------------------------------ 3. AI music pricing */
   {
     key: "ai-music",
+    partner: "Vocuno",
     path: "en/pricing/ai-music/index.html",
     crumb: "AI music pricing",
     title: "AI Music Generator Pricing 2026: Plans & Downloads | aividcost",
@@ -337,6 +346,7 @@ const GUIDES = [
   /* ------------------------------------------------------------------ 4. ElevenLabs alternatives */
   {
     key: "elevenlabs-alternatives",
+    partner: "Fish Audio",
     path: "en/alternatives/elevenlabs/index.html",
     crumb: "ElevenLabs alternatives",
     title: "ElevenLabs Alternatives 2026: Cheaper TTS & Voice Cloning | aividcost",
@@ -442,6 +452,7 @@ const GUIDES = [
   /* ------------------------------------------------------------------ 5. Suno alternatives */
   {
     key: "suno-alternatives",
+    partner: "Vocuno",
     path: "en/alternatives/suno/index.html",
     crumb: "Suno alternatives",
     title: "Suno Alternatives 2026: Mureka & Download Limits | aividcost",
@@ -548,6 +559,7 @@ const GUIDES = [
   /* ------------------------------------------------------------------ 6. Udio alternatives */
   {
     key: "udio-alternatives",
+    partner: "Vocuno",
     path: "en/alternatives/udio/index.html",
     crumb: "Udio alternatives",
     title: "Udio Alternatives 2026: Export-Safe Music Tools | aividcost",
@@ -651,6 +663,9 @@ function renderGuide(g) {
   const sections = g.sections.map(s => `<section id="${s.id}"><h2>${s.title}</h2>${s.html}</section>`).join("\n");
   const faq = `<section id="faq"><h2>FAQ</h2><div class="faq">${g.faq.map(([q, ans]) => `<details><summary>${q}</summary><p>${ans}</p></details>`).join("")}</div></section>`;
   const sources = `<section id="sources"><h2>Official pricing pages &amp; sources</h2><ul style="margin:8px 0;padding-left:18px;line-height:1.8">${g.sources.map(([name, url, noteText]) => `<li>${a(url, name, true)} — ${noteText}</li>`).join("")}</ul>${SOURCES_FOOT}</section>`;
+  const partnerSec = g.partner && affCta(g.partner)
+    ? `<section id="partner-route"><h2>Official route</h2><p><b>${g.partner}:</b> ${affCta(g.partner)} <span class="tag">Sponsored</span> — official pricing and signup, at no extra cost to you.</p></section>`
+    : "";
   const related = `<section><h2>Related guides</h2><div class="rel">${g.related.map(([href, label]) => `<a href="/${href}">${label}</a>`).join("")}</div><div class="note" style="margin-top:12px"><b>Last checked: ${CHECKED}.</b> This page is part of aividcost's audio pricing series. FX baseline for reference only: 1 USD = 6.7 CNY; AIVA EUR figures use a reference 1 EUR ≈ 1.08 USD. Nothing here is purchase advice — confirm current prices and licence terms on the official sites.</div></section>`;
   return `<nav class="crumb"><a href="/en/">Home</a> / <a href="${(g.key === "elevenlabs-pricing" || g.key === "tts-api" || g.key === "ai-music") ? "/en/pricing" : "/en/#guides"}">${(g.key === "elevenlabs-pricing" || g.key === "tts-api" || g.key === "ai-music") ? "Pricing" : "Guides"}</a> / <span>${g.crumb}</span></nav>
 <header class="hero">
@@ -661,6 +676,7 @@ function renderGuide(g) {
 ${sections}
 ${faq}
 ${sources}
+${partnerSec}
 ${related}`;
 }
 

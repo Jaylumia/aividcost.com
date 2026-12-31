@@ -3,6 +3,76 @@
  * 被 build-detail.js 读取：window.DETAIL_PRICING[工具名][lang]。
  */
 window.DETAIL_PRICING = {
+  "AKOOL": {
+    zh: {
+      title: "AKOOL 价格 2026：$12/月起、积分与商用门槛｜aividcost",
+      h1: "AKOOL 价格与商用授权（2026）：席位、积分、API 与免费水印",
+      desc: "AKOOL 按席位计费：Starter $12/席位/月、Pro 年付 $21、Pro Max 年付 $41.30 解锁 API、Business 年付 $174.30 起含商用授权；Free 档全屏水印且无商用。免费额度、155+ 语种翻译与多模型覆盖一并核对。",
+      lead: "AKOOL 是数字人、换脸与 155+ 语种口型同步翻译工作台，并接入 Seedance 2.6 / 2.6 Flash、Kling 4.5 Preview、PixVerse V6/V7、Wan 3.0、MAGI-2 等模型。所有付费档按席位计费：Starter $12/席位/月（200 积分，1080p，去水印）起步；API 需 Pro Max（年付 $41.30/席位/月）；商用授权自 Business（年付 $174.30/席位/月）起步。Free $0 档带全屏水印、慢速队列，无商用、无 API。核对日期 2026-12-30。",
+      extraHtml: `
+<section id="pricing">
+<h2>AKOOL 阶梯定价（美元 / 席位 / 月）</h2>
+<div style="overflow-x:auto"><table><thead><tr><th>档位</th><th class="num">月付</th><th class="num">年付折合</th><th class="num">积分</th><th>清晰度与能力</th><th>API / 商用</th></tr></thead><tbody>
+<tr><td><b>Free</b></td><td class="num">$0</td><td class="num">$0</td><td class="num">按免费配额</td><td>720p 10 分钟；实时数字人 / 换脸各 5 分钟；TTS 总计限 5 次；全屏水印、慢速队列</td><td>无商用、无 API</td></tr>
+<tr><td><b>Starter</b></td><td class="num">$12 / 席位 / 月</td><td class="num">$12 / 席位 / 月</td><td class="num">200</td><td>1080p；去水印</td><td>无 API；商用范围以官网条款为准</td></tr>
+<tr><td><b>Pro</b></td><td class="num">$30 / 席位 / 月</td><td class="num">$21 / 席位 / 月</td><td class="num">600</td><td>4K；部分模型支持 Unlimited Mode</td><td>无 API；商用范围以官网条款为准</td></tr>
+<tr><td><b>Pro Max</b></td><td class="num">$59 / 席位 / 月</td><td class="num">$41.30 / 席位 / 月</td><td class="num">1,200</td><td>8K；解锁 API</td><td>API 自此档解锁</td></tr>
+<tr><td><b>Business</b></td><td class="num">$249 / 席位 / 月</td><td class="num">$174.30 / 席位 / 月</td><td class="num">6,000</td><td>16K；团队席位</td><td>商业授权自此档起步</td></tr>
+<tr><td><b>Enterprise</b></td><td class="num" colspan="2">定制报价</td><td class="num">按合同</td><td>定制配额与部署</td><td>积分永不过期</td></tr>
+</tbody></table></div>
+<div class="note">核对于 2026-12-30。官方定价页：<a href="https://akool.com/zh-cn/pricing" target="_blank" rel="noopener">akool.com/zh-cn/pricing</a>（英文：<a href="https://akool.com/pricing" target="_blank" rel="noopener">akool.com/pricing</a>）。所有价格为美元按席位计费，未做人民币折算；商业授权范围请以上线前官网条款为准。</div>
+</section>
+<section id="capabilities">
+<h2>支持模型与核心能力</h2>
+<table><tbody>
+<tr><td><b>数字人</b></td><td>实时数字人（Realtime Avatar）与工作室数字人（Studio Avatar），支持口播、脚本驱动与多语种配音</td></tr>
+<tr><td><b>换脸</b></td><td>图片 / 视频换脸，用于广告与本地化素材替换；需取得肖像授权</td></tr>
+<tr><td><b>翻译与配音</b></td><td>155+ 语种口型同步翻译（lip-sync dubbing）与 TTS</td></tr>
+<tr><td><b>多模型工作台</b></td><td>Seedance 2.6 / 2.6 Flash、Kling 4.5 Preview、PixVerse V6/V7、Wan 3.0、MAGI-2 等模型统一按积分结算</td></tr>
+</tbody></table>
+</section>`,
+      faq: [
+        ["AKOOL 免费版有水印吗？", "有：Free $0 档为全屏水印，并限制为慢速队列、720p 10 分钟、实时数字人 / 换脸各 5 分钟、TTS 总计 5 次；无商用授权、无 API。去水印需从 Starter $12/席位/月起。"],
+        ["AKOOL 的商用授权从哪一档开始？", "官方商用授权自 Business 档起步：年付 $174.30/席位/月（月付 $249/席位/月，6,000 积分，16K）。Starter / Pro / Pro Max 的商用范围请以官网最新条款为准，发布前务必核对。"],
+        ["AKOOL API 在哪一档解锁？", "Pro Max 档解锁 API：年付 $41.30/席位/月（月付 $59，1,200 积分，8K）。Free、Starter 与 Pro 均无 API 访问。"],
+        ["AKOOL 是按席位还是按账号计费？", "所有付费档均按席位（seat）计费，积分随档位附赠；团队增加成员需购买额外席位。Enterprise 为定制报价，积分永不过期。核对于 2026-12-30。"]
+      ]
+    },
+    en: {
+      title: "AKOOL Pricing 2026: From $12/mo, Credits & License | aividcost",
+      h1: "AKOOL Pricing (2026): Per-Seat Tiers, Credits, API & Commercial License",
+      desc: "AKOOL bills per seat: Starter $12, Pro $21 annual, Pro Max $41.30 annual (API), Business $174.30 annual (commercial licence); Free is watermarked.",
+      lead: "AKOOL is an avatar, face-swap and 155+ language lip-sync dubbing workspace that also aggregates Seedance 2.6 / 2.6 Flash, Kling 4.5 Preview, PixVerse V6/V7, Wan 3.0 and MAGI-2. Every paid tier is priced per seat: Starter starts at $12/seat/mo (200 credits, 1080p, watermark removed); API access unlocks at Pro Max ($41.30/seat/mo annual); the commercial licence starts at Business ($174.30/seat/mo annual). The $0 Free tier carries a full-screen watermark, slow queue, no commercial use and no API. Checked 2026-12-30.",
+      extraHtml: `
+<section id="pricing">
+<h2>AKOOL tiers (USD per seat / month)</h2>
+<div style="overflow-x:auto"><table><thead><tr><th>Tier</th><th class="num">Monthly</th><th class="num">Annual equiv.</th><th class="num">Credits</th><th>Resolution &amp; features</th><th>API / commercial</th></tr></thead><tbody>
+<tr><td><b>Free</b></td><td class="num">$0</td><td class="num">$0</td><td class="num">Free quota</td><td>720p 10 min; 5 min each realtime avatar / face swap; 5 TTS runs total; full-screen watermark, slow queue</td><td>No commercial use, no API</td></tr>
+<tr><td><b>Starter</b></td><td class="num">$12 / seat / mo</td><td class="num">$12 / seat / mo</td><td class="num">200</td><td>1080p; watermark removed</td><td>No API; commercial scope per official terms</td></tr>
+<tr><td><b>Pro</b></td><td class="num">$30 / seat / mo</td><td class="num">$21 / seat / mo</td><td class="num">600</td><td>4K; Unlimited Mode on selected models</td><td>No API; commercial scope per official terms</td></tr>
+<tr><td><b>Pro Max</b></td><td class="num">$59 / seat / mo</td><td class="num">$41.30 / seat / mo</td><td class="num">1,200</td><td>8K; API unlocked</td><td>API access starts here</td></tr>
+<tr><td><b>Business</b></td><td class="num">$249 / seat / mo</td><td class="num">$174.30 / seat / mo</td><td class="num">6,000</td><td>16K; team seats</td><td>Commercial licence starts here</td></tr>
+<tr><td><b>Enterprise</b></td><td class="num" colspan="2">Custom quote</td><td class="num">By contract</td><td>Custom quota and deployment</td><td>Credits never expire</td></tr>
+</tbody></table></div>
+<div class="note">Checked 2026-12-30. Official pricing: <a href="https://akool.com/pricing" target="_blank" rel="noopener">akool.com/pricing</a> (Chinese interface: <a href="https://akool.com/zh-cn/pricing" target="_blank" rel="noopener">akool.com/zh-cn/pricing</a>). All figures are USD per seat; no CNY conversion is applied here. Confirm commercial rights on the official terms before publishing.</div>
+</section>
+<section id="capabilities">
+<h2>Models and capabilities</h2>
+<table><tbody>
+<tr><td><b>Avatars</b></td><td>Realtime Avatar and Studio Avatar for script-led presenter videos and multilingual delivery</td></tr>
+<tr><td><b>Face swap</b></td><td>Image and video face swap for ad localisation and replacement shots; obtain portrait consent first</td></tr>
+<tr><td><b>Translation</b></td><td>155+ language lip-sync dubbing and TTS</td></tr>
+<tr><td><b>Multi-model workspace</b></td><td>Seedance 2.6 / 2.6 Flash, Kling 4.5 Preview, PixVerse V6/V7, Wan 3.0, MAGI-2 on one credit ledger</td></tr>
+</tbody></table>
+</section>`,
+      faq: [
+        ["Does the AKOOL free tier have a watermark?", "Yes. The $0 Free tier applies a full-screen watermark and limits usage to a slow queue, 720p 10 minutes, 5 minutes each for realtime avatars and face swap, and 5 TTS runs total. It has no commercial licence and no API. Watermark removal starts at Starter, $12/seat/mo."],
+        ["Which AKOOL tier includes a commercial licence?", "The official commercial licence starts at Business: $174.30/seat/mo billed annually ($249/seat/mo monthly, 6,000 credits, 16K). Check the official terms for commercial scope on Starter, Pro and Pro Max before publishing."],
+        ["Which AKOOL tier unlocks the API?", "Pro Max unlocks API access: $41.30/seat/mo annual ($59/seat/mo monthly, 1,200 credits, 8K). Free, Starter and Pro have no API access."],
+        ["Does AKOOL charge per seat or per account?", "Every paid tier is billed per seat with an included credit allowance; adding team members requires additional seats. Enterprise is a custom quote with credits that never expire. Checked 2026-12-30."]
+      ]
+    }
+  },
   "通义万相": {
     zh: {
       title: "通义万相 Wan 3.0 & HappyWan API 价格（2026）：单秒成本与区域差价｜aividcost",

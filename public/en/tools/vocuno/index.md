@@ -39,7 +39,7 @@ Vocuno sits in the "Audio & Music" layer: Creators comparing multiple music mode
 - **Official site**: vocuno.com
 - **Last checked**: 2026-12-21
 
-[Visit official site ↗](https://vocuno.com) [Compare per-second cost →](https://aividcost.com/en/pricing)
+[vocuno.com ↗](https://vocuno.com/?via=partners) [Compare per-second cost →](https://aividcost.com/en/pricing)
 
 ## Same category
 

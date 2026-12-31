@@ -344,6 +344,7 @@ const GUIDES = [
             [`${aff("Creatify", "Creatify")}`, "Free 10 credits/mo; Starter $15/mo (annual ~$10); Pro $55; Ultra $95; Business from $195", "~5 credits per 15s ad = 2 ads on Free; lowest paid entry at $15/mo", "Single seat on Starter/Pro; team seats on Business", "Templates + product URL variants; multi-platform ad manager", "Yes — product URL to talking-head ad", "Free monthly credits (10 credits/mo)"],
             [`${tool("heygen", "HeyGen")}`, "Creator $29/mo (600 credits); Pro $49 (1,000); Business $149 (1,500 + $20/extra seat); annual = 2 months free", "Credit-metered by avatar/lip-sync length; Pro unlocks Seedance 2.5, Veo 3.1 and 4K", "Business adds paid seats at $20/seat", "Avatar and script variations; strong 175+ language translation", "No — avatar/avatar-clone workflow", "Free web generation (3 watermarked videos/mo, ≤1 min)"],
             ["Arcads", "Starter $110/mo (annual $88); Creator $220/mo; Pro/custom tiers", "~10 ads on Starter ≈ $11/ad at annual billing; Creator adds Workflows batch variants", "Team-oriented; seats by plan (confirm in app)", "Strongest batch hook/actor/angle testing on Creator+", "No — actor-led scripts and product showcases", "Trial only (72-hour trial, 1,000 credits; no permanent free tier)"],
+            [`${aff("AKOOL", "AKOOL")}`, "Starter $12/seat/mo (200 credits, 1080p); Pro $30 ($21 annual, 4K); Pro Max $59 ($41.30 annual, 8K, API); Business $249 ($174.30 annual, commercial licence)", "Seat + credit metered; avatar/face-swap and 155+ language lip-sync dubbing for localised ad variants", "All paid tiers per seat", "Avatar, face swap and multi-model (Seedance 2.6, Kling 4.5, Wan 3.0, MAGI-2) variants", "No — avatar and face-swap workflow", "Free web generation ($0 tier, full-screen watermark, slow queue, no commercial use, no API)"],
             [`${aff("OpusClip", "OpusClip")}`, "Free tier; paid plans from ~$15/mo", "Not a generator — repurposes long videos into short ad cuts", "1 seat on entry plans", "Auto clip + caption variants from one source", "No — link/video-to-clips", "Free web generation (limited monthly minutes)"]
           ], 1200) +
           note(`Cost-per-ad figures use each vendor's published credit or plan allowance; Arcads currently displays some plan prices in-app, so confirm the live Starter/Creator tiers before purchase. Prices and limits checked ${CHECKED}.`)
@@ -411,6 +412,7 @@ const GUIDES = [
       ["Creatify pricing", "https://creatify.ai/pricing", "Free 10 credits, Starter $15/mo, Pro $55/mo, ~5 credits per 15s ad"],
       ["HeyGen pricing", "https://www.heygen.com/pricing", "Creator $29, Pro $49, Business $149 + $20/seat"],
       ["Arcads pricing", "https://www.arcads.ai/pricing", "Starter / Creator tiers and 72-hour trial"],
+      ["AKOOL pricing", "https://akool.com/pricing", "Per-seat Starter $12, Pro $30 ($21 annual), Pro Max $59 ($41.30 annual, API), Business $249 ($174.30 annual, commercial licence)"],
       ["OpusClip pricing", "https://www.opus.pro/pricing", "Free tier and short-form repurposing plans"]
     ],
     related: [
@@ -419,6 +421,7 @@ const GUIDES = [
       ["en/pricing/tts-api/", "Cheapest TTS API comparison"],
       ["en/tools/creatify/", "Creatify tool profile"],
       ["en/tools/heygen/", "HeyGen tool profile"],
+      ["en/tools/akool/", "AKOOL tool profile"],
       ["en/pricing", "Full AI video pricing table"]
     ]
   },

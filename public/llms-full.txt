@@ -1,6 +1,6 @@
 # aividcost — full Markdown bundle
 
-All 128 pages. Canonical HTML stays at the same paths without the .md suffix; send Accept: text/markdown to any page URL for its mirror.
+All 130 pages. Canonical HTML stays at the same paths without the .md suffix; send Accept: text/markdown to any page URL for its mirror.
 
 <!-- page: /about -->
 
@@ -15,7 +15,7 @@ checked: 2026-12-19
 
 我们收录什么、怎么核验
 
-aividcost 收录 AI 视频与音频创作平台，共六类 92 家：视频生成模型、一站式 AI 剧 / 漫剧平台、工业级流水线、轻量成片、单点工具、AI 音频与音乐。发行与分账平台不予收录。
+aividcost 收录 AI 视频与音频创作平台，共六类 93 家：视频生成模型、一站式 AI 剧 / 漫剧平台、工业级流水线、轻量成片、单点工具、AI 音频与音乐。发行与分账平台不予收录。
 
 仅收录可核验的信息：链接状态分三态（已核验 / 未检测 / 待核验），价格标注核对日期，每页写明「不适合谁」。不售卖排名，不接受付费修改评价。
 
@@ -190,7 +190,7 @@ checked: 2026-12-19
 
 ## 相关阅读
 
-[全部 92 个平台 →](https://aividcost.com/) [价格对照 →](https://aividcost.com/pricing) [Seedance 专题 →](https://aividcost.com/seedance/) [三套工作流 →](https://aividcost.com/workflows/free-stack)
+[全部 93 个平台 →](https://aividcost.com/) [价格对照 →](https://aividcost.com/pricing) [Seedance 专题 →](https://aividcost.com/seedance/) [三套工作流 →](https://aividcost.com/workflows/free-stack)
 
 - **独立人工核验**: 价格与免费额度按官网公开页逐项核对，链接分「已核验 / 未检测 / 待核验」三态，不售卖排名。
 - **更新节奏**: Seedance 2.6 / 3.0 等版本变动 24 小时内更新；价格核对日期标注在每张卡片与价格页。
@@ -219,6 +219,23 @@ checked: 2026-12-19
 # AI 音频与音乐
 
 AI 音乐、人声歌曲、配音与声音克隆。共 **20** 个平台，按收录顺序排列。
+
+### Vocuno — Vocuno · $15/月起（年付）
+- 能力标签: 音乐聚合 / 多模型
+- 擅长: 多模型音乐聚合，一次订阅调用 Suno 等
+- 避坑: Starter 4,000 积分约 160 首 Suno；Pro $49/月（年付 $34，含 WAV）、Studio $99/月（年付 $69）；无免费档，订阅前先确认模型与商用条款
+- 定价: Starter 4,000 积分（约 160 首 Suno），年付 $15/月 / Pro $49/月（年付 $34，含 WAV） · Studio $99/月（年付 $69） / 月付价 $19/月起
+- 免费额度: 无免费档
+- 链接: [完整评测与算账](https://aividcost.com/tools/vocuno/) · [vocuno.com](https://vocuno.com/?via=partners)
+
+### Fish Audio — Fish Audio · $11/月起（年付）
+- 官网新人: Free 8,000 积分（约 7 分钟）
+- 能力标签: 配音克隆 / API / 免费额度
+- 擅长: 声音克隆与多语言 TTS，API 按字节约计费
+- 避坑: Free 8k 积分约 7 分钟；Plus $15/月（年付 $11，约 200 分钟）、Pro $100/月（年付 $75，约 1,620 分钟）；API s2-pro $15/M UTF-8 bytes，中文每字 3 字节，同字数约比英文贵 3 倍；s1 将于 2026-12-31 停用
+- 定价: Free：8,000 积分（约 7 分钟） / Plus $15/月（年付 $11，约 200 分钟） · Pro $100/月（年付 $75，约 1,620 分钟） / API s2-pro：$15 / M UTF-8 bytes（s1 于 2026-12-31 停用）
+- 免费额度: Free：8,000 积分，约 7 分钟
+- 链接: [完整评测与算账](https://aividcost.com/tools/fish-audio/) · [fish.audio](https://fish.audio/?fpr=2zt6ye)
 
 ### 海绵音乐 — 字节跳动 / 抖音 · 免费（商用需授权）
 - 官网新人: 网页版免费使用（商用需授权）
@@ -330,23 +347,6 @@ AI 音乐、人声歌曲、配音与声音克隆。共 **20** 个平台，按收
 - 免费额度: 无永久免费档
 - 链接: [完整评测与算账](https://aividcost.com/tools/minimax-music/) · [minimax.io](https://minimax.io)
 
-### Vocuno — Vocuno · $15/月起（年付）
-- 能力标签: 音乐聚合 / 多模型
-- 擅长: 多模型音乐聚合，一次订阅调用 Suno 等
-- 避坑: Starter 4,000 积分约 160 首 Suno；Pro $49/月（年付 $34，含 WAV）、Studio $99/月（年付 $69）；无免费档，订阅前先确认模型与商用条款
-- 定价: Starter 4,000 积分（约 160 首 Suno），年付 $15/月 / Pro $49/月（年付 $34，含 WAV） · Studio $99/月（年付 $69） / 月付价 $19/月起
-- 免费额度: 无免费档
-- 链接: [完整评测与算账](https://aividcost.com/tools/vocuno/) · [vocuno.com](https://vocuno.com)
-
-### Fish Audio — Fish Audio · $11/月起（年付）
-- 官网新人: Free 8,000 积分（约 7 分钟）
-- 能力标签: 配音克隆 / API / 免费额度
-- 擅长: 声音克隆与多语言 TTS，API 按字节约计费
-- 避坑: Free 8k 积分约 7 分钟；Plus $15/月（年付 $11，约 200 分钟）、Pro $100/月（年付 $75，约 1,620 分钟）；API s2-pro $15/M UTF-8 bytes，中文每字 3 字节，同字数约比英文贵 3 倍；s1 将于 2026-12-31 停用
-- 定价: Free：8,000 积分（约 7 分钟） / Plus $15/月（年付 $11，约 200 分钟） · Pro $100/月（年付 $75，约 1,620 分钟） / API s2-pro：$15 / M UTF-8 bytes（s1 于 2026-12-31 停用）
-- 免费额度: Free：8,000 积分，约 7 分钟
-- 链接: [完整评测与算账](https://aividcost.com/tools/fish-audio/) · [fish.audio](https://fish.audio)
-
 ### Cartesia — Cartesia · $5/月起
 - 官网新人: Free 20,000 积分（约 27 分钟，非商用）
 - 能力标签: 实时语音 / API / 免费额度
@@ -393,7 +393,7 @@ AI 音乐、人声歌曲、配音与声音克隆。共 **20** 个平台，按收
 
 ## 相关阅读
 
-[全部 92 个平台 →](https://aividcost.com/) [价格对照 →](https://aividcost.com/pricing) [Seedance 专题 →](https://aividcost.com/seedance/) [三套工作流 →](https://aividcost.com/workflows/free-stack)
+[全部 93 个平台 →](https://aividcost.com/) [价格对照 →](https://aividcost.com/pricing) [Seedance 专题 →](https://aividcost.com/seedance/) [三套工作流 →](https://aividcost.com/workflows/free-stack)
 
 - **独立人工核验**: 价格与免费额度按官网公开页逐项核对，链接分「已核验 / 未检测 / 待核验」三态，不售卖排名。
 - **更新节奏**: Seedance 2.6 / 3.0 等版本变动 24 小时内更新；价格核对日期标注在每张卡片与价格页。
@@ -494,7 +494,7 @@ checked: 2026-12-19
 
 ## 相关阅读
 
-[全部 92 个平台 →](https://aividcost.com/) [价格对照 →](https://aividcost.com/pricing) [Seedance 专题 →](https://aividcost.com/seedance/) [三套工作流 →](https://aividcost.com/workflows/free-stack)
+[全部 93 个平台 →](https://aividcost.com/) [价格对照 →](https://aividcost.com/pricing) [Seedance 专题 →](https://aividcost.com/seedance/) [三套工作流 →](https://aividcost.com/workflows/free-stack)
 
 - **独立人工核验**: 价格与免费额度按官网公开页逐项核对，链接分「已核验 / 未检测 / 待核验」三态，不售卖排名。
 - **更新节奏**: Seedance 2.6 / 3.0 等版本变动 24 小时内更新；价格核对日期标注在每张卡片与价格页。
@@ -761,7 +761,7 @@ checked: 2026-12-19
 
 ## 相关阅读
 
-[全部 92 个平台 →](https://aividcost.com/) [价格对照 →](https://aividcost.com/pricing) [Seedance 专题 →](https://aividcost.com/seedance/) [三套工作流 →](https://aividcost.com/workflows/free-stack)
+[全部 93 个平台 →](https://aividcost.com/) [价格对照 →](https://aividcost.com/pricing) [Seedance 专题 →](https://aividcost.com/seedance/) [三套工作流 →](https://aividcost.com/workflows/free-stack)
 
 - **独立人工核验**: 价格与免费额度按官网公开页逐项核对，链接分「已核验 / 未检测 / 待核验」三态，不售卖排名。
 - **更新节奏**: Seedance 2.6 / 3.0 等版本变动 24 小时内更新；价格核对日期标注在每张卡片与价格页。
@@ -826,7 +826,7 @@ checked: 2026-12-19
 
 ## 相关阅读
 
-[全部 92 个平台 →](https://aividcost.com/) [价格对照 →](https://aividcost.com/pricing) [Seedance 专题 →](https://aividcost.com/seedance/) [三套工作流 →](https://aividcost.com/workflows/free-stack)
+[全部 93 个平台 →](https://aividcost.com/) [价格对照 →](https://aividcost.com/pricing) [Seedance 专题 →](https://aividcost.com/seedance/) [三套工作流 →](https://aividcost.com/workflows/free-stack)
 
 - **独立人工核验**: 价格与免费额度按官网公开页逐项核对，链接分「已核验 / 未检测 / 待核验」三态，不售卖排名。
 - **更新节奏**: Seedance 2.6 / 3.0 等版本变动 24 小时内更新；价格核对日期标注在每张卡片与价格页。
@@ -846,7 +846,7 @@ checked: 2026-12-19
 <!-- page: /category/specialized -->
 
 ---
-title: "单点补位工具：11 个平台收录与选型｜aividcost"
+title: "单点补位工具：12 个平台收录与选型｜aividcost"
 canonical: https://aividcost.com/category/specialized
 lang: zh-CN
 checked: 2026-12-19
@@ -854,7 +854,7 @@ checked: 2026-12-19
 
 # 单点补位工具
 
-解决单一环节的补位工具。共 **11** 个平台，按收录顺序排列。
+解决单一环节的补位工具。共 **12** 个平台，按收录顺序排列。
 
 ### OpusClip — OpusClip · $15/月起
 - 官网新人: Free：每月 60 积分（带水印，3 天后不可导出）
@@ -864,6 +864,15 @@ checked: 2026-12-19
 - 定价: Free 60 积分/月（带水印，3 天后不可导出） · Starter $15/月（150 积分，仅月付） / Pro $29/月（年付折合 $14.50/月，300 积分可结转 2 个月） · Business 定制
 - 免费额度: Free：每月 60 积分（带水印）
 - 链接: [完整评测与算账](https://aividcost.com/pricing) · [opus.pro](https://opus.pro/?via=zhe)
+
+### AKOOL — AKOOL · $12/席位/月起
+- 官网新人: Free：$0 免费档（全屏水印、慢速队列、720p 10 分钟、实时数字人/换脸各 5 分钟、TTS 总计限 5 次，无商用、无 API）
+- 能力标签: 数字人 / 换脸 / 免费额度
+- 擅长: 数字人 / 换脸 / 155+ 语种翻译 / 多模型
+- 避坑: 免费档全屏水印、慢速队列且无商用与 API；商用授权自 Business 档起步；所有付费档均按席位计费，API 自 Pro Max 档解锁
+- 定价: Free：$0（全屏水印、慢速队列、720p 10 分钟、实时数字人/换脸各 5 分钟、TTS 总计 5 次，无商用、无 API） / Starter $12/席位/月（200 积分，1080p，去水印） / Pro $30/席位/月（年付 $21，600 积分，4K，部分模型 Unlimited Mode） / Pro Max $59/席位/月（年付 $41.30，1,200 积分，8K，解锁 API） / Business $249/席位/月（年付 $174.30，6,000 积分，16K，商用授权自此档起步） / Enterprise 定制（积分永不过期）
+- 免费额度: Free web generation：$0 免费档（全屏水印、慢速队列、无商用、无 API）
+- 链接: [完整评测与算账](https://aividcost.com/tools/akool/) · [akool.com](https://akool.com/?via=zhe)
 
 ### RunningHub — 海马云 · 按算力
 - 官网新人: 注册赠送算力
@@ -946,7 +955,7 @@ checked: 2026-12-19
 
 ## 相关阅读
 
-[全部 92 个平台 →](https://aividcost.com/) [价格对照 →](https://aividcost.com/pricing) [Seedance 专题 →](https://aividcost.com/seedance/) [三套工作流 →](https://aividcost.com/workflows/free-stack)
+[全部 93 个平台 →](https://aividcost.com/) [价格对照 →](https://aividcost.com/pricing) [Seedance 专题 →](https://aividcost.com/seedance/) [三套工作流 →](https://aividcost.com/workflows/free-stack)
 
 - **独立人工核验**: 价格与免费额度按官网公开页逐项核对，链接分「已核验 / 未检测 / 待核验」三态，不售卖排名。
 - **更新节奏**: Seedance 2.6 / 3.0 等版本变动 24 小时内更新；价格核对日期标注在每张卡片与价格页。
@@ -1044,7 +1053,7 @@ checked: 2026-12-19
 
 What we list and how we verify
 
-aividcost lists AI video and audio creation platforms — 92 tools across six layers: video models, all-in-one drama platforms, industrial pipelines, lightweight generators, single-step tools, and AI audio and music. Distribution and revenue-share platforms are deliberately excluded.
+aividcost lists AI video and audio creation platforms — 93 tools across six layers: video models, all-in-one drama platforms, industrial pipelines, lightweight generators, single-step tools, and AI audio and music. Distribution and revenue-share platforms are deliberately excluded.
 
 We only claim what we can check: three-state links (verified / unchecked / pending), prices stamped with a check date, and an explicit not-for line on every page. We never sell ranking.
 
@@ -1189,6 +1198,10 @@ Score by cost per minute: Fish Audio Plus ($11 annual / $15 monthly, ~200 min) o
 - [Murf AI — Pricing](https://murf.ai/pricing) — Creator $19/mo ($228/yr, 24 h/yr); API $0.01–$0.03/1k chars
 
 **Last checked: Dec 21, 2026.** Figures may change; verify on the official pricing pages linked above before purchasing.
+
+## Official route
+
+**Fish Audio:** [fish.audio ↗](https://fish.audio/?fpr=2zt6ye) Sponsored — official pricing and signup, at no extra cost to you.
 
 ## Related guides
 
@@ -1660,6 +1673,10 @@ No. Suno Free is non-commercial and limited to 7 trial downloads; commercial use
 
 **Last checked: Dec 21, 2026.** Figures may change; verify on the official pricing pages linked above before purchasing.
 
+## Official route
+
+**Vocuno:** [vocuno.com ↗](https://vocuno.com/?via=partners) Sponsored — official pricing and signup, at no extra cost to you.
+
 ## Related guides
 
 [AI music generator pricing](https://aividcost.com/en/pricing/ai-music/) [Udio alternatives](https://aividcost.com/en/alternatives/udio/) [Suno profile](https://aividcost.com/en/tools/suno/) [Mureka profile](https://aividcost.com/en/tools/mureka/) [Vocuno profile](https://aividcost.com/en/tools/vocuno/)
@@ -1791,6 +1808,10 @@ That depends on the terms in force when you generated it and on Udio's transitio
 - [ElevenLabs — API pricing](https://elevenlabs.io/pricing/api) — Music $0.15/min; commercial use on Starter+
 
 **Last checked: Dec 21, 2026.** Figures may change; verify on the official pricing pages linked above before purchasing.
+
+## Official route
+
+**Vocuno:** [vocuno.com ↗](https://vocuno.com/?via=partners) Sponsored — official pricing and signup, at no extra cost to you.
 
 ## Related guides
 
@@ -1949,7 +1970,7 @@ End-to-end workspaces from script to finished episode. **19** tools in this laye
 
 ## Keep reading
 
-[All 92 tools →](https://aividcost.com/en/) [Pricing comparison →](https://aividcost.com/en/pricing) [Seedance hub →](https://aividcost.com/en/seedance/) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack)
+[All 93 tools →](https://aividcost.com/en/) [Pricing comparison →](https://aividcost.com/en/pricing) [Seedance hub →](https://aividcost.com/en/seedance/) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack)
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.
@@ -1978,6 +1999,23 @@ checked: 2026-12-19
 # Audio & Music
 
 AI music, vocals, voiceover, TTS and voice cloning. **20** tools in this layer.
+
+### Vocuno — Vocuno · From $15/mo (annual)
+- Tags: Music Aggregator / Multi-model
+- Strength: Multi-model music aggregation with one subscription
+- Watch out: Starter 4,000 credits ≈160 Suno tracks; Pro $49/mo (annual $34, WAV included), Studio $99/mo (annual $69); no free tier — confirm the model list and licence terms before subscribing
+- Pricing: Starter 4,000 credits (~160 Suno tracks), annual $15/mo / Pro $49/mo (annual $34, WAV included) · Studio $99/mo (annual $69) / Monthly from $19/mo
+- Free tier: No free tier
+- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/vocuno/) · [vocuno.com](https://vocuno.com/?via=partners)
+
+### Fish Audio — Fish Audio · From $11/mo (annual)
+- Site Perk: Free: 8,000 credits (~7 min)
+- Tags: TTS & Clone / API / Free tier
+- Strength: Voice cloning and multilingual TTS with byte-metered API
+- Watch out: Free 8k credits ≈7 minutes; Plus $15/mo (annual $11, ~200 min), Pro $100/mo (annual $75, ~1,620 min); API s2-pro bills $15 per M UTF-8 bytes — Chinese is 3 bytes/char, roughly 3× English cost per character; s1 retires Dec 31, 2026
+- Pricing: Free: 8,000 credits (~7 min) / Plus $15/mo (annual $11, ~200 min) · Pro $100/mo (annual $75, ~1,620 min) / API s2-pro: $15 per M UTF-8 bytes (s1 retires Dec 31, 2026)
+- Free tier: Free: 8,000 credits, ~7 min
+- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/fish-audio/) · [fish.audio](https://fish.audio/?fpr=2zt6ye)
 
 ### ElevenLabs — ElevenLabs · From $6/mo
 - Site Perk: 10,000 credits per month (non-commercial)
@@ -2064,23 +2102,6 @@ AI music, vocals, voiceover, TTS and voice cloning. **20** tools in this layer.
 - Free tier: No permanent free tier
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/minimax-music/) · [minimax.io](https://minimax.io)
 
-### Vocuno — Vocuno · From $15/mo (annual)
-- Tags: Music Aggregator / Multi-model
-- Strength: Multi-model music aggregation with one subscription
-- Watch out: Starter 4,000 credits ≈160 Suno tracks; Pro $49/mo (annual $34, WAV included), Studio $99/mo (annual $69); no free tier — confirm the model list and licence terms before subscribing
-- Pricing: Starter 4,000 credits (~160 Suno tracks), annual $15/mo / Pro $49/mo (annual $34, WAV included) · Studio $99/mo (annual $69) / Monthly from $19/mo
-- Free tier: No free tier
-- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/vocuno/) · [vocuno.com](https://vocuno.com)
-
-### Fish Audio — Fish Audio · From $11/mo (annual)
-- Site Perk: Free: 8,000 credits (~7 min)
-- Tags: TTS & Clone / API / Free tier
-- Strength: Voice cloning and multilingual TTS with byte-metered API
-- Watch out: Free 8k credits ≈7 minutes; Plus $15/mo (annual $11, ~200 min), Pro $100/mo (annual $75, ~1,620 min); API s2-pro bills $15 per M UTF-8 bytes — Chinese is 3 bytes/char, roughly 3× English cost per character; s1 retires Dec 31, 2026
-- Pricing: Free: 8,000 credits (~7 min) / Plus $15/mo (annual $11, ~200 min) · Pro $100/mo (annual $75, ~1,620 min) / API s2-pro: $15 per M UTF-8 bytes (s1 retires Dec 31, 2026)
-- Free tier: Free: 8,000 credits, ~7 min
-- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/fish-audio/) · [fish.audio](https://fish.audio)
-
 ### Cartesia — Cartesia · From $5/mo
 - Site Perk: Free: 20,000 credits (~27 min, non-commercial)
 - Tags: Realtime TTS / API / Free tier
@@ -2152,7 +2173,7 @@ AI music, vocals, voiceover, TTS and voice cloning. **20** tools in this layer.
 
 ## Keep reading
 
-[All 92 tools →](https://aividcost.com/en/) [Pricing comparison →](https://aividcost.com/en/pricing) [Seedance hub →](https://aividcost.com/en/seedance/) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack)
+[All 93 tools →](https://aividcost.com/en/) [Pricing comparison →](https://aividcost.com/en/pricing) [Seedance hub →](https://aividcost.com/en/seedance/) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack)
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.
@@ -2247,7 +2268,7 @@ Low-barrier tools for a first finished clip. **9** tools in this layer.
 
 ## Keep reading
 
-[All 92 tools →](https://aividcost.com/en/) [Pricing comparison →](https://aividcost.com/en/pricing) [Seedance hub →](https://aividcost.com/en/seedance/) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack)
+[All 93 tools →](https://aividcost.com/en/) [Pricing comparison →](https://aividcost.com/en/pricing) [Seedance hub →](https://aividcost.com/en/seedance/) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack)
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.
@@ -2508,7 +2529,7 @@ Foundation engines that generate footage; they do not assemble a drama. **28** t
 
 ## Keep reading
 
-[All 92 tools →](https://aividcost.com/en/) [Pricing comparison →](https://aividcost.com/en/pricing) [Seedance hub →](https://aividcost.com/en/seedance/) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack)
+[All 93 tools →](https://aividcost.com/en/) [Pricing comparison →](https://aividcost.com/en/pricing) [Seedance hub →](https://aividcost.com/en/seedance/) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack)
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.
@@ -2568,7 +2589,7 @@ Batch production pipelines priced by throughput. **5** tools in this layer.
 
 ## Keep reading
 
-[All 92 tools →](https://aividcost.com/en/) [Pricing comparison →](https://aividcost.com/en/pricing) [Seedance hub →](https://aividcost.com/en/seedance/) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack)
+[All 93 tools →](https://aividcost.com/en/) [Pricing comparison →](https://aividcost.com/en/pricing) [Seedance hub →](https://aividcost.com/en/seedance/) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack)
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.
@@ -2588,7 +2609,7 @@ Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividco
 <!-- page: /en/category/specialized -->
 
 ---
-title: "Single-step Tools: 11 tools compared"
+title: "Single-step Tools: 12 tools compared"
 canonical: https://aividcost.com/en/category/specialized
 lang: en
 checked: 2026-12-19
@@ -2596,7 +2617,7 @@ checked: 2026-12-19
 
 # Single-step Tools
 
-Tools that cover a single step of the chain. **11** tools in this layer.
+Tools that cover a single step of the chain. **12** tools in this layer.
 
 ### OpusClip — OpusClip · From $15/mo
 - Site Perk: Free: 60 credits/mo (watermarked; not exportable after 3 days)
@@ -2606,6 +2627,15 @@ Tools that cover a single step of the chain. **11** tools in this layer.
 - Pricing: Free 60 credits/mo (watermarked, not exportable after 3 days) · Starter $15/mo (150 credits, monthly billing only) · Pro $29/mo (annual $14.50/mo, 300 credits rolling over 2 months) · Business custom
 - Free tier: Free: 60 credits/mo (watermarked)
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [opus.pro](https://opus.pro/?via=zhe)
+
+### AKOOL — AKOOL · From $12/seat/mo
+- Site Perk: Free web generation: $0 tier (full-screen watermark, slow queue, 720p 10 min, 5 min each realtime avatar/face swap, 5 TTS runs total; no commercial use, no API)
+- Tags: Avatars / Face Swap / Free tier
+- Strength: Avatars, face swap and 155+ language lip-sync dubbing in a multi-model workspace
+- Watch out: Free tier carries a full-screen watermark, slow queue, no commercial use and no API; the commercial licence starts at Business; all paid tiers are per seat, and API access unlocks at Pro Max
+- Pricing: Free web generation: $0 tier (full-screen watermark, slow queue, 720p 10 min, 5 min each realtime avatar/face swap, 5 TTS runs total; no commercial use, no API) / Starter $12/seat/mo (200 credits, 1080p, watermark removed) / Pro $30/seat/mo ($21/seat/mo annual, 600 credits, 4K, unlimited mode on selected models) / Pro Max $59/seat/mo ($41.30/seat/mo annual, 1,200 credits, 8K, API unlocked) / Business $249/seat/mo ($174.30/seat/mo annual, 6,000 credits, 16K, commercial licence starts here) / Enterprise custom (credits never expire)
+- Free tier: Free web generation: $0 tier, full-screen watermark, slow queue, no commercial use, no API
+- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/akool/) · [akool.com](https://akool.com/?via=zhe)
 
 ### Synthesia — Synthesia · From $29/mo
 - Site Perk: Basic: ~10 free minutes/mo (watermarked)
@@ -2683,7 +2713,7 @@ Tools that cover a single step of the chain. **11** tools in this layer.
 
 ## Keep reading
 
-[All 92 tools →](https://aividcost.com/en/) [Pricing comparison →](https://aividcost.com/en/pricing) [Seedance hub →](https://aividcost.com/en/seedance/) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack)
+[All 93 tools →](https://aividcost.com/en/) [Pricing comparison →](https://aividcost.com/en/pricing) [Seedance hub →](https://aividcost.com/en/seedance/) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack)
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.
@@ -2722,6 +2752,7 @@ Last checked: Dec 30, 2026 · USD · $/sec · 1× & 2.5× retries
 | **[Creatify](https://creatify.ai/?via=zhe)** | Free 10 credits/mo; Starter $15/mo (annual ~$10); Pro $55; Ultra $95; Business from $195 | ~5 credits per 15s ad = 2 ads on Free; lowest paid entry at $15/mo | Single seat on Starter/Pro; team seats on Business | Templates + product URL variants; multi-platform ad manager | Yes — product URL to talking-head ad | Free monthly credits (10 credits/mo) |
 | **[HeyGen](https://aividcost.com/en/tools/heygen/)** | Creator $29/mo (600 credits); Pro $49 (1,000); Business $149 (1,500 + $20/extra seat); annual = 2 months free | Credit-metered by avatar/lip-sync length; Pro unlocks Seedance 2.5, Veo 3.1 and 4K | Business adds paid seats at $20/seat | Avatar and script variations; strong 175+ language translation | No — avatar/avatar-clone workflow | Free web generation (3 watermarked videos/mo, ≤1 min) |
 | **Arcads** | Starter $110/mo (annual $88); Creator $220/mo; Pro/custom tiers | ~10 ads on Starter ≈ $11/ad at annual billing; Creator adds Workflows batch variants | Team-oriented; seats by plan (confirm in app) | Strongest batch hook/actor/angle testing on Creator+ | No — actor-led scripts and product showcases | Trial only (72-hour trial, 1,000 credits; no permanent free tier) |
+| **[AKOOL](https://akool.com/?via=zhe)** | Starter $12/seat/mo (200 credits, 1080p); Pro $30 ($21 annual, 4K); Pro Max $59 ($41.30 annual, 8K, API); Business $249 ($174.30 annual, commercial licence) | Seat + credit metered; avatar/face-swap and 155+ language lip-sync dubbing for localised ad variants | All paid tiers per seat | Avatar, face swap and multi-model (Seedance 2.6, Kling 4.5, Wan 3.0, MAGI-2) variants | No — avatar and face-swap workflow | Free web generation ($0 tier, full-screen watermark, slow queue, no commercial use, no API) |
 | **[OpusClip](https://opus.pro/?via=zhe)** | Free tier; paid plans from ~$15/mo | Not a generator — repurposes long videos into short ad cuts | 1 seat on entry plans | Auto clip + caption variants from one source | No — link/video-to-clips | Free web generation (limited monthly minutes) |
 
 Cost-per-ad figures use each vendor's published credit or plan allowance; Arcads currently displays some plan prices in-app, so confirm the live Starter/Creator tiers before purchase. Prices and limits checked Dec 30, 2026.
@@ -2801,13 +2832,14 @@ Yes. OpusClip repurposes long creator footage, podcasts or livestreams into shor
 - [Creatify pricing](https://creatify.ai/pricing) — Free 10 credits, Starter $15/mo, Pro $55/mo, ~5 credits per 15s ad
 - [HeyGen pricing](https://www.heygen.com/pricing) — Creator $29, Pro $49, Business $149 + $20/seat
 - [Arcads pricing](https://www.arcads.ai/pricing) — Starter / Creator tiers and 72-hour trial
+- [AKOOL pricing](https://akool.com/pricing) — Per-seat Starter $12, Pro $30 ($21 annual), Pro Max $59 ($41.30 annual, API), Business $249 ($174.30 annual, commercial licence)
 - [OpusClip pricing](https://www.opus.pro/pricing) — Free tier and short-form repurposing plans
 
 **Last checked: Dec 30, 2026.** API rates and subscription limits change without notice; confirm the live numbers on the official pricing pages listed above before committing budget.
 
 ## Related guides
 
-[Higgsfield alternatives](https://aividcost.com/en/alternatives/higgsfield/) [fal.ai vs Replicate developer pricing](https://aividcost.com/en/compare/fal-ai-vs-replicate/) [Cheapest TTS API comparison](https://aividcost.com/en/pricing/tts-api/) [Creatify tool profile](https://aividcost.com/en/tools/creatify/) [HeyGen tool profile](https://aividcost.com/en/tools/heygen/) [Full AI video pricing table](https://aividcost.com/en/pricing)
+[Higgsfield alternatives](https://aividcost.com/en/alternatives/higgsfield/) [fal.ai vs Replicate developer pricing](https://aividcost.com/en/compare/fal-ai-vs-replicate/) [Cheapest TTS API comparison](https://aividcost.com/en/pricing/tts-api/) [Creatify tool profile](https://aividcost.com/en/tools/creatify/) [HeyGen tool profile](https://aividcost.com/en/tools/heygen/) [AKOOL tool profile](https://aividcost.com/en/tools/akool/) [Full AI video pricing table](https://aividcost.com/en/pricing)
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.
@@ -3261,7 +3293,7 @@ Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividco
 <!-- page: /en/ -->
 
 ---
-title: "AI Video & Audio Tool Pricing: 92 Tools Compared | aividcost"
+title: "AI Video & Audio Tool Pricing: 93 Tools Compared | aividcost"
 canonical: https://aividcost.com/en/
 lang: en
 checked: 2026-12-19
@@ -3281,7 +3313,7 @@ Lowest per-second rate: HappyWan 480p from $0.04/s (1080p floor: MAGI-2 $0.07/s)
 - 12-16 · **Muse** Muse Video 2 and Muse Image 2 launched
 - 12-14 · **Kling AI** Kling 4.5 Preview released
 
-## All tools（92 tools）
+## All tools（93 tools）
 
 _Six categories · Recommended sort (approved affiliate partners first)_
 
@@ -3336,6 +3368,32 @@ _Six categories · Recommended sort (approved affiliate partners first)_
 - Pricing: Free 60 credits/mo (watermarked, not exportable after 3 days) · Starter $15/mo (150 credits, monthly billing only) · Pro $29/mo (annual $14.50/mo, 300 credits rolling over 2 months) · Business custom
 - Free tier: Free: 60 credits/mo (watermarked)
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [opus.pro](https://opus.pro/?via=zhe)
+
+### Vocuno — Vocuno · From $15/mo (annual)
+- Tags: Music Aggregator / Multi-model
+- Strength: Multi-model music aggregation with one subscription
+- Watch out: Starter 4,000 credits ≈160 Suno tracks; Pro $49/mo (annual $34, WAV included), Studio $99/mo (annual $69); no free tier — confirm the model list and licence terms before subscribing
+- Pricing: Starter 4,000 credits (~160 Suno tracks), annual $15/mo / Pro $49/mo (annual $34, WAV included) · Studio $99/mo (annual $69) / Monthly from $19/mo
+- Free tier: No free tier
+- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/vocuno/) · [vocuno.com](https://vocuno.com/?via=partners)
+
+### Fish Audio — Fish Audio · From $11/mo (annual)
+- Site Perk: Free: 8,000 credits (~7 min)
+- Tags: TTS & Clone / API / Free tier
+- Strength: Voice cloning and multilingual TTS with byte-metered API
+- Watch out: Free 8k credits ≈7 minutes; Plus $15/mo (annual $11, ~200 min), Pro $100/mo (annual $75, ~1,620 min); API s2-pro bills $15 per M UTF-8 bytes — Chinese is 3 bytes/char, roughly 3× English cost per character; s1 retires Dec 31, 2026
+- Pricing: Free: 8,000 credits (~7 min) / Plus $15/mo (annual $11, ~200 min) · Pro $100/mo (annual $75, ~1,620 min) / API s2-pro: $15 per M UTF-8 bytes (s1 retires Dec 31, 2026)
+- Free tier: Free: 8,000 credits, ~7 min
+- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/fish-audio/) · [fish.audio](https://fish.audio/?fpr=2zt6ye)
+
+### AKOOL — AKOOL · From $12/seat/mo
+- Site Perk: Free web generation: $0 tier (full-screen watermark, slow queue, 720p 10 min, 5 min each realtime avatar/face swap, 5 TTS runs total; no commercial use, no API)
+- Tags: Avatars / Face Swap / Free tier
+- Strength: Avatars, face swap and 155+ language lip-sync dubbing in a multi-model workspace
+- Watch out: Free tier carries a full-screen watermark, slow queue, no commercial use and no API; the commercial licence starts at Business; all paid tiers are per seat, and API access unlocks at Pro Max
+- Pricing: Free web generation: $0 tier (full-screen watermark, slow queue, 720p 10 min, 5 min each realtime avatar/face swap, 5 TTS runs total; no commercial use, no API) / Starter $12/seat/mo (200 credits, 1080p, watermark removed) / Pro $30/seat/mo ($21/seat/mo annual, 600 credits, 4K, unlimited mode on selected models) / Pro Max $59/seat/mo ($41.30/seat/mo annual, 1,200 credits, 8K, API unlocked) / Business $249/seat/mo ($174.30/seat/mo annual, 6,000 credits, 16K, commercial licence starts here) / Enterprise custom (credits never expire)
+- Free tier: Free web generation: $0 tier, full-screen watermark, slow queue, no commercial use, no API
+- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/akool/) · [akool.com](https://akool.com/?via=zhe)
 
 ### Runway — Runway AI · $15/mo
 - Site Perk: Free tier: 125 credits once
@@ -3628,23 +3686,6 @@ _Six categories · Recommended sort (approved affiliate partners first)_
 - Pricing: Official site: no permanent free tier, prepaid ~300 credits/run (estimated ~$0.075/track, verify in console; MP3 output) / Venice API: 2.6 (up to ~6 min) and 2.5 (~4 min) both ~$0.18/track
 - Free tier: No permanent free tier
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/minimax-music/) · [minimax.io](https://minimax.io)
-
-### Vocuno — Vocuno · From $15/mo (annual)
-- Tags: Music Aggregator / Multi-model
-- Strength: Multi-model music aggregation with one subscription
-- Watch out: Starter 4,000 credits ≈160 Suno tracks; Pro $49/mo (annual $34, WAV included), Studio $99/mo (annual $69); no free tier — confirm the model list and licence terms before subscribing
-- Pricing: Starter 4,000 credits (~160 Suno tracks), annual $15/mo / Pro $49/mo (annual $34, WAV included) · Studio $99/mo (annual $69) / Monthly from $19/mo
-- Free tier: No free tier
-- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/vocuno/) · [vocuno.com](https://vocuno.com)
-
-### Fish Audio — Fish Audio · From $11/mo (annual)
-- Site Perk: Free: 8,000 credits (~7 min)
-- Tags: TTS & Clone / API / Free tier
-- Strength: Voice cloning and multilingual TTS with byte-metered API
-- Watch out: Free 8k credits ≈7 minutes; Plus $15/mo (annual $11, ~200 min), Pro $100/mo (annual $75, ~1,620 min); API s2-pro bills $15 per M UTF-8 bytes — Chinese is 3 bytes/char, roughly 3× English cost per character; s1 retires Dec 31, 2026
-- Pricing: Free: 8,000 credits (~7 min) / Plus $15/mo (annual $11, ~200 min) · Pro $100/mo (annual $75, ~1,620 min) / API s2-pro: $15 per M UTF-8 bytes (s1 retires Dec 31, 2026)
-- Free tier: Free: 8,000 credits, ~7 min
-- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/fish-audio/) · [fish.audio](https://fish.audio)
 
 ### Cartesia — Cartesia · From $5/mo
 - Site Perk: Free: 20,000 credits (~27 min, non-commercial)
@@ -3986,7 +4027,7 @@ No tools match these filters. Clear a filter and try again.
 
 ## Featured deep dives
 
-_35 in-depth reviews: capability, pricing and who each is not for_
+_36 in-depth reviews: capability, pricing and who each is not for_
 
 ## Pricing Guides & Comparisons
 
@@ -4012,7 +4053,7 @@ Seedance 2.6 produces multi-shot scenes with dialogue in one pass; Kling 4.5 Pre
 
 #### What does the link status mean?
 
-Verified: the official URL was reachable from our test network; the check date is stamped in each row's hover panel. Unchecked: overseas sites our network could not reach; the URL comes from official sources. Pending is reserved for products whose official domain is not yet confirmed — as of 2026-12-19 all 92 listed tools have a confirmed official domain.
+Verified: the official URL was reachable from our test network; the check date is stamped in each row's hover panel. Unchecked: overseas sites our network could not reach; the URL comes from official sources. Pending is reserved for products whose official domain is not yet confirmed — as of 2026-12-19 all 93 listed tools have a confirmed official domain.
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on rows and pricing tables.
@@ -4042,7 +4083,7 @@ checked: 2026-12-19
 
 aividcost lists **creation-side** AI video and short-drama tools only — no distribution portals, no link listings. Visitors come here to compare per-second costs, check free quotas and find alternatives, typically immediately before subscribing.
 
-**Site scale：**92 creation tools (China 47 / global 45), bilingual EN + ZH, 83 links verified reachable. Links checked 2026-12-19, pricing checked 2026-12-19. The site is newly launched with traffic starting from zero, so these are launch rates. CPS / revenue-share pilots are welcome.
+**Site scale：**93 creation tools (China 47 / global 46), bilingual EN + ZH, 84 links verified reachable. Links checked 2026-12-19, pricing checked 2026-12-19. The site is newly launched with traffic starting from zero, so these are launch rates. CPS / revenue-share pilots are welcome.
 
 ## Packages
 
@@ -4356,6 +4397,10 @@ No. Since the Oct 29, 2025 UMG partnership, Udio has closed audio, video and ste
 
 **Last checked: Dec 21, 2026.** Figures may change; verify on the official pricing pages linked above before purchasing.
 
+## Official route
+
+**Vocuno:** [vocuno.com ↗](https://vocuno.com/?via=partners) Sponsored — official pricing and signup, at no extra cost to you.
+
 ## Related guides
 
 [Suno alternatives](https://aividcost.com/en/alternatives/suno/) [Udio alternatives](https://aividcost.com/en/alternatives/udio/) [ElevenLabs pricing guide](https://aividcost.com/en/pricing/elevenlabs/) [Suno profile](https://aividcost.com/en/tools/suno/) [Mureka profile](https://aividcost.com/en/tools/mureka/)
@@ -4607,6 +4652,10 @@ ElevenLabs is the reference for expressiveness, 90+ languages and voice cloning 
 - [Speechify Studio — Pricing](https://speechify.com/pricing-studio/) — Starter $100/yr 86,400 credits, Creator $300/yr
 
 **Last checked: Dec 21, 2026.** Figures may change; verify on the official pricing pages linked above before purchasing.
+
+## Official route
+
+**Fish Audio:** [fish.audio ↗](https://fish.audio/?fpr=2zt6ye) Sponsored — official pricing and signup, at no extra cost to you.
 
 ## Related guides
 
@@ -5181,6 +5230,131 @@ Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividco
 
 ---
 
+<!-- page: /en/tools/akool/ -->
+
+---
+title: "AKOOL Pricing 2026: From $12/mo, Credits & License | aividcost"
+canonical: https://aividcost.com/en/tools/akool/
+lang: en
+checked: 2026-12-30
+---
+
+# AKOOL Pricing (2026): Per-Seat Tiers, Credits, API & Commercial License
+
+AKOOL is an avatar, face-swap and 155+ language lip-sync dubbing workspace that also aggregates Seedance 2.6 / 2.6 Flash, Kling 4.5 Preview, PixVerse V6/V7, Wan 3.0 and MAGI-2. Every paid tier is priced per seat: Starter starts at $12/seat/mo (200 credits, 1080p, watermark removed); API access unlocks at Pro Max ($41.30/seat/mo annual); the commercial licence starts at Business ($174.30/seat/mo annual). The $0 Free tier carries a full-screen watermark, slow queue, no commercial use and no API. Checked 2026-12-30.
+
+**Direct answer:**AKOOL bills per seat from Starter $12/seat/mo (200 credits, 1080p, watermark removed); API access unlocks at Pro Max ($41.30/seat/mo annual) and the commercial licence starts at Business ($174.30/seat/mo annual). The $0 Free tier has a full-screen watermark, slow queue, no commercial use and no API (checked 2026-12-30).
+
+Single-step Tools · AKOOL · Price From $12/seat/mo · Verified · Checked 2026-12-30
+
+- **Pricing**: From $12/seat/mo
+- **Free tier**: Free web generation: $0 tier (full-screen watermark, slow queue, 720p 10 min, 5 min each realtime avatar/face swap, 5 TTS runs total; no commercial use, no API)
+- **Best for**: Localised presenter videos
+- **Not for**: Single-model buyers chasing the lowest unit price
+
+## AKOOL tiers (USD per seat / month)
+
+| Tier | Monthly | Annual equiv. | Credits | Resolution & features | API / commercial |
+| --- | --- | --- | --- | --- | --- |
+| **Free** | $0 | $0 | Free quota | 720p 10 min; 5 min each realtime avatar / face swap; 5 TTS runs total; full-screen watermark, slow queue | No commercial use, no API |
+| **Starter** | $12 / seat / mo | $12 / seat / mo | 200 | 1080p; watermark removed | No API; commercial scope per official terms |
+| **Pro** | $30 / seat / mo | $21 / seat / mo | 600 | 4K; Unlimited Mode on selected models | No API; commercial scope per official terms |
+| **Pro Max** | $59 / seat / mo | $41.30 / seat / mo | 1,200 | 8K; API unlocked | API access starts here |
+| **Business** | $249 / seat / mo | $174.30 / seat / mo | 6,000 | 16K; team seats | Commercial licence starts here |
+
+**Enterprise** Custom quote By contract Custom quota and deployment Credits never expire
+
+Checked 2026-12-30. Official pricing: [akool.com/pricing](https://akool.com/pricing) (Chinese interface: [akool.com/zh-cn/pricing](https://akool.com/zh-cn/pricing) ). All figures are USD per seat; no CNY conversion is applied here. Confirm commercial rights on the official terms before publishing.
+
+## Models and capabilities
+
+- ****Avatars****: Realtime Avatar and Studio Avatar for script-led presenter videos and multilingual delivery
+- ****Face swap****: Image and video face swap for ad localisation and replacement shots; obtain portrait consent first
+- ****Translation****: 155+ language lip-sync dubbing and TTS
+- ****Multi-model workspace****: Seedance 2.6 / 2.6 Flash, Kling 4.5 Preview, PixVerse V6/V7, Wan 3.0, MAGI-2 on one credit ledger
+
+## AKOOL in detail
+
+akool.com. All paid tiers are per seat: Starter $12/seat/mo (200 credits, 1080p, watermark removed); Pro $30/seat/mo ($21/seat/mo annual, 600 credits, 4K, unlimited mode on selected models); Pro Max $59/seat/mo ($41.30/seat/mo annual, 1,200 credits, 8K, API unlocked); Business $249/seat/mo ($174.30/seat/mo annual, 6,000 credits, 16K, commercial licence starts here); Enterprise custom (credits never expire). Free $0 tier: full-screen watermark, slow queue, 720p 10 min, 5 min each realtime avatar/face swap, 5 TTS runs total, no commercial use and no API. Checked 2026-12-30.
+
+AKOOL sits in the "Single-step Tools" layer: Localised presenter videos, face-swap ads and teams comparing multiple video models. If your need is "Single-model buyers chasing the lowest unit price", it is not the right fit.
+
+## Key specs
+
+- **Vendor**: **AKOOL**
+- **Layer**: Single-step Tools
+- **Strength**: avatars, face swap and 155+ language lip-sync dubbing in a multi-model workspace
+- **Models / capability**: Realtime/Studio avatars, face swap, 155+ language lip-sync dubbing; Seedance 2.6 / 2.6 Flash, Kling 4.5 Preview, PixVerse V6/V7, Wan 3.0, MAGI-2
+- **Length / cap**: Free: 720p 10 min; paid tiers up to 16K by seat and credits
+- **Consistency / control**: Avatars · face swap · 155+ language lip-sync translation · multi-model workspace
+- **Pricing**: Free web generation: $0 tier (full-screen watermark, slow queue, 720p 10 min, 5 min each realtime avatar/face swap, 5 TTS runs total; no commercial use, no API) / Starter $12/seat/mo (200 credits, 1080p, watermark removed) / Pro $30/seat/mo ($21/seat/mo annual, 600 credits, 4K, unlimited mode on selected models) / Pro Max $59/seat/mo ($41.30/seat/mo annual, 1,200 credits, 8K, API unlocked) / Business $249/seat/mo ($174.30/seat/mo annual, 6,000 credits, 16K, commercial licence starts here) / Enterprise custom (credits never expire)
+- **Free tier**: Free web generation: $0 tier (full-screen watermark, slow queue, 720p 10 min, 5 min each realtime avatar/face swap, 5 TTS runs total; no commercial use, no API)
+- **Best for**: Localised presenter videos, face-swap ads and teams comparing multiple video models
+- **Not for**: Single-model buyers chasing the lowest unit price; users needing free commercial rights
+- **Official site**: akool.com
+- **Last checked**: 2026-12-30
+
+[akool.com ↗](https://akool.com/?via=zhe) [Compare per-second cost →](https://aividcost.com/en/pricing)
+
+## Same category
+
+[HeyGen](https://aividcost.com/en/tools/heygen/) [All Single-step Tools →](https://aividcost.com/en/category/specialized)
+
+## FAQ
+
+#### Does the AKOOL free tier have a watermark?
+
+Yes. The $0 Free tier applies a full-screen watermark and limits usage to a slow queue, 720p 10 minutes, 5 minutes each for realtime avatars and face swap, and 5 TTS runs total. It has no commercial licence and no API. Watermark removal starts at Starter, $12/seat/mo.
+
+#### Which AKOOL tier includes a commercial licence?
+
+The official commercial licence starts at Business: $174.30/seat/mo billed annually ($249/seat/mo monthly, 6,000 credits, 16K). Check the official terms for commercial scope on Starter, Pro and Pro Max before publishing.
+
+#### Which AKOOL tier unlocks the API?
+
+Pro Max unlocks API access: $41.30/seat/mo annual ($59/seat/mo monthly, 1,200 credits, 8K). Free, Starter and Pro have no API access.
+
+#### Does AKOOL charge per seat or per account?
+
+Every paid tier is billed per seat with an included credit allowance; adding team members requires additional seats. Enterprise is a custom quote with credits that never expire. Checked 2026-12-30.
+
+#### How much does AKOOL cost?
+
+Free web generation: $0 tier (full-screen watermark, slow queue, 720p 10 min, 5 min each realtime avatar/face swap, 5 TTS runs total; no commercial use, no API) Starter $12/seat/mo (200 credits, 1080p, watermark removed) Pro $30/seat/mo ($21/seat/mo annual, 600 credits, 4K, unlimited mode on selected models) Pro Max $59/seat/mo ($41.30/seat/mo annual, 1,200 credits, 8K, API unlocked) Business $249/seat/mo ($174.30/seat/mo annual, 6,000 credits, 16K, commercial licence starts here) Enterprise custom (credits never expire). Free tier: Free web generation: $0 tier (full-screen watermark, slow queue, 720p 10 min, 5 min each realtime avatar/face swap, 5 TTS runs total; no commercial use, no API). (checked 2026-12-30)
+
+#### Can I use AKOOL commercially on the free tier?
+
+The free tier (Free web generation: $0 tier (full-screen watermark, slow queue, 720p 10 min, 5 min each realtime avatar/face swap, 5 TTS runs total; no commercial use, no API)) is capped, watermarked or preview-only in practice; confirm commercial terms on the official site or upgrade to a paid plan. (checked 2026-12-30)
+
+#### How much can I use AKOOL for free?
+
+Free allowance: Free web generation: $0 tier (full-screen watermark, slow queue, 720p 10 min, 5 min each realtime avatar/face swap, 5 TTS runs total; no commercial use, no API). Checked 2026-12-30.
+
+#### Does AKOOL have a public API, and how is it billed?
+
+Public details: no commercial use, no API); Pro Max $59/seat/mo ($41.30/seat/mo annual, 1,200 credits, 8K, API unlocked). Confirm volume tiers and billing on the vendor's developer page (checked 2026-12-30).
+
+#### What should I watch out for with AKOOL?
+
+Free tier carries a full-screen watermark, slow queue, no commercial use and no API; the commercial licence starts at Business; all paid tiers are per seat, and API access unlocks at Pro Max (checked 2026-12-30)
+
+#### What is AKOOL best for, and what is it not for?
+
+Best for: Localised presenter videos, face-swap ads and teams comparing multiple video models. Not for: Single-model buyers chasing the lowest unit price; users needing free commercial rights.
+
+- **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
+- **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.
+- **No fake codes**: No invented discount codes or fake countdowns. Every signup perk points to the destination's own official page.
+
+**Affiliate disclosure (FTC):** Some outbound links on this site are affiliate links. If you sign up or purchase through them we may earn a commission, at no extra cost to you. The Recommended sort may place partner tools first; the Lowest price / Recently updated sorts, verification status, rates and Watch out notes stay independent.
+
+Compiled from official announcements, public reporting and third-party reviews; last checked 2026-12-30. Prices change — verify on the official site. Listing is not endorsement. [Privacy](https://aividcost.com/en/privacy) · [Disclaimer](https://aividcost.com/en/disclaimer)
+
+Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com) · [Pricing](https://aividcost.com/en/pricing)
+
+
+---
+
 <!-- page: /en/tools/cartesia/ -->
 
 ---
@@ -5316,7 +5490,7 @@ Creatify sits in the "Lightweight One-click" layer: E-commerce performance ads a
 - **Official site**: creatify.ai
 - **Last checked**: 2026-12-19
 
-[Visit official site ↗](https://creatify.ai/?via=zhe) [Compare per-second cost →](https://aividcost.com/en/pricing)
+[creatify.ai ↗](https://creatify.ai/?via=zhe) [Compare per-second cost →](https://aividcost.com/en/pricing)
 
 ## Same category
 
@@ -5498,7 +5672,7 @@ Fish Audio sits in the "Audio & Music" layer: Voiceover, audiobooks and API inte
 - **Official site**: fish.audio
 - **Last checked**: 2026-12-21
 
-[Visit official site ↗](https://fish.audio) [Compare per-second cost →](https://aividcost.com/en/pricing)
+[fish.audio ↗](https://fish.audio/?fpr=2zt6ye) [Compare per-second cost →](https://aividcost.com/en/pricing)
 
 ## Same category
 
@@ -5590,7 +5764,7 @@ getimg.ai sits in the "Video Generation Models" layer: Mixed image-and-video wor
 - **Official site**: getimg.ai
 - **Last checked**: 2026-12-19
 
-[Visit official site ↗](https://refer.getimg.ai/zhe-li) [Compare per-second cost →](https://aividcost.com/en/pricing)
+[getimg.ai ↗](https://refer.getimg.ai/zhe-li) [Compare per-second cost →](https://aividcost.com/en/pricing)
 
 ## Same category
 
@@ -5954,7 +6128,7 @@ HeyGen sits in the "Single-step Tools" layer: Talking heads, outbound marketing,
 
 ## Same category
 
-[All Single-step Tools →](https://aividcost.com/en/category/specialized)
+[AKOOL](https://aividcost.com/en/tools/akool/) [All Single-step Tools →](https://aividcost.com/en/category/specialized)
 
 ## FAQ
 
@@ -6038,7 +6212,7 @@ Higgsfield sits in the "Video Generation Models" layer: Ads and short films, tea
 - **Official site**: higgsfield.ai
 - **Last checked**: 2026-12-19
 
-[Visit official site ↗](https://higgsfield.ai?fpr=zhe-e39986) [Compare per-second cost →](https://aividcost.com/en/pricing)
+[higgsfield.ai ↗](https://higgsfield.ai?fpr=zhe-e39986) [Compare per-second cost →](https://aividcost.com/en/pricing)
 
 ## Same category
 
@@ -8103,7 +8277,7 @@ Vocuno sits in the "Audio & Music" layer: Creators comparing multiple music mode
 - **Official site**: vocuno.com
 - **Last checked**: 2026-12-21
 
-[Visit official site ↗](https://vocuno.com) [Compare per-second cost →](https://aividcost.com/en/pricing)
+[vocuno.com ↗](https://vocuno.com/?via=partners) [Compare per-second cost →](https://aividcost.com/en/pricing)
 
 ## Same category
 
@@ -8195,7 +8369,7 @@ WaveSpeedAI sits in the "Video Generation Models" layer: Developers and teams ca
 - **Official site**: wavespeed.ai
 - **Last checked**: 2026-12-19
 
-[Visit official site ↗](https://wavespeed.ai/?ref=zhe) [Compare per-second cost →](https://aividcost.com/en/pricing)
+[wavespeed.ai ↗](https://wavespeed.ai/?ref=zhe) [Compare per-second cost →](https://aividcost.com/en/pricing)
 
 ## Same category
 
@@ -8624,7 +8798,7 @@ Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividco
 <!-- page: / -->
 
 ---
-title: "AI 视频与音频创作平台导航｜92 个 AI 短剧 / 漫剧 / 音频工具（国内 + 海外）- aividcost"
+title: "AI 视频与音频创作平台导航｜93 个 AI 短剧 / 漫剧 / 音频工具（国内 + 海外）- aividcost"
 canonical: https://aividcost.com/
 lang: zh-CN
 checked: 2026-12-19
@@ -8644,7 +8818,7 @@ checked: 2026-12-19
 - 12-16 · **Muse** Muse Video 2 / Muse Image 2 发布
 - 12-14 · **可灵 AI** Kling 4.5 Preview 发布
 
-## 全部工具（92 个站点）
+## 全部工具（93 个站点）
 
 _六大分类 · 默认推荐排序（已获批联盟工具置顶）_
 
@@ -8699,6 +8873,32 @@ _六大分类 · 默认推荐排序（已获批联盟工具置顶）_
 - 定价: Free 60 积分/月（带水印，3 天后不可导出） · Starter $15/月（150 积分，仅月付） / Pro $29/月（年付折合 $14.50/月，300 积分可结转 2 个月） · Business 定制
 - 免费额度: Free：每月 60 积分（带水印）
 - 链接: [完整评测与算账](https://aividcost.com/pricing) · [opus.pro](https://opus.pro/?via=zhe)
+
+### Vocuno — Vocuno · $15/月起（年付）
+- 能力标签: 音乐聚合 / 多模型
+- 擅长: 多模型音乐聚合，一次订阅调用 Suno 等
+- 避坑: Starter 4,000 积分约 160 首 Suno；Pro $49/月（年付 $34，含 WAV）、Studio $99/月（年付 $69）；无免费档，订阅前先确认模型与商用条款
+- 定价: Starter 4,000 积分（约 160 首 Suno），年付 $15/月 / Pro $49/月（年付 $34，含 WAV） · Studio $99/月（年付 $69） / 月付价 $19/月起
+- 免费额度: 无免费档
+- 链接: [完整评测与算账](https://aividcost.com/tools/vocuno/) · [vocuno.com](https://vocuno.com/?via=partners)
+
+### Fish Audio — Fish Audio · $11/月起（年付）
+- 官网新人: Free 8,000 积分（约 7 分钟）
+- 能力标签: 配音克隆 / API / 免费额度
+- 擅长: 声音克隆与多语言 TTS，API 按字节约计费
+- 避坑: Free 8k 积分约 7 分钟；Plus $15/月（年付 $11，约 200 分钟）、Pro $100/月（年付 $75，约 1,620 分钟）；API s2-pro $15/M UTF-8 bytes，中文每字 3 字节，同字数约比英文贵 3 倍；s1 将于 2026-12-31 停用
+- 定价: Free：8,000 积分（约 7 分钟） / Plus $15/月（年付 $11，约 200 分钟） · Pro $100/月（年付 $75，约 1,620 分钟） / API s2-pro：$15 / M UTF-8 bytes（s1 于 2026-12-31 停用）
+- 免费额度: Free：8,000 积分，约 7 分钟
+- 链接: [完整评测与算账](https://aividcost.com/tools/fish-audio/) · [fish.audio](https://fish.audio/?fpr=2zt6ye)
+
+### AKOOL — AKOOL · $12/席位/月起
+- 官网新人: Free：$0 免费档（全屏水印、慢速队列、720p 10 分钟、实时数字人/换脸各 5 分钟、TTS 总计限 5 次，无商用、无 API）
+- 能力标签: 数字人 / 换脸 / 免费额度
+- 擅长: 数字人 / 换脸 / 155+ 语种翻译 / 多模型
+- 避坑: 免费档全屏水印、慢速队列且无商用与 API；商用授权自 Business 档起步；所有付费档均按席位计费，API 自 Pro Max 档解锁
+- 定价: Free：$0（全屏水印、慢速队列、720p 10 分钟、实时数字人/换脸各 5 分钟、TTS 总计 5 次，无商用、无 API） / Starter $12/席位/月（200 积分，1080p，去水印） / Pro $30/席位/月（年付 $21，600 积分，4K，部分模型 Unlimited Mode） / Pro Max $59/席位/月（年付 $41.30，1,200 积分，8K，解锁 API） / Business $249/席位/月（年付 $174.30，6,000 积分，16K，商用授权自此档起步） / Enterprise 定制（积分永不过期）
+- 免费额度: Free web generation：$0 免费档（全屏水印、慢速队列、无商用、无 API）
+- 链接: [完整评测与算账](https://aividcost.com/tools/akool/) · [akool.com](https://akool.com/?via=zhe)
 
 ### 即梦 — 字节跳动 · ¥69/月起
 - 官网新人: 注册赠送积分（720P 带水印）
@@ -9318,23 +9518,6 @@ _六大分类 · 默认推荐排序（已获批联盟工具置顶）_
 - 免费额度: 无永久免费档
 - 链接: [完整评测与算账](https://aividcost.com/tools/minimax-music/) · [minimax.io](https://minimax.io)
 
-### Vocuno — Vocuno · $15/月起（年付）
-- 能力标签: 音乐聚合 / 多模型
-- 擅长: 多模型音乐聚合，一次订阅调用 Suno 等
-- 避坑: Starter 4,000 积分约 160 首 Suno；Pro $49/月（年付 $34，含 WAV）、Studio $99/月（年付 $69）；无免费档，订阅前先确认模型与商用条款
-- 定价: Starter 4,000 积分（约 160 首 Suno），年付 $15/月 / Pro $49/月（年付 $34，含 WAV） · Studio $99/月（年付 $69） / 月付价 $19/月起
-- 免费额度: 无免费档
-- 链接: [完整评测与算账](https://aividcost.com/tools/vocuno/) · [vocuno.com](https://vocuno.com)
-
-### Fish Audio — Fish Audio · $11/月起（年付）
-- 官网新人: Free 8,000 积分（约 7 分钟）
-- 能力标签: 配音克隆 / API / 免费额度
-- 擅长: 声音克隆与多语言 TTS，API 按字节约计费
-- 避坑: Free 8k 积分约 7 分钟；Plus $15/月（年付 $11，约 200 分钟）、Pro $100/月（年付 $75，约 1,620 分钟）；API s2-pro $15/M UTF-8 bytes，中文每字 3 字节，同字数约比英文贵 3 倍；s1 将于 2026-12-31 停用
-- 定价: Free：8,000 积分（约 7 分钟） / Plus $15/月（年付 $11，约 200 分钟） · Pro $100/月（年付 $75，约 1,620 分钟） / API s2-pro：$15 / M UTF-8 bytes（s1 于 2026-12-31 停用）
-- 免费额度: Free：8,000 积分，约 7 分钟
-- 链接: [完整评测与算账](https://aividcost.com/tools/fish-audio/) · [fish.audio](https://fish.audio)
-
 ### Cartesia — Cartesia · $5/月起
 - 官网新人: Free 20,000 积分（约 27 分钟，非商用）
 - 能力标签: 实时语音 / API / 免费额度
@@ -9437,7 +9620,7 @@ checked: 2026-12-19
 
 aividcost仅收录 AI 视频与漫剧的**创作端**工具，不含发行平台，也不提供链接列表式导航。访问者主要在此比较单秒成本、查询免费额度并寻找替代方案，通常处于订阅决策前阶段。
 
-**站点规模：**92 个创作端工具（国内 47 / 海外 45），中英双语，83 个链接已实测可访问。链接巡检 2026-12-19，报价核对 2026-12-19。站点上线时间较短，流量自零起步，因此刊例按冷启动价执行，同时接受按注册转化的 CPS 分成测试。
+**站点规模：**93 个创作端工具（国内 47 / 海外 46），中英双语，84 个链接已实测可访问。链接巡检 2026-12-19，报价核对 2026-12-19。站点上线时间较短，流量自零起步，因此刊例按冷启动价执行，同时接受按注册转化的 CPS 分成测试。
 
 ## 合作方案
 
@@ -10162,6 +10345,131 @@ Free 3 次下载/月且 AIVA 持版权；Standard €11/月（年付，15 下载
 
 ---
 
+<!-- page: /tools/akool/ -->
+
+---
+title: "AKOOL 价格 2026：$12/月起、积分与商用门槛｜aividcost"
+canonical: https://aividcost.com/tools/akool/
+lang: zh-CN
+checked: 2026-12-30
+---
+
+# AKOOL 价格与商用授权（2026）：席位、积分、API 与免费水印
+
+AKOOL 是数字人、换脸与 155+ 语种口型同步翻译工作台，并接入 Seedance 2.6 / 2.6 Flash、Kling 4.5 Preview、PixVerse V6/V7、Wan 3.0、MAGI-2 等模型。所有付费档按席位计费：Starter $12/席位/月（200 积分，1080p，去水印）起步；API 需 Pro Max（年付 $41.30/席位/月）；商用授权自 Business（年付 $174.30/席位/月）起步。Free $0 档带全屏水印、慢速队列，无商用、无 API。核对日期 2026-12-30。
+
+**直接答案：**AKOOL 按席位计费，Starter $12/席位/月起（200 积分、1080p、去水印）；API 自 Pro Max 年付 $41.30/席位/月解锁，商用授权自 Business 年付 $174.30/席位/月起步；Free $0 档全屏水印、慢速队列且无商用（核对日期：2026-12-30）。
+
+单点补位工具 · AKOOL · 定价 $12/席位/月起 · 已核验 · 最后核对 2026-12-30
+
+- **定价**: $12/席位/月起
+- **免费额度**: $0 免费档（全屏水印、慢速队列、720p 10 分钟、实时数字人/换脸各 5 分钟、TTS 总计限 5 次，无商用、无 API）
+- **最适合**: 出海口播
+- **不适合**: 只做单一模型最低单价、或需要免费商用的个人创作者
+
+## AKOOL 阶梯定价（美元 / 席位 / 月）
+
+| 档位 | 月付 | 年付折合 | 积分 | 清晰度与能力 | API / 商用 |
+| --- | --- | --- | --- | --- | --- |
+| **Free** | $0 | $0 | 按免费配额 | 720p 10 分钟；实时数字人 / 换脸各 5 分钟；TTS 总计限 5 次；全屏水印、慢速队列 | 无商用、无 API |
+| **Starter** | $12 / 席位 / 月 | $12 / 席位 / 月 | 200 | 1080p；去水印 | 无 API；商用范围以官网条款为准 |
+| **Pro** | $30 / 席位 / 月 | $21 / 席位 / 月 | 600 | 4K；部分模型支持 Unlimited Mode | 无 API；商用范围以官网条款为准 |
+| **Pro Max** | $59 / 席位 / 月 | $41.30 / 席位 / 月 | 1,200 | 8K；解锁 API | API 自此档解锁 |
+| **Business** | $249 / 席位 / 月 | $174.30 / 席位 / 月 | 6,000 | 16K；团队席位 | 商业授权自此档起步 |
+
+**Enterprise** 定制报价 按合同 定制配额与部署 积分永不过期
+
+核对于 2026-12-30。官方定价页：[akool.com/zh-cn/pricing](https://akool.com/zh-cn/pricing) （英文：[akool.com/pricing](https://akool.com/pricing) ）。所有价格为美元按席位计费，未做人民币折算；商业授权范围请以上线前官网条款为准。
+
+## 支持模型与核心能力
+
+- ****数字人****: 实时数字人（Realtime Avatar）与工作室数字人（Studio Avatar），支持口播、脚本驱动与多语种配音
+- ****换脸****: 图片 / 视频换脸，用于广告与本地化素材替换；需取得肖像授权
+- ****翻译与配音****: 155+ 语种口型同步翻译（lip-sync dubbing）与 TTS
+- ****多模型工作台****: Seedance 2.6 / 2.6 Flash、Kling 4.5 Preview、PixVerse V6/V7、Wan 3.0、MAGI-2 等模型统一按积分结算
+
+## AKOOL 详细介绍
+
+akool.com。所有付费档按席位计费：Starter $12/席位/月（200 积分，1080p，去水印）；Pro $30/席位/月（年付 $21，600 积分，4K，部分模型 Unlimited Mode）；Pro Max $59/席位/月（年付 $41.30，1,200 积分，8K，解锁 API）；Business $249/席位/月（年付 $174.30，6,000 积分，16K，商用授权自此档起步）；Enterprise 定制（积分永不过期）。Free $0 档全屏水印、慢速队列、720p 10 分钟、实时数字人/换脸各 5 分钟、TTS 总计 5 次，无商用、无 API。核对于 2026-12-30。
+
+AKOOL 属于「单点补位工具」一类，适合：出海口播、数字人换脸、多语种视频翻译与需要多模型对比的团队。若需求为「只做单一模型最低单价、或需要免费商用的个人创作者」，则不适合。
+
+## 关键参数
+
+- **厂商**: **AKOOL**
+- **定位**: 单点补位工具
+- **擅长**: 数字人 / 换脸 / 155+ 语种翻译 / 多模型
+- **支持模型 / 能力**: 内置数字人/换脸 + Seedance 2.6 / 2.6 Flash、Kling 4.5 Preview、PixVerse V6/V7、Wan 3.0、MAGI-2
+- **时长 / 上限**: Free 720p 10 分钟；付费档最高 16K / 按积分与席位
+- **一致性 / 控制**: 实时/工作室数字人 · 换脸 · 155+ 语种口型同步翻译 · 多模型工作台
+- **定价**: Free：$0（全屏水印、慢速队列、720p 10 分钟、实时数字人/换脸各 5 分钟、TTS 总计 5 次，无商用、无 API） / Starter $12/席位/月（200 积分，1080p，去水印） / Pro $30/席位/月（年付 $21，600 积分，4K，部分模型 Unlimited Mode） / Pro Max $59/席位/月（年付 $41.30，1,200 积分，8K，解锁 API） / Business $249/席位/月（年付 $174.30，6,000 积分，16K，商用授权自此档起步） / Enterprise 定制（积分永不过期）
+- **免费额度**: $0 免费档（全屏水印、慢速队列、720p 10 分钟、实时数字人/换脸各 5 分钟、TTS 总计限 5 次，无商用、无 API）
+- **适合谁**: 出海口播、数字人换脸、多语种视频翻译与需要多模型对比的团队
+- **不适合谁**: 只做单一模型最低单价、或需要免费商用的个人创作者
+- **官网**: akool.com
+- **最后核对**: 2026-12-30
+
+[akool.com ↗](https://akool.com/?via=zhe) [看单价对照 →](https://aividcost.com/pricing)
+
+## 同类对比
+
+[HeyGen](https://aividcost.com/tools/heygen/) [全部单点补位工具 →](https://aividcost.com/category/specialized)
+
+## 常见问题
+
+#### AKOOL 免费版有水印吗？
+
+有：Free $0 档为全屏水印，并限制为慢速队列、720p 10 分钟、实时数字人 / 换脸各 5 分钟、TTS 总计 5 次；无商用授权、无 API。去水印需从 Starter $12/席位/月起。
+
+#### AKOOL 的商用授权从哪一档开始？
+
+官方商用授权自 Business 档起步：年付 $174.30/席位/月（月付 $249/席位/月，6,000 积分，16K）。Starter / Pro / Pro Max 的商用范围请以官网最新条款为准，发布前务必核对。
+
+#### AKOOL API 在哪一档解锁？
+
+Pro Max 档解锁 API：年付 $41.30/席位/月（月付 $59，1,200 积分，8K）。Free、Starter 与 Pro 均无 API 访问。
+
+#### AKOOL 是按席位还是按账号计费？
+
+所有付费档均按席位（seat）计费，积分随档位附赠；团队增加成员需购买额外席位。Enterprise 为定制报价，积分永不过期。核对于 2026-12-30。
+
+#### AKOOL 多少钱？
+
+Free：$0（全屏水印、慢速队列、720p 10 分钟、实时数字人/换脸各 5 分钟、TTS 总计 5 次，无商用、无 API） Starter $12/席位/月（200 积分，1080p，去水印） Pro $30/席位/月（年付 $21，600 积分，4K，部分模型 Unlimited Mode） Pro Max $59/席位/月（年付 $41.30，1,200 积分，8K，解锁 API） Business $249/席位/月（年付 $174.30，6,000 积分，16K，商用授权自此档起步） Enterprise 定制（积分永不过期）。免费额度：$0 免费档（全屏水印、慢速队列、720p 10 分钟、实时数字人/换脸各 5 分钟、TTS 总计限 5 次，无商用、无 API）。（核对日期：2026-12-30）
+
+#### AKOOL 免费版能商用吗？
+
+免费档：$0 免费档（全屏水印、慢速队列、720p 10 分钟、实时数字人/换脸各 5 分钟、TTS 总计限 5 次，无商用、无 API），通常带水印或额度限制；商用前请确认官网授权条款，或升级付费档。（核对日期：2026-12-30）
+
+#### AKOOL 免费额度有多少？
+
+免费额度：$0 免费档（全屏水印、慢速队列、720p 10 分钟、实时数字人/换脸各 5 分钟、TTS 总计限 5 次，无商用、无 API）。核对日期：2026-12-30。
+
+#### AKOOL 有公开 API 吗、怎么计费？
+
+公开信息：Free：$0（全屏水印、慢速队列、720p 10 分钟、实时数字人/换脸各 5 分钟、TTS 总计 5 次，无商用、无 API）；Pro Max $59/席位/月（年付 $41.30，1,200 积分，8K，解锁 API）。批量接入与结算以官网开发者页为准（核对日期：2026-12-30）。
+
+#### 使用 AKOOL需要注意什么？
+
+免费档全屏水印、慢速队列且无商用与 API；商用授权自 Business 档起步；所有付费档均按席位计费，API 自 Pro Max 档解锁（核对日期：2026-12-30）
+
+#### AKOOL 适合做什么，不适合什么？
+
+适合：出海口播、数字人换脸、多语种视频翻译与需要多模型对比的团队。不适合：只做单一模型最低单价、或需要免费商用的个人创作者。
+
+- **独立人工核验**: 价格与免费额度按官网公开页逐项核对，链接分「已核验 / 未检测 / 待核验」三态，不售卖排名。
+- **更新节奏**: Seedance 2.6 / 3.0 等版本变动 24 小时内更新；价格核对日期标注在每张卡片与价格页。
+- **零折扣码**: 本站不放任何伪造折扣码或倒计时，所有新人福利均指向目标官网官方活动页。
+
+**联盟披露（FTC）：**本站部分外链为联盟推广链接。您通过链接注册或购买，我们可能获得佣金，不影响您的支付价格；「推荐」排序会优先展示已合作工具，「最低价 / 最近更新」排序、核验状态、单价与「避坑」说明保持独立。
+
+数据整理自官方发布、公开报道与第三方评测，最后核对 2026-12-30。报价与权益随时会变，以官网为准。收录不等于推荐。 [隐私政策](https://aividcost.com/privacy) · [免责声明](https://aividcost.com/disclaimer)
+
+联络：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com) · [模型与价格](https://aividcost.com/pricing)
+
+
+---
+
 <!-- page: /tools/cartesia/ -->
 
 ---
@@ -10301,7 +10609,7 @@ Creatify 属于「轻量一键成片」一类，适合：电商投放、效果�
 - **官网**: creatify.ai
 - **最后核对**: 2026-12-19
 
-[访问官网 ↗](https://creatify.ai/?via=zhe) [看单价对照 →](https://aividcost.com/pricing)
+[creatify.ai ↗](https://creatify.ai/?via=zhe) [看单价对照 →](https://aividcost.com/pricing)
 
 ## 同类对比
 
@@ -10485,7 +10793,7 @@ Fish Audio 属于「AI 音频与音乐」一类，适合：配音、有声书、
 - **官网**: fish.audio
 - **最后核对**: 2026-12-21
 
-[访问官网 ↗](https://fish.audio) [看单价对照 →](https://aividcost.com/pricing)
+[fish.audio ↗](https://fish.audio/?fpr=2zt6ye) [看单价对照 →](https://aividcost.com/pricing)
 
 ## 同类对比
 
@@ -10579,7 +10887,7 @@ getimg.ai 属于「视频生成模型」一类，适合：图像与视频混合�
 - **官网**: getimg.ai
 - **最后核对**: 2026-12-19
 
-[访问官网 ↗](https://refer.getimg.ai/zhe-li) [看单价对照 →](https://aividcost.com/pricing)
+[getimg.ai ↗](https://refer.getimg.ai/zhe-li) [看单价对照 →](https://aividcost.com/pricing)
 
 ## 同类对比
 
@@ -10947,7 +11255,7 @@ HeyGen 属于「单点补位工具」一类，适合：口播、出海投放、�
 
 ## 同类对比
 
-[全部单点补位工具 →](https://aividcost.com/category/specialized)
+[AKOOL](https://aividcost.com/tools/akool/) [全部单点补位工具 →](https://aividcost.com/category/specialized)
 
 ## 常见问题
 
@@ -11033,7 +11341,7 @@ Higgsfield 属于「视频生成模型」一类，适合：广告与短片、需
 - **官网**: higgsfield.ai
 - **最后核对**: 2026-12-19
 
-[访问官网 ↗](https://higgsfield.ai?fpr=zhe-e39986) [看单价对照 →](https://aividcost.com/pricing)
+[higgsfield.ai ↗](https://higgsfield.ai?fpr=zhe-e39986) [看单价对照 →](https://aividcost.com/pricing)
 
 ## 同类对比
 
@@ -13132,7 +13440,7 @@ Vocuno 属于「AI 音频与音乐」一类，适合：同时比较多个音乐�
 - **官网**: vocuno.com
 - **最后核对**: 2026-12-21
 
-[访问官网 ↗](https://vocuno.com) [看单价对照 →](https://aividcost.com/pricing)
+[vocuno.com ↗](https://vocuno.com/?via=partners) [看单价对照 →](https://aividcost.com/pricing)
 
 ## 同类对比
 
@@ -13226,7 +13534,7 @@ WaveSpeedAI 属于「视频生成模型」一类，适合：开发者与团队�
 - **官网**: wavespeed.ai
 - **最后核对**: 2026-12-19
 
-[访问官网 ↗](https://wavespeed.ai/?ref=zhe) [看单价对照 →](https://aividcost.com/pricing)
+[wavespeed.ai ↗](https://wavespeed.ai/?ref=zhe) [看单价对照 →](https://aividcost.com/pricing)
 
 ## 同类对比
 

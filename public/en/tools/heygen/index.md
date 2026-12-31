@@ -43,7 +43,7 @@ HeyGen sits in the "Single-step Tools" layer: Talking heads, outbound marketing,
 
 ## Same category
 
-[All Single-step Tools →](https://aividcost.com/en/category/specialized)
+[AKOOL](https://aividcost.com/en/tools/akool/) [All Single-step Tools →](https://aividcost.com/en/category/specialized)
 
 ## FAQ
 

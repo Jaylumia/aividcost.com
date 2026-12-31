@@ -129,6 +129,10 @@ const TITLE_OVERRIDE = {
 
 /* 直接答案（Direct Answer）：关键页显式核验口径，其余按价格/免费额度数据动态生成 */
 const DIRECT_OVERRIDE = {
+  "AKOOL": {
+    zh: CHK => `AKOOL 按席位计费，Starter $12/席位/月起（200 积分、1080p、去水印）；API 自 Pro Max 年付 $41.30/席位/月解锁，商用授权自 Business 年付 $174.30/席位/月起步；Free $0 档全屏水印、慢速队列且无商用（核对日期：${CHK}）。`,
+    en: CHK => `AKOOL bills per seat from Starter $12/seat/mo (200 credits, 1080p, watermark removed); API access unlocks at Pro Max ($41.30/seat/mo annual) and the commercial licence starts at Business ($174.30/seat/mo annual). The $0 Free tier has a full-screen watermark, slow queue, no commercial use and no API (checked ${CHK}).`
+  },
   "ElevenLabs": {
     zh: CHK => `ElevenLabs 起步价为 Starter $6/月（年付 $5/月），免费档每月 10,000 积分但不可商用（核对日期：${CHK}）。`,
     en: CHK => `ElevenLabs starts at Starter $6/mo ($5/mo annual); the free tier includes 10,000 credits per month but is non-commercial (checked ${CHK}).`
@@ -472,7 +476,7 @@ function buildPage(s, d, lang) {
     sec2: "关键参数",
     rows: [["厂商", ORG, true], ["定位", cat], ["擅长", s.k || "—"], ["支持模型 / 能力", models], ["时长 / 上限", cap], ["一致性 / 控制", cons], ["定价", pr.p], ["免费额度", (stripFree((s.of && s.of.zh) || "") || freeTxt || "未公开")], ["适合谁", fit], ["不适合谁", notFor]]
       .concat(s.u ? [["官网", s.u]] : []).concat([["最后核对", CHK]]),
-    cta: s.u ? ["访问官网 ↗", (s.affUrl || s.a) || (/^https?:\/\//i.test(s.u) ? s.u : `https://${esc(s.u)}`), (s.affUrl || s.a) ? "sponsored noopener" : "noopener"] : null, ghost: "看单价对照 →",
+    cta: s.u ? [s.affApproved ? s.u + " ↗" : "访问官网 ↗", (s.affUrl || s.a) || (/^https?:\/\//i.test(s.u) ? s.u : `https://${esc(s.u)}`), (s.affUrl || s.a) ? "sponsored noopener" : "noopener"] : null, ghost: "看单价对照 →",
     sec3: "同类对比", sec4: "常见问题",
     foot: `数据整理自官方发布、公开报道与第三方评测，最后核对 ${CHK}。报价与权益随时会变，以官网为准。收录不等于推荐。`,
     priv: "隐私政策", disc: "免责声明"
@@ -486,7 +490,7 @@ function buildPage(s, d, lang) {
     sec2: "Key specs",
     rows: [["Vendor", ORG, true], ["Layer", catEn], ["Strength", (EN.skill || {})[s.n] || "—"], ["Models / capability", models], ["Length / cap", cap], ["Consistency / control", cons], ["Pricing", pr.p], ["Free tier", (stripFree((s.of && s.of.en) || "") || freeTxt || "—")], ["Best for", fit], ["Not for", notFor]]
       .concat(s.u ? [["Official site", s.u]] : []).concat([["Last checked", CHK]]),
-    cta: s.u ? ["Visit official site ↗", (s.affUrl || s.a) || (/^https?:\/\//i.test(s.u) ? s.u : `https://${esc(s.u)}`), (s.affUrl || s.a) ? "sponsored noopener" : "noopener"] : null, ghost: "Compare per-second cost →",
+    cta: s.u ? [s.affApproved ? s.u + " ↗" : "Visit official site ↗", (s.affUrl || s.a) || (/^https?:\/\//i.test(s.u) ? s.u : `https://${esc(s.u)}`), (s.affUrl || s.a) ? "sponsored noopener" : "noopener"] : null, ghost: "Compare per-second cost →",
     sec3: "Same category", sec4: "FAQ",
     foot: `Compiled from official announcements, public reporting and third-party reviews; last checked ${CHK}. Prices change — verify on the official site. Listing is not endorsement.`,
     priv: "Privacy", disc: "Disclaimer"

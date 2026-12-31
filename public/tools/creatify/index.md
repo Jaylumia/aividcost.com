@@ -41,7 +41,7 @@ Creatify 属于「轻量一键成片」一类，适合：电商投放、效果�
 - **官网**: creatify.ai
 - **最后核对**: 2026-12-19
 
-[访问官网 ↗](https://creatify.ai/?via=zhe) [看单价对照 →](https://aividcost.com/pricing)
+[creatify.ai ↗](https://creatify.ai/?via=zhe) [看单价对照 →](https://aividcost.com/pricing)
 
 ## 同类对比
 

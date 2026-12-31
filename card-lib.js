@@ -11,7 +11,7 @@ function esc(s) {
 }
 var PRICEY = /\d\s*(元|美元)\s*[\/／]\s*(月|年|秒)|^[¥$]/;
 /* 已获批联盟工具的统一置顶顺序（中英文首页与分类页共用）：推荐排序严格按此 1–6 位 */
-var AFF_ORDER = ["WaveSpeedAI", "Pollo AI", "getimg.ai", "Creatify", "Higgsfield", "OpusClip"];
+var AFF_ORDER = ["WaveSpeedAI", "Pollo AI", "getimg.ai", "Creatify", "Higgsfield", "OpusClip", "Vocuno", "Fish Audio", "AKOOL"];
 var CJK = /[\u3400-\u9fff]/;
 var RATE = 6.7;
 

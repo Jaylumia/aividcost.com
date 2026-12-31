@@ -140,6 +140,10 @@ No. Since the Oct 29, 2025 UMG partnership, Udio has closed audio, video and ste
 
 **Last checked: Dec 21, 2026.** Figures may change; verify on the official pricing pages linked above before purchasing.
 
+## Official route
+
+**Vocuno:** [vocuno.com ↗](https://vocuno.com/?via=partners) Sponsored — official pricing and signup, at no extra cost to you.
+
 ## Related guides
 
 [Suno alternatives](https://aividcost.com/en/alternatives/suno/) [Udio alternatives](https://aividcost.com/en/alternatives/udio/) [ElevenLabs pricing guide](https://aividcost.com/en/pricing/elevenlabs/) [Suno profile](https://aividcost.com/en/tools/suno/) [Mureka profile](https://aividcost.com/en/tools/mureka/)

@@ -86,6 +86,15 @@ window.DETAIL = {
     notFor: "只用单一模型、对价格敏感的个人",
     note: "runwayml.com。Standard $15（625 积分）/ Pro $35（2,250）/ Max $95（9,500），年付 $12 / $28 / $76。Gen-4.5 每 5 秒 60 积分；Aleph 2.0 每 5 秒 140 积分；Kling 4.0 1080p 每 5 秒 118 积分。平台另接入 Seedance 2.5、HappyWan、Nano Banana Pro，并提供 App Studio、Runway Ads 与 MCP。口碑：Gen-4.5 的画面上限获普遍认可，Aleph 帧级编辑被视为核心优势；常见抱怨集中在积分消耗快、高峰时段排队与客服响应慢。"
   },
+  "AKOOL": {
+    slug: "akool",
+    models: "内置数字人/换脸 + Seedance 2.6 / 2.6 Flash、Kling 4.5 Preview、PixVerse V6/V7、Wan 3.0、MAGI-2",
+    cap: "Free 720p 10 分钟；付费档最高 16K / 按积分与席位",
+    cons: "实时/工作室数字人 · 换脸 · 155+ 语种口型同步翻译 · 多模型工作台",
+    fit: "出海口播、数字人换脸、多语种视频翻译与需要多模型对比的团队",
+    notFor: "只做单一模型最低单价、或需要免费商用的个人创作者",
+    note: "akool.com。所有付费档按席位计费：Starter $12/席位/月（200 积分，1080p，去水印）；Pro $30/席位/月（年付 $21，600 积分，4K，部分模型 Unlimited Mode）；Pro Max $59/席位/月（年付 $41.30，1,200 积分，8K，解锁 API）；Business $249/席位/月（年付 $174.30，6,000 积分，16K，商用授权自此档起步）；Enterprise 定制（积分永不过期）。Free $0 档全屏水印、慢速队列、720p 10 分钟、实时数字人/换脸各 5 分钟、TTS 总计 5 次，无商用、无 API。核对于 2026-12-30。"
+  },
   "HeyGen": {
     slug: "heygen",
     models: "数字人与口播",

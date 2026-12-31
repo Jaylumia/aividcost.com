@@ -116,6 +116,10 @@ No. Suno Free is non-commercial and limited to 7 trial downloads; commercial use
 
 **Last checked: Dec 21, 2026.** Figures may change; verify on the official pricing pages linked above before purchasing.
 
+## Official route
+
+**Vocuno:** [vocuno.com ↗](https://vocuno.com/?via=partners) Sponsored — official pricing and signup, at no extra cost to you.
+
 ## Related guides
 
 [AI music generator pricing](https://aividcost.com/en/pricing/ai-music/) [Udio alternatives](https://aividcost.com/en/alternatives/udio/) [Suno profile](https://aividcost.com/en/tools/suno/) [Mureka profile](https://aividcost.com/en/tools/mureka/) [Vocuno profile](https://aividcost.com/en/tools/vocuno/)
