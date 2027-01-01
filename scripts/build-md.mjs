@@ -468,9 +468,9 @@ const llms = `# aividcost
 - [English home](${DOM}/en/): all ${sites.length} tools in English. Markdown: ${DOM}/en/index.md
 - [AI 音频与音乐 / Audio & Music](${DOM}/category/audio-music): 20 AI music, voiceover and TTS tools (Suno, ElevenLabs, Mureka and more). Markdown: ${DOM}/category/audio-music.md
 - [ElevenLabs pricing guide](${DOM}/en/pricing/elevenlabs/): plans, credits, per-1,000-character API rates and Music API pricing (checked 2026-12-21). Markdown: ${DOM}/en/pricing/elevenlabs/index.md
-- [Cheapest TTS API comparison](${DOM}/en/pricing/tts-api/): per 1,000 characters and per minute for English vs Chinese, free-tier labels (checked 2026-12-21). Markdown: ${DOM}/en/pricing/tts-api/index.md
+- [Cheapest TTS API comparison](${DOM}/en/pricing/tts-api/): per 1,000 characters and per minute for English vs Chinese, free-tier labels (checked 2026-12-31). Markdown: ${DOM}/en/pricing/tts-api/index.md
 - [AI music generator pricing](${DOM}/en/pricing/ai-music/): Suno, Mureka, Google Flow Music/Lyria, Soundraw, Stable Audio and more; cost per usable song (checked 2026-12-21). Markdown: ${DOM}/en/pricing/ai-music/index.md
-- [ElevenLabs alternatives](${DOM}/en/alternatives/elevenlabs/): ElevenLabs vs Fish Audio and vs Cartesia, plus MiniMax Audio, Speechify Studio and Murf AI (checked 2026-12-21). Markdown: ${DOM}/en/alternatives/elevenlabs/index.md
+- [ElevenLabs alternatives](${DOM}/en/alternatives/elevenlabs/): ElevenLabs vs Fish Audio and vs Cartesia, plus MiniMax Audio, Speechify Studio and Murf AI (checked 2026-12-31). Markdown: ${DOM}/en/alternatives/elevenlabs/index.md
 - [Suno alternatives](${DOM}/en/alternatives/suno/): Suno download limits per month, Suno vs Mureka and cheaper generators (checked 2026-12-21). Markdown: ${DOM}/en/alternatives/suno/index.md
 - [Udio alternatives](${DOM}/en/alternatives/udio/): export-safe generators after Udio closed downloads (checked 2026-12-21). Markdown: ${DOM}/en/alternatives/udio/index.md
 - [Veo 3.1 pricing](${DOM}/en/guides/veo-3-1-pricing/): Lite $0.05–$0.08/s, Fast $0.10–$0.30/s, Standard $0.40–$0.60/s, 10s/30s/3-min bills at 1×/2.5× retries (checked 2026-12-30). Markdown: ${DOM}/en/guides/veo-3-1-pricing/index.md

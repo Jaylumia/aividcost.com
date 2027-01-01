@@ -3534,25 +3534,25 @@
     "en": "voice cloning and multilingual TTS with byte-metered API"
    },
    "caveat": {
-    "zh": "Free 8k 积分约 7 分钟；Plus $15/月（年付 $11，约 200 分钟）、Pro $100/月（年付 $75，约 1,620 分钟）；API s2-pro $15/M UTF-8 bytes，中文每字 3 字节，同字数约比英文贵 3 倍；s1 将于 2026-12-31 停用",
-    "en": "Free 8k credits ≈7 minutes; Plus $15/mo (annual $11, ~200 min), Pro $100/mo (annual $75, ~1,620 min); API s2-pro bills $15 per M UTF-8 bytes — Chinese is 3 bytes/char, roughly 3× English cost per character; s1 retires Dec 31, 2026"
+    "zh": "Free 8k 积分约 7 分钟；Plus $15/月（年付 $11，约 200 分钟）、Pro $100/月（年付 $75，约 1,620 分钟）；API s2-pro $15/M UTF-8 bytes（s3-pro 同价 $15 / 1M UTF-8 bytes），中文每字 3 字节，同字数约比英文贵 3 倍；s1 停用日期：2026-12-31（之后的 s1 请求自动转由 s3-pro 处理）",
+    "en": "Free 8k credits ≈7 minutes; Plus $15/mo (annual $11, ~200 min), Pro $100/mo (annual $75, ~1,620 min); API s2-pro bills $15 per M UTF-8 bytes (s3-pro same $15 / 1M UTF-8 bytes list price) — Chinese is 3 bytes/char, roughly 3× English cost per character; s1 retirement date: Dec 31, 2026 (s1 requests then go to s3-pro)"
    },
    "officialOffer": {
     "tier": "official-free",
     "zh": "Free 8,000 积分（约 7 分钟）",
     "en": "Free: 8,000 credits (~7 min)",
-    "verifiedAt": "2026-12-21",
+    "verifiedAt": "2026-12-31",
     "expiresAt": null
    },
    "pricing": {
     "zh": {
      "from": "$11/月起（年付）",
-     "plans": "Free：8,000 积分（约 7 分钟） · Plus $15/月（年付 $11，约 200 分钟） · Pro $100/月（年付 $75，约 1,620 分钟） · API s2-pro：$15 / M UTF-8 bytes（s1 于 2026-12-31 停用）",
+     "plans": "Free：8,000 积分（约 7 分钟） · Plus $15/月（年付 $11，约 200 分钟） · Pro $100/月（年付 $75，约 1,620 分钟） · API s2-pro：$15 / M UTF-8 bytes（s3-pro 同价 $15 / 1M UTF-8 bytes） · s1 停用日期：2026-12-31（之后的 s1 请求自动转由 s3-pro 处理）",
      "free": "Free：8,000 积分，约 7 分钟"
     },
     "en": {
      "from": "From $11/mo (annual)",
-     "plans": "Free: 8,000 credits (~7 min) · Plus $15/mo (annual $11, ~200 min) · Pro $100/mo (annual $75, ~1,620 min) · API s2-pro: $15 per M UTF-8 bytes (s1 retires Dec 31, 2026)",
+     "plans": "Free: 8,000 credits (~7 min) · Plus $15/mo (annual $11, ~200 min) · Pro $100/mo (annual $75, ~1,620 min) · API s2-pro: $15 per M UTF-8 bytes (s3-pro same $15 / 1M UTF-8 bytes list price) · s1 retirement date: Dec 31, 2026 (s1 requests then go to s3-pro)",
      "free": "Free: 8,000 credits, ~7 min"
     }
    },

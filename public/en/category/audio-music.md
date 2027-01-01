@@ -21,8 +21,8 @@ AI music, vocals, voiceover, TTS and voice cloning. **20** tools in this layer.
 - Site Perk: Free: 8,000 credits (~7 min)
 - Tags: TTS & Clone / API / Free tier
 - Strength: Voice cloning and multilingual TTS with byte-metered API
-- Watch out: Free 8k credits ≈7 minutes; Plus $15/mo (annual $11, ~200 min), Pro $100/mo (annual $75, ~1,620 min); API s2-pro bills $15 per M UTF-8 bytes — Chinese is 3 bytes/char, roughly 3× English cost per character; s1 retires Dec 31, 2026
-- Pricing: Free: 8,000 credits (~7 min) / Plus $15/mo (annual $11, ~200 min) · Pro $100/mo (annual $75, ~1,620 min) / API s2-pro: $15 per M UTF-8 bytes (s1 retires Dec 31, 2026)
+- Watch out: Free 8k credits ≈7 minutes; Plus $15/mo (annual $11, ~200 min), Pro $100/mo (annual $75, ~1,620 min); API s2-pro bills $15 per M UTF-8 bytes (s3-pro same $15 / 1M UTF-8 bytes list price) — Chinese is 3 bytes/char, roughly 3× English cost per character; s1 retirement date: Dec 31, 2026 (s1 requests then go to s3-pro)
+- Pricing: Free: 8,000 credits (~7 min) / Plus $15/mo (annual $11, ~200 min) · Pro $100/mo (annual $75, ~1,620 min) / API s2-pro: $15 per M UTF-8 bytes (s3-pro same $15 / 1M UTF-8 bytes list price) / s1 retirement date: Dec 31, 2026 (s1 requests then go to s3-pro)
 - Free tier: Free: 8,000 credits, ~7 min
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/fish-audio/) · [fish.audio](https://fish.audio/?fpr=2zt6ye)
 

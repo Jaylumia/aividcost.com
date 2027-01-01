@@ -2,19 +2,19 @@
 title: "ElevenLabs Alternatives 2026: Cheaper TTS & Voice Cloning |"
 canonical: https://aividcost.com/en/alternatives/elevenlabs/
 lang: en
-checked: 2026-12-21
+checked: 2026-12-31
 ---
 
 # ElevenLabs Alternatives (2026): Cheaper TTS, Voice Cloning and Realtime APIs
 
 **Direct answer:** If you primarily need **English narration or dubbing on a budget**, **Fish Audio** is the cheapest mainstream drop-in: s2-pro costs **$15 per 1M UTF-8 bytes = $0.015 per 1,000 English characters** (~$0.011/min), and Plus is $15/mo ($11/mo annual, ~200 min) versus ElevenLabs Starter at $6/mo for 30,000 credits (≈30 min). If you are building **realtime voice agents**, **Cartesia** is cheaper and faster: Pro is **$5/mo for 100,000 credits (~133 min, ≈$0.038/min)** with a sub-90ms first byte, versus ElevenLabs Starter $6/mo (~30 min, ~$0.20/min). But for **Chinese and other multi-byte languages**, Fish Audio's UTF-8 byte billing makes 1,000 Chinese characters cost **$0.045** — nearly three times English and above ElevenLabs Flash/Turbo at $0.04 per 1,000 characters — so the price gap narrows sharply.
 
-Last checked: Dec 21, 2026 · USD · TTS & voice
+Last checked: Dec 31, 2026 · USD · TTS & voice
 
 ## Quick routing table: which ElevenLabs alternative fits?
 
 - Need | Best alternative | Entry price | Why | Catch
-- **Cheapest English TTS API** | [Fish Audio](https://aividcost.com/en/tools/fish-audio/) | Plus $15/mo (annual $11); API $15/M bytes | $0.015 per 1,000 English chars (~$0.011/min) vs ElevenLabs $0.04–$0.08 | Chinese / UTF-8 multi-byte chars cost 3× per character ($0.045/1k chars); s1 retires Dec 31, 2026
+- **Cheapest English TTS API** | [Fish Audio](https://aividcost.com/en/tools/fish-audio/) | Plus $15/mo (annual $11); API $15/M bytes | $0.015 per 1,000 English chars (~$0.011/min) vs ElevenLabs $0.04–$0.08 | Chinese / UTF-8 multi-byte chars cost 3× per character ($0.045/1k chars); s1 retirement date: Dec 31, 2026 (s1 requests then go to s3-pro)
 - **Realtime voice agents (** | [Cartesia](https://aividcost.com/en/tools/cartesia/) | Pro $5/mo (100k credits ≈ 133 min) | Sonic 3.6 Free 20k credits non-commercial, no cloning; less expressive for long-form audiobooks
 - **Best free recurring credits** | [Cartesia](https://aividcost.com/en/tools/cartesia/) / [ElevenLabs](https://aividcost.com/en/tools/elevenlabs/) | $0 | Cartesia Free 20k credits (~27 min) + ElevenLabs Free 10k credits/mo | Both non-commercial; cloning limited/excluded on free
 - **Chinese / multilingual volume** | [ElevenLabs](https://aividcost.com/en/tools/elevenlabs/) or [MiniMax Audio](https://aividcost.com/en/tools/minimax-audio/) | ElevenLabs $6/mo; MiniMax Starter $5/mo | ElevenLabs Flash/Turbo $0.04/1k chars with no byte surcharge; MiniMax API Turbo $0.06/1k | MiniMax HD is $0.10/1k; free credits are trial-only
@@ -36,9 +36,9 @@ Both are fixed-model comparisons: **ElevenLabs Starter / Creator** against **Fis
 | **Per minute — Chinese** | ~$0.010–$0.019 API (per-char billing) | ~$0.011 API (720 bytes at ~240 chars/min) | Near parity per minute; Fish Audio still 3× per character |
 | **Voice cloning** | Instant cloning from Starter; professional cloning from Creator | Cloning and voice marketplace on paid plans | ElevenLabs has clearer tier thresholds; both paid |
 | **Free tier type** | Free monthly credits (10k/mo, non-commercial) | Trial only (8,000 credits ≈ 7 min) | ElevenLabs recurring free credits |
-| **Deprecation risk** | Model versions update frequently; v3 capped at 5k chars | s1 API retires Dec 31, 2026 — migrate to s2-pro | Both require migration planning |
+| **Deprecation risk** | Model versions update frequently; v3 capped at 5k chars | s1 API retirement date: Dec 31, 2026 (s1 requests then go to s3-pro) — migrate to s3-pro at the same $15 / 1M UTF-8 bytes | Both require migration planning |
 
-**Verdict:** For English at volume, Fish Audio is dramatically cheaper: English API $0.015 vs $0.04–$0.08 per 1,000 characters and ~$0.011/min vs ~$0.03–$0.06/min. The gap narrows for Chinese because 1,000 Chinese characters = 3,000 UTF-8 bytes = $0.045, which is slightly above ElevenLabs Flash/Turbo at $0.04 per 1,000 characters. Subscription-wise Fish Audio Plus ($11–15/mo for ~200 min) still undercuts ElevenLabs Starter ($6/mo for ~30 min, ~$0.20/min). If you need ElevenLabs' expressiveness models (v3/v4), professional cloning tiers or Music API ($0.15/min), stay on ElevenLabs. See [ElevenLabs pricing guide](https://aividcost.com/en/pricing/elevenlabs/) .
+**Verdict:** For English at volume, Fish Audio is dramatically cheaper: English API $0.015 vs $0.04–$0.08 per 1,000 characters and ~$0.011/min vs ~$0.03–$0.06/min. The gap narrows for Chinese because 1,000 Chinese characters = 3,000 UTF-8 bytes = $0.045, which is slightly above ElevenLabs Flash/Turbo at $0.04 per 1,000 characters. Subscription-wise Fish Audio Plus ($11–15/mo for ~200 min) still undercuts ElevenLabs Starter ($6/mo for ~30 min, ~$0.20/min). If you need ElevenLabs' expressiveness models (v3/v4), professional cloning tiers or Music API ($0.15/min), stay on ElevenLabs. Fish Audio's official migration guide confirms that s1 requests are served by s3-pro after Dec 31, 2026, at the same $15 / 1M UTF-8 bytes list price. See [ElevenLabs pricing guide](https://aividcost.com/en/pricing/elevenlabs/) .
 
 ## ElevenLabs vs Cartesia: expressiveness vs latency
 
@@ -63,7 +63,7 @@ cheapest TTS API comparison for per-minute English and Chinese maths.
 | **[MiniMax Audio](https://aividcost.com/en/tools/minimax-audio/)** | Free 10k credits; Starter $5/mo (100k); Creator $17/mo (annual $13, 330k); Standard $38; Pro $150 | Voice + cloning + song generation; API Turbo $60/M, HD $100/M; free-period songs marked commercial-use | Teams wanting TTS and AI music in one account | Free credits are trial-only; check credit reset and commercial terms |
 | **[Speechify Studio](https://aividcost.com/en/tools/speechify-studio/)** | Free 600 credits; Starter $100/yr (86,400 credits); Creator $300/yr (345,600 credits) | Long-form voiceover, translation and video dubbing; commercial licence included | Audiobooks, long videos and localisation on annual budgets | Annual billing only; credit-to-minute conversion not published |
 | **[Murf AI](https://aividcost.com/en/tools/murf-ai/)** | Free 10 minutes; Creator $19/mo ($228/yr, 24 h/yr); Business $66/mo ($792/yr, 96 h/yr); API $10 trial, $0.01–$0.03/1k chars | Team collaboration, many voices, course/training workflow, cheap API headline rate | L&D teams and explainer/course voiceover | Free is 10 min total with no download or commercial rights; re-renders burn the annual pool |
-| **[Fish Audio](https://aividcost.com/en/tools/fish-audio/)** | Free 8k credits (~7 min); Plus $15/mo (annual $11, ~200 min); Pro $100/mo (annual $75, ~1,620 min) | Lowest English API cost; voice marketplace and cloning | High-volume English narration, audiobooks, budget API pipelines | 3-byte Chinese UTF-8 surcharge; s1 retires Dec 31, 2026 |
+| **[Fish Audio](https://aividcost.com/en/tools/fish-audio/)** | Free 8k credits (~7 min); Plus $15/mo (annual $11, ~200 min); Pro $100/mo (annual $75, ~1,620 min) | Lowest English API cost; voice marketplace and cloning | High-volume English narration, audiobooks, budget API pipelines | 3-byte Chinese UTF-8 surcharge; s1 retirement date: Dec 31, 2026 (s1 requests then go to s3-pro) |
 | **[Cartesia](https://aividcost.com/en/tools/cartesia/)** | Free 20k credits (~27 min); Pro $5/mo (100k); Startup $49/mo; Scale $299/mo | Sub-90ms realtime streaming; Sonic 3.6, 44 languages, 800+ voices | Voice agents and interactive apps | Less suited for audiobook-style performance; Free has no cloning |
 
 ## Free tiers — the five labels
@@ -109,13 +109,14 @@ Score by cost per minute: Fish Audio Plus ($11 annual / $15 monthly, ~200 min) o
 
 - [ElevenLabs — Pricing](https://elevenlabs.io/pricing) — Starter $6/mo, Creator $22/mo, credits and cloning tiers
 - [ElevenLabs — API pricing](https://elevenlabs.io/pricing/api) — $0.04–$0.08 per 1,000 characters; Music $0.15/min
-- [Fish Audio — Pricing](https://fish.audio/pricing/) — Plus $15/mo (annual $11, ~200 min); API $15/M UTF-8 bytes
+- [Fish Audio — Pricing](https://fish.audio/pricing/) — Plus $15/mo (annual $11, ~200 min); API $15 / 1M UTF-8 bytes (s2-pro, s3-pro same list price)
+- [Fish Audio — Migrate from S1](https://docs.fish.audio/developer-guide/models-pricing/migrate-from-s1) — Official migration guide: s1 retirement date: Dec 31, 2026; s1 requests then served by s3-pro at the same $15 / 1M UTF-8 bytes
 - [Cartesia — Pricing](https://cartesia.ai/pricing) — Pro $5/mo (100k credits ≈ 133 min); Free 20k credits
 - [MiniMax Audio](https://www.minimax.io/audio) — Starter $5/mo 100k; Creator $17/mo (annual $13, 330k)
 - [Speechify Studio — Pricing](https://speechify.com/pricing-studio/) — Starter $100/yr (86,400 credits); Creator $300/yr
 - [Murf AI — Pricing](https://murf.ai/pricing) — Creator $19/mo ($228/yr, 24 h/yr); API $0.01–$0.03/1k chars
 
-**Last checked: Dec 21, 2026.** Figures may change; verify on the official pricing pages linked above before purchasing.
+**Last checked: Dec 31, 2026.** Figures may change; verify on the official pricing pages linked above before purchasing.
 
 ## Official route
 
@@ -125,7 +126,7 @@ Score by cost per minute: Fish Audio Plus ($11 annual / $15 monthly, ~200 min) o
 
 [ElevenLabs pricing guide](https://aividcost.com/en/pricing/elevenlabs/) [Cheapest TTS API comparison](https://aividcost.com/en/pricing/tts-api/) [ElevenLabs profile](https://aividcost.com/en/tools/elevenlabs/) [Fish Audio profile](https://aividcost.com/en/tools/fish-audio/) [Cartesia profile](https://aividcost.com/en/tools/cartesia/)
 
-**Last checked: Dec 21, 2026.** This page is part of aividcost's audio pricing series. FX baseline for reference only: 1 USD = 6.7 CNY; AIVA EUR figures use a reference 1 EUR ≈ 1.08 USD. Nothing here is purchase advice — confirm current prices and licence terms on the official sites.
+**Last checked: Dec 31, 2026.** This page is part of aividcost's audio pricing series. FX baseline for reference only: 1 USD = 6.7 CNY; AIVA EUR figures use a reference 1 EUR ≈ 1.08 USD. Nothing here is purchase advice — confirm current prices and licence terms on the official sites.
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.

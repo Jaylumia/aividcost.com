@@ -917,8 +917,8 @@ AUDIO_GUIDES.forEach(g => {
   build({ lang: "en", path: g.path, og: "pricing", alt: { en: g.path },
     title: g.title, desc: g.desc,
     jsonld: [
-      { "@context": "https://schema.org", "@type": "WebPage", "name": g.h1, "url": pageUrl, "inLanguage": "en", "dateModified": "2026-12-21", "isPartOf": { "@id": DOM + "/en/#website" } },
-      { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": g.faq.map(([q, ans]) => ({ "@type": "Question", "name": q, "acceptedAnswer": { "@type": "Answer", "text": ans } })) },
+      { "@context": "https://schema.org", "@type": "WebPage", "name": g.h1, "url": pageUrl, "inLanguage": "en", "dateModified": g.checkedIso || "2026-12-21", "isPartOf": { "@id": DOM + "/en/#website" } },
+      { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": g.faq.map(([q, ans]) => ({ "@type": "Question", "name": q, "acceptedAnswer": { "@type": "Answer", "text": g.checked ? ans.split("Dec 21, 2026").join(g.checked) : ans } })) },
       { "@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         { "@type": "ListItem", "position": 1, "name": "Home", "item": DOM + "/en/" },
         { "@type": "ListItem", "position": 2, "name": crumbName, "item": crumbUrl },
@@ -964,7 +964,7 @@ PAGES.workflows.zh.forEach(w => addSm("workflows/" + w.id + ".html", "en/workflo
 ["privacy.html", "disclaimer.html", "contact.html", "submit.html", "media-kit.html"].forEach(f => addSm(f, "en/" + f, "2026-12-19"));
 addSm(null, "en/vs/seedance-vs-kling.html", LASTMOD);
 addSm(null, "en/alternatives/runway-alternatives.html", LASTMOD);
-AUDIO_GUIDES.forEach(g => addSm(null, g.path, "2026-12-21"));
+AUDIO_GUIDES.forEach(g => addSm(null, g.path, g.checkedIso || "2026-12-21"));
 VIDEO_GUIDES.forEach(g => addSm(null, g.path, LASTMOD));
 
 fs.writeFileSync(path.join(dir, "public", "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>

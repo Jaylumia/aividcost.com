@@ -2,14 +2,14 @@
 title: "Cheapest TTS API 2026: Cost per 1,000 Characters | aividcost"
 canonical: https://aividcost.com/en/pricing/tts-api/
 lang: en
-checked: 2026-12-21
+checked: 2026-12-31
 ---
 
 # Cheapest TTS API (2026): Cost per 1,000 Characters and per Minute
 
 **Direct answer:** For English, **Fish Audio s2-pro** is the cheapest metered TTS API at **$15 per 1M UTF-8 bytes = $0.015 per 1,000 English characters** (~$0.011/min at 750 chars/min). For **Chinese**, each character is 3 UTF-8 bytes, so Fish Audio becomes **$0.045 per 1,000 Chinese characters** — almost 3× more — and the cheapest per-character options become **ElevenLabs Flash/Turbo or v4 Turbo at $0.04 per 1,000 characters**, then **Cartesia at ~$0.05 per 1,000 credits** and **MiniMax Audio Turbo at $0.06 per 1,000 characters** ($60 per 1M chars). Murf AI lists the lowest API headline at **$0.01-$0.03 per 1,000 characters**, but its free tier is a 10-minute trial only.
 
-Last checked: Dec 21, 2026 · USD · TTS & voice
+Last checked: Dec 31, 2026 · USD · TTS & voice
 
 ## Cheapest TTS API comparison: per 1,000 characters and per minute
 
@@ -21,7 +21,7 @@ Last checked: Dec 21, 2026 · USD · TTS & voice
 - **[Murf AI](https://aividcost.com/en/tools/murf-ai/) API** | Creator $19/mo ($228/yr; 24 h/yr) | $0.01–$0.03 (includes $10 API trial) | $0.01–$0.03 per 1,000 chars | ~$0.008–$0.023 | ~$0.002–$0.007 | Trial only (Free 10 min total; no download, no commercial) | API generation (no realtime focus) | Paid plans only; Free no commercial | Paid yearly billing | No (10 min total)
 - **[Speechify Studio](https://aividcost.com/en/tools/speechify-studio/)** | $100/yr Starter (86,400 credits) · $300/yr Creator (345,600) | Not published (annual credit pool) | Not published | Not published (credit-to-minute rate not on pricing page) | Not published | Trial only (Free 600 credits) | Not published | Starter includes commercial use, voiceover and dubbing | Annual billing only | No (600 trial credits)
 
-**Conversions and assumptions:** English = 750 characters/min (~150 words with spaces); Chinese = 240 characters/min. Fish Audio bills UTF-8 bytes ($15 per 1,000,000 bytes → $0.015 per 1,000 bytes); ASCII text is 1 byte per character, Chinese is 3 bytes per character. ElevenLabs' API page lists $0.04 per 1,000 characters for Flash/Turbo and v4 Turbo, $0.08 for v2/v3/v4. Cartesia Pro is $5 for 100,000 credits, quoted by Cartesia as ≈133 minutes → $0.0376/min. MiniMax Audio API is $60 per 1M chars (Turbo) and $100 per 1M (HD). Murf API is $0.01–$0.03 per 1,000 chars. Speechify Studio does not publish a credit-to-character/minute conversion on its pricing page, so no like-for-like rate is invented here. Checked Dec 21, 2026.
+**Conversions and assumptions:** English = 750 characters/min (~150 words with spaces); Chinese = 240 characters/min. Fish Audio bills UTF-8 bytes ($15 per 1,000,000 bytes → $0.015 per 1,000 bytes); ASCII text is 1 byte per character, Chinese is 3 bytes per character. ElevenLabs' API page lists $0.04 per 1,000 characters for Flash/Turbo and v4 Turbo, $0.08 for v2/v3/v4. Cartesia Pro is $5 for 100,000 credits, quoted by Cartesia as ≈133 minutes → $0.0376/min. MiniMax Audio API is $60 per 1M chars (Turbo) and $100 per 1M (HD). Murf API is $0.01–$0.03 per 1,000 chars. Speechify Studio does not publish a credit-to-character/minute conversion on its pricing page, so no like-for-like rate is invented here. Fish Audio's official migration guide confirms that s1 requests are served by s3-pro after Dec 31, 2026, and that s3-pro keeps the same $15 / 1M UTF-8 bytes list price as s1. Checked Dec 31, 2026.
 
 ## English vs Chinese: why UTF-8 byte billing changes the winner
 
@@ -44,7 +44,7 @@ Free tiers are not interchangeable. We label every provider with one of five cat
 | --- | --- | --- |
 | **Free web generation** | Free generations in the web app, usually daily-limited; no free API promise | Google Flow Music, Suno (web credits); not a TTS API free tier |
 | **Free monthly credits** | A recurring monthly credit grant usable across app and/or API | ElevenLabs Free 10,000 credits/mo (non-commercial); Cartesia Free 20,000 credits (~27 min, non-commercial) |
-| **Free API tier** | A publicly documented free API quota that renews | None of the six TTS providers publishes a permanent free API tier as of Dec 21, 2026 — verify upcoming changes on each pricing page |
+| **Free API tier** | A publicly documented free API quota that renews | None of the six TTS providers publishes a permanent free API tier as of Dec 31, 2026 — verify upcoming changes on each pricing page |
 | **Trial only** | One-off trial/signup credits or a capped demo; does not renew | Fish Audio 8,000 credits (~7 min); MiniMax Audio 10,000 credits; Murf AI 10 minutes total (no download); Speechify Studio 600 credits; Murf API $10 trial |
 | **No API access** | No free API access; API is paid only | ElevenLabs beyond Free credits; Speechify Studio API not published on the pricing page |
 
@@ -54,7 +54,7 @@ Free tiers are not interchangeable. We label every provider with one of five cat
 
 | Use case | Cheapest sensible pick | Why | Watch out |
 | --- | --- | --- | --- |
-| **High-volume English narration / audiobooks** | Fish Audio s2-pro ($0.015/1k chars) or Plus $15/mo ($11 annual, ~200 min) | Lowest English per-character price by a wide margin; paid plan includes ~200 min pool | Chinese is 3× per character; s1 retires Dec 31, 2026 — migrate to s2-pro |
+| **High-volume English narration / audiobooks** | Fish Audio s2-pro ($0.015/1k chars) or Plus $15/mo ($11 annual, ~200 min) | Lowest English per-character price by a wide margin; paid plan includes ~200 min pool | Chinese is 3× per character; s1 retirement date: Dec 31, 2026 (s1 requests then go to s3-pro) — migrate to s3-pro at the same $15 / 1M UTF-8 bytes |
 | **High-volume Chinese TTS** | ElevenLabs Flash/Turbo ($0.04/1k) or Cartesia (~$0.05/1k) | No multi-byte surcharge; ElevenLabs has 90+ languages and expressive v4/v3 models | ElevenLabs subscription effective cost is $0.17–$0.20/1k — use API pricing for pure TTS |
 | **Realtime voice agents (** | Cartesia Sonic 3.6 (Pro $5/mo, 100k credits ≈ 133 min) | Sub-90ms first byte, 44 languages, 800+ voices; cheapest entry $5/mo | Free 20k credits non-commercial and no cloning; voice cloning on paid tiers |
 | **One subscription for TTS + cloning + songs** | MiniMax Audio (Starter $5/mo 100k; Creator $17/mo annual $13 330k) | Voice, cloning and song generation in one account; free 10k credits | API Turbo/HD billed separately at $60/$100 per 1M chars; credit reset rules to confirm |
@@ -64,7 +64,7 @@ Free tiers are not interchangeable. We label every provider with one of five cat
 
 ## How these numbers were verified
 
-**Method & check date:** Prices and plan limits were checked against each vendor's official pricing page on **Dec 21, 2026**. Per-minute TTS estimates assume **750 characters per minute for English** and **240 characters per minute for Chinese**; TTS character counts exclude SSML. Music costs per usable song divide the monthly plan price by the number of **downloadable** tracks allowed on that plan, not by generations. Estimates are clearly marked and should be confirmed at checkout.
+**Method & check date:** Prices and plan limits were checked against each vendor's official pricing page on **Dec 31, 2026**. Per-minute TTS estimates assume **750 characters per minute for English** and **240 characters per minute for Chinese**; TTS character counts exclude SSML. Music costs per usable song divide the monthly plan price by the number of **downloadable** tracks allowed on that plan, not by generations. Estimates are clearly marked and should be confirmed at checkout.
 
 **Free-tier labels used on this site:** **Free web generation** = free generations inside the web app (usually with daily limits); **Free monthly credits** = recurring free credit grant each month; **Free API tier** = free quota available through the public API; **Trial only** = one-off trial or preview credits, not recurring; **No API access** = no free API access — paid API only.
 
@@ -76,7 +76,7 @@ For English, Fish Audio s2-pro at $15 per 1M UTF-8 bytes = $0.015 per 1,000 Engl
 
 #### Is there a free TTS API?
 
-None of the six providers compared here publishes a permanent free API tier as of Dec 21, 2026. Closest options: ElevenLabs Free monthly credits (10,000/mo, non-commercial), Cartesia Free monthly credits (20,000/mo ≈ 27 min, non-commercial), Fish Audio 8,000 trial credits (~7 min), MiniMax Audio 10,000 trial credits, Murf's $10 API trial and Speechify Studio's 600 trial credits.
+None of the six providers compared here publishes a permanent free API tier as of Dec 31, 2026. Closest options: ElevenLabs Free monthly credits (10,000/mo, non-commercial), Cartesia Free monthly credits (20,000/mo ≈ 27 min, non-commercial), Fish Audio 8,000 trial credits (~7 min), MiniMax Audio 10,000 trial credits, Murf's $10 API trial and Speechify Studio's 600 trial credits.
 
 #### Which TTS API is cheapest for Chinese?
 
@@ -96,14 +96,15 @@ ElevenLabs is the reference for expressiveness, 90+ languages and voice cloning 
 
 ## Official pricing pages & sources
 
-- [Fish Audio — Pricing](https://fish.audio/pricing/) — Plus $15/mo (annual $11), API s2-pro $15/M UTF-8 bytes
+- [Fish Audio — Pricing](https://fish.audio/pricing/) — Plus $15/mo (annual $11); API s2-pro and s3-pro $15 / 1M UTF-8 bytes
+- [Fish Audio — Migrate from S1](https://docs.fish.audio/developer-guide/models-pricing/migrate-from-s1) — Official migration guide: s1 retirement date: Dec 31, 2026; s1 requests then served by s3-pro at the same $15 / 1M UTF-8 bytes
 - [ElevenLabs — API pricing](https://elevenlabs.io/pricing/api) — $0.04–$0.08 per 1,000 characters
 - [Cartesia — Pricing](https://cartesia.ai/pricing) — Pro $5/mo, 100k credits ≈ 133 min, Free 20k credits
 - [MiniMax Audio — Pricing](https://www.minimax.io/audio) — Starter/Creator plans; API Turbo $60/M, HD $100/M
 - [Murf AI — Pricing](https://murf.ai/pricing) — Creator $19/mo annual, API $0.01–$0.03/1k chars, $10 trial
 - [Speechify Studio — Pricing](https://speechify.com/pricing-studio/) — Starter $100/yr 86,400 credits, Creator $300/yr
 
-**Last checked: Dec 21, 2026.** Figures may change; verify on the official pricing pages linked above before purchasing.
+**Last checked: Dec 31, 2026.** Figures may change; verify on the official pricing pages linked above before purchasing.
 
 ## Official route
 
@@ -113,7 +114,7 @@ ElevenLabs is the reference for expressiveness, 90+ languages and voice cloning 
 
 [ElevenLabs pricing guide](https://aividcost.com/en/pricing/elevenlabs/) [ElevenLabs alternatives](https://aividcost.com/en/alternatives/elevenlabs/) [Fish Audio profile](https://aividcost.com/en/tools/fish-audio/) [Cartesia profile](https://aividcost.com/en/tools/cartesia/)
 
-**Last checked: Dec 21, 2026.** This page is part of aividcost's audio pricing series. FX baseline for reference only: 1 USD = 6.7 CNY; AIVA EUR figures use a reference 1 EUR ≈ 1.08 USD. Nothing here is purchase advice — confirm current prices and licence terms on the official sites.
+**Last checked: Dec 31, 2026.** This page is part of aividcost's audio pricing series. FX baseline for reference only: 1 USD = 6.7 CNY; AIVA EUR figures use a reference 1 EUR ≈ 1.08 USD. Nothing here is purchase advice — confirm current prices and licence terms on the official sites.
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.

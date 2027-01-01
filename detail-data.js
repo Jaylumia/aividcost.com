@@ -251,12 +251,12 @@ window.DETAIL = {
   },
   "Fish Audio": {
     slug: "fish-audio",
-    models: "Fish Audio s2-pro / s1（2026-12-31 停用）",
+    models: "Fish Audio s2-pro / s3-pro / s1 · s1 停用日期：2026-12-31（之后的 s1 请求自动转由 s3-pro 处理）",
     cap: "任意长度 TTS（按积分 / 字节）",
     cons: "声音克隆 · 多语言 · 声音市场",
     fit: "配音、有声书、需要克隆音色的 API 集成",
     notFor: "预算敏感且以中文为主的大批量 API 调用（字节计费更贵）",
-    note: "fish.audio。Free 8,000 积分（约 7 分钟）；Plus $15/月（年付 $11，约 200 分钟）、Pro $100/月（年付 $75，约 1,620 分钟）；API s2-pro $15/M UTF-8 bytes，中文每字 3 字节；s1 将于 2026-12-31 停用。"
+    note: "fish.audio。Free 8,000 积分（约 7 分钟）；Plus $15/月（年付 $11，约 200 分钟）、Pro $100/月（年付 $75，约 1,620 分钟）；API s2-pro $15/M UTF-8 bytes（s3-pro 同价 $15 / 1M UTF-8 bytes），中文每字 3 字节；s1 停用日期：2026-12-31（之后的 s1 请求自动转由 s3-pro 处理）。"
   },
   "Cartesia": {
     slug: "cartesia",

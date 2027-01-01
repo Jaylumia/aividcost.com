@@ -2,16 +2,16 @@
 title: "Fish Audio 2026: $11/mo, Voice cloning & TTS API | aividcost"
 canonical: https://aividcost.com/en/tools/fish-audio/
 lang: en
-checked: 2026-12-21
+checked: 2026-12-31
 ---
 
 # What is Fish Audio?
 
 Voice cloning and multilingual TTS: Plus $15/mo (annual $11); API s2-pro bills $15 per M UTF-8 bytes.
 
-**Direct answer:**Fish Audio starts at $11/mo; free tier: 8,000 credits (~7 min); best for voiceover (checked 2026-12-21).
+**Direct answer:**Fish Audio starts at $11/mo; free tier: 8,000 credits (~7 min); best for voiceover (checked 2026-12-31).
 
-Audio & Music · Fish Audio · Price From $11/mo (annual) · Verified · Checked 2026-12-21
+Audio & Music · Fish Audio · Price From $11/mo (annual) · Verified · Checked 2026-12-31
 
 - **Pricing**: From $11/mo (annual)
 - **Free tier**: 8,000 credits (~7 min)
@@ -20,7 +20,7 @@ Audio & Music · Fish Audio · Price From $11/mo (annual) · Verified · Checked
 
 ## Fish Audio in detail
 
-fish.audio. Free 8,000 credits (~7 min); Plus $15/mo (annual $11, ~200 min), Pro $100/mo (annual $75, ~1,620 min); API s2-pro costs $15 per M UTF-8 bytes — Chinese uses 3 bytes per character; s1 retires Dec 31, 2026.
+fish.audio. Free 8,000 credits (~7 min); Plus $15/mo (annual $11, ~200 min), Pro $100/mo (annual $75, ~1,620 min); API s2-pro costs $15 per M UTF-8 bytes (s3-pro same $15 / 1M UTF-8 bytes list price) — Chinese uses 3 bytes per character; s1 retirement date: Dec 31, 2026 (s1 requests then go to s3-pro).
 
 Fish Audio sits in the "Audio & Music" layer: Voiceover, audiobooks and API integrations needing cloned voices. If your need is "Cost-sensitive high-volume Chinese API calls (byte billing costs more)", it is not the right fit.
 
@@ -29,15 +29,15 @@ Fish Audio sits in the "Audio & Music" layer: Voiceover, audiobooks and API inte
 - **Vendor**: **Fish Audio**
 - **Layer**: Audio & Music
 - **Strength**: voice cloning and multilingual TTS with byte-metered API
-- **Models / capability**: Fish Audio s2-pro / s1 (s1 retires Dec 31, 2026)
+- **Models / capability**: Fish Audio s2-pro / s3-pro / s1 · s1 retirement date: Dec 31, 2026 (s1 requests then go to s3-pro)
 - **Length / cap**: Any-length TTS (credits / bytes)
 - **Consistency / control**: Voice cloning · multilingual · voice marketplace
-- **Pricing**: Free: 8,000 credits (~7 min) / Plus $15/mo (annual $11, ~200 min) · Pro $100/mo (annual $75, ~1,620 min) / API s2-pro: $15 per M UTF-8 bytes (s1 retires Dec 31, 2026)
+- **Pricing**: Free: 8,000 credits (~7 min) / Plus $15/mo (annual $11, ~200 min) · Pro $100/mo (annual $75, ~1,620 min) / API s2-pro: $15 per M UTF-8 bytes (s3-pro same $15 / 1M UTF-8 bytes list price) / s1 retirement date: Dec 31, 2026 (s1 requests then go to s3-pro)
 - **Free tier**: 8,000 credits (~7 min)
 - **Best for**: Voiceover, audiobooks and API integrations needing cloned voices
 - **Not for**: Cost-sensitive high-volume Chinese API calls (byte billing costs more)
 - **Official site**: fish.audio
-- **Last checked**: 2026-12-21
+- **Last checked**: 2026-12-31
 
 [fish.audio ↗](https://fish.audio/?fpr=2zt6ye) [Compare per-second cost →](https://aividcost.com/en/pricing)
 
@@ -53,23 +53,23 @@ Fish Audio sits in the "Audio & Music" layer: Voiceover, audiobooks and API inte
 
 #### How much does Fish Audio cost?
 
-Free: 8,000 credits (~7 min) Plus $15/mo (annual $11, ~200 min) · Pro $100/mo (annual $75, ~1,620 min) API s2-pro: $15 per M UTF-8 bytes (s1 retires Dec 31, 2026). Free tier: 8,000 credits (~7 min). (checked 2026-12-21)
+Free: 8,000 credits (~7 min) Plus $15/mo (annual $11, ~200 min) · Pro $100/mo (annual $75, ~1,620 min) API s2-pro: $15 per M UTF-8 bytes (s3-pro same $15 / 1M UTF-8 bytes list price) s1 retirement date: Dec 31, 2026 (s1 requests then go to s3-pro). Free tier: 8,000 credits (~7 min). (checked 2026-12-31)
 
 #### Can I use Fish Audio commercially on the free tier?
 
-The free tier (8,000 credits (~7 min)) is capped, watermarked or preview-only in practice; confirm commercial terms on the official site or upgrade to a paid plan. (checked 2026-12-21)
+The free tier (8,000 credits (~7 min)) is capped, watermarked or preview-only in practice; confirm commercial terms on the official site or upgrade to a paid plan. (checked 2026-12-31)
 
 #### How much can I use Fish Audio for free?
 
-Free allowance: 8,000 credits (~7 min). Checked 2026-12-21.
+Free allowance: 8,000 credits (~7 min). Checked 2026-12-31.
 
 #### Does Fish Audio have a public API, and how is it billed?
 
-Public details: API s2-pro: $15 per M UTF-8 bytes (s1 retires Dec 31, 2026); API s2-pro bills $15 per M UTF-8 bytes. Confirm volume tiers and billing on the vendor's developer page (checked 2026-12-21).
+Public details: API s2-pro: $15 per M UTF-8 bytes (s3-pro same $15 / 1M UTF-8 bytes list price); API s2-pro bills $15 per M UTF-8 bytes. Confirm volume tiers and billing on the vendor's developer page (checked 2026-12-31).
 
 #### What should I watch out for with Fish Audio?
 
-Free 8k credits ≈7 minutes; Plus $15/mo (annual $11, ~200 min), Pro $100/mo (annual $75, ~1,620 min); API s2-pro bills $15 per M UTF-8 bytes — Chinese is 3 bytes/char, roughly 3× English cost per character; s1 retires Dec 31, 2026 (checked 2026-12-21)
+Free 8k credits ≈7 minutes; Plus $15/mo (annual $11, ~200 min), Pro $100/mo (annual $75, ~1,620 min); API s2-pro bills $15 per M UTF-8 bytes (s3-pro same $15 / 1M UTF-8 bytes list price) — Chinese is 3 bytes/char, roughly 3× English cost per character; s1 retirement date: Dec 31, 2026 (s1 requests then go to s3-pro) (checked 2026-12-31)
 
 #### What is Fish Audio best for, and what is it not for?
 
@@ -81,6 +81,6 @@ Best for: Voiceover, audiobooks and API integrations needing cloned voices. Not 
 
 **Affiliate disclosure (FTC):** Some outbound links on this site are affiliate links. If you sign up or purchase through them we may earn a commission, at no extra cost to you. The Recommended sort may place partner tools first; the Lowest price / Recently updated sorts, verification status, rates and Watch out notes stay independent.
 
-Compiled from official announcements, public reporting and third-party reviews; last checked 2026-12-21. Prices change — verify on the official site. Listing is not endorsement. [Privacy](https://aividcost.com/en/privacy) · [Disclaimer](https://aividcost.com/en/disclaimer)
+Compiled from official announcements, public reporting and third-party reviews; last checked 2026-12-31. Prices change — verify on the official site. Listing is not endorsement. [Privacy](https://aividcost.com/en/privacy) · [Disclaimer](https://aividcost.com/en/disclaimer)
 
 Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com) · [Pricing](https://aividcost.com/en/pricing)

@@ -125,6 +125,8 @@ const GUIDES = [
   {
     key: "tts-api",
     partner: "Fish Audio",
+    checked: "Dec 31, 2026",
+    checkedIso: "2026-12-31",
     path: "en/pricing/tts-api/index.html",
     crumb: "Cheapest TTS API",
     title: "Cheapest TTS API 2026: Cost per 1,000 Characters | aividcost",
@@ -143,7 +145,7 @@ const GUIDES = [
           [`${tool("murf-ai", "Murf AI")} API`, "Creator $19/mo ($228/yr; 24 h/yr)", "$0.01–$0.03 (includes $10 API trial)", "$0.01–$0.03 per 1,000 chars", "~$0.008–$0.023", "~$0.002–$0.007", "Trial only (Free 10 min total; no download, no commercial)", "API generation (no realtime focus)", "Paid plans only; Free no commercial", "Paid yearly billing", "No (10 min total)"],
           [`${tool("speechify-studio", "Speechify Studio")}`, "$100/yr Starter (86,400 credits) · $300/yr Creator (345,600)", "Not published (annual credit pool)", "Not published", "Not published (credit-to-minute rate not on pricing page)", "Not published", "Trial only (Free 600 credits)", "Not published", "Starter includes commercial use, voiceover and dubbing", "Annual billing only", "No (600 trial credits)"]
         ].map(r => `<tr>${r.map((c, i) => i === 0 ? `<td><b>${c}</b></td>` : `<td>${c}</td>`).join("")}</tr>`).join("")}</tbody></table></div>` +
-          note(`<b>Conversions and assumptions:</b> English = 750 characters/min (~150 words with spaces); Chinese = 240 characters/min. Fish Audio bills UTF-8 bytes ($15 per 1,000,000 bytes → $0.015 per 1,000 bytes); ASCII text is 1 byte per character, Chinese is 3 bytes per character. ElevenLabs' API page lists $0.04 per 1,000 characters for Flash/Turbo and v4 Turbo, $0.08 for v2/v3/v4. Cartesia Pro is $5 for 100,000 credits, quoted by Cartesia as ≈133 minutes → $0.0376/min. MiniMax Audio API is $60 per 1M chars (Turbo) and $100 per 1M (HD). Murf API is $0.01–$0.03 per 1,000 chars. Speechify Studio does not publish a credit-to-character/minute conversion on its pricing page, so no like-for-like rate is invented here. Checked ${CHECKED}.`)
+          note(`<b>Conversions and assumptions:</b> English = 750 characters/min (~150 words with spaces); Chinese = 240 characters/min. Fish Audio bills UTF-8 bytes ($15 per 1,000,000 bytes → $0.015 per 1,000 bytes); ASCII text is 1 byte per character, Chinese is 3 bytes per character. ElevenLabs' API page lists $0.04 per 1,000 characters for Flash/Turbo and v4 Turbo, $0.08 for v2/v3/v4. Cartesia Pro is $5 for 100,000 credits, quoted by Cartesia as ≈133 minutes → $0.0376/min. MiniMax Audio API is $60 per 1M chars (Turbo) and $100 per 1M (HD). Murf API is $0.01–$0.03 per 1,000 chars. Speechify Studio does not publish a credit-to-character/minute conversion on its pricing page, so no like-for-like rate is invented here. Fish Audio's official migration guide confirms that s1 requests are served by s3-pro after Dec 31, 2026, and that s3-pro keeps the same $15 / 1M UTF-8 bytes list price as s1. Checked ${CHECKED}.`)
       },
       {
         id: "english-vs-chinese",
@@ -174,7 +176,7 @@ const GUIDES = [
         id: "use-cases",
         title: "Which TTS API is cheapest for your use case?",
         html: tbl(["Use case", "Cheapest sensible pick", "Why", "Watch out"], [
-          ["High-volume English narration / audiobooks", `Fish Audio s2-pro ($0.015/1k chars) or Plus $15/mo ($11 annual, ~200 min)`, "Lowest English per-character price by a wide margin; paid plan includes ~200 min pool", "Chinese is 3× per character; s1 retires Dec 31, 2026 — migrate to s2-pro"],
+          ["High-volume English narration / audiobooks", `Fish Audio s2-pro ($0.015/1k chars) or Plus $15/mo ($11 annual, ~200 min)`, "Lowest English per-character price by a wide margin; paid plan includes ~200 min pool", "Chinese is 3× per character; s1 retirement date: Dec 31, 2026 (s1 requests then go to s3-pro) — migrate to s3-pro at the same $15 / 1M UTF-8 bytes"],
           ["High-volume Chinese TTS", `ElevenLabs Flash/Turbo ($0.04/1k) or Cartesia (~$0.05/1k)`, "No multi-byte surcharge; ElevenLabs has 90+ languages and expressive v4/v3 models", "ElevenLabs subscription effective cost is $0.17–$0.20/1k — use API pricing for pure TTS"],
           ["Realtime voice agents (<100ms)", `Cartesia Sonic 3.6 (Pro $5/mo, 100k credits ≈ 133 min)`, "Sub-90ms first byte, 44 languages, 800+ voices; cheapest entry $5/mo", "Free 20k credits non-commercial and no cloning; voice cloning on paid tiers"],
           ["One subscription for TTS + cloning + songs", `MiniMax Audio (Starter $5/mo 100k; Creator $17/mo annual $13 330k)`, "Voice, cloning and song generation in one account; free 10k credits", "API Turbo/HD billed separately at $60/$100 per 1M chars; credit reset rules to confirm"],
@@ -198,7 +200,8 @@ const GUIDES = [
       ["What is the best paid text to speech platform overall?", "ElevenLabs is the reference for expressiveness, 90+ languages and voice cloning (Starter $6/mo; Flash/Turbo API $0.04 per 1,000 characters). Fish Audio wins on English API cost, Cartesia on latency, and MiniMax Audio/Speechify/Murf on bundled studio workflows. See the ElevenLabs pricing guide for plan-level detail."]
     ],
     sources: [
-      ["Fish Audio — Pricing", "https://fish.audio/pricing/", "Plus $15/mo (annual $11), API s2-pro $15/M UTF-8 bytes"],
+      ["Fish Audio — Pricing", "https://fish.audio/pricing/", "Plus $15/mo (annual $11); API s2-pro and s3-pro $15 / 1M UTF-8 bytes"],
+      ["Fish Audio — Migrate from S1", "https://docs.fish.audio/developer-guide/models-pricing/migrate-from-s1", "Official migration guide: s1 retirement date: Dec 31, 2026; s1 requests then served by s3-pro at the same $15 / 1M UTF-8 bytes"],
       ["ElevenLabs — API pricing", "https://elevenlabs.io/pricing/api", "$0.04–$0.08 per 1,000 characters"],
       ["Cartesia — Pricing", "https://cartesia.ai/pricing", "Pro $5/mo, 100k credits ≈ 133 min, Free 20k credits"],
       ["MiniMax Audio — Pricing", "https://www.minimax.io/audio", "Starter/Creator plans; API Turbo $60/M, HD $100/M"],
@@ -353,10 +356,12 @@ const GUIDES = [
   {
     key: "elevenlabs-alternatives",
     partner: "Fish Audio",
+    checked: "Dec 31, 2026",
+    checkedIso: "2026-12-31",
     path: "en/alternatives/elevenlabs/index.html",
     crumb: "ElevenLabs alternatives",
     title: "ElevenLabs Alternatives 2026: Cheaper TTS & Voice Cloning | aividcost",
-    desc: "Cheaper ElevenLabs alternatives: Fish Audio $15/mo ($0.015/1k English chars), Cartesia $5/mo (<90ms), MiniMax Audio $5/mo, Murf $19/mo. Compared by use case, checked Dec 21, 2026.",
+    desc: "Cheaper ElevenLabs alternatives: Fish Audio $15/mo ($0.015/1k English chars), Cartesia $5/mo (<90ms), MiniMax Audio $5/mo, Murf $19/mo. Compared by use case, checked Dec 31, 2026.",
     h1: "ElevenLabs Alternatives (2026): Cheaper TTS, Voice Cloning and Realtime APIs",
     lead: `<b>Direct answer:</b> If you primarily need <b>English narration or dubbing on a budget</b>, <b>Fish Audio</b> is the cheapest mainstream drop-in: s2-pro costs <b>$15 per 1M UTF-8 bytes = $0.015 per 1,000 English characters</b> (~$0.011/min), and Plus is $15/mo ($11/mo annual, ~200 min) versus ElevenLabs Starter at $6/mo for 30,000 credits (≈30 min). If you are building <b>realtime voice agents</b>, <b>Cartesia</b> is cheaper and faster: Pro is <b>$5/mo for 100,000 credits (~133 min, ≈$0.038/min)</b> with a sub-90ms first byte, versus ElevenLabs Starter $6/mo (~30 min, ~$0.20/min). But for <b>Chinese and other multi-byte languages</b>, Fish Audio's UTF-8 byte billing makes 1,000 Chinese characters cost <b>$0.045</b> — nearly three times English and above ElevenLabs Flash/Turbo at $0.04 per 1,000 characters — so the price gap narrows sharply.`,
     sections: [
@@ -364,7 +369,7 @@ const GUIDES = [
         id: "routing",
         title: "Quick routing table: which ElevenLabs alternative fits?",
         html: tbl(["Need", "Best alternative", "Entry price", "Why", "Catch"], [
-          ["Cheapest English TTS API", tool("fish-audio", "Fish Audio"), "Plus $15/mo (annual $11); API $15/M bytes", "$0.015 per 1,000 English chars (~$0.011/min) vs ElevenLabs $0.04–$0.08", "Chinese / UTF-8 multi-byte chars cost 3× per character ($0.045/1k chars); s1 retires Dec 31, 2026"],
+          ["Cheapest English TTS API", tool("fish-audio", "Fish Audio"), "Plus $15/mo (annual $11); API $15/M bytes", "$0.015 per 1,000 English chars (~$0.011/min) vs ElevenLabs $0.04–$0.08", "Chinese / UTF-8 multi-byte chars cost 3× per character ($0.045/1k chars); s1 retirement date: Dec 31, 2026 (s1 requests then go to s3-pro)"],
           ["Realtime voice agents (<100ms)", tool("cartesia", "Cartesia"), "Pro $5/mo (100k credits ≈ 133 min)", "Sonic 3.6 <90ms first byte, 44 languages, 800+ voices; $0.038/min", "Free 20k credits non-commercial, no cloning; less expressive for long-form audiobooks"],
           ["Best free recurring credits", tool("cartesia", "Cartesia") + " / " + tool("elevenlabs", "ElevenLabs"), "$0", "Cartesia Free 20k credits (~27 min) + ElevenLabs Free 10k credits/mo", "Both non-commercial; cloning limited/excluded on free"],
           ["Chinese / multilingual volume", tool("elevenlabs", "ElevenLabs") + " or " + tool("minimax-audio", "MiniMax Audio"), "ElevenLabs $6/mo; MiniMax Starter $5/mo", "ElevenLabs Flash/Turbo $0.04/1k chars with no byte surcharge; MiniMax API Turbo $0.06/1k", "MiniMax HD is $0.10/1k; free credits are trial-only"],
@@ -386,9 +391,9 @@ const GUIDES = [
             ["Per minute — Chinese", "~$0.010–$0.019 API (per-char billing)", "~$0.011 API (720 bytes at ~240 chars/min)", "Near parity per minute; Fish Audio still 3× per character"],
             ["Voice cloning", "Instant cloning from Starter; professional cloning from Creator", "Cloning and voice marketplace on paid plans", "ElevenLabs has clearer tier thresholds; both paid"],
             ["Free tier type", "Free monthly credits (10k/mo, non-commercial)", "Trial only (8,000 credits ≈ 7 min)", "ElevenLabs recurring free credits"],
-            ["Deprecation risk", "Model versions update frequently; v3 capped at 5k chars", "s1 API retires Dec 31, 2026 — migrate to s2-pro", "Both require migration planning"]
+            ["Deprecation risk", "Model versions update frequently; v3 capped at 5k chars", "s1 API retirement date: Dec 31, 2026 (s1 requests then go to s3-pro) — migrate to s3-pro at the same $15 / 1M UTF-8 bytes", "Both require migration planning"]
           ]) +
-          note(`<b>Verdict:</b> For English at volume, Fish Audio is dramatically cheaper: English API $0.015 vs $0.04–$0.08 per 1,000 characters and ~$0.011/min vs ~$0.03–$0.06/min. The gap narrows for Chinese because 1,000 Chinese characters = 3,000 UTF-8 bytes = $0.045, which is slightly above ElevenLabs Flash/Turbo at $0.04 per 1,000 characters. Subscription-wise Fish Audio Plus ($11–15/mo for ~200 min) still undercuts ElevenLabs Starter ($6/mo for ~30 min, ~$0.20/min). If you need ElevenLabs' expressiveness models (v3/v4), professional cloning tiers or Music API ($0.15/min), stay on ElevenLabs. See ${guide("en/pricing/elevenlabs/", "ElevenLabs pricing guide")}.`)
+          note(`<b>Verdict:</b> For English at volume, Fish Audio is dramatically cheaper: English API $0.015 vs $0.04–$0.08 per 1,000 characters and ~$0.011/min vs ~$0.03–$0.06/min. The gap narrows for Chinese because 1,000 Chinese characters = 3,000 UTF-8 bytes = $0.045, which is slightly above ElevenLabs Flash/Turbo at $0.04 per 1,000 characters. Subscription-wise Fish Audio Plus ($11–15/mo for ~200 min) still undercuts ElevenLabs Starter ($6/mo for ~30 min, ~$0.20/min). If you need ElevenLabs' expressiveness models (v3/v4), professional cloning tiers or Music API ($0.15/min), stay on ElevenLabs. Fish Audio's official migration guide confirms that s1 requests are served by s3-pro after Dec 31, 2026, at the same $15 / 1M UTF-8 bytes list price. See ${guide("en/pricing/elevenlabs/", "ElevenLabs pricing guide")}.`)
       },
       {
         id: "vs-cartesia",
@@ -412,7 +417,7 @@ const GUIDES = [
           [tool("minimax-audio", "MiniMax Audio"), "Free 10k credits; Starter $5/mo (100k); Creator $17/mo (annual $13, 330k); Standard $38; Pro $150", "Voice + cloning + song generation; API Turbo $60/M, HD $100/M; free-period songs marked commercial-use", "Teams wanting TTS and AI music in one account", "Free credits are trial-only; check credit reset and commercial terms"],
           [tool("speechify-studio", "Speechify Studio"), "Free 600 credits; Starter $100/yr (86,400 credits); Creator $300/yr (345,600 credits)", "Long-form voiceover, translation and video dubbing; commercial licence included", "Audiobooks, long videos and localisation on annual budgets", "Annual billing only; credit-to-minute conversion not published"],
           [tool("murf-ai", "Murf AI"), "Free 10 minutes; Creator $19/mo ($228/yr, 24 h/yr); Business $66/mo ($792/yr, 96 h/yr); API $10 trial, $0.01–$0.03/1k chars", "Team collaboration, many voices, course/training workflow, cheap API headline rate", "L&D teams and explainer/course voiceover", "Free is 10 min total with no download or commercial rights; re-renders burn the annual pool"],
-          [tool("fish-audio", "Fish Audio"), "Free 8k credits (~7 min); Plus $15/mo (annual $11, ~200 min); Pro $100/mo (annual $75, ~1,620 min)", "Lowest English API cost; voice marketplace and cloning", "High-volume English narration, audiobooks, budget API pipelines", "3-byte Chinese UTF-8 surcharge; s1 retires Dec 31, 2026"],
+          [tool("fish-audio", "Fish Audio"), "Free 8k credits (~7 min); Plus $15/mo (annual $11, ~200 min); Pro $100/mo (annual $75, ~1,620 min)", "Lowest English API cost; voice marketplace and cloning", "High-volume English narration, audiobooks, budget API pipelines", "3-byte Chinese UTF-8 surcharge; s1 retirement date: Dec 31, 2026 (s1 requests then go to s3-pro)"],
           [tool("cartesia", "Cartesia"), "Free 20k credits (~27 min); Pro $5/mo (100k); Startup $49/mo; Scale $299/mo", "Sub-90ms realtime streaming; Sonic 3.6, 44 languages, 800+ voices", "Voice agents and interactive apps", "Less suited for audiobook-style performance; Free has no cloning"]
         ])
       },
@@ -440,7 +445,8 @@ const GUIDES = [
     sources: [
       ["ElevenLabs — Pricing", "https://elevenlabs.io/pricing", "Starter $6/mo, Creator $22/mo, credits and cloning tiers"],
       ["ElevenLabs — API pricing", "https://elevenlabs.io/pricing/api", "$0.04–$0.08 per 1,000 characters; Music $0.15/min"],
-      ["Fish Audio — Pricing", "https://fish.audio/pricing/", "Plus $15/mo (annual $11, ~200 min); API $15/M UTF-8 bytes"],
+      ["Fish Audio — Pricing", "https://fish.audio/pricing/", "Plus $15/mo (annual $11, ~200 min); API $15 / 1M UTF-8 bytes (s2-pro, s3-pro same list price)"],
+      ["Fish Audio — Migrate from S1", "https://docs.fish.audio/developer-guide/models-pricing/migrate-from-s1", "Official migration guide: s1 retirement date: Dec 31, 2026; s1 requests then served by s3-pro at the same $15 / 1M UTF-8 bytes"],
       ["Cartesia — Pricing", "https://cartesia.ai/pricing", "Pro $5/mo (100k credits ≈ 133 min); Free 20k credits"],
       ["MiniMax Audio", "https://www.minimax.io/audio", "Starter $5/mo 100k; Creator $17/mo (annual $13, 330k)"],
       ["Speechify Studio — Pricing", "https://speechify.com/pricing-studio/", "Starter $100/yr (86,400 credits); Creator $300/yr"],
@@ -676,17 +682,19 @@ function renderGuide(g) {
     ? `<section id="partner-route"><h2>Official route</h2><p><b>${g.partner}:</b> ${affCta(g.partner)} <span class="tag">Sponsored</span> — official pricing and signup, at no extra cost to you.</p></section>`
     : "";
   const related = `<section><h2>Related guides</h2><div class="rel">${g.related.map(([href, label]) => `<a href="/${href}">${label}</a>`).join("")}</div><div class="note" style="margin-top:12px"><b>Last checked: ${CHECKED}.</b> This page is part of aividcost's audio pricing series. FX baseline for reference only: 1 USD = 6.7 CNY; AIVA EUR figures use a reference 1 EUR ≈ 1.08 USD. Nothing here is purchase advice — confirm current prices and licence terms on the official sites.</div></section>`;
-  return `<nav class="crumb"><a href="/en/">Home</a> / <a href="${(g.key === "elevenlabs-pricing" || g.key === "tts-api" || g.key === "ai-music") ? "/en/pricing" : "/en/#guides"}">${(g.key === "elevenlabs-pricing" || g.key === "tts-api" || g.key === "ai-music") ? "Pricing" : "Guides"}</a> / <span>${g.crumb}</span></nav>
+  const html = `<nav class="crumb"><a href="/en/">Home</a> / <a href="${(g.key === "elevenlabs-pricing" || g.key === "tts-api" || g.key === "ai-music") ? "/en/pricing" : "/en/#guides"}">${(g.key === "elevenlabs-pricing" || g.key === "tts-api" || g.key === "ai-music") ? "Pricing" : "Guides"}</a> / <span>${g.crumb}</span></nav>
 <header class="hero">
   <h1>${g.h1}</h1>
   <p class="lead">${g.lead}</p>
-  <div class="meta"><span class="tag ac">Last checked: ${CHECKED}</span><span class="tag">USD</span><span class="tag">${g.key === "ai-music" || g.key === "suno-alternatives" || g.key === "udio-alternatives" ? "Music &amp; downloads" : "TTS &amp; voice"}</span></div>
+  <div class="meta"><span class="tag ac">Last checked: ${g.checked || CHECKED}</span><span class="tag">USD</span><span class="tag">${g.key === "ai-music" || g.key === "suno-alternatives" || g.key === "udio-alternatives" ? "Music &amp; downloads" : "TTS &amp; voice"}</span></div>
 </header>
 ${sections}
 ${faq}
 ${sources}
 ${partnerSec}
 ${related}`;
+  /* 单页核对日期覆盖：该页所有 CHECKED / "Dec 21, 2026" 文案统一替换为页面专属日期 */
+  return g.checked && g.checked !== CHECKED ? html.split(CHECKED).join(g.checked) : html;
 }
 
 module.exports = { GUIDES, renderGuide, CHECKED };
