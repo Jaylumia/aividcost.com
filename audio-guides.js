@@ -138,7 +138,7 @@ const GUIDES = [
         id: "comparison",
         title: "Cheapest TTS API comparison: per 1,000 characters and per minute",
         html: `<div class="tbl-wrap" style="overflow-x:auto;margin:8px 0 12px"><table style="min-width:980px"><thead><tr><th>Provider (model)</th><th>Subscription entry</th><th>API per 1,000 chars</th><th>Per 1,000 Chinese chars</th><th>Per minute — English (~750 chars)</th><th>Per minute — Chinese (~240 chars)</th><th>Free tier type</th><th>Streaming</th><th>Commercial use</th><th>Card required</th><th>Free permanent?</th></tr></thead><tbody>${[
-          [`${tool("fish-audio", "Fish Audio")} (s2-pro)`, "Plus $15/mo (annual $11; ~200 min)", "$0.015 (=$15/M UTF-8 bytes)", "$0.045 (3 bytes/char)", "~$0.011", "~$0.011 (240 chars × 3 bytes)", "Trial only (8,000 credits ~7 min)", "Yes", "Paid plans; check free licence", "Paid only", "No (trial credits)"],
+          [`${tool("fish-audio", "Fish Audio")} (s2-pro)`, "Plus $15/mo (annual $11; ~200 min)", "$0.015 (=$15/M UTF-8 bytes)", "$0.045 (3 bytes/char)", "~$0.011", "~$0.011 (240 chars × 3 bytes)", "Free monthly credits (8,000 credits/mo, ~7 min)", "Yes", "Free tier lists commercial use (confirm)", "Paid only", "Yes (8,000/month)"],
           [`${tool("elevenlabs", "ElevenLabs")} (Flash/Turbo · v4 Turbo · v2/v3/v4)`, "Starter $6/mo (30k credits)", "$0.04 (Flash/Turbo, v4 Turbo) · $0.08 (v2/v3/v4)", "$0.04–$0.08 (billed per character, not bytes)", "~$0.03–$0.06", "~$0.010–$0.019", "Free monthly credits (10k/mo, non-commercial)", "Yes", "From Starter ($6/mo)", "No (paid billing needs card)", "Yes (10k/month, non-commercial)"],
           [`${tool("cartesia", "Cartesia")} (Sonic 3.6)`, "Pro $5/mo (100k credits ≈ 133 min)", "~$0.05 per 1,000 credits", "~$0.05 per 1,000 chars (no byte surcharge)", "~$0.038", "~$0.012", "Free monthly credits (20k ≈ 27 min; non-commercial, no cloning)", "Yes — <90ms first byte", "Paid plans; Free non-commercial", "No for Free", "Yes (20k/month, non-commercial)"],
           [`${tool("minimax-audio", "MiniMax Audio")} (API Turbo · HD)`, "Starter $5/mo (100k credits); Creator $17/mo (annual $13, 330k)", "$0.06 Turbo ($60/M) · $0.10 HD ($100/M)", "$0.06–$0.10 per 1,000 chars", "~$0.045 Turbo · ~$0.075 HD", "~$0.014 · ~$0.024", "Trial only (10,000 credits ≈ 12 min HD / ~33 songs)", "Yes", "Paid plans/API; free-period songs marked commercial-use", "No for free credits", "No (one-off credits)"],
@@ -165,12 +165,12 @@ const GUIDES = [
         html: `<p>Free tiers are not interchangeable. We label every provider with one of five categories: <b>Free web generation</b>, <b>Free monthly credits</b>, <b>Free API tier</b>, <b>Trial only</b> and <b>No API access</b>.</p>` +
           tbl(["Label", "Meaning", "Examples in this comparison"], [
             ["Free web generation", "Free generations in the web app, usually daily-limited; no free API promise", "Google Flow Music, Suno (web credits); not a TTS API free tier"],
-            ["Free monthly credits", "A recurring monthly credit grant usable across app and/or API", "ElevenLabs Free 10,000 credits/mo (non-commercial); Cartesia Free 20,000 credits (~27 min, non-commercial)"],
+            ["Free monthly credits", "A recurring monthly credit grant usable across app and/or API", "ElevenLabs Free 10,000 credits/mo (non-commercial); Cartesia Free 20,000 credits (~27 min, non-commercial); Fish Audio Free 8,000 credits/mo (~7 min)"],
             ["Free API tier", "A publicly documented free API quota that renews", "None of the six TTS providers publishes a permanent free API tier as of Dec 21, 2026 — verify upcoming changes on each pricing page"],
-            ["Trial only", "One-off trial/signup credits or a capped demo; does not renew", "Fish Audio 8,000 credits (~7 min); MiniMax Audio 10,000 credits; Murf AI 10 minutes total (no download); Speechify Studio 600 credits; Murf API $10 trial"],
+            ["Trial only", "One-off trial/signup credits or a capped demo; does not renew", "MiniMax Audio 10,000 credits; Murf AI 10 minutes total (no download); Speechify Studio 600 credits; Murf API $10 trial"],
             ["No API access", "No free API access; API is paid only", "ElevenLabs beyond Free credits; Speechify Studio API not published on the pricing page"]
           ]) +
-          note(`<b>Card requirement and permanence:</b> ElevenLabs and Cartesia free tiers are recurring monthly credits but are non-commercial and limited; Fish Audio, MiniMax Audio, Murf and Speechify free credits are trial pools that do not renew. Paid plans require a card. Free credits on Cartesia exclude cloning and commercial use; Murf Free cannot download; Speechify Studio is annual-billing only.`)
+          note(`<b>Card requirement and permanence:</b> ElevenLabs and Cartesia free tiers are recurring monthly credits but are non-commercial and limited; MiniMax Audio, Murf and Speechify free credits are trial pools that do not renew, while Fish Audio grants 8,000 credits every month. Paid plans require a card. Free credits on Cartesia exclude cloning and commercial use; Murf Free cannot download; Speechify Studio is annual-billing only.`)
       },
       {
         id: "use-cases",
@@ -193,7 +193,7 @@ const GUIDES = [
     ],
     faq: [
       ["What is the cheapest TTS API?", "For English, Fish Audio s2-pro at $15 per 1M UTF-8 bytes = $0.015 per 1,000 English characters (~$0.011/min). For Chinese, Fish Audio costs $0.045 per 1,000 characters (3 UTF-8 bytes each), so ElevenLabs Flash/Turbo or v4 Turbo at $0.04 per 1,000 characters is cheaper per character. Murf AI's API lists $0.01–$0.03 per 1,000 characters but is positioned for its annual studio plans."],
-      ["Is there a free TTS API?", "None of the six providers compared here publishes a permanent free API tier as of Dec 21, 2026. Closest options: ElevenLabs Free monthly credits (10,000/mo, non-commercial), Cartesia Free monthly credits (20,000/mo ≈ 27 min, non-commercial), Fish Audio 8,000 trial credits (~7 min), MiniMax Audio 10,000 trial credits, Murf's $10 API trial and Speechify Studio's 600 trial credits."],
+      ["Is there a free TTS API?", "None of the six providers compared here publishes a permanent free API tier as of Dec 21, 2026. Closest options: ElevenLabs Free monthly credits (10,000/mo, non-commercial), Cartesia Free monthly credits (20,000/mo ≈ 27 min, non-commercial), Fish Audio Free monthly credits (8,000/mo, ~7 min), MiniMax Audio 10,000 trial credits, Murf's $10 API trial and Speechify Studio's 600 trial credits."],
       ["Which TTS API is cheapest for Chinese?", "At list prices, ElevenLabs Flash/Turbo and v4 Turbo at $0.04 per 1,000 characters (no byte surcharge). Fish Audio charges per UTF-8 byte: Chinese characters are 3 bytes, so 1,000 Chinese characters cost $0.045. Cartesia is ~$0.05 per 1,000 credits and MiniMax Audio Turbo is $0.06 per 1,000 characters."],
       ["What is the difference between per-character and per-minute pricing?", "Per-character prices scale with script length; per-minute prices scale with audio duration. At 750 English characters/min, $0.04 per 1,000 characters ≈ $0.03/min. Chinese speech runs ~240 characters/min, so $0.04 per 1,000 characters ≈ $0.010/min. Always convert both before comparing."],
       ["Which TTS API is best for realtime voice agents?", "Cartesia Sonic 3.6 advertises a sub-90ms first byte at $5/mo for 100,000 credits (~133 minutes, ≈$0.038/min), with a free 20,000-credit tier (~27 min, non-commercial). ElevenLabs v4 Turbo at $0.04 per 1,000 characters and Flash/Turbo ($0.04) are also realtime-capable at ~75-100ms latency."],
@@ -234,7 +234,7 @@ const GUIDES = [
           ["Platform", "Cheapest paid plan", "Monthly output / credits", "Download cap", "Cost per usable song", "Commercial rights", "Free tier type"],
           [
             [`${tool("suno", "Suno")}`, "Pro $10/mo (annual $8)", "Credits for generations; Pro caps downloads, not just generations", "20 downloads/mo (Premier $30 = 60/mo; Platinum $120 = 120/mo)", "$0.50 (annual $0.40); Premier $0.50; Platinum $1.00", "Paid plans (Pro+); Free non-commercial", "Free web generation: 50 credits/day, no monthly downloads since Sep 3, 2026 — 7 trial downloads total"],
-            [`${tool("mureka", "Mureka")}`, "Pro $10/mo (annual $8)", "~500 MP3 tracks (Premier $30/mo, annual $24: ~2,000)", "Included in track count", "~$0.02 (annual ~$0.016); Premier ~$0.015", "Paid plans", "No free tier (official API: $10 trial then $1,000 minimum top-up)"],
+            [`${tool("mureka", "Mureka")}`, "Pro $10/mo (annual $8)", "~500 MP3 tracks (Premier $30/mo, annual $24: ~2,000)", "Included in track count", "~$0.02 (annual ~$0.016); Premier ~$0.015", "Paid plans", "Free web generation: 4 songs/day on free V7.5 (listen-only, no downloads)"],
             [`${tool("google-flow-music", "Google Flow Music")} (Lyria)`, "Starter $8/mo (annual $6)", "Daily free credit refill; Starter/Plus $24/Member $64 tiers", "Not published on pricing page", "Depends on credits per song — verify in app", "Paid plans (confirm scope); API commercial terms per Gemini API", "Free web generation (daily credits); Gemini API has no free tier"],
             [`${tool("soundraw", "Soundraw")}`, "Creator $16.99/mo or $11.04/mo annual", "Unlimited instrumentals (no vocals)", "Unlimited MP3 downloads", "$0.00 marginal — fixed subscription", "Included for individuals and teams under 10", "Trial only (Free preview only, no downloads; checked Nov 2026)"],
             [`${tool("stable-audio", "Stable Audio")}`, "Solo $12/mo; Session $30, Producer $90, Studio $199", "660 credits ≈ 250 tracks up to 3 min (Solo)", "Included per credit plan", "~$0.048/song (Solo)", "Paid plans; instrumental & SFX focus", "No free tier published"],
@@ -258,7 +258,7 @@ const GUIDES = [
             ["Google Gemini API — Lyria edits", "+$0.10", "per edit", "Every edit to a Lyria track is billed as an additional charge on top of generation", "No API access", "Dec 21, 2026"],
             ["MiniMax Music 2.5 / 2.6 — Venice API", "~$0.18", "per track", "2.6 up to ~6 min, 2.5 ~4 min; MP3 output", "No free API tier on Venice", "Dec 21, 2026"],
             ["MiniMax Music — official platform", "~300 credits/run (est. ~$0.075)", "per track (estimate)", "Prepaid credits; MP3 output; estimate awaiting console check", "No free tier", "Estimate — verify in console"],
-            ["Mureka official API (platform.mureka.ai)", "$10 trial, then $1,000 minimum top-up", "prepaid balance", "Official API for Mureka models; high minimum commitment", "Trial only ($10) then minimum $1,000", "Dec 21, 2026"],
+            ["Mureka official API (platform.mureka.ai)", "$10 minimum recharge (1 concurrent request); $1,000 at 5 concurrent; tiers up to $30,000", "prepaid balance", "Official API for Mureka models; higher concurrency needs larger prepaid tiers", "No API access (paid from $10)", "Dec 31, 2026"],
             ["Mureka via AIMLAPI (V9.5)", "~$0.15", "per run", "Third-party API routing Mureka V9.5", "Third-party free credits vary", "Dec 21, 2026"],
             ["ElevenLabs Music API", "$0.15", "per minute", "Text-to-music up to 5 minutes; commercial use on Starter+ plans", "Free monthly credits (non-commercial) on ElevenLabs plan", "Dec 21, 2026"],
             ["Suno", "No self-serve API price published", "—", "Suno pricing is subscription + download-cap based", "Free web generation", "Dec 21, 2026"]
@@ -283,7 +283,7 @@ const GUIDES = [
         title: "Download limits, licensing and the real cost per song",
         html: ul([
           `<b>Suno:</b> Free gives 50 credits/day but since Sep 3, 2026 has <b>no monthly downloads</b> — only 7 trial downloads in total. Pro $10/mo allows <b>20 downloads/month</b> (≈$0.50/song; $0.40 annual), Premier $30/mo 60/month, Platinum $120/mo 120/month.`,
-          `<b>Mureka:</b> Pro $10/mo ($8 annual) lists ~500 MP3 tracks; Premier $30/mo ($24 annual) ~2,000. The official API requires a $10 trial and then a <b>$1,000 minimum top-up</b>, which prices out small builders — third-party AIMLAPI lists V9.5 at ~$0.15/run.`,
+          `<b>Mureka:</b> Pro $10/mo ($8 annual) lists ~500 MP3 tracks; Premier $30/mo ($24 annual) ~2,000. The official API starts at a <b>$10 minimum recharge</b> (1 concurrent request); $1,000 is only the 5-concurrent tier, so small builders can test at $10 — third-party AIMLAPI lists V9.5 at ~$0.15/run.`,
           `<b>Udio:</b> since the Oct 29, 2025 UMG partnership, audio/video and stem downloads are closed (only a 48-hour reopening window in Nov 2025), and the transition agreement blocks exporting for release. A second suit was filed by Sony Music in Jul 2026. Do not budget on Udio exports.`,
           `<b>Soundraw and Stable Audio:</b> instrumental/SFX only, no vocals. Soundraw is unlimited MP3 from $11.04/mo annual ($16.99 monthly) under a licence for individuals and teams under 10; Stable Audio Solo is $12/mo for 660 credits (~250 tracks ≤3 min).`,
           `<b>Mubert:</b> Creator $14/mo is non-commercial; monetisation requires <b>Pro $39/mo</b> (500 generations, unlimited downloads). After cancellation, tracks cannot be used for new projects; streaming and Content ID are prohibited, and payments are non-refundable.`,
@@ -310,7 +310,7 @@ const GUIDES = [
         title: "Free tiers compared",
         html: `${FREE_LEGEND}` + tbl(["Platform", "Free tier type", "What you actually get", "Download?", "Commercial?"], [
           ["Suno", "Free web generation", "50 credits/day; since Sep 3, 2026 no monthly downloads; 7 trial downloads total", "7 trial only", "No"],
-          ["Mureka", "Trial only (API $10) / no free web tier", "No permanent free tier", "No", "Paid only"],
+          ["Mureka", "Free web generation", "4 songs/day on free V7.5 model; listen-only, no downloads", "No", "Paid only"],
           ["Google Flow Music", "Free web generation", "Daily credit refill in app; API has no free tier", "Varies", "Paid plans"],
           ["Soundraw", "Trial only", "Preview only, no downloads", "No", "Paid only"],
           ["Stable Audio", "No API access / no free tier", "Paid plans from $12/mo", "No", "Paid only"],
@@ -332,7 +332,7 @@ const GUIDES = [
     ],
     sources: [
       ["Suno — Pricing", "https://suno.com/pricing", "Pro $10/mo (20 downloads), Premier $30, Platinum $120; Free 50 credits/day"],
-      ["mureka.ai", "aff:Mureka", "Official site and pricing — Pro $10/mo ~500 MP3, Premier $30/mo ~2,000; API minimum $1,000"],
+      ["mureka.ai", "aff:Mureka", "Official site and pricing — Pro $10/mo ~500 MP3, Premier $30/mo ~2,000; Free 4 songs/day; API from $10"],
       ["Google Flow Music (ProducerAI)", "https://producer.ai/", "Starter $8/mo ($6 annual), Plus $24, Member $64; Lyria 4"],
       ["Google Gemini API pricing", "https://ai.google.dev/gemini-api/docs/pricing", "Lyria 3.5 $0.08/song, Lyria 4 $0.10/song, edits +$0.10"],
       ["Soundraw — Pricing", "https://soundraw.io/pricing", "Creator $16.99/mo, $11.04/mo annual"],
@@ -340,7 +340,7 @@ const GUIDES = [
       ["Mubert — Pricing", "https://mubert.com/pricing", "Creator $14/mo (non-commercial), Pro $39/mo commercial"],
       ["AIVA — Pricing", "https://www.aiva.ai/pricing", "Standard €11/mo, Pro €33/mo annual"],
       ["Udio", "https://www.udio.com/", "Downloads closed since Oct 29, 2025 UMG deal"],
-      ["Vocuno — Pricing", "https://vocuno.com/pricing", "Starter $15/mo annual, Pro $49/mo ($34 annual), Studio $99/mo ($69 annual)"],
+      ["Vocuno — Pricing", "https://vocuno.com/pricing", "Starter $15/mo annual (4,000 credits), Pro $49/mo ($34 annual, 20,000 credits, WAV), Studio $99/mo ($69 annual, unlimited + 50,000 credits/mo); free signup first song free"],
       ["MiniMax Audio", "https://www.minimax.io/audio", "Free 10k credits; Creator $17/mo (annual $13, 330k)"]
     ],
     related: [
@@ -390,7 +390,7 @@ const GUIDES = [
             ["Per minute — English", "~$0.03–$0.06 API; ~$0.17–$0.20 subscription", "~$0.011 API; ~$0.055–$0.075 subscription", "Fish Audio, 3–5× cheaper for English"],
             ["Per minute — Chinese", "~$0.010–$0.019 API (per-char billing)", "~$0.011 API (720 bytes at ~240 chars/min)", "Near parity per minute; Fish Audio still 3× per character"],
             ["Voice cloning", "Instant cloning from Starter; professional cloning from Creator", "Cloning and voice marketplace on paid plans", "ElevenLabs has clearer tier thresholds; both paid"],
-            ["Free tier type", "Free monthly credits (10k/mo, non-commercial)", "Trial only (8,000 credits ≈ 7 min)", "ElevenLabs recurring free credits"],
+            ["Free tier type", "Free monthly credits (10k/mo, non-commercial)", "Free monthly credits (8,000 credits/mo ≈ 7 min)", "Both recurring monthly; ElevenLabs non-commercial, Fish Audio lists commercial use (confirm)"],
             ["Deprecation risk", "Model versions update frequently; v3 capped at 5k chars", "s1 API retirement date: Dec 31, 2026 (s1 requests then go to s3-pro) — migrate to s3-pro at the same $15 / 1M UTF-8 bytes", "Both require migration planning"]
           ]) +
           note(`<b>Verdict:</b> For English at volume, Fish Audio is dramatically cheaper: English API $0.015 vs $0.04–$0.08 per 1,000 characters and ~$0.011/min vs ~$0.03–$0.06/min. The gap narrows for Chinese because 1,000 Chinese characters = 3,000 UTF-8 bytes = $0.045, which is slightly above ElevenLabs Flash/Turbo at $0.04 per 1,000 characters. Subscription-wise Fish Audio Plus ($11–15/mo for ~200 min) still undercuts ElevenLabs Starter ($6/mo for ~30 min, ~$0.20/min). If you need ElevenLabs' expressiveness models (v3/v4), professional cloning tiers or Music API ($0.15/min), stay on ElevenLabs. Fish Audio's official migration guide confirms that s1 requests are served by s3-pro after Dec 31, 2026, at the same $15 / 1M UTF-8 bytes list price. See ${guide("en/pricing/elevenlabs/", "ElevenLabs pricing guide")}.`)
@@ -426,7 +426,7 @@ const GUIDES = [
         title: "Free tiers — the five labels",
         html: `${FREE_LEGEND}` + tbl(["Provider", "Free tier type", "Free allowance", "Commercial?", "Permanent?"], [
           ["ElevenLabs", "Free monthly credits", "10,000 credits/mo (~10 min)", "No", "Yes (monthly, non-commercial)"],
-          ["Fish Audio", "Trial only", "8,000 credits (~7 min)", "Check plan terms", "No"],
+          ["Fish Audio", "Free monthly credits", "8,000 credits/mo (~7 min)", "Free tier lists commercial use (confirm)", "Yes"],
           ["Cartesia", "Free monthly credits", "20,000 credits (~27 min), no cloning", "No", "Yes (monthly, non-commercial)"],
           ["MiniMax Audio", "Trial only", "10,000 credits (~12 min HD or ~33 songs)", "Free-period songs marked commercial-use", "No"],
           ["Murf AI", "Trial only", "10 minutes total, no download", "No", "No"],
@@ -438,7 +438,7 @@ const GUIDES = [
       ["What is the cheapest alternative to ElevenLabs?", "For English TTS, Fish Audio s2-pro at $15 per 1M UTF-8 bytes — $0.015 per 1,000 English characters (~$0.011/min) — is the cheapest metered API among the alternatives. For realtime voice agents, Cartesia Pro is $5/mo for 100,000 credits (~133 min, ≈$0.038/min). For free usage, Cartesia (20k credits/mo) and ElevenLabs Free (10k credits/mo) are both non-commercial."],
       ["ElevenLabs vs Fish Audio — which is cheaper?", "Fish Audio is cheaper in English: $0.015 vs $0.04–$0.08 per 1,000 characters on the API, and $11–$15/mo for ~200 min versus ElevenLabs Starter $6/mo for ~30 min. In Chinese, Fish Audio bills $15/M UTF-8 bytes and Chinese characters are 3 bytes, so 1,000 Chinese characters cost $0.045 — slightly above ElevenLabs Flash/Turbo at $0.04 per 1,000 characters."],
       ["ElevenLabs vs Cartesia — which should I pick?", "Pick Cartesia for realtime agents: Sonic 3.6 advertises a sub-90ms first byte, Pro is $5/mo for 100k credits (~133 min) and 1,000 credits cost ~$0.05. Pick ElevenLabs for expressive long-form voiceover, 90+ languages, professional voice cloning (Creator $22/mo) and the Music API ($0.15/min)."],
-      ["Is there a free alternative to ElevenLabs?", "Free recurring credits: Cartesia Free 20,000 credits/month (~27 min, non-commercial, no cloning) and ElevenLabs Free 10,000 credits/month (non-commercial). Trial-only options: Fish Audio 8,000 credits (~7 min), MiniMax Audio 10,000 credits (~12 min / ~33 songs) and Murf AI 10 minutes total without downloads."],
+      ["Is there a free alternative to ElevenLabs?", "Free recurring credits: Cartesia Free 20,000 credits/month (~27 min, non-commercial, no cloning) and ElevenLabs Free 10,000 credits/month (non-commercial). Free monthly credits: Fish Audio 8,000 credits/month (~7 min). Trial-only options: MiniMax Audio 10,000 credits (~12 min / ~33 songs) and Murf AI 10 minutes total without downloads."],
       ["What is the best ElevenLabs alternative for Chinese?", "ElevenLabs Flash/Turbo or v4 Turbo at $0.04 per 1,000 characters avoids any multi-byte surcharge, and MiniMax Audio API Turbo at $0.06 per 1,000 characters ($60/M) is the next cheapest per-character Chinese option. Fish Audio charges $0.045 per 1,000 Chinese characters because of UTF-8 byte billing."],
       ["Which alternative is best for a long-form audiobook?", "Score by cost per minute: Fish Audio Plus ($11 annual / $15 monthly, ~200 min) or ElevenLabs Starter ($6/mo, ~30 min, ~$0.20/min) for hourly flexibility; Speechify Studio Starter at $100/year with 86,400 credits covers long-form commercial narration and dubbing but is annual-only. Compare exact minutes before committing."]
     ],
@@ -493,8 +493,8 @@ const GUIDES = [
             ["Real cost per downloadable track", "$0.50 ($0.40 annual)", "~$0.02 (~$0.016 annual)", "Mureka"],
             ["Formats / exports", "Downloadable finished songs (MP3; WAV availability varies by plan)", "MP3 on Pro; WAV, 12-track stems and MIDI offered on paid/studio tiers — confirm tier at checkout", "Mureka for stems/MIDI production; verify plan"],
             ["Commercial rights", "Paid plans (Pro+) commercial use; Free non-commercial", "Paid plans commercial use", "Both require paid plans"],
-            ["Free tier", "Free web generation: 50 credits/day, 7 trial downloads total", "No free tier (official API gives $10 trial)", "Suno for a free trial"],
-            ["Official API", "No self-serve API price published on pricing page", "platform.mureka.ai: $10 trial, then $1,000 minimum top-up; AIMLAPI V9.5 ~$0.15/run", "Mureka has an official route but a high minimum; third-party cheaper for small tests"],
+            ["Free tier", "Free web generation: 50 credits/day, 7 trial downloads total", "Free web generation: 4 songs/day on free V7.5 (listen-only, no downloads)", "Suno gives more free songs; Mureka unlocks commercial rights on paid plans"],
+            ["Official API", "No self-serve API price published on pricing page", "platform.mureka.ai: from $10 (1 concurrent request); $1,000 at 5 concurrent; AIMLAPI V9.5 ~$0.15/run", "Mureka offers an official route from $10; higher concurrency requires larger prepaid tiers"],
             ["Best fit", "Vocal-first songwriting where 20 downloads/mo is enough and you value Suno's vocal/lyric output", "High-volume generation, stem/MIDI workflows, batch catalogues", "Depends on volume"]
           ]) +
           note(`The number that matters for most creators is downloads per dollar: at $10/mo, Mureka Pro's ~500 MP3 allowance is ~25× Suno Pro's 20 downloads. If you need Suno's specific sound, Vocuno ($15/mo annual, 4,000 credits ≈160 Suno tracks) bundles Suno and other models under one subscription. Checked ${CHECKED}.`)
@@ -503,12 +503,12 @@ const GUIDES = [
         id: "other-alternatives",
         title: "Other Suno alternatives compared",
         html: tbl(["Tool", "Entry price", "Output & download limits", "Formats", "Commercial rights", "Free tier type", "Best for"], [
-          [`${tool("vocuno", "Vocuno")}`, "Starter $15/mo annual ($19 monthly); Pro $49/mo (annual $34); Studio $99/mo (annual $69)", "4,000 credits ≈160 Suno tracks; Pro adds WAV", "MP3; WAV on Pro+", "Paid plans (Starter+)", "No free tier", "One subscription for Suno-like output and other models; WAV on Pro"],
+          [`${tool("vocuno", "Vocuno")}`, "Starter $15/mo annual ($19 monthly); Pro $49/mo (annual $34); Studio $99/mo (annual $69)", "Starter 4,000 credits ≈160 Suno tracks; Pro 20,000 credits ≈800 tracks + WAV", "MP3; WAV on Pro+", "Paid plans (Starter+)", "Free signup: first song free (one-off)", "One subscription for Suno-like output and other models; WAV on Pro"],
           [`${tool("google-flow-music", "Google Flow Music")} (Lyria)`, "Starter $8/mo (annual $6); Plus $24; Member $64", "Daily free credits; credit-based generation; download cap not published", "Studio exports with SynthID watermark + C2PA", "Paid plans; API commercial terms per Google", "Free web generation (daily credits)", "Google ecosystem, editing, Lyria 4; API $0.10/song (+$0.10/edit)"],
           [`${tool("soundraw", "Soundraw")}`, "Creator $16.99/mo or $11.04/mo annual", "Unlimited instrumental downloads, no vocals", "MP3", "Included for individuals & teams under 10", "Trial only (preview only)", "Background music for video/streams without vocals"],
           [`${tool("stable-audio", "Stable Audio")}`, "Solo $12/mo; Session $30; Producer $90; Studio $199", "Solo: 660 credits ≈250 tracks ≤3 min", "Audio downloads per plan credit", "Paid plans", "No free tier", "Ambient, SFX and instrumental beds"],
           [`${tool("minimax-audio", "MiniMax Audio")}`, "Free 10k credits; Starter $5/mo; Creator $17/mo (annual $13, 330k)", "Free ≈33 songs or ~12 min HD; credit pool on paid", "Per audio platform features", "Free-period songs marked commercial-use; paid commercial", "Trial only (10,000 credits)", "Free trial songs plus TTS/cloning in one account"],
-          [`${tool("mureka", "Mureka")}`, "$10/mo (annual $8); Premier $30/mo (annual $24)", "~500 MP3 / ~2,000 tracks", "MP3, WAV/stems/MIDI on paid tiers (confirm)", "Paid plans", "No free tier", "Maximum tracks per dollar; studio exports"],
+          [`${tool("mureka", "Mureka")}`, "$10/mo (annual $8); Premier $30/mo (annual $24)", "~500 MP3 / ~2,000 tracks", "MP3, WAV/stems/MIDI on paid tiers (confirm)", "Paid plans (Free: listen-only)", "Free web generation (4 songs/day, no downloads)", "Maximum tracks per dollar; studio exports"],
           [`${tool("udio", "Udio")}`, "From $10/mo", "Downloads closed since Oct 29, 2025 UMG deal", "Not exportable for release", "Transition deal blocks release", "Check site", "Not recommended as a Suno alternative for release"],
           [`${tool("elevenlabs", "ElevenLabs Music")}`, "Music API $0.15/min; Starter $6/mo (annual $5) includes Music commercial use", "Music API tracks up to 5 minutes; billed per minute, not per download slot", "Audio exports via API/studio", "Starter+ includes Music commercial use", "Free monthly credits (10k/mo, non-commercial)", "Teams already on ElevenLabs for voice/dubbing who want music in one subscription"]
         ])
@@ -531,26 +531,26 @@ const GUIDES = [
         title: "Free tiers compared",
         html: `${FREE_LEGEND}` + tbl(["Platform", "Free tier type", "What you get", "Commercial?", "Renews?"], [
           ["Suno", "Free web generation", "50 credits/day; 7 trial downloads total; no monthly downloads since Sep 3, 2026", "No", "Credits daily; downloads not"],
-          ["Mureka", "No free web tier (API Trial only $10)", "No permanent free tier", "Paid only", "No"],
+          ["Mureka", "Free web generation", "4 songs/day on free V7.5; listen-only, no downloads", "Paid only", "Daily credits"],
           ["Google Flow Music", "Free web generation", "Daily credit refill; Gemini API has no free tier", "Paid plans", "Daily credits"],
           ["Soundraw", "Trial only", "Preview only, no downloads", "No", "No"],
           ["Stable Audio", "No free tier", "Paid only from $12/mo", "Paid only", "No"],
           ["MiniMax Audio", "Trial only", "10,000 credits (~12 min HD or ~33 songs)", "Free-period songs marked commercial-use", "No"],
-          ["Vocuno", "No free tier", "Paid only from $15/mo annual", "Paid only", "No"]
+          ["Vocuno", "Trial only", "Free signup includes 1 free song after onboarding", "Paid only", "No"]
         ])
       }
     ],
     faq: [
       ["Does Suno have a download limit per month?", "Yes. Suno Pro ($10/mo, $8 annual) allows 20 downloads per month, Premier ($30/mo) 60 per month and Platinum ($120/mo) 120 per month. On Pro that is $0.50 per downloadable song ($0.40 on annual). Since Sep 3, 2026, Suno Free has no monthly downloads — only 7 trial downloads total."],
       ["Does Suno have a daily download limit?", "Free has a daily credit allowance (50 credits/day) but not daily downloads; download access on paid tiers is counted monthly, not daily. Free trial downloads are capped at 7 in total."],
-      ["Suno vs Mureka — which is better value?", "Both are $10/mo ($8 annual). Mureka Pro lists ~500 MP3 tracks per month (~$0.02 each) with WAV, stems and MIDI available on paid tiers, while Suno Pro allows 20 downloads/month ($0.50 each). Suno wins if you only need a few vocal tracks and prefer its output; Mureka wins on volume, exports and API access (official API: $10 trial then $1,000 minimum top-up; third-party AIMLAPI V9.5 ~$0.15/run)."],
+      ["Suno vs Mureka — which is better value?", "Both are $10/mo ($8 annual). Mureka Pro lists ~500 MP3 tracks per month (~$0.02 each) with WAV, stems and MIDI available on paid tiers, while Suno Pro allows 20 downloads/month ($0.50 each). Suno wins if you only need a few vocal tracks and prefer its output; Mureka wins on volume, exports and API access (official API from $10; high-concurrency tiers from $1,000; third-party AIMLAPI V9.5 ~$0.15/run)."],
       ["What is the best free alternative to Suno?", "Suno Free still offers 50 credits/day and 7 trial downloads total. For a larger free trial, MiniMax Audio gives 10,000 credits (~12 min HD or ~33 songs) and marks free-period songs as commercial-use. Google Flow Music offers a daily free credit refill in the web app (no free API)."],
       ["Is there a cheap Suno alternative for background music?", "Soundraw Creator is $16.99/mo or $11.04/mo annual for unlimited instrumental MP3 downloads, but it has no vocals. Stable Audio Solo is $12/mo for ~250 instrumental/SFX tracks up to 3 minutes."],
       ["Can I use Suno's free plan commercially?", "No. Suno Free is non-commercial and limited to 7 trial downloads; commercial use requires a paid plan (Pro or higher)."]
     ],
     sources: [
       ["Suno — Pricing", "https://suno.com/pricing", "Pro $10/mo (20 downloads), Premier $30, Platinum $120; Free 50 credits/day"],
-      ["mureka.ai", "aff:Mureka", "Official site and pricing — Pro $10/mo (~500 MP3), Premier $30/mo (~2,000); API $1,000 minimum"],
+      ["mureka.ai", "aff:Mureka", "Official site and pricing — Pro $10/mo (~500 MP3), Premier $30/mo (~2,000); Free 4 songs/day; API from $10"],
       ["Google Flow Music (ProducerAI)", "https://producer.ai/", "Starter $8/mo ($6 annual), Plus $24, Member $64; Lyria 4"],
       ["Google Gemini API pricing", "https://ai.google.dev/gemini-api/docs/pricing", "Lyria 3.5 $0.08/song, Lyria 4 $0.10/song, edits +$0.10"],
       ["Soundraw — Pricing", "https://soundraw.io/pricing", "Creator $16.99/mo or $11.04/mo annual, unlimited MP3"],
@@ -588,11 +588,11 @@ const GUIDES = [
         id: "comparison",
         title: "Udio alternatives compared: quality, editing, exports and licensing",
         html: `<div class="tbl-wrap" style="overflow-x:auto;margin:8px 0 12px"><table style="min-width:1180px"><thead><tr><th>Tool</th><th>Entry price</th><th>Sound quality</th><th>Exports (MP3 / WAV / Stems)</th><th>Redraw / editing</th><th>Commercial rights</th><th>Free tier type</th><th>Best fit</th></tr></thead><tbody>${[
-          [tool("mureka", "Mureka"), "$10/mo (annual $8); Premier $30/mo (annual $24)", "Clear vocal and instrumental tracks across multilingual styles; quality varies by model and prompt — audition before batch runs", "MP3 on Pro (~500 tracks); WAV, 12-track stems and MIDI offered on paid/studio tiers — confirm plan at checkout", "Regenerate tracks in studio; WAV, stems and MIDI enable local edits", "Paid plans", "No free tier (official API $10 trial)", "Highest track volume per dollar and studio exports"],
+          [tool("mureka", "Mureka"), "$10/mo (annual $8); Premier $30/mo (annual $24)", "Clear vocal and instrumental tracks across multilingual styles; quality varies by model and prompt — audition before batch runs", "MP3 on Pro (~500 tracks); WAV, 12-track stems and MIDI offered on paid/studio tiers — confirm plan at checkout", "Regenerate tracks in studio; WAV, stems and MIDI enable local edits", "Paid plans (Free: listen-only)", "Free web generation (4 songs/day, no downloads)", "Highest track volume per dollar and studio exports"],
           [tool("suno", "Suno"), "$10/mo (annual $8)", "Vocal-first full songs with lyric-driven arrangements; the reference for sung vocals, not like-for-like with instrumentals", "MP3 downloads; WAV availability varies by plan; stems not on entry plan (confirm)", "Extend, cover and remix inside the app; capped by 20 downloads/mo on Pro", "Paid plans (Pro+); Free non-commercial", "Free web generation (50 credits/day; 7 trial downloads total)", "Vocal-first songwriting when 20 downloads/month is enough"],
           [tool("google-flow-music", "Google Flow Music (Lyria)"), "Starter $8/mo (annual $6); Plus $24; Member $64", "Lyria 4 (live Dec 15, 2026) aims at clean, editable studio tracks; SynthID watermark + C2PA on exports", "App exports carry SynthID watermark + C2PA; Gemini API $0.10/song (Lyria 4), $0.08 (Lyria 3.5)", "Lyria 4 iterative edit loop; every API edit billed +$0.10", "Paid plans; Google API terms", "Free web generation (daily credits); no free API tier", "Editing-heavy workflows and Google ecosystem"],
           [tool("stable-audio", "Stable Audio"), "Solo $12/mo; Session $30; Producer $90; Studio $199", "High-fidelity instrumentals, ambient beds and sound effects; no vocals", "Audio downloads per credit plan; Solo 660 credits ≈250 tracks ≤3 min", "Prompt-based variations and audio-to-audio workflows (per official docs)", "Paid plans", "No free tier", "Instrumentals, ambient beds and sound effects (no vocals)"],
-          [tool("vocuno", "Vocuno"), "Starter $15/mo annual ($19 monthly); Pro $49/mo (annual $34); Studio $99/mo (annual $69)", "Tracks follow the chosen underlying model (Suno and others); WAV available on Pro+", "MP3; WAV on Pro+", "Aggregator controls with limited direct redraw; WAV on Pro for DAW edits", "Paid plans", "No free tier", "One subscription with Suno-like output; WAV on Pro"],
+          [tool("vocuno", "Vocuno"), "Starter $15/mo annual ($19 monthly); Pro $49/mo (annual $34); Studio $99/mo (annual $69)", "Tracks follow the chosen underlying model (Suno and others); WAV available on Pro+", "MP3; WAV on Pro+", "Aggregator controls with limited direct redraw; WAV on Pro for DAW edits", "Paid plans", "Free signup: first song free (one-off)", "One subscription with Suno-like output; WAV on Pro"],
           [tool("soundraw", "Soundraw"), "Creator $16.99/mo or $11.04/mo annual", "Clean instrumental BGM; no vocals", "Unlimited MP3 instrumental downloads", "Style, mood, length and arrangement controls", "Included for individuals and teams under 10", "Trial only (preview only)", "Unlimited vocal-free background music"],
           [tool("minimax-music", "MiniMax Music 2.5/2.6"), "API only: Venice ~$0.18/song; official ~300 credits/run (est. ~$0.075, verify)", "Vocal songs up to ~6 min (2.6) or ~4 min (2.5); MP3-only output", "MP3 only (no WAV/FLAC)", "Prompt/libretto input; no stem-level redraw", "Paid API credits", "No API access (no free tier)", "Programmatic MP3 generation at low per-track cost"],
           [tool("minimax-audio", "MiniMax Audio"), "Creator $17/mo (annual $13, 330k credits); Starter 100k", "TTS, cloning and songs in one studio; free-period songs marked commercial-use", "Credit-based voice and song generation", "Studio UI plus API; credit-based", "Free-period songs marked commercial-use; paid commercial", "Trial only (10,000 credits)", "Cheapest way to trial songs plus TTS/cloning"],
@@ -620,12 +620,12 @@ const GUIDES = [
         id: "free",
         title: "Free tiers for Udio alternatives",
         html: `${FREE_LEGEND}` + tbl(["Platform", "Free tier type", "Free allowance", "Export allowed?", "Commercial?"], [
-          ["Mureka", "No free web tier; official API Trial only ($10)", "None on web", "Paid only", "Paid only"],
+          ["Mureka", "Free web generation", "4 songs/day on free V7.5; listen-only, no downloads", "Paid only", "Paid only"],
           ["Suno", "Free web generation", "50 credits/day; 7 trial downloads total", "7 trial downloads", "No"],
           ["Google Flow Music", "Free web generation", "Daily credit refill; no free Gemini API tier", "App only (watermark)", "Paid plans"],
           ["Stable Audio", "No API access / no free tier", "None published", "No", "Paid only"],
           ["Soundraw", "Trial only", "Preview only, no downloads", "No", "Paid only"],
-          ["Vocuno", "No free tier", "None", "No", "Paid only"],
+          ["Vocuno", "Trial only", "1 free song on signup (one-off)", "No", "Paid only"],
           ["MiniMax Audio", "Trial only", "10,000 credits (~12 min HD or ~33 songs)", "Yes within credits", "Free-period songs marked commercial-use"],
           ["ElevenLabs", "Free monthly credits", "10,000 credits/mo (non-commercial)", "Non-commercial only", "Starter+"]
         ])

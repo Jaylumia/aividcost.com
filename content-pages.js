@@ -55,7 +55,7 @@ window.PAGES = {
         ],
         sources: [
           ["BytePlus ModelArk（官方）", "旗舰版约 $0.253 / $0.622 / $1.011 每秒（720p / 1080p / 4K）；Flash 约 $0.102 / $0.204 每秒", "2026-12-19"],
-          ["WaveSpeedAI（API 聚合）", "Seedance 2.6 Flash $0.144/秒；Seedance 2.6 $0.342/秒", "2026-12-19"],
+          ["WaveSpeedAI（API 聚合）", "Seedance 2.6 Flash $0.072/秒；Seedance 2.6 $0.342/秒", "2026-12-31"],
           ["OpenRouter", "已列出路由；单秒价未在 2026-12-19 快照中抓到，结算页为准", "2026-12-19"],
           ["Yotta", "已列出路由；单秒价未在 2026-12-19 快照中抓到，结算页为准", "2026-12-19"],
           ["Revana", "已列出路由；单秒价未在 2026-12-19 快照中抓到，结算页为准", "2026-12-19"]
@@ -75,7 +75,7 @@ window.PAGES = {
           ["字节官方（火山引擎方舟 / BytePlus ModelArk）", "Seedance 2.5，720p 文生视频，原生音频", "约 $0.56/秒（按 token 计费，约 ¥3.74/秒换算）", "旧快照 2026-08-20 · 待复核", "旧刊例；2.6 已于 12-18 上线，2.5 退居上一代"],
           ["即梦（个人入口）", "Seedance 2.5，720p", "订阅积分制（约 $10.3/月起，725 积分）", "2026-12-19", "不公开 API 单秒价"],
           ["Runway（订阅积分）", "Seedance 2.5，720p", "含在 Pro / Max 套餐内，价格页未公开单条积分", "2026-12-19", "站内按 5 秒扣积分口径执行"],
-          ["WaveSpeedAI（API 聚合）", "Seedance 2.5 系列", "未列出；当前在售 2.6 Flash $0.144/秒、2.6 $0.342/秒", "2026-12-19", "2.5 已下架或改名"],
+          ["WaveSpeedAI（API 聚合）", "Seedance 2.5 系列", "未列出；当前在售 2.6 Flash $0.072/秒、2.6 $0.342/秒", "2026-12-31", "2.5 已下架或改名"],
           ["LibTV（第三方画布）", "Seedance 2.5", "促销期低至约 $0.03/秒（¥0.2/秒）", "2026-12-19", "面向个人画布，不是 API"]
         ],
         tableNote: "只列已确认来源；未公开 720p 音频单秒价的渠道如实标注，不做估算。2.6 的最新多渠道报价见 Seedance 2.6 页面。"
@@ -154,14 +154,14 @@ window.PAGES = {
         ],
         sources: [
           ["BytePlus ModelArk (official)", "Flagship ~$0.253 / $0.622 / $1.011 per sec (720p / 1080p / 4K); Flash ~$0.102 / $0.204 per sec", "2026-12-19"],
-          ["WaveSpeedAI (API aggregator)", "Seedance 2.6 Flash $0.144/s; Seedance 2.6 $0.342/s", "2026-12-19"],
+          ["WaveSpeedAI (API aggregator)", "Seedance 2.6 Flash $0.072/s; Seedance 2.6 $0.342/s", "2026-12-31"],
           ["OpenRouter", "Route listed; per-second rate not captured in the 2026-12-19 snapshot — verify at checkout", "2026-12-19"],
           ["Yotta", "Route listed; per-second rate not captured in the 2026-12-19 snapshot — verify at checkout", "2026-12-19"],
           ["Revana", "Route listed; per-second rate not captured in the 2026-12-19 snapshot — verify at checkout", "2026-12-19"]
         ],
         faq: [
           ["When was Seedance 2.6 released?", "Announced Dec 16, 2026 at the Volcengine FORCE conference; the API opened Dec 18 on Volcengine Ark and BytePlus ModelArk, with Jimeng, Dreamina and CapCut rolling out access."],
-          ["How much does Seedance 2.6 cost?", "BytePlus official rates: flagship ~$0.253/s (720p), ~$0.622/s (1080p), ~$1.011/s (4K); 2.6 Flash ~$0.102/s (720p), ~$0.204/s (1080p); 480p removed. Flash 1080p (~$0.204/s) is cheaper than flagship 720p (~$0.253/s). WaveSpeedAI lists Flash at $0.144/s and flagship at $0.342/s. Checked 2026-12-19."],
+          ["How much does Seedance 2.6 cost?", "BytePlus official rates: flagship ~$0.253/s (720p), ~$0.622/s (1080p), ~$1.011/s (4K); 2.6 Flash ~$0.102/s (720p), ~$0.204/s (1080p); 480p removed. Flash 1080p (~$0.204/s) is cheaper than flagship 720p (~$0.253/s). WaveSpeedAI lists Flash at $0.072/s and flagship at $0.342/s. Checked 2026-12-31."],
           ["Seedance 2.6 or 2.6 Flash?", "Pick the flagship for native 4K, up to 50 references or frequent video editing; pick Flash for batch drafts and fast iteration."],
           ["What changed from 2.5?", "Officially: better instruction following, long-take consistency, high-motion scenes and multimodal editing. China list prices are unchanged from the 2.5 series and the 480p tier is removed."]
         ]
@@ -174,7 +174,7 @@ window.PAGES = {
           ["ByteDance official (Volcengine Ark / BytePlus ModelArk)", "Seedance 2.5, 720p text-to-video, native audio", "~$0.56/s (token-billed; converted from ~CNY 3.74/s at 6.7)", "Legacy snapshot 2026-08-20 · pending re-check", "Legacy list price; 2.6 went live Dec 18 and 2.5 is now the previous generation"],
           ["Jimeng (consumer app)", "Seedance 2.5, 720p", "Credit membership (from ~$10.3/mo for 725 credits)", "2026-12-19", "No public per-second API rate"],
           ["Runway (subscription credits)", "Seedance 2.5, 720p", "Included on Pro / Max; per-clip credit rate not published on the pricing page", "2026-12-19", "Billed in 5s increments in-app"],
-          ["WaveSpeedAI (API aggregator)", "Seedance 2.5 family", "Not listed; current listings are Seedance 2.6 Flash $0.144/s and Seedance 2.6 $0.342/s", "2026-12-19", "2.5 delisted or renamed"],
+          ["WaveSpeedAI (API aggregator)", "Seedance 2.5 family", "Not listed; current listings are Seedance 2.6 Flash $0.072/s and Seedance 2.6 $0.342/s", "2026-12-31", "2.5 delisted or renamed"],
           ["LibTV (third-party canvas)", "Seedance 2.5", "Promo from about $0.03/s (converted from CNY 0.2/s at 6.7)", "2026-12-19", "Consumer canvas, not an API"]
         ],
         tableNote: "Only confirmed sources are listed. Where a supplier does not publish a 720p-with-audio per-second rate it is marked as not published instead of estimated. For current multi-channel 2.6 rates see the Seedance 2.6 page."
@@ -223,7 +223,7 @@ window.PAGES = {
         warn: "Free tiers add watermarks or cap at 720p — check commercial terms before publishing; queues are long at peak." },
       { id: "indie-budget", name: "Indie budget stack", tag: "$15–30 / month", total: "≈$0.45–3 per episode", time: "2–4 hours per clip",
         intro: "One or two people paying subscriptions for reliable output: Kling for hero shots, Daydream or Xiaoyunque for script-to-episode shortcuts.",
-        steps: [["Script / board", "Xiaoyunque ~$5.8/mo (1,200 credits) or Daydream from ~$4.3/mo", "$4.3–5.8 / mo"], ["Video", "Kling AI Gold ~$8.7/mo (660 credits)", "~$8.7 / mo"], ["Voice", "Built-in, or Hailuo credits", "metered"], ["Edit", "CapCut", "free"]],
+        steps: [["Script / board", "Xiaoyunque ~$5.8/mo (1,200 credits) or Daydream from ~$4.3/mo", "$4.3–5.8 / mo"], ["Video", "Kling AI Standard $8.80/mo ($6.99 first month, 660 credits)", "~$8.8 / mo"], ["Voice", "Built-in, or Hailuo credits", "metered"], ["Edit", "CapCut", "free"]],
         warn: "Draft at 720p before spending credits at 1080p; credits reset monthly and do not roll over. CNY list prices converted at 1 USD = 6.7 CNY." },
       { id: "studio-pipeline", name: "Studio pipeline", tag: "Enterprise / quote", total: "Quoted by episode count and compute", time: "30–60 min per episode (vendor claim)",
         intro: "For serials and batch delivery: asset libraries, cross-episode consistency and team roles handled by a pipeline; finish in CapCut / Wondershare Filmora.",
@@ -351,7 +351,7 @@ window.PAGES = {
     routerRows: [
       ["Runway (credit routing, Standard plan)", "Kling 4.5 Preview 1080p", "123 credits/5s = 24.6 credits/s → $0.590/s at $0.024/credit", "~2.4× the $0.242/s direct API", "2026-12-19"],
       ["Runway (credit routing, Standard plan)", "Seedance 2.6 720p", "128 credits/4s = 32 credits/s → $0.768/s", "~3.0× the ~$0.253/s BytePlus rate", "2026-12-19"],
-      ["WaveSpeedAI (API aggregator)", "Seedance 2.6 Flash / Seedance 2.6", "$0.144/s (Flash) · $0.342/s (flagship)", "Flash +41% · flagship +35% vs official", "2026-12-19"],
+      ["WaveSpeedAI (API aggregator)", "Seedance 2.6 Flash / Seedance 2.6", "$0.072/s (Flash) · $0.342/s (flagship)", "Flash -29% · flagship +35% vs official 720p (BytePlus $0.102 / $0.253)", "2026-12-31"],
       ["Pollo AI (subscription aggregator)", "Seedance 2.6, HappyWan, Kling (promo pricing)", "Lite $15/mo (annual $12) for 400 credits · Pro $29/mo 800 · Ultra $129/mo 5,000", "Credits reset each cycle and do not roll over", "2026-12-19"],
       ["Krea (subscription units)", "Seedance 2.6, Kling 4.5 Preview", "Basic $9/mo 5,000 units · Pro $42/mo 20,000 units", "Unit-based; per-second cost varies by model", "2026-12-19"]
     ],

@@ -456,7 +456,7 @@ function buildPage(s, d, lang) {
         "description": (ov && ov.lead) || tagline,
         "dateModified": CHK,
         "isPartOf": { "@type": "WebSite", "name": isZh ? "aividcost" : "aividcost", "url": DOM + (isZh ? "/" : "/en/") }
-      }, s.u ? { url: "https://" + s.u } : {}),
+      }, s.u ? { url: /^https?:\/\//i.test(s.u) ? s.u : "https://" + s.u } : {}),
       { "@type": "BreadcrumbList", "itemListElement": [
         { "@type": "ListItem", "position": 1, "name": isZh ? "aividcost" : "aividcost", "item": DOM + (isZh ? "/" : "/en/") },
         { "@type": "ListItem", "position": 2, "name": isZh ? cat : catEn, "item": `${DOM}/${isZh ? "category/" + CAT_SLUG[s.c] : "en/category/" + CAT_SLUG[s.c]}.html` },

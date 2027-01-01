@@ -35,7 +35,7 @@ Both are fixed-model comparisons: **ElevenLabs Starter / Creator** against **Fis
 | **Per minute — English** | ~$0.03–$0.06 API; ~$0.17–$0.20 subscription | ~$0.011 API; ~$0.055–$0.075 subscription | Fish Audio, 3–5× cheaper for English |
 | **Per minute — Chinese** | ~$0.010–$0.019 API (per-char billing) | ~$0.011 API (720 bytes at ~240 chars/min) | Near parity per minute; Fish Audio still 3× per character |
 | **Voice cloning** | Instant cloning from Starter; professional cloning from Creator | Cloning and voice marketplace on paid plans | ElevenLabs has clearer tier thresholds; both paid |
-| **Free tier type** | Free monthly credits (10k/mo, non-commercial) | Trial only (8,000 credits ≈ 7 min) | ElevenLabs recurring free credits |
+| **Free tier type** | Free monthly credits (10k/mo, non-commercial) | Free monthly credits (8,000 credits/mo ≈ 7 min) | Both recurring monthly; ElevenLabs non-commercial, Fish Audio lists commercial use (confirm) |
 | **Deprecation risk** | Model versions update frequently; v3 capped at 5k chars | s1 API retirement date: Dec 31, 2026 (s1 requests then go to s3-pro) — migrate to s3-pro at the same $15 / 1M UTF-8 bytes | Both require migration planning |
 
 **Verdict:** For English at volume, Fish Audio is dramatically cheaper: English API $0.015 vs $0.04–$0.08 per 1,000 characters and ~$0.011/min vs ~$0.03–$0.06/min. The gap narrows for Chinese because 1,000 Chinese characters = 3,000 UTF-8 bytes = $0.045, which is slightly above ElevenLabs Flash/Turbo at $0.04 per 1,000 characters. Subscription-wise Fish Audio Plus ($11–15/mo for ~200 min) still undercuts ElevenLabs Starter ($6/mo for ~30 min, ~$0.20/min). If you need ElevenLabs' expressiveness models (v3/v4), professional cloning tiers or Music API ($0.15/min), stay on ElevenLabs. Fish Audio's official migration guide confirms that s1 requests are served by s3-pro after Dec 31, 2026, at the same $15 / 1M UTF-8 bytes list price. See [ElevenLabs pricing guide](https://aividcost.com/en/pricing/elevenlabs/) .
@@ -73,7 +73,7 @@ cheapest TTS API comparison for per-minute English and Chinese maths.
 | Provider | Free tier type | Free allowance | Commercial? | Permanent? |
 | --- | --- | --- | --- | --- |
 | **ElevenLabs** | Free monthly credits | 10,000 credits/mo (~10 min) | No | Yes (monthly, non-commercial) |
-| **Fish Audio** | Trial only | 8,000 credits (~7 min) | Check plan terms | No |
+| **Fish Audio** | Free monthly credits | 8,000 credits/mo (~7 min) | Free tier lists commercial use (confirm) | Yes |
 | **Cartesia** | Free monthly credits | 20,000 credits (~27 min), no cloning | No | Yes (monthly, non-commercial) |
 | **MiniMax Audio** | Trial only | 10,000 credits (~12 min HD or ~33 songs) | Free-period songs marked commercial-use | No |
 | **Murf AI** | Trial only | 10 minutes total, no download | No | No |
@@ -95,7 +95,7 @@ Pick Cartesia for realtime agents: Sonic 3.6 advertises a sub-90ms first byte, P
 
 #### Is there a free alternative to ElevenLabs?
 
-Free recurring credits: Cartesia Free 20,000 credits/month (~27 min, non-commercial, no cloning) and ElevenLabs Free 10,000 credits/month (non-commercial). Trial-only options: Fish Audio 8,000 credits (~7 min), MiniMax Audio 10,000 credits (~12 min / ~33 songs) and Murf AI 10 minutes total without downloads.
+Free recurring credits: Cartesia Free 20,000 credits/month (~27 min, non-commercial, no cloning) and ElevenLabs Free 10,000 credits/month (non-commercial). Free monthly credits: Fish Audio 8,000 credits/month (~7 min). Trial-only options: MiniMax Audio 10,000 credits (~12 min / ~33 songs) and Murf AI 10 minutes total without downloads.
 
 #### What is the best ElevenLabs alternative for Chinese?
 

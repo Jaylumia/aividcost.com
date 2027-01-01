@@ -148,7 +148,7 @@ html = html.replace(/(<script type="application\/ld\+json">)([\s\S]*?)(<\/script
   il.itemListElement = list.map((s, i) => ({
     "@type": "ListItem",
     position: i + 1,
-    item: { "@type": "SoftwareApplication", name: s.n, applicationCategory: "MultimediaApplication", operatingSystem: "Web", url: "https://" + s.u }
+    item: { "@type": "SoftwareApplication", name: s.n, applicationCategory: "MultimediaApplication", operatingSystem: "Web", url: /^https?:\/\//i.test(s.u) ? s.u : "https://" + s.u }
   }));
   if (!nodes.some(o => o["@type"] === "Organization")) {
     nodes.unshift({

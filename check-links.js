@@ -32,11 +32,15 @@ function classify(status) {
 const { execFileSync } = require("child_process");
 const os = require("os");
 
+function probeUrl(host) {
+  return /^https?:\/\//i.test(host) ? host : "https://" + host;
+}
+
 function curlProbe(host) {
   try {
     const out = execFileSync(
       "curl",
-      ["-sS", "-o", os.devNull, "-w", "%{http_code} %{url_effective}", "-L", "--max-time", "14", "-A", UA, "https://" + host],
+      ["-sS", "-o", os.devNull, "-w", "%{http_code} %{url_effective}", "-L", "--max-time", "14", "-A", UA, probeUrl(host)],
       { encoding: "utf8", timeout: 18000, stdio: ["ignore", "pipe", "ignore"] }
     ).trim();
     const [codeStr, ...rest] = out.split(" ");
@@ -52,7 +56,7 @@ async function probe(host) {
   const ctrl = new AbortController();
   const timer = setTimeout(() => ctrl.abort(), TIMEOUT_MS);
   try {
-    const res = await fetch("https://" + host, {
+    const res = await fetch(probeUrl(host), {
       method: "GET",
       redirect: "follow",
       signal: ctrl.signal,

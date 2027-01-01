@@ -79,7 +79,7 @@ checked: 2026-12-19
 - 能力标签: 数字人 / 翻译配音 / 免费额度
 - 擅长: 175+ 语言口型翻译与数字人口播，Pro 档支持 4K
 - 避坑: 口型翻译每分钟扣 6–10 积分，量大需 Pro 档
-- 定价: Creator $29（600 积分） · Pro $49（1,000 积分；Seedance 2.5 / Veo 3.1 / 4K 导出） / Business $149（1,500 积分，另加席位 $20）；年付送 2 个月
+- 定价: Creator $29（600 积分） · Pro $49（1,000 积分） / Business $149（1,500 积分，另加席位 $20）；年付送 2 个月 / Creator 起可用 Seedance 2.6、Veo 3.1、Kling 4.5 Preview、Muse Video 2；Pro 起支持 4K 导出
 - 免费额度: Free：每月 3 条带水印视频（单条 1 分钟）
 - 链接: [完整评测与算账](https://aividcost.com/tools/heygen/) · [heygen.com](https://heygen.com)
 

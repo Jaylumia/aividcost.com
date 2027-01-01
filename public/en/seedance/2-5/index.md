@@ -33,7 +33,7 @@ API access: BytePlus ModelArk globally and Volcengine Ark in China — the same 
 | **ByteDance official (Volcengine Ark / BytePlus ModelArk)** | Seedance 2.5, 720p text-to-video, native audio | ~$0.56/s (token-billed; converted from ~CNY 3.74/s at 6.7) | Legacy snapshot 2026-08-20 · pending re-check | Legacy list price; 2.6 went live Dec 18 and 2.5 is now the previous generation |
 | **Jimeng (consumer app)** | Seedance 2.5, 720p | Credit membership (from ~$10.3/mo for 725 credits) | 2026-12-19 | No public per-second API rate |
 | **Runway (subscription credits)** | Seedance 2.5, 720p | Included on Pro / Max; per-clip credit rate not published on the pricing page | 2026-12-19 | Billed in 5s increments in-app |
-| **WaveSpeedAI (API aggregator)** | Seedance 2.5 family | Not listed; current listings are Seedance 2.6 Flash $0.144/s and Seedance 2.6 $0.342/s | 2026-12-19 | 2.5 delisted or renamed |
+| **WaveSpeedAI (API aggregator)** | Seedance 2.5 family | Not listed; current listings are Seedance 2.6 Flash $0.072/s and Seedance 2.6 $0.342/s | 2026-12-31 | 2.5 delisted or renamed |
 | **LibTV (third-party canvas)** | Seedance 2.5 | Promo from about $0.03/s (converted from CNY 0.2/s at 6.7) | 2026-12-19 | Consumer canvas, not an API |
 
 Only confirmed sources are listed. Where a supplier does not publish a 720p-with-audio per-second rate it is marked as not published instead of estimated. For current multi-channel 2.6 rates see the Seedance 2.6 page.

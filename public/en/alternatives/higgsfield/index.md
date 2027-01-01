@@ -44,7 +44,7 @@ Credit costs are plan-level facts checked Dec 30, 2026; per-model credit rates v
 | --- | --- | --- | --- |
 | **[Pollo AI](https://pollo.ai?ref=mtnlnwe)** | Credit plans; multi-model (Seedance, Kling, Veo, Hailuo, Wan) | One login for model shopping and short-form templates; lower entry friction | Free web generation (limited daily credits) |
 | **[getimg.ai](https://refer.getimg.ai/zhe-li)** | Entry $15/mo (selected models); Core $35/mo (all models) | Image-first workbench with Veo 3.1, Kling, Seedance, Wan and MiniMax H3 on one balance | Trial only (free trial credits) |
-| **[WaveSpeedAI](https://wavespeed.ai/?ref=zhe)** | Pay-per-second API, no monthly floor | Transparent $/sec billing (e.g. MAGI-2 ~$0.075/s 1080p, HappyWan from ~$0.045/s 480p); no credit-burn surprises | No API access (paid metered API) |
+| **[WaveSpeedAI](https://wavespeed.ai/?ref=zhe)** | Pay-per-second API, no monthly floor | Transparent $/sec billing (e.g. Wan 3.0 $0.045/s, HappyWan from $0.0475/s, MAGI-2.5 $0.10/s); no credit-burn surprises | No API access (paid metered API) |
 | **[Best AI UGC ad tools comparison](https://aividcost.com/en/compare/best-ai-ugc-ad-tools/)** | Free 10 credits/mo; Starter $15/mo | If your actual output is e-commerce UGC ads rather than cinematic shots | Free monthly credits (10 credits/mo) |
 
 For a per-second benchmark, see [the AI video pricing table](https://aividcost.com/en/pricing) and [the fal.ai vs Replicate price test](https://aividcost.com/en/compare/fal-ai-vs-replicate/) . Checked Dec 30, 2026.

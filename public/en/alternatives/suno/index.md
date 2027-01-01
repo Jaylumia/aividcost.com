@@ -33,8 +33,8 @@ Both Suno Pro and Mureka Pro are listed at **$10/mo monthly, $8/mo annual**. The
 | **Real cost per downloadable track** | $0.50 ($0.40 annual) | ~$0.02 (~$0.016 annual) | Mureka |
 | **Formats / exports** | Downloadable finished songs (MP3; WAV availability varies by plan) | MP3 on Pro; WAV, 12-track stems and MIDI offered on paid/studio tiers — confirm tier at checkout | Mureka for stems/MIDI production; verify plan |
 | **Commercial rights** | Paid plans (Pro+) commercial use; Free non-commercial | Paid plans commercial use | Both require paid plans |
-| **Free tier** | Free web generation: 50 credits/day, 7 trial downloads total | No free tier (official API gives $10 trial) | Suno for a free trial |
-| **Official API** | No self-serve API price published on pricing page | platform.mureka.ai: $10 trial, then $1,000 minimum top-up; AIMLAPI V9.5 ~$0.15/run | Mureka has an official route but a high minimum; third-party cheaper for small tests |
+| **Free tier** | Free web generation: 50 credits/day, 7 trial downloads total | Free web generation: 4 songs/day on free V7.5 (listen-only, no downloads) | Suno gives more free songs; Mureka unlocks commercial rights on paid plans |
+| **Official API** | No self-serve API price published on pricing page | platform.mureka.ai: from $10 (1 concurrent request); $1,000 at 5 concurrent; AIMLAPI V9.5 ~$0.15/run | Mureka offers an official route from $10; higher concurrency requires larger prepaid tiers |
 | **Best fit** | Vocal-first songwriting where 20 downloads/mo is enough and you value Suno's vocal/lyric output | High-volume generation, stem/MIDI workflows, batch catalogues | Depends on volume |
 
 The number that matters for most creators is downloads per dollar: at $10/mo, Mureka Pro's ~500 MP3 allowance is ~25× Suno Pro's 20 downloads. If you need Suno's specific sound, Vocuno ($15/mo annual, 4,000 credits ≈160 Suno tracks) bundles Suno and other models under one subscription. Checked Dec 21, 2026.
@@ -43,12 +43,12 @@ The number that matters for most creators is downloads per dollar: at $10/mo, Mu
 
 | Tool | Entry price | Output & download limits | Formats | Commercial rights | Free tier type | Best for |
 | --- | --- | --- | --- | --- | --- | --- |
-| **[Vocuno](https://aividcost.com/en/tools/vocuno/)** | Starter $15/mo annual ($19 monthly); Pro $49/mo (annual $34); Studio $99/mo (annual $69) | 4,000 credits ≈160 Suno tracks; Pro adds WAV | MP3; WAV on Pro+ | Paid plans (Starter+) | No free tier | One subscription for Suno-like output and other models; WAV on Pro |
+| **[Vocuno](https://aividcost.com/en/tools/vocuno/)** | Starter $15/mo annual ($19 monthly); Pro $49/mo (annual $34); Studio $99/mo (annual $69) | Starter 4,000 credits ≈160 Suno tracks; Pro 20,000 credits ≈800 tracks + WAV | MP3; WAV on Pro+ | Paid plans (Starter+) | Free signup: first song free (one-off) | One subscription for Suno-like output and other models; WAV on Pro |
 | **[Google Flow Music](https://aividcost.com/en/tools/google-flow-music/) (Lyria)** | Starter $8/mo (annual $6); Plus $24; Member $64 | Daily free credits; credit-based generation; download cap not published | Studio exports with SynthID watermark + C2PA | Paid plans; API commercial terms per Google | Free web generation (daily credits) | Google ecosystem, editing, Lyria 4; API $0.10/song (+$0.10/edit) |
 | **[Soundraw](https://aividcost.com/en/tools/soundraw/)** | Creator $16.99/mo or $11.04/mo annual | Unlimited instrumental downloads, no vocals | MP3 | Included for individuals & teams under 10 | Trial only (preview only) | Background music for video/streams without vocals |
 | **[Stable Audio](https://aividcost.com/en/tools/stable-audio/)** | Solo $12/mo; Session $30; Producer $90; Studio $199 | Solo: 660 credits ≈250 tracks ≤3 min | Audio downloads per plan credit | Paid plans | No free tier | Ambient, SFX and instrumental beds |
 | **[MiniMax Audio](https://aividcost.com/en/tools/minimax-audio/)** | Free 10k credits; Starter $5/mo; Creator $17/mo (annual $13, 330k) | Free ≈33 songs or ~12 min HD; credit pool on paid | Per audio platform features | Free-period songs marked commercial-use; paid commercial | Trial only (10,000 credits) | Free trial songs plus TTS/cloning in one account |
-| **[Mureka](https://aividcost.com/en/tools/mureka/)** | $10/mo (annual $8); Premier $30/mo (annual $24) | ~500 MP3 / ~2,000 tracks | MP3, WAV/stems/MIDI on paid tiers (confirm) | Paid plans | No free tier | Maximum tracks per dollar; studio exports |
+| **[Mureka](https://aividcost.com/en/tools/mureka/)** | $10/mo (annual $8); Premier $30/mo (annual $24) | ~500 MP3 / ~2,000 tracks | MP3, WAV/stems/MIDI on paid tiers (confirm) | Paid plans (Free: listen-only) | Free web generation (4 songs/day, no downloads) | Maximum tracks per dollar; studio exports |
 | **[Udio](https://aividcost.com/en/tools/udio/)** | From $10/mo | Downloads closed since Oct 29, 2025 UMG deal | Not exportable for release | Transition deal blocks release | Check site | Not recommended as a Suno alternative for release |
 | **[ElevenLabs Music](https://aividcost.com/en/tools/elevenlabs/)** | Music API $0.15/min; Starter $6/mo (annual $5) includes Music commercial use | Music API tracks up to 5 minutes; billed per minute, not per download slot | Audio exports via API/studio | Starter+ includes Music commercial use | Free monthly credits (10k/mo, non-commercial) | Teams already on ElevenLabs for voice/dubbing who want music in one subscription |
 
@@ -69,12 +69,12 @@ The number that matters for most creators is downloads per dollar: at $10/mo, Mu
 | Platform | Free tier type | What you get | Commercial? | Renews? |
 | --- | --- | --- | --- | --- |
 | **Suno** | Free web generation | 50 credits/day; 7 trial downloads total; no monthly downloads since Sep 3, 2026 | No | Credits daily; downloads not |
-| **Mureka** | No free web tier (API Trial only $10) | No permanent free tier | Paid only | No |
+| **Mureka** | Free web generation | 4 songs/day on free V7.5; listen-only, no downloads | Paid only | Daily credits |
 | **Google Flow Music** | Free web generation | Daily credit refill; Gemini API has no free tier | Paid plans | Daily credits |
 | **Soundraw** | Trial only | Preview only, no downloads | No | No |
 | **Stable Audio** | No free tier | Paid only from $12/mo | Paid only | No |
 | **MiniMax Audio** | Trial only | 10,000 credits (~12 min HD or ~33 songs) | Free-period songs marked commercial-use | No |
-| **Vocuno** | No free tier | Paid only from $15/mo annual | Paid only | No |
+| **Vocuno** | Trial only | Free signup includes 1 free song after onboarding | Paid only | No |
 
 ## FAQ
 
@@ -88,7 +88,7 @@ Free has a daily credit allowance (50 credits/day) but not daily downloads; down
 
 #### Suno vs Mureka — which is better value?
 
-Both are $10/mo ($8 annual). Mureka Pro lists ~500 MP3 tracks per month (~$0.02 each) with WAV, stems and MIDI available on paid tiers, while Suno Pro allows 20 downloads/month ($0.50 each). Suno wins if you only need a few vocal tracks and prefer its output; Mureka wins on volume, exports and API access (official API: $10 trial then $1,000 minimum top-up; third-party AIMLAPI V9.5 ~$0.15/run).
+Both are $10/mo ($8 annual). Mureka Pro lists ~500 MP3 tracks per month (~$0.02 each) with WAV, stems and MIDI available on paid tiers, while Suno Pro allows 20 downloads/month ($0.50 each). Suno wins if you only need a few vocal tracks and prefer its output; Mureka wins on volume, exports and API access (official API from $10; high-concurrency tiers from $1,000; third-party AIMLAPI V9.5 ~$0.15/run).
 
 #### What is the best free alternative to Suno?
 
@@ -105,7 +105,7 @@ No. Suno Free is non-commercial and limited to 7 trial downloads; commercial use
 ## Official pricing pages & sources
 
 - [Suno — Pricing](https://suno.com/pricing) — Pro $10/mo (20 downloads), Premier $30, Platinum $120; Free 50 credits/day
-- [mureka.ai](https://www.mureka.ai/?utm_source=rewardful&via=6230b0) — Official site and pricing — Pro $10/mo (~500 MP3), Premier $30/mo (~2,000); API $1,000 minimum
+- [mureka.ai](https://www.mureka.ai/?utm_source=rewardful&via=6230b0) — Official site and pricing — Pro $10/mo (~500 MP3), Premier $30/mo (~2,000); Free 4 songs/day; API from $10
 - [Google Flow Music (ProducerAI)](https://producer.ai/) — Starter $8/mo ($6 annual), Plus $24, Member $64; Lyria 4
 - [Google Gemini API pricing](https://ai.google.dev/gemini-api/docs/pricing) — Lyria 3.5 $0.08/song, Lyria 4 $0.10/song, edits +$0.10
 - [Soundraw — Pricing](https://soundraw.io/pricing) — Creator $16.99/mo or $11.04/mo annual, unlimited MP3

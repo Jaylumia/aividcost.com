@@ -109,11 +109,11 @@ checked: 2026-12-19
 
 ### LTX Studio — Lightricks · $35/月
 - 官网新人: 一次性 800 积分（个人使用）
-- 能力标签: 分镜流水线 / LTX-2.3 / 免费额度
+- 能力标签: 分镜流水线 / LTX-2.5 / 免费额度
 - 擅长: 分镜到时间线剪辑的完整叙事流水线
 - 避坑: 学习曲线较陡，Lite 档不含商用授权
-- 定价: Lite $15（8k 积分） · Standard $35（28k） / Pro $125（110k）；Standard 起含 Kling 3.0、Seedance 2.0、Nano Banana 2
-- 免费额度: Free：800 积分，仅个人使用
+- 定价: Lite $15（年付 $12，8k 积分） · Standard $35（年付 $28，28k） / Pro $125（年付 $100，110k）；Standard 起含 Kling 3.0 Pro、Seedance 2.0、Nano Banana 2、FLUX.2 Pro；Pro 加 Veo 3.1 系列
+- 免费额度: Free：800 积分一次性（仅个人使用）
 - 链接: [完整评测与算账](https://aividcost.com/pricing) · [ltx.io](https://ltx.io)
 
 ### Morphic — Morphic · 订阅制

@@ -14,7 +14,7 @@ Low-barrier tools for a first finished clip. **9** tools in this layer.
 - Tags: Free tier
 - Strength: Turns product URLs into UGC talking-head ads
 - Watch out: Built for e-commerce URL-to-UGC ads; not suited to narrative comic drama
-- Pricing: Free 10 credits/mo · Starter $15/mo · Pro $55/mo · Ultra $95/mo · Business from $195/mo; a 15s ad uses ~5 credits; annual sale can bring Starter to $10 and Pro to $27 per month
+- Pricing: Free 10 credits/mo · Standard $15/mo (55 credits) · Pro $55/mo (280 credits) · Ultra $95/mo (730 credits) · Business from $195/mo (1,500–6,100 credits); a 15s ad uses ~5 credits; annual promo brings Standard to $10, Pro to $27, Ultra to $47 and Business to $136 per month
 - Free tier: Free: 10 credits/mo
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/creatify/) · [creatify.ai](https://creatify.ai/?via=zhe)
 

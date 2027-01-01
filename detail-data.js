@@ -57,7 +57,7 @@ window.DETAIL = {
     cons: "模板特效 · Canvas 节点 · CLI",
     fit: "社媒特效、节点工作流、批量脚本",
     notFor: "需要中文剧本理解与多集管理的长内容",
-    note: "pixverse.ai。三条模型线，另提供 CLI 与 Canvas 节点画布，适合工程化调用。"
+    note: "pixverse.ai。三条模型线，另提供 CLI 与 Canvas 节点画布，适合工程化调用。订阅：Standard $10/月（年付 $8，1,200 积分）、Pro $30/月（年付 $24，6,000 积分）、Premium $60/月（年付 $48，15,000 积分）、Ultra $199（划线 $249；年付 $149，25,000 积分）；Free 每日赠送积分、输出 540p 带水印。"
   },
   "SkyReels": {
     slug: "skyreels",
@@ -84,7 +84,7 @@ window.DETAIL = {
     cons: "帧级编辑 · 表演捕捉 · 多模型聚合",
     fit: "剪辑控制、电影感生成、需要多模型统一账单的团队",
     notFor: "只用单一模型、对价格敏感的个人",
-    note: "runwayml.com。Standard $15（625 积分）/ Pro $35（2,250）/ Max $95（9,500），年付 $12 / $28 / $76。Gen-4.5 每 5 秒 60 积分；Aleph 2.0 每 5 秒 140 积分；Kling 4.0 1080p 每 5 秒 118 积分。平台另接入 Seedance 2.5、HappyWan、Nano Banana Pro，并提供 App Studio、Runway Ads 与 MCP。口碑：Gen-4.5 的画面上限获普遍认可，Aleph 帧级编辑被视为核心优势；常见抱怨集中在积分消耗快、高峰时段排队与客服响应慢。"
+    note: "runwayml.com。Standard $15（625 积分）/ Pro $35（2,250）/ Max $95（9,500），年付 $12 / $28 / $76。Gen-4.5 每 5 秒 60 积分；Aleph 2.0 每 5 秒 140 积分；Kling 4.5 Preview 1080p 每 5 秒 123 积分；Seedance 2.6 720p 每 4 秒 128 积分。平台另接入 HappyWan、Seedream 5.5、GPT Image 2.6、Nano Banana 3，并提供 App Studio、Runway Ads 与 MCP。口碑：Gen-4.5 的画面上限获普遍认可，Aleph 帧级编辑被视为核心优势；常见抱怨集中在积分消耗快、高峰时段排队与客服响应慢。"
   },
   "AKOOL": {
     slug: "akool",
@@ -102,7 +102,7 @@ window.DETAIL = {
     cons: "多语言配音 · 形象克隆",
     fit: "口播、出海投放、企业培训",
     notFor: "剧情向、漫剧向创作",
-    note: "heygen.com。Creator $29（600 积分）/ Pro $49（1,000 积分）/ Business $149（1,500 积分，另加席位 $20）；支持 175+ 语言与方言，Pro 档起可用 Seedance 2.5、Veo 3.1 与 4K 导出。人脸与声音克隆需注意授权合规。口碑：175+ 语言口型翻译是最受认可的卖点；Creator 档口型翻译每分钟扣 6–10 积分，批量本地化需 Pro 档以上。"
+    note: "heygen.com。Creator $29（600 积分）/ Pro $49（1,000 积分）/ Business $149（1,500 积分，另加席位 $20）；支持 175+ 语言与方言，Creator 起可用 Seedance 2.6、Veo 3.1、Kling 4.5 Preview 与 Muse Video 2，Pro 档起支持 4K 导出。人脸与声音克隆需注意授权合规。口碑：175+ 语言口型翻译是最受认可的卖点；Creator 档口型翻译每分钟扣 6–10 积分，批量本地化需 Pro 档以上。"
   },
   "ElevenLabs": {
     slug: "elevenlabs",
@@ -125,12 +125,12 @@ window.DETAIL = {
 ,
   "WaveSpeedAI": {
     slug: "wavespeed-ai",
-    models: "Wan 3.0 / MAGI-2 / Seedance 2.6 / Seedance 2.6 Flash",
+    models: "Wan 3.0 / MAGI-2.5 / Seedance 2.6 / Seedance 2.6 Flash",
     cap: "按模型而定（单次 4–30 秒）",
     cons: "按秒 API 计费 · 一个密钥调用多家模型 · 免注册免费工具",
     fit: "开发者与团队批量调用视频模型、按量付费、做产品集成",
     notFor: "需要完整时间线剪辑与剧集管理的一站式团队",
-    note: "wavespeed.ai。按秒 API 计费：Wan 3.0 $0.045/秒、MAGI-2 $0.08/秒、Seedance 2.6 Flash $0.144/秒、Seedance 2.6 $0.342/秒，无需订阅；站内另有免注册免费工具可直接试用。"
+    note: "wavespeed.ai。按秒 API 计费：Wan 3.0 $0.045/秒、MAGI-2.5 $0.10/秒、MAGIXX $0.027/秒、HappyWan $0.0475/秒、Seedance 2.6 Flash $0.072/秒、Seedance 2.6 $0.342/秒，无需订阅；站内另有免注册免费工具可直接试用。"
   },
   "OpenArt": {
     slug: "openart",
@@ -157,25 +157,25 @@ window.DETAIL = {
     cons: "商品链接转口播视频 · UGC 模板 · 多语种配音",
     fit: "电商投放、效果广告批量口播素材",
     notFor: "剧情短剧、漫剧等叙事内容",
-    note: "creatify.ai。Free 档每月 10 积分；订阅 Starter $15/月、Pro $55/月、Ultra $95/月、Business $195/月起。15 秒广告约耗 5 积分。聚焦电商 URL 转 UGC 口播广告，不适合剧情漫剧。"
+    note: "creatify.ai。Free 档每月 10 积分；订阅 Standard $15/月（55 积分）、Pro $55/月（280 积分）、Ultra $95/月（730 积分）、Business $195/月起（1,500–6,100 积分）。15 秒广告约耗 5 积分。聚焦电商 URL 转 UGC 口播广告，不适合剧情漫剧。"
   },
   "Suno": {
     slug: "suno",
-    models: "Suno 人声歌曲模型",
+    models: "Suno v6.1 / v6（免费档 v6-mini）",
     cap: "完整歌曲（含人声）",
     cons: "歌词驱动 · 完整编曲 · 多风格",
     fit: "个人写歌、短视频配乐、社媒传播",
     notFor: "需要无限制下载或纯伴奏版权分发的团队",
-    note: "suno.com。Free 每日 50 积分（2026-09-03 起无月度下载，仅 7 次试用下载）；Pro $10/月（年付 $8，20 次下载/月），Premier $30/月（60 次/月），Platinum $120/月（120 次）。真实下载成本约 $0.50/首，年付约 $0.40/首。"
+    note: "suno.com。最新模型 v6.1。Free 每日 50 积分（2026-09-03 起无月度下载，仅 7 次试用下载）；Pro $10/月（年付 $8，20 次下载/月），Premier $30/月（60 次/月），Platinum $120/月（120 次）。真实下载成本约 $0.50/首，年付约 $0.40/首。"
   },
   "Mureka": {
     slug: "mureka",
-    models: "Mureka 音乐生成模型",
+    models: "Mureka V9.6 音乐生成模型",
     cap: "完整歌曲 / 器乐",
     cons: "人声歌曲 · 多语言风格 · 官方 API",
     fit: "批量歌曲生成、需要 API 接入的产品团队",
     notFor: "只想一次性买断版权的个人",
-    note: "mureka.ai。Pro $10/月（年付 $8，约 500 首 MP3）、Premier $30/月（年付 $24，约 2,000 首）。官方 API 位于 platform.mureka.ai：$10 试用后最低 $1,000 起充；第三方 AIMLAPI V9.5 约 $0.15/次。"
+    note: "mureka.ai。最新模型 V9.6（2026-12-18 发布）；Free 每日 4 首（V7.5 免费模型，仅在线听、不可下载、无商用）；Pro $10/月（年付 $8，约 500 首 MP3）、Premier $30/月（年付 $24，约 2,000 首）。官方 API 位于 platform.mureka.ai：$10 起充（1 并发），高并发档需 $1,000 起；第三方 AIMLAPI V9.5 约 $0.15/次。"
   },
   "Google Flow Music": {
     slug: "google-flow-music",
@@ -229,7 +229,7 @@ window.DETAIL = {
     cons: "高保真人声 · 多风格 · 可续写",
     fit: "灵感创作与试听（下载前确认最新政策）",
     notFor: "需要导出商用或流媒体发行的项目",
-    note: "udio.com。2025-10-29 与 UMG 合作后关闭音视频/分轨下载（2025-11 仅开放过 48 小时窗口），过渡期协议生效且无法导出发行；2026-07 另有 Sony Music 二次起诉。订阅自 $10/月起。"
+    note: "udio.com。Free 每日 10 积分、每月 100 积分（不结转），每天 3 首完整长度；Standard $10/月（年付 $8，2,400 积分）、Pro $30/月（年付 $24，6,000 积分）。2025-10-29 与 UMG 合作后关闭音视频/分轨下载（2025-11 仅开放过 48 小时窗口），过渡期协议生效且无法导出发行；2026-07 另有 Sony Music 二次起诉。"
   },
   "MiniMax Music 2.5 / 2.6": {
     slug: "minimax-music",
@@ -247,7 +247,7 @@ window.DETAIL = {
     cons: "一个订阅多模型 · 积分制 · WAV 档",
     fit: "同时比较多个音乐模型、需要月付额度的创作者",
     notFor: "只使用单一模型且追求最低单价的用户",
-    note: "vocuno.com。Starter 4,000 积分（约 160 首 Suno，年付 $15/月，$19/月）；Pro $49/月（年付 $34，含 WAV）；Studio $99/月（年付 $69）。无免费档，订阅前先确认可用模型与商用条款。"
+    note: "vocuno.com。免费注册完成引导后送 1 首；Starter 4,000 积分（约 160 首 Suno，年付 $15/月，$19/月）；Pro $49/月（年付 $34，20,000 积分约 800 首，含 WAV）；Studio $99/月（年付 $69，无限创作 + 50,000 积分/月）。订阅前先确认可用模型与商用条款。"
   },
   "Fish Audio": {
     slug: "fish-audio",
@@ -256,7 +256,7 @@ window.DETAIL = {
     cons: "声音克隆 · 多语言 · 声音市场",
     fit: "配音、有声书、需要克隆音色的 API 集成",
     notFor: "预算敏感且以中文为主的大批量 API 调用（字节计费更贵）",
-    note: "fish.audio。Free 8,000 积分（约 7 分钟）；Plus $15/月（年付 $11，约 200 分钟）、Pro $100/月（年付 $75，约 1,620 分钟）；API s2-pro $15/M UTF-8 bytes（s3-pro 同价 $15 / 1M UTF-8 bytes），中文每字 3 字节；s1 停用日期：2026-12-31（之后的 s1 请求自动转由 s3-pro 处理）。"
+    note: "fish.audio。Free 每月 8,000 积分（约 7 分钟，单次≤500 字符）；Plus $15/月（年付 $11，约 200 分钟）、Pro $100/月（年付 $75，约 1,620 分钟）、Max $999/月（年付首年 50% off 约 $374.50，25M 积分）；API s2-pro $15/M UTF-8 bytes（s3-pro 同价 $15 / 1M UTF-8 bytes），中文每字 3 字节；s1 停用日期：2026-12-31（之后的 s1 请求自动转由 s3-pro 处理）。"
   },
   "Cartesia": {
     slug: "cartesia",

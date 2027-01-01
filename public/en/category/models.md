@@ -12,14 +12,14 @@ Foundation engines that generate footage; they do not assemble a drama. **28** t
 ### WaveSpeedAI — WaveSpeedAI · From $0.045/s
 - Site Perk: Free tools without sign-up
 - Tags: Wan 3.0 / Seedance 2.6 / Free tier
-- Strength: Per-second API billing across Wan 3.0, MAGI-2 and Seedance 2.6, no subscription
+- Strength: Per-second API billing across Wan 3.0, MAGI-2.5 and Seedance 2.6, no subscription
 - Watch out: API/developer-oriented; no full timeline editing
-- Pricing: Per-second API: Wan 3.0 $0.045/s · MAGI-2 $0.08/s · Seedance 2.6 Flash $0.144/s · Seedance 2.6 $0.342/s
+- Pricing: Per-second API: Wan 3.0 $0.045/s · MAGI-2.5 $0.10/s · MAGIXX $0.027/s · HappyWan $0.0475/s · Seedance 2.6 Flash $0.072/s · Seedance 2.6 $0.342/s
 - Free tier: Free tools without sign-up
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/wavespeed-ai/) · [wavespeed.ai](https://wavespeed.ai/?ref=zhe)
 
 ### Pollo AI — Pollo · From $15/mo
-- Site Perk: Free credits available
+- Site Perk: Free: daily credits (540p, watermarked)
 - Tags: Free tier
 - Strength: One-stop multi-model aggregator with flexible plans
 - Watch out: Aggregator pricing runs above direct and promos fluctuate; subscription credits do not roll over
@@ -61,12 +61,12 @@ Foundation engines that generate footage; they do not assemble a drama. **28** t
 - Free tier: Free: 125 credits once, never expire
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/runway/) · [runwayml.com](https://runwayml.com)
 
-### 可灵 AI — Kuaishou · From ~$8.7/mo
+### 可灵 AI — Kuaishou · From $8.80/mo
 - Site Perk: Daily credits for non-members
 - Tags: Kling 4.5 Preview / Free tier
 - Strength: Large motion, stable long takes and native 4K realism
 - Watch out: Peak-hour queues; high-quality modes burn credits fast
-- Pricing: Gold ~$8.7 · Platinum ~$34.9 · Diamond ~$87.5 · Black Diamond ~$604 per month
+- Pricing: Standard $6.99 first month then $8.80/mo (list $10; 660 credits) · Pro $25.99 first month then $32.56/mo (list $37; 3,000 credits) · Premier $144.99 first month then $181.99/mo (list $207; 18,000 credits) · Ultra+ $432.99 first month then $544.99/mo (list $619; 57,000 credits); yearly 34% off
 - Free tier: Daily credits for non-members
 - Recent update: 12-14 Kling 4.5 Preview released
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/kling-ai/) · [klingai.com](https://klingai.com)
@@ -186,13 +186,13 @@ Foundation engines that generate footage; they do not assemble a drama. **28** t
 - Free tier: Free basic generation
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/zhipu-qingying/) · [chatglm.cn](https://chatglm.cn)
 
-### PixVerse — AIsphere · Credits
-- Site Perk: Free credits available
+### PixVerse — AIsphere · From $10/mo
+- Site Perk: Free: daily credits (540p, watermarked)
 - Tags: V6 / CLI / Free tier
 - Strength: Social effect templates, multi-aspect ratios and CLI scripting
 - Watch out: Effect templates over long-form consistency
-- Pricing: Subscription + credits with effect templates
-- Free tier: Free credits
+- Pricing: Standard $10/mo (annual $8; 1,200 credits) · Pro $30/mo (annual $24; 6,000 credits) · Premium $60/mo (annual $48; 15,000 credits) · Ultra $199 (list $249; annual $149; 25,000 credits)
+- Free tier: Free: daily credits (540p, watermarked)
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/pixverse/) · [pixverse.ai](https://pixverse.ai)
 
 ### SkyReels — Kunlun Tech · Credits

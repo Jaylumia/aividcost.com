@@ -11,11 +11,11 @@ End-to-end workspaces from script to finished episode. **19** tools in this laye
 
 ### LTX Studio — Lightricks · $35/mo
 - Site Perk: 800 credits once (personal use)
-- Tags: LTX-2.3 / Free tier
+- Tags: LTX-2.5 / Free tier
 - Strength: Storyboard-to-timeline narrative pipeline
 - Watch out: Steep learning curve; no commercial licence on Lite
 - Pricing: $35/mo. Full plan list on the vendor site.
-- Free tier: Free：800 积分，仅个人使用
+- Free tier: Free：800 积分一次性（仅个人使用）
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [ltx.io](https://ltx.io)
 
 ### Morphic — Morphic · Subscription

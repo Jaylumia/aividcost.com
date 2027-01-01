@@ -19,7 +19,7 @@
   "cn": 47,
   "intl": 46,
   "verifiedLinks": 84,
-  "officialOffers": 41
+  "officialOffers": 44
  },
  "notes": [
   "Prices are checked against each vendor's public pages; checkedAt is the check date. FX baseline 1 USD = 6.7 CNY.",
@@ -121,8 +121,8 @@
      "free": "免费：非会员每日赠送灵感值"
     },
     "en": {
-     "from": "From ~$8.7/mo",
-     "plans": "Gold ~$8.7 · Platinum ~$34.9 · Diamond ~$87.5 · Black Diamond ~$604 per month",
+     "from": "From $8.80/mo",
+     "plans": "Standard $6.99 first month then $8.80/mo (list $10; 660 credits) · Pro $25.99 first month then $32.56/mo (list $37; 3,000 credits) · Premier $144.99 first month then $181.99/mo (list $207; 18,000 credits) · Ultra+ $432.99 first month then $544.99/mo (list $619; 57,000 credits); yearly 34% off",
      "free": "Daily credits for non-members"
     }
    },
@@ -381,21 +381,21 @@
    },
    "officialOffer": {
     "tier": "official-free",
-    "zh": "提供免费额度",
-    "en": "Free credits available",
-    "verifiedAt": "2026-12-19",
+    "zh": "Free：每日赠送积分（540p 带水印）",
+    "en": "Free: daily credits (540p, watermarked)",
+    "verifiedAt": "2026-12-31",
     "expiresAt": null
    },
    "pricing": {
     "zh": {
-     "from": "按积分",
-     "plans": "订阅 + 积分，含特效模板",
-     "free": "免费额度"
+     "from": "$10/月起",
+     "plans": "Standard $10/月（年付 $8，1,200 积分） · Pro $30/月（年付 $24，6,000 积分） · Premium $60/月（年付 $48，15,000 积分） · Ultra $199（划线 $249；年付 $149，25,000 积分）",
+     "free": "Free：每日赠送积分（540p 带水印）"
     },
     "en": {
-     "from": "Credits",
-     "plans": "Subscription + credits with effect templates",
-     "free": "Free credits"
+     "from": "From $10/mo",
+     "plans": "Standard $10/mo (annual $8; 1,200 credits) · Pro $30/mo (annual $24; 6,000 credits) · Premium $60/mo (annual $48; 15,000 credits) · Ultra $199 (list $249; annual $149; 25,000 credits)",
+     "free": "Free: daily credits (540p, watermarked)"
     }
    },
    "latestUpdate": null,
@@ -2141,9 +2141,9 @@
    },
    "officialOffer": {
     "tier": "official-free",
-    "zh": "提供免费额度",
-    "en": "Free credits available",
-    "verifiedAt": "2026-12-19",
+    "zh": "Free：每日赠送积分（540p 带水印）",
+    "en": "Free: daily credits (540p, watermarked)",
+    "verifiedAt": "2026-12-31",
     "expiresAt": null
    },
    "pricing": {
@@ -2230,7 +2230,7 @@
    "tagsEn": [],
    "strength": {
     "zh": "按秒 API 计费的模型聚合层，Wan 3.0 $0.045/秒起",
-    "en": "per-second API billing across Wan 3.0, MAGI-2 and Seedance 2.6, no subscription"
+    "en": "per-second API billing across Wan 3.0, MAGI-2.5 and Seedance 2.6, no subscription"
    },
    "caveat": {
     "zh": "偏 API 与开发者调用，无完整时间线剪辑",
@@ -2240,18 +2240,18 @@
     "tier": "official-free",
     "zh": "免注册可用免费工具",
     "en": "Free tools without sign-up",
-    "verifiedAt": "2026-12-19",
+    "verifiedAt": "2026-12-31",
     "expiresAt": null
    },
    "pricing": {
     "zh": {
      "from": "按秒 $0.045 起",
-     "plans": "Wan 3.0 $0.045/秒 · MAGI-2 $0.08/秒 · Seedance 2.6 Flash $0.144/秒 · Seedance 2.6 $0.342/秒",
+     "plans": "Wan 3.0 $0.045/秒 · MAGI-2.5 $0.10/秒 · MAGIXX $0.027/秒 · HappyWan $0.0475/秒 · Seedance 2.6 Flash $0.072/秒 · Seedance 2.6 $0.342/秒",
      "free": "免注册可用免费工具"
     },
     "en": {
      "from": "From $0.045/s",
-     "plans": "Per-second API: Wan 3.0 $0.045/s · MAGI-2 $0.08/s · Seedance 2.6 Flash $0.144/s · Seedance 2.6 $0.342/s",
+     "plans": "Per-second API: Wan 3.0 $0.045/s · MAGI-2.5 $0.10/s · MAGIXX $0.027/s · HappyWan $0.0475/s · Seedance 2.6 Flash $0.072/s · Seedance 2.6 $0.342/s",
      "free": "Free tools without sign-up"
     }
    },
@@ -2368,7 +2368,7 @@
    "linkStatus": "verified",
    "tags": [
     "分镜流水线",
-    "LTX-2.3",
+    "LTX-2.5",
     "35 美元/月起"
    ],
    "tagsEn": [],
@@ -2390,8 +2390,8 @@
    "pricing": {
     "zh": {
      "from": "$35/月",
-     "plans": "Lite $15（8k 积分） · Standard $35（28k） · Pro $125（110k）；Standard 起含 Kling 3.0、Seedance 2.0、Nano Banana 2",
-     "free": "Free：800 积分，仅个人使用"
+     "plans": "Lite $15（年付 $12，8k 积分） · Standard $35（年付 $28，28k） · Pro $125（年付 $100，110k）；Standard 起含 Kling 3.0 Pro、Seedance 2.0、Nano Banana 2、FLUX.2 Pro；Pro 加 Veo 3.1 系列",
+     "free": "Free：800 积分一次性（仅个人使用）"
     },
     "en": null
    },
@@ -2668,13 +2668,13 @@
    },
    "pricing": {
     "zh": {
-     "from": "Starter $15/月起",
-     "plans": "Free 10 积分/月 · Starter $15/月 · Pro $55/月 · Ultra $95/月 · Business $195/月起；15 秒广告约耗 5 积分 · 年付促销可低至 Starter $10 / Pro $27 每月",
+     "from": "Standard $15/月起",
+     "plans": "Free 10 积分/月 · Standard $15/月（55 积分） · Pro $55/月（280 积分） · Ultra $95/月（730 积分） · Business $195/月起（1,500–6,100 积分） · 年付促销：Standard $10 / Pro $27 / Ultra $47 / Business $136 每月；15 秒广告约耗 5 积分",
      "free": "Free：每月 10 积分"
     },
     "en": {
      "from": "From $15/mo",
-     "plans": "Free 10 credits/mo · Starter $15/mo · Pro $55/mo · Ultra $95/mo · Business from $195/mo; a 15s ad uses ~5 credits; annual sale can bring Starter to $10 and Pro to $27 per month",
+     "plans": "Free 10 credits/mo · Standard $15/mo (55 credits) · Pro $55/mo (280 credits) · Ultra $95/mo (730 credits) · Business from $195/mo (1,500–6,100 credits); a 15s ad uses ~5 credits; annual promo brings Standard to $10, Pro to $27, Ultra to $47 and Business to $136 per month",
      "free": "Free: 10 credits/mo"
     }
    },
@@ -2761,12 +2761,12 @@
    "pricing": {
     "zh": {
      "from": "$29/月",
-     "plans": "Creator $29（600 积分） · Pro $49（1,000 积分；Seedance 2.5 / Veo 3.1 / 4K 导出） · Business $149（1,500 积分，另加席位 $20）；年付送 2 个月",
+     "plans": "Creator $29（600 积分） · Pro $49（1,000 积分） · Business $149（1,500 积分，另加席位 $20）；年付送 2 个月 · Creator 起可用 Seedance 2.6、Veo 3.1、Kling 4.5 Preview、Muse Video 2；Pro 起支持 4K 导出",
      "free": "Free：每月 3 条带水印视频（单条 1 分钟）"
     },
     "en": {
      "from": "$29/mo",
-     "plans": "Creator $29 (600 credits) · Pro $49 (1,000; Seedance, Veo 3.1, 4K export) · Business $149 (1,500; extra seats $20); annual = 2 months free",
+     "plans": "Creator $29 (600 credits) · Pro $49 (1,000; 4K export) · Business $149 (1,500; extra seats $20); annual = 2 months free · Creator+ models: Seedance 2.6, Veo 3.1, Kling 4.5 Preview, Muse Video 2",
      "free": "Free: 3 watermarked videos/mo (1 min each)"
     }
    },
@@ -3109,6 +3109,7 @@
    "linkStatus": "verified",
    "tags": [
     "人声歌曲",
+    "V9.6",
     "API"
    ],
    "tagsEn": [
@@ -3120,20 +3121,26 @@
     "en": "vocal songs and API access across languages"
    },
    "caveat": {
-    "zh": "Pro 约 500 首 MP3、Premier $30/月约 2,000 首；官方 API（platform.mureka.ai）充 $10 试用后最低 $1,000 起充，第三方 AIMLAPI V9.5 约 $0.15/次",
-    "en": "Pro gives ~500 MP3 tracks and Premier $30/mo ~2,000; official API (platform.mureka.ai) offers a $10 trial then requires a $1,000 minimum top-up; third-party AIMLAPI V9.5 ~$0.15/run"
+    "zh": "Pro 约 500 首 MP3、Premier $30/月约 2,000 首；Free 每日 4 首（V7.5 免费模型，仅在线听、不可下载、无商用）；官方 API（platform.mureka.ai）$10 起充（1 并发），高并发档需 $1,000 起；第三方 AIMLAPI V9.5 约 $0.15/次",
+    "en": "Pro gives ~500 MP3 tracks and Premier $30/mo ~2,000; Free tier: 4 songs/day on the free V7.5 model (listen-only, no downloads, no commercial use); official API (platform.mureka.ai) starts at $10 (1 concurrent request), with high-concurrency tiers from $1,000; third-party AIMLAPI V9.5 ~$0.15/run"
    },
-   "officialOffer": null,
+   "officialOffer": {
+    "tier": "official-free",
+    "zh": "Free：每日 4 首（V7.5 免费模型，仅在线听，不可下载、无商用）",
+    "en": "Free: 4 songs/day on the free V7.5 model (listen-only, no downloads, no commercial use)",
+    "verifiedAt": "2026-12-31",
+    "expiresAt": null
+   },
    "pricing": {
     "zh": {
      "from": "$10/月起",
-     "plans": "Pro $10/月（年付 $8；约 500 首 MP3） · Premier $30/月（年付 $24；约 2,000 首） · 官方 API：platform.mureka.ai，$10 试用后最低 $1,000 起充 · 第三方 AIMLAPI V9.5 约 $0.15/次",
-     "free": "无永久免费档"
+     "plans": "Pro $10/月（年付 $8；约 500 首 MP3） · Premier $30/月（年付 $24；约 2,000 首）；最新模型 V9.6 · 官方 API：platform.mureka.ai，$10 起充（1 并发；高并发档需 $1,000 起） · 第三方 AIMLAPI V9.5 约 $0.15/次",
+     "free": "Free：每日 4 首（V7.5，仅在线听，不可下载、无商用）"
     },
     "en": {
      "from": "From $10/mo",
-     "plans": "Pro $10/mo (annual $8; ~500 MP3 tracks) · Premier $30/mo (annual $24; ~2,000 tracks) · Official API (platform.mureka.ai): $10 trial, then $1,000 minimum top-up · Third-party AIMLAPI V9.5 ~$0.15/run",
-     "free": "No permanent free tier"
+     "plans": "Pro $10/mo (annual $8; ~500 MP3 tracks) · Premier $30/mo (annual $24; ~2,000 tracks); latest model V9.6 · Free: 4 songs/day on the free V7.5 model (listen-only, no downloads, no commercial use) · Official API (platform.mureka.ai): from $10 (1 concurrent request); high-concurrency tiers from $1,000 · Third-party AIMLAPI V9.5 ~$0.15/run",
+     "free": "Free: 4 songs/day (V7.5, listen-only, no downloads)"
     }
    },
    "latestUpdate": null,
@@ -3405,17 +3412,23 @@
     "zh": "高亮警示：2025-10-29 与 UMG 合作后关闭音视频/分轨下载（2025-11 仅开放过 48 小时窗口），过渡期协议生效且无法导出发行；2026-07 另遭 Sony Music 二次起诉",
     "en": "Warning: since the Oct 29, 2025 UMG tie-up, audio/video and stem downloads are closed (only one 48-hour window in Nov 2025) and the transition deal blocks exporting for release; Sony Music filed a second suit in Jul 2026"
    },
-   "officialOffer": null,
+   "officialOffer": {
+    "tier": "official-free",
+    "zh": "Free：每日 10 积分、每月 100 积分（不结转），每天 3 首完整长度",
+    "en": "Free: 10 credits/day and 100/month (no rollovers), 3 full-length songs per day",
+    "verifiedAt": "2026-12-31",
+    "expiresAt": null
+   },
    "pricing": {
     "zh": {
      "from": "$10/月起",
-     "plans": "Standard $10/月 · Pro 等更高档位以官网为准 · 当前音频/视频与分轨下载受 UMG 协议限制（仅历史短时窗口开放）",
-     "free": "免费额度以官网为准"
+     "plans": "Standard $10/月（年付 $8，2,400 积分） · Pro $30/月（年付 $24，6,000 积分） · 当前音频/视频与分轨下载受 UMG 协议限制（仅历史短时窗口开放）",
+     "free": "Free：每日 10 积分、每月 100 积分（不结转），每天 3 首完整长度"
     },
     "en": {
      "from": "From $10/mo",
-     "plans": "Standard $10/mo · higher tiers on the official site · Audio/video and stem downloads are restricted under the UMG deal (only a short historical window)",
-     "free": "Check the site for free credits"
+     "plans": "Free: 10 credits/day and 100/month (no rollovers), 3 full-length songs/day · Standard $10/mo (annual $8, 2,400 credits) · Pro $30/mo (annual $24, 6,000 credits) · Audio/video and stem downloads are restricted under the UMG deal (only a short historical window)",
+     "free": "Free: 10 credits/day, 100/month"
     }
    },
    "latestUpdate": null,
@@ -3490,20 +3503,26 @@
     "en": "multi-model music aggregation with one subscription"
    },
    "caveat": {
-    "zh": "Starter 4,000 积分约 160 首 Suno；Pro $49/月（年付 $34，含 WAV）、Studio $99/月（年付 $69）；无免费档，订阅前先确认模型与商用条款",
-    "en": "Starter 4,000 credits ≈160 Suno tracks; Pro $49/mo (annual $34, WAV included), Studio $99/mo (annual $69); no free tier — confirm the model list and licence terms before subscribing"
+    "zh": "Starter 4,000 积分约 160 首 Suno；Pro $49/月（年付 $34，含 WAV）、Studio $99/月（年付 $69）；免费注册完成引导送 1 首；Pro 年付 $34 含 20,000 积分（约 800 首 Suno），Studio 年付 $69 含无限创作 + 50,000 积分/月；订阅前先确认模型与商用条款",
+    "en": "Starter 4,000 credits ≈160 Suno tracks; Pro $49/mo (annual $34, WAV included), Studio $99/mo (annual $69); free signup includes one free song after onboarding; Pro annual $34 includes 20,000 credits (~800 Suno tracks), Studio annual $69 includes unlimited creation + 50,000 credits/mo; confirm the model list and licence terms before subscribing"
    },
-   "officialOffer": null,
+   "officialOffer": {
+    "tier": "official-free",
+    "zh": "免费注册，完成引导后送 1 首（一次性）",
+    "en": "Free signup; one free song after onboarding (one-off)",
+    "verifiedAt": "2026-12-31",
+    "expiresAt": null
+   },
    "pricing": {
     "zh": {
      "from": "$15/月起（年付）",
-     "plans": "Starter 4,000 积分（约 160 首 Suno），年付 $15/月 · Pro $49/月（年付 $34，含 WAV） · Studio $99/月（年付 $69） · 月付价 $19/月起",
-     "free": "无免费档"
+     "plans": "Starter 4,000 积分（约 160 首 Suno），年付 $15/月（月付 $19） · Pro $49/月（年付 $34，20,000 积分约 800 首，含 WAV） · Studio $99/月（年付 $69，无限创作 + 50,000 积分/月）",
+     "free": "免费注册，完成引导后送 1 首（一次性）"
     },
     "en": {
      "from": "From $15/mo (annual)",
-     "plans": "Starter 4,000 credits (~160 Suno tracks), annual $15/mo · Pro $49/mo (annual $34, WAV included) · Studio $99/mo (annual $69) · Monthly from $19/mo",
-     "free": "No free tier"
+     "plans": "Starter 4,000 credits (~160 Suno tracks), annual $15/mo (monthly $19) · Pro $49/mo (annual $34, 20,000 credits ~800 Suno tracks, WAV included) · Studio $99/mo (annual $69, unlimited creation + 50,000 credits/mo) · Free signup includes one free song (one-off)",
+     "free": "Free signup: 1 free song (one-off)"
     }
    },
    "latestUpdate": null,
@@ -3539,21 +3558,21 @@
    },
    "officialOffer": {
     "tier": "official-free",
-    "zh": "Free 8,000 积分（约 7 分钟）",
-    "en": "Free: 8,000 credits (~7 min)",
+    "zh": "Free 每月 8,000 积分（约 7 分钟，单次≤500 字符，3 个公开音色位）",
+    "en": "Free: 8,000 credits/month (~7 min; <=500 chars per run, 3 public voice slots)",
     "verifiedAt": "2026-12-31",
     "expiresAt": null
    },
    "pricing": {
     "zh": {
      "from": "$11/月起（年付）",
-     "plans": "Free：8,000 积分（约 7 分钟） · Plus $15/月（年付 $11，约 200 分钟） · Pro $100/月（年付 $75，约 1,620 分钟） · API s2-pro：$15 / M UTF-8 bytes（s3-pro 同价 $15 / 1M UTF-8 bytes） · s1 停用日期：2026-12-31（之后的 s1 请求自动转由 s3-pro 处理）",
-     "free": "Free：8,000 积分，约 7 分钟"
+     "plans": "Free：每月 8,000 积分（约 7 分钟，单次≤500 字符） · Plus $15/月（年付 $11，约 200 分钟） · Pro $100/月（年付 $75，约 1,620 分钟） · Max $999/月（年付首年 50% off 约 $374.50，25M 积分） · API s2-pro：$15 / M UTF-8 bytes（s3-pro 同价 $15 / 1M UTF-8 bytes） · s1 停用日期：2026-12-31（之后的 s1 请求自动转由 s3-pro 处理）",
+     "free": "Free：每月 8,000 积分，约 7 分钟"
     },
     "en": {
      "from": "From $11/mo (annual)",
-     "plans": "Free: 8,000 credits (~7 min) · Plus $15/mo (annual $11, ~200 min) · Pro $100/mo (annual $75, ~1,620 min) · API s2-pro: $15 per M UTF-8 bytes (s3-pro same $15 / 1M UTF-8 bytes list price) · s1 retirement date: Dec 31, 2026 (s1 requests then go to s3-pro)",
-     "free": "Free: 8,000 credits, ~7 min"
+     "plans": "Free: 8,000 credits/month (~7 min; <=500 chars per run, 3 public voice slots) · Plus $15/mo (annual $11, ~200 min) · Pro $100/mo (annual $75, ~1,620 min) · Max $999/mo (first-year annual promo ~$374.50, 25M credits) · API s2-pro: $15 per M UTF-8 bytes (s3-pro same $15 / 1M UTF-8 bytes list price) · s1 retirement date: Dec 31, 2026 (s1 requests then go to s3-pro)",
+     "free": "Free: 8,000 credits/month, ~7 min"
     }
    },
    "latestUpdate": null,

@@ -26,14 +26,14 @@ _Six categories · Recommended sort (approved affiliate partners first)_
 ### WaveSpeedAI — WaveSpeedAI · From $0.045/s
 - Site Perk: Free tools without sign-up
 - Tags: Wan 3.0 / Seedance 2.6 / Free tier
-- Strength: Per-second API billing across Wan 3.0, MAGI-2 and Seedance 2.6, no subscription
+- Strength: Per-second API billing across Wan 3.0, MAGI-2.5 and Seedance 2.6, no subscription
 - Watch out: API/developer-oriented; no full timeline editing
-- Pricing: Per-second API: Wan 3.0 $0.045/s · MAGI-2 $0.08/s · Seedance 2.6 Flash $0.144/s · Seedance 2.6 $0.342/s
+- Pricing: Per-second API: Wan 3.0 $0.045/s · MAGI-2.5 $0.10/s · MAGIXX $0.027/s · HappyWan $0.0475/s · Seedance 2.6 Flash $0.072/s · Seedance 2.6 $0.342/s
 - Free tier: Free tools without sign-up
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/wavespeed-ai/) · [wavespeed.ai](https://wavespeed.ai/?ref=zhe)
 
 ### Pollo AI — Pollo · From $15/mo
-- Site Perk: Free credits available
+- Site Perk: Free: daily credits (540p, watermarked)
 - Tags: Free tier
 - Strength: One-stop multi-model aggregator with flexible plans
 - Watch out: Aggregator pricing runs above direct and promos fluctuate; subscription credits do not roll over
@@ -55,7 +55,7 @@ _Six categories · Recommended sort (approved affiliate partners first)_
 - Tags: Free tier
 - Strength: Turns product URLs into UGC talking-head ads
 - Watch out: Built for e-commerce URL-to-UGC ads; not suited to narrative comic drama
-- Pricing: Free 10 credits/mo · Starter $15/mo · Pro $55/mo · Ultra $95/mo · Business from $195/mo; a 15s ad uses ~5 credits; annual sale can bring Starter to $10 and Pro to $27 per month
+- Pricing: Free 10 credits/mo · Standard $15/mo (55 credits) · Pro $55/mo (280 credits) · Ultra $95/mo (730 credits) · Business from $195/mo (1,500–6,100 credits); a 15s ad uses ~5 credits; annual promo brings Standard to $10, Pro to $27, Ultra to $47 and Business to $136 per month
 - Free tier: Free: 10 credits/mo
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/creatify/) · [creatify.ai](https://creatify.ai/?via=zhe)
 
@@ -76,20 +76,21 @@ _Six categories · Recommended sort (approved affiliate partners first)_
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [opus.pro](https://opus.pro/?via=zhe)
 
 ### Vocuno — Vocuno · From $15/mo (annual)
-- Tags: Music Aggregator / Multi-model
+- Site Perk: Free signup; one free song after onboarding (one-off)
+- Tags: Music Aggregator / Multi-model / Free tier
 - Strength: Multi-model music aggregation with one subscription
-- Watch out: Starter 4,000 credits ≈160 Suno tracks; Pro $49/mo (annual $34, WAV included), Studio $99/mo (annual $69); no free tier — confirm the model list and licence terms before subscribing
-- Pricing: Starter 4,000 credits (~160 Suno tracks), annual $15/mo / Pro $49/mo (annual $34, WAV included) · Studio $99/mo (annual $69) / Monthly from $19/mo
-- Free tier: No free tier
+- Watch out: Starter 4,000 credits ≈160 Suno tracks; Pro $49/mo (annual $34, WAV included), Studio $99/mo (annual $69); free signup includes one free song after onboarding; Pro annual $34 includes 20,000 credits (~800 Suno tracks), Studio annual $69 includes unlimited creation + 50,000 credits/mo; confirm the model list and licence terms before subscribing
+- Pricing: Starter 4,000 credits (~160 Suno tracks), annual $15/mo (monthly $19) / Pro $49/mo (annual $34, 20,000 credits ~800 Suno tracks, WAV included) · Studio $99/mo (annual $69, unlimited creation + 50,000 credits/mo) / Free signup includes one free song (one-off)
+- Free tier: Free signup: 1 free song (one-off)
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/vocuno/) · [vocuno.com](https://vocuno.com/?via=partners)
 
 ### Fish Audio — Fish Audio · From $11/mo (annual)
-- Site Perk: Free: 8,000 credits (~7 min)
+- Site Perk: Free: 8,000 credits/month (~7 min; <=500 chars per run, 3 public voice slots)
 - Tags: TTS & Clone / API / Free tier
 - Strength: Voice cloning and multilingual TTS with byte-metered API
 - Watch out: Free 8k credits ≈7 minutes; Plus $15/mo (annual $11, ~200 min), Pro $100/mo (annual $75, ~1,620 min); API s2-pro bills $15 per M UTF-8 bytes (s3-pro same $15 / 1M UTF-8 bytes list price) — Chinese is 3 bytes/char, roughly 3× English cost per character; s1 retirement date: Dec 31, 2026 (s1 requests then go to s3-pro)
-- Pricing: Free: 8,000 credits (~7 min) / Plus $15/mo (annual $11, ~200 min) · Pro $100/mo (annual $75, ~1,620 min) / API s2-pro: $15 per M UTF-8 bytes (s3-pro same $15 / 1M UTF-8 bytes list price) / s1 retirement date: Dec 31, 2026 (s1 requests then go to s3-pro)
-- Free tier: Free: 8,000 credits, ~7 min
+- Pricing: Free: 8,000 credits/month (~7 min; <=500 chars per run, 3 public voice slots) / Plus $15/mo (annual $11, ~200 min) · Pro $100/mo (annual $75, ~1,620 min) · Max $999/mo (first-year annual promo ~$374.50, 25M credits) / API s2-pro: $15 per M UTF-8 bytes (s3-pro same $15 / 1M UTF-8 bytes list price) / s1 retirement date: Dec 31, 2026 (s1 requests then go to s3-pro)
+- Free tier: Free: 8,000 credits/month, ~7 min
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/fish-audio/) · [fish.audio](https://fish.audio/?fpr=2zt6ye)
 
 ### AKOOL — AKOOL · From $12/mo
@@ -111,11 +112,12 @@ _Six categories · Recommended sort (approved affiliate partners first)_
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/openart/) · [openart.ai](https://openart.ai/home?utm_source=tolt&utm_medium=affiliate&utm_campaign=affiliate-tolt--acq-web&via=zhe)
 
 ### Mureka — Kunlun Tech · From $10/mo
-- Tags: Full Songs / API
+- Site Perk: Free: 4 songs/day on the free V7.5 model (listen-only, no downloads, no commercial use)
+- Tags: Full Songs / API / Free tier
 - Strength: Vocal songs and API access across languages
-- Watch out: Pro gives ~500 MP3 tracks and Premier $30/mo ~2,000; official API (platform.mureka.ai) offers a $10 trial then requires a $1,000 minimum top-up; third-party AIMLAPI V9.5 ~$0.15/run
-- Pricing: Pro $10/mo (annual $8; ~500 MP3 tracks) · Premier $30/mo (annual $24; ~2,000 tracks) / Official API (platform.mureka.ai): $10 trial, then $1,000 minimum top-up / Third-party AIMLAPI V9.5 ~$0.15/run
-- Free tier: No permanent free tier
+- Watch out: Pro gives ~500 MP3 tracks and Premier $30/mo ~2,000; Free tier: 4 songs/day on the free V7.5 model (listen-only, no downloads, no commercial use); official API (platform.mureka.ai) starts at $10 (1 concurrent request), with high-concurrency tiers from $1,000; third-party AIMLAPI V9.5 ~$0.15/run
+- Pricing: Pro $10/mo (annual $8; ~500 MP3 tracks) · Premier $30/mo (annual $24; ~2,000 tracks); latest model V9.6 / Free: 4 songs/day on the free V7.5 model (listen-only, no downloads, no commercial use) / Official API (platform.mureka.ai): from $10 (1 concurrent request); high-concurrency tiers from $1,000 / Third-party AIMLAPI V9.5 ~$0.15/run
+- Free tier: Free: 4 songs/day (V7.5, listen-only, no downloads)
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/mureka/) · [mureka.ai](https://www.mureka.ai/?utm_source=rewardful&via=6230b0)
 
 ### Runway — Runway AI · $15/mo
@@ -127,12 +129,12 @@ _Six categories · Recommended sort (approved affiliate partners first)_
 - Free tier: Free: 125 credits once, never expire
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/runway/) · [runwayml.com](https://runwayml.com)
 
-### 可灵 AI — Kuaishou · From ~$8.7/mo
+### 可灵 AI — Kuaishou · From $8.80/mo
 - Site Perk: Daily credits for non-members
 - Tags: Kling 4.5 Preview / Free tier
 - Strength: Large motion, stable long takes and native 4K realism
 - Watch out: Peak-hour queues; high-quality modes burn credits fast
-- Pricing: Gold ~$8.7 · Platinum ~$34.9 · Diamond ~$87.5 · Black Diamond ~$604 per month
+- Pricing: Standard $6.99 first month then $8.80/mo (list $10; 660 credits) · Pro $25.99 first month then $32.56/mo (list $37; 3,000 credits) · Premier $144.99 first month then $181.99/mo (list $207; 18,000 credits) · Ultra+ $432.99 first month then $544.99/mo (list $619; 57,000 credits); yearly 34% off
 - Free tier: Daily credits for non-members
 - Recent update: 12-14 Kling 4.5 Preview released
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/kling-ai/) · [klingai.com](https://klingai.com)
@@ -209,11 +211,11 @@ _Six categories · Recommended sort (approved affiliate partners first)_
 
 ### LTX Studio — Lightricks · $35/mo
 - Site Perk: 800 credits once (personal use)
-- Tags: LTX-2.3 / Free tier
+- Tags: LTX-2.5 / Free tier
 - Strength: Storyboard-to-timeline narrative pipeline
 - Watch out: Steep learning curve; no commercial licence on Lite
 - Pricing: $35/mo. Full plan list on the vendor site.
-- Free tier: Free：800 积分，仅个人使用
+- Free tier: Free：800 积分一次性（仅个人使用）
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [ltx.io](https://ltx.io)
 
 ### Kavel AI — Kavel · From $8.33/mo
@@ -291,7 +293,7 @@ _Six categories · Recommended sort (approved affiliate partners first)_
 - Tags: Free tier
 - Strength: Lip-sync translation in 175+ languages, 4K export from Pro
 - Watch out: Lip-sync dubbing uses 6–10 credits/min; volume needs Pro
-- Pricing: Creator $29 (600 credits) · Pro $49 (1,000; Seedance, Veo 3.1, 4K export) · Business $149 (1,500; extra seats $20); annual = 2 months free
+- Pricing: Creator $29 (600 credits) · Pro $49 (1,000; 4K export) · Business $149 (1,500; extra seats $20); annual = 2 months free / Creator+ models: Seedance 2.6, Veo 3.1, Kling 4.5 Preview, Muse Video 2
 - Free tier: Free: 3 watermarked videos/mo (1 min each)
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/heygen/) · [heygen.com](https://heygen.com)
 
@@ -378,11 +380,12 @@ _Six categories · Recommended sort (approved affiliate partners first)_
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/aiva/) · [aiva.ai](https://aiva.ai)
 
 ### Udio — Udio · From $10/mo
-- Tags: Full Songs / Download limits
+- Site Perk: Free: 10 credits/day and 100/month (no rollovers), 3 full-length songs per day
+- Tags: Full Songs / Download limits / Free tier
 - Strength: High-fidelity vocal songs (downloads currently restricted)
 - Watch out: Warning: since the Oct 29, 2025 UMG tie-up, audio/video and stem downloads are closed (only one 48-hour window in Nov 2025) and the transition deal blocks exporting for release; Sony Music filed a second suit in Jul 2026
-- Pricing: Standard $10/mo · higher tiers on the official site / Audio/video and stem downloads are restricted under the UMG deal (only a short historical window)
-- Free tier: Check the site for free credits
+- Pricing: Free: 10 credits/day and 100/month (no rollovers), 3 full-length songs/day / Standard $10/mo (annual $8, 2,400 credits) · Pro $30/mo (annual $24, 6,000 credits) / Audio/video and stem downloads are restricted under the UMG deal (only a short historical window)
+- Free tier: Free: 10 credits/day, 100/month
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/udio/) · [udio.com](https://udio.com)
 
 ### MiniMax Music 2.5 / 2.6 — MiniMax · API ~$0.18/track
@@ -461,13 +464,13 @@ _Six categories · Recommended sort (approved affiliate partners first)_
 - Free tier: Free basic generation
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/zhipu-qingying/) · [chatglm.cn](https://chatglm.cn)
 
-### PixVerse — AIsphere · Credits
-- Site Perk: Free credits available
+### PixVerse — AIsphere · From $10/mo
+- Site Perk: Free: daily credits (540p, watermarked)
 - Tags: V6 / CLI / Free tier
 - Strength: Social effect templates, multi-aspect ratios and CLI scripting
 - Watch out: Effect templates over long-form consistency
-- Pricing: Subscription + credits with effect templates
-- Free tier: Free credits
+- Pricing: Standard $10/mo (annual $8; 1,200 credits) · Pro $30/mo (annual $24; 6,000 credits) · Premium $60/mo (annual $48; 15,000 credits) · Ultra $199 (list $249; annual $149; 25,000 credits)
+- Free tier: Free: daily credits (540p, watermarked)
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/pixverse/) · [pixverse.ai](https://pixverse.ai)
 
 ### SkyReels — Kunlun Tech · Credits

@@ -113,7 +113,7 @@ const GUIDES = [
             ["Route", "Entry price", "Veo 3.1 access", "Best for", "Free-tier label"],
             [
               [`${aff("getimg.ai", "getimg.ai")}`, "Entry $15/mo (selected models); Core $35/mo (all models)", "Veo 3.1, Kling, Seedance, Wan, MiniMax H3 in one credit pool", "Image-first teams mixing models in a web UI", "Trial only (free trial credits)"],
-              [`${aff("WaveSpeedAI", "WaveSpeedAI")}`, "Pay-as-you-go, no subscription", "Per-second API calls across Veo-class, Wan, MAGI-2 and Seedance models", "Developers who want one API key and no monthly floor", "No API access (paid metered API)"],
+              [`${aff("WaveSpeedAI", "WaveSpeedAI")}`, "Pay-as-you-go, no subscription", "Per-second API calls across Veo-class, Wan, MAGI-2.5 and Seedance models", "Developers who want one API key and no monthly floor", "No API access (paid metered API)"],
               ["Google AI plans / Flow", "AI Plus $4.99/mo (200 credits); AI Pro $19.99/mo (1,000 credits)", "Flow credit metering (Lite 10, Fast 20, Quality 100 credits per generation)", "Existing Google subscribers; no-code shot direction", "Free web generation (limited by region/plan)"]
             ], 980) +
           note(`Flow credit costs are not interchangeable with Gemini API $/sec. Check the live allowance in your region on Google's subscription page, and check model availability in AI Studio before production builds — Google rotates preview model access.`)
@@ -339,7 +339,7 @@ const GUIDES = [
     title: "Best AI UGC Ad Tools 2026: Creatify, HeyGen, Arcads | aividcost",
     desc: "Best AI UGC ad tools for DTC: Creatify $15/mo (10 free credits), HeyGen $29/mo, Arcads $110/mo ($88 annual). Compare 15–30s ad cost, seats, batch variants.",
     h1: "Best AI UGC Ad Tools (2026): Cost per 15–30s Ad Compared",
-    lead: `<b>Direct answer (Last checked: ${CHECKED}):</b> For fast URL-to-UGC ads, <b>${aff("Creatify", "Creatify")}</b> is the lowest entry cost: <b>Free 10 credits/mo</b> (a 15s ad uses ~5 credits ≈ 2 free ads), then <b>Starter $15/mo</b> (annual promo ~$10/mo) and Pro $55/mo. <b>${tool("heygen", "HeyGen")}</b> starts at <b>Creator $29/mo</b> (600 credits; Pro $49, Business $149 + $20/seat) for avatar-led ads and 175+ language dubbing. <b>Arcads</b> starts at <b>Starter $110/mo</b> (annual $88 ≈ 10 ads ≈ $11 each) and Creator $220/mo, with a 72-hour trial but no permanent free tier. Trim long creator footage into ad variants with ${aff("OpusClip", "OpusClip")}.`,
+    lead: `<b>Direct answer (Last checked: ${CHECKED}):</b> For fast URL-to-UGC ads, <b>${aff("Creatify", "Creatify")}</b> is the lowest entry cost: <b>Free 10 credits/mo</b> (a 15s ad uses ~5 credits ≈ 2 free ads), then <b>Standard $15/mo</b> (annual promo ~$10/mo, 55 credits) and Pro $55/mo (annual $27, 280 credits). <b>${tool("heygen", "HeyGen")}</b> starts at <b>Creator $29/mo</b> (600 credits; Pro $49, Business $149 + $20/seat) for avatar-led ads and 175+ language dubbing. <b>Arcads</b> starts at <b>Starter $110/mo</b> (annual $88 ≈ 10 ads ≈ $11 each) and Creator $220/mo, with a 72-hour trial but no permanent free tier. Trim long creator footage into ad variants with ${aff("OpusClip", "OpusClip")}.`,
     sections: [
       {
         id: "total-table",
@@ -347,8 +347,8 @@ const GUIDES = [
         html: tbl(
           ["Tool", "Entry price", "Approx. cost per 15–30s ad", "Seat limits", "Batch variants", "URL-to-video", "Free-tier label"],
           [
-            [`${aff("Creatify", "Creatify")}`, "Free 10 credits/mo; Starter $15/mo (annual ~$10); Pro $55; Ultra $95; Business from $195", "~5 credits per 15s ad = 2 ads on Free; lowest paid entry at $15/mo", "Single seat on Starter/Pro; team seats on Business", "Templates + product URL variants; multi-platform ad manager", "Yes — product URL to talking-head ad", "Free monthly credits (10 credits/mo)"],
-            [`${tool("heygen", "HeyGen")}`, "Creator $29/mo (600 credits); Pro $49 (1,000); Business $149 (1,500 + $20/extra seat); annual = 2 months free", "Credit-metered by avatar/lip-sync length; Pro unlocks Seedance 2.5, Veo 3.1 and 4K", "Business adds paid seats at $20/seat", "Avatar and script variations; strong 175+ language translation", "No — avatar/avatar-clone workflow", "Free web generation (3 watermarked videos/mo, ≤1 min)"],
+            [`${aff("Creatify", "Creatify")}`, "Free 10 credits/mo; Standard $15/mo (annual ~$10, 55 credits); Pro $55 (annual $27, 280); Ultra $95 (annual $47, 730); Business from $195 (annual $136, 1,500–6,100)", "~5 credits per 15s ad = 2 ads on Free; lowest paid entry at $15/mo", "Single seat on Standard/Pro; team seats on Business", "Templates + product URL variants; multi-platform ad manager", "Yes — product URL to talking-head ad", "Free monthly credits (10 credits/mo)"],
+            [`${tool("heygen", "HeyGen")}`, "Creator $29/mo (600 credits); Pro $49 (1,000); Business $149 (1,500 + $20/extra seat); annual = 2 months free", "Credit-metered by avatar/lip-sync length; Creator+ includes Seedance 2.6, Veo 3.1, Kling 4.5 Preview, Muse Video 2; Pro adds 4K", "Business adds paid seats at $20/seat", "Avatar and script variations; strong 175+ language translation", "No — avatar/avatar-clone workflow", "Free web generation (3 watermarked videos/mo, ≤1 min)"],
             ["Arcads", "Starter $110/mo (annual $88); Creator $220/mo; Pro/custom tiers", "~10 ads on Starter ≈ $11/ad at annual billing; Creator adds Workflows batch variants", "Team-oriented; seats by plan (confirm in app)", "Strongest batch hook/actor/angle testing on Creator+", "No — actor-led scripts and product showcases", "Trial only (72-hour trial, 1,000 credits; no permanent free tier)"],
             [`${aff("AKOOL", "akool.com")}`, "Starter $12/seat/mo (200 credits, 1080p); Pro $30 ($21 annual, 4K); Pro Max $59 ($41.30 annual, 8K, API); Business $249 ($174.30 annual, commercial licence)", "Seat + credit metered; avatar/face-swap and 155+ language lip-sync dubbing for localised ad variants", "All paid tiers per seat", "Avatar, face swap and multi-model (Seedance 2.6, Kling 4.5, Wan 3.0, MAGI-2) variants", "No — avatar and face-swap workflow", "Free web generation ($0 tier, full-screen watermark, slow queue, no commercial use, no API)"],
             [`${aff("OpusClip", "OpusClip")}`, "Free tier; paid plans from ~$15/mo", "Not a generator — repurposes long videos into short ad cuts", "1 seat on entry plans", "Auto clip + caption variants from one source", "No — link/video-to-clips", "Free web generation (limited monthly minutes)"]
@@ -362,10 +362,10 @@ const GUIDES = [
           ["Dimension", `${aff("Creatify", "Creatify")}`, `${tool("heygen", "HeyGen")}`],
           [
             ["Core workflow", "Paste a product URL → script, talking-head avatar, UGC templates and ad export", "Studio avatar video, voice cloning and lip-sync translation in 175+ languages"],
-            ["Entry price", "Free 10 credits/mo; Starter $15/mo (annual promo ~$10)", "Creator $29/mo (600 credits); Pro $49/mo (1,000); Business $149/mo (1,500 + $20/seat)"],
-            ["15–30s ad cost", "~5 credits per 15s ad; 10 free credits ≈ 2 test ads; $15/mo Starter is the cheapest paid UGC entry", "Meted by credits; cheaper per ad if you already need multilingual avatar dubbing"],
-            ["Seats &amp; scale", "Starter/Pro for solo sellers; Business from $195/mo for teams", "Business $149/mo + $20 per extra seat; annual billing gives 2 months free"],
-            ["Model access", "UGC-focused pipeline", "Pro adds Seedance 2.5, Veo 3.1 and 4K export"],
+            ["Entry price", "Free 10 credits/mo; Standard $15/mo (annual promo ~$10)", "Creator $29/mo (600 credits); Pro $49/mo (1,000); Business $149/mo (1,500 + $20/seat)"],
+            ["15–30s ad cost", "~5 credits per 15s ad; 10 free credits ≈ 2 test ads; $15/mo Standard is the cheapest paid UGC entry", "Meted by credits; cheaper per ad if you already need multilingual avatar dubbing"],
+            ["Seats &amp; scale", "Standard/Pro for solo sellers; Business from $195/mo for teams", "Business $149/mo + $20 per extra seat; annual billing gives 2 months free"],
+            ["Model access", "UGC-focused pipeline", "Creator+ adds Seedance 2.6, Veo 3.1, Kling 4.5 Preview, Muse Video 2; Pro adds 4K export"],
             ["Pick this when", "You run e-commerce/DTC product-link ads and need the lowest cost per creative test", "You need polished presenter avatars, corporate training or 175+ language lip-sync"]
           ], 960) +
           note(`<b>Verdict:</b> ${aff("Creatify", "Creatify")} wins on URL-to-ad speed and entry cost ($15/mo vs $29/mo). ${tool("heygen", "HeyGen")} wins when the job is presenter-grade avatars and localization rather than bulk DTC UGC. Checked ${CHECKED}.`)
@@ -383,7 +383,7 @@ const GUIDES = [
             ["Free access", "Free monthly credits (10 credits/mo, ongoing)", "Trial only — 72-hour trial with 1,000 credits; no permanent free tier"],
             ["Pick this when", "You are validating a product or running lean DTC creative tests on a small budget", "You are scaling paid social volume and need actor diversity, batch variants and ad-performance feedback"]
           ], 960) +
-          note(`<b>Verdict:</b> Arcads is built for high-volume paid-social teams and costs roughly <b>6–7× more</b> at entry than Creatify Starter. Start on ${aff("Creatify", "Creatify")}'s free 10 credits, then upgrade only when you need batch actor testing. Checked ${CHECKED}.`)
+          note(`<b>Verdict:</b> Arcads is built for high-volume paid-social teams and costs roughly <b>6–7× more</b> at entry than Creatify Standard. Start on ${aff("Creatify", "Creatify")}'s free 10 credits, then upgrade only when you need batch actor testing. Checked ${CHECKED}.`)
       },
       {
         id: "workflow",
@@ -407,7 +407,7 @@ const GUIDES = [
       }
     ],
     faq: [
-      ["What is the best AI UGC ad tool for small e-commerce teams?", "Creatify: Free 10 credits/mo (a 15s ad uses ~5 credits) and Starter $15/mo (annual promo ~$10/mo) give the cheapest URL-to-UGC workflow. Scale to Arcads Starter $110/mo ($88 annual) only when you need batch actor testing."],
+      ["What is the best AI UGC ad tool for small e-commerce teams?", "Creatify: Free 10 credits/mo (a 15s ad uses ~5 credits) and Standard $15/mo (annual promo ~$10/mo) give the cheapest URL-to-UGC workflow. Scale to Arcads Starter $110/mo ($88 annual) only when you need batch actor testing."],
       ["How much does a 15-second AI UGC ad cost?", "On Creatify, ~5 credits per 15s ad means two ads from the 10 free monthly credits. On Arcads Starter ($88/mo annual, ~10 ads), roughly $11 per ad. HeyGen credits are metered by avatar length and model; Creator is $29/mo for 600 credits."],
       ["Is Creatify cheaper than HeyGen?", "Yes for entry-level UGC ads: $15/mo vs $29/mo, plus an ongoing 10-credit free month. HeyGen is worth the extra cost when you need 175+ language lip-sync, presenter avatars or 4K export on Pro ($49/mo)."],
       ["Is Creatify cheaper than Arcads?", "Yes — roughly 6–7× cheaper at entry ($15/mo vs $110/mo, or $88/mo annual). Arcads justifies the premium with 1,000+ AI actors, batch Workflows on Creator ($220/mo) and connected ad-performance analysis."],
@@ -415,7 +415,7 @@ const GUIDES = [
       ["Can I turn long videos into UGC ad clips?", "Yes. OpusClip repurposes long creator footage, podcasts or livestreams into short vertical clips with auto captions, which is usually cheaper than generating every ad from scratch."]
     ],
     sources: [
-      ["Creatify pricing", "https://creatify.ai/pricing", "Free 10 credits, Starter $15/mo, Pro $55/mo, ~5 credits per 15s ad"],
+      ["Creatify pricing", "https://creatify.ai/pricing", "Free 10 credits, Standard $15/mo (55 credits), Pro $55/mo (280 credits), ~5 credits per 15s ad"],
       ["HeyGen pricing", "https://www.heygen.com/pricing", "Creator $29, Pro $49, Business $149 + $20/seat"],
       ["Arcads pricing", "https://www.arcads.ai/pricing", "Starter / Creator tiers and 72-hour trial"],
       ["AKOOL pricing", "https://akool.com/pricing", "Per-seat Starter $12, Pro $30 ($21 annual), Pro Max $59 ($41.30 annual, API), Business $249 ($174.30 annual, commercial licence)"],
@@ -479,7 +479,7 @@ const GUIDES = [
           [
             [`${aff("Pollo AI", "Pollo AI")}`, "Credit plans; multi-model (Seedance, Kling, Veo, Hailuo, Wan)", "One login for model shopping and short-form templates; lower entry friction", "Free web generation (limited daily credits)"],
             [`${aff("getimg.ai", "getimg.ai")}`, "Entry $15/mo (selected models); Core $35/mo (all models)", "Image-first workbench with Veo 3.1, Kling, Seedance, Wan and MiniMax H3 on one balance", "Trial only (free trial credits)"],
-            [`${aff("WaveSpeedAI", "WaveSpeedAI")}`, "Pay-per-second API, no monthly floor", "Transparent $/sec billing (e.g. MAGI-2 ~$0.075/s 1080p, HappyWan from ~$0.045/s 480p); no credit-burn surprises", "No API access (paid metered API)"],
+            [`${aff("WaveSpeedAI", "WaveSpeedAI")}`, "Pay-per-second API, no monthly floor", "Transparent $/sec billing (e.g. Wan 3.0 $0.045/s, HappyWan from $0.0475/s, MAGI-2.5 $0.10/s); no credit-burn surprises", "No API access (paid metered API)"],
             [`${guide("en/compare/best-ai-ugc-ad-tools", "Best AI UGC ad tools comparison")}`, "Free 10 credits/mo; Starter $15/mo", "If your actual output is e-commerce UGC ads rather than cinematic shots", "Free monthly credits (10 credits/mo)"]
           ], 1040) +
           note(`For a per-second benchmark, see ${pguide("en/pricing", "the AI video pricing table")} and ${guide("en/compare/fal-ai-vs-replicate", "the fal.ai vs Replicate price test")}. Checked ${CHECKED}.`)
@@ -567,7 +567,7 @@ const GUIDES = [
         title: "The third cheapest route: WaveSpeedAI and direct vendor APIs",
         html: `<p>Choosing between fal and Replicate is not the whole market. Two additional routes frequently undercut both once you remove multi-model platform overhead:</p>` +
           ul([
-            `<b>${aff("WaveSpeedAI", "WaveSpeedAI")} (approved partner):</b> pay-per-second API billing across Wan 3.0, MAGI-2, Seedance 2.6 and other engines with no monthly subscription. Published examples include MAGI-2 1080p ~$0.075/s and Seedance 2.6 Flash $0.144/s / flagship $0.342/s — compare those directly with fal's Seedance 2.5 ~$0.473/s and you see why per-second routers matter.`,
+            `<b>${aff("WaveSpeedAI", "WaveSpeedAI")} (approved partner):</b> pay-per-second API billing across Wan 3.0, MAGI-2, Seedance 2.6 and other engines with no monthly subscription. Published examples include Wan 3.0 $0.045/s, MAGI-2.5 $0.10/s and Seedance 2.6 Flash $0.072/s / flagship $0.342/s — compare those directly with fal's Seedance 2.5 ~$0.473/s and you see why per-second routers matter.`,
             `<b>Direct vendor APIs:</b> ${a("https://www.byteplus.com/en/product/modelark", "BytePlus ModelArk", true)} lists Seedance 2.6 Flash ~$0.102/s (720p) and ~$0.204/s (1080p), flagship ~$0.253 / $0.622 / $1.011/s; ${a("https://www.alibabacloud.com/en/product/modelstudio", "Alibaba Model Studio", true)} and ${a("https://app.klingai.com/global/dev/document-api/", "Kling API", true)} publish their own unit rates. Direct access usually wins on high volume, at the cost of separate keys, quotas and regional restrictions.`,
             `<b>When fal or Replicate still wins:</b> one API key for 1,000+ models, managed queues, webhooks, and fast A/B testing without provisioning GPUs. For bursty custom workloads, fal's $4.50/hr H100 list (billed per second while alive) vs Replicate's $5.49/hr equivalent deserves a real timing test — a slower cheaper GPU can cost more per finished clip.`
           ]) +
@@ -588,7 +588,7 @@ const GUIDES = [
       ["Is fal.ai cheaper than Replicate?", "It depends on the model. On identical 5s runs (Nov 5, 2026 snapshot), fal was 2× cheaper for Kling 3 Pro with audio ($0.84 vs $1.68), while Replicate was 2× cheaper for Seedance 2.5 720p (~$1.16 vs ~$2.37). Wan 3.0 1080p cost $1.00 on both."],
       ["How much does an H100 cost on fal vs Replicate?", "fal lists $4.50 per GPU-hour at list price, as low as $2.49 through sales, billed per second while the runner is alive. Replicate lists H100 at $0.001525/s ≈ $5.49/hr; public models bill active processing time only, while private dedicated hardware bills setup and idle time."],
       ["Why does Seedance 2.5 cost ~2× more on fal?", "fal bills Seedance by generated tokens with model- and resolution-dependent rates (roughly $0.473/s at 720p in the Nov 5 snapshot), whereas Replicate's Seedance 2.5 text/image-to-video price worked out to ~$0.232/s. Always check whether video input duration is billed too."],
-      ["What is a cheaper alternative to both fal.ai and Replicate?", "WaveSpeedAI offers pay-per-second API billing with no subscription (MAGI-2 1080p ~$0.075/s; Seedance 2.6 Flash $0.144/s), and direct vendor APIs such as BytePlus ModelArk list Seedance 2.6 Flash ~$0.102/s (720p). Compare those before locking a router."],
+      ["What is a cheaper alternative to both fal.ai and Replicate?", "WaveSpeedAI offers pay-per-second API billing with no subscription (Wan 3.0 $0.045/s; Seedance 2.6 Flash $0.072/s), and direct vendor APIs such as BytePlus ModelArk list Seedance 2.6 Flash ~$0.102/s (720p). Compare those before locking a router."],
       ["Do fal.ai or Replicate have a free API tier?", "Neither publishes a permanent $0 developer API tier for video models. Replicate offers limited trial credits for new accounts; fal offers a paid playground and per-generation billing."],
       ["How should I model retries when comparing API providers?", "Use rate × seconds × 2.5 as a realistic budget for 2.5× re-rolls (one kept take plus 1.5 discarded takes). For a 3-minute video that is 450 billable seconds; a $0.20/s difference becomes $90 across the two platforms."]
     ],

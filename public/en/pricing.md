@@ -52,7 +52,7 @@ Direct from the model owner's API: no router markup. Where a model supports edit
 | --- | --- | --- | --- | --- |
 | **Runway (credit routing, Standard plan)** | Kling 4.5 Preview 1080p | 123 credits/5s = 24.6 credits/s → $0.590/s at $0.024/credit | ~2.4× the $0.242/s direct API | 2026-12-19 |
 | **Runway (credit routing, Standard plan)** | Seedance 2.6 720p | 128 credits/4s = 32 credits/s → $0.768/s | ~3.0× the ~$0.253/s BytePlus rate | 2026-12-19 |
-| **WaveSpeedAI (API aggregator)** | Seedance 2.6 Flash / Seedance 2.6 | $0.144/s (Flash) · $0.342/s (flagship) | Flash +41% · flagship +35% vs official | 2026-12-19 |
+| **WaveSpeedAI (API aggregator)** | Seedance 2.6 Flash / Seedance 2.6 | $0.072/s (Flash) · $0.342/s (flagship) | Flash -29% · flagship +35% vs official 720p (BytePlus $0.102 / $0.253) | 2026-12-31 |
 | **Pollo AI (subscription aggregator)** | Seedance 2.6, HappyWan, Kling (promo pricing) | Lite $15/mo (annual $12) for 400 credits · Pro $29/mo 800 · Ultra $129/mo 5,000 | Credits reset each cycle and do not roll over | 2026-12-19 |
 | **Krea (subscription units)** | Seedance 2.6, Kling 4.5 Preview | Basic $9/mo 5,000 units · Pro $42/mo 20,000 units | Unit-based; per-second cost varies by model | 2026-12-19 |
 

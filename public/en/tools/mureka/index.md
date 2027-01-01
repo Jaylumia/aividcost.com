@@ -2,25 +2,25 @@
 title: "Mureka Pricing 2026: $10/mo, Vocal songs & API | aividcost"
 canonical: https://aividcost.com/en/tools/mureka/
 lang: en
-checked: 2026-12-21
+checked: 2026-12-31
 ---
 
 # What is Mureka?
 
-Kunlun's AI music platform for vocal songs and instrumentals: from $10/mo (annual $8) with an official API.
+Kunlun's AI music platform for vocal songs and instrumentals: V9.6 model, free tier 4 songs/day, from $10/mo (annual $8) with an official API.
 
-**Direct answer:**Mureka starts at $10/mo; no permanent free tier (No permanent free tier); best for batch song generation and product teams needing api access (checked 2026-12-21).
+**Direct answer:**Mureka starts at $10/mo; free tier: 4 songs/day on the free V7.5 model (listen-only, no downloads, no commercial use); best for batch song generation and product teams needing api access (checked 2026-12-31).
 
-Audio & Music · Kunlun Tech · Price From $10/mo · Verified · Checked 2026-12-21
+Audio & Music · Kunlun Tech · Price From $10/mo · Verified · Checked 2026-12-31
 
 - **Pricing**: From $10/mo
-- **Free tier**: No permanent free tier
+- **Free tier**: 4 songs/day on the free V7.5 model (listen-only, no downloads, no commercial use)
 - **Best for**: Batch song generation and product teams needing API access
 - **Not for**: Individuals wanting a one-off full buyout
 
 ## Mureka in detail
 
-mureka.ai. Pro $10/mo (annual $8, ~500 MP3 tracks), Premier $30/mo (annual $24, ~2,000 tracks). Official API at platform.mureka.ai: $10 trial then $1,000 minimum top-up; third-party AIMLAPI V9.5 ~$0.15/run.
+mureka.ai. Latest model V9.6 (released Dec 18, 2026). Free tier: 4 songs/day on the free V7.5 model (listen-only, no downloads, no commercial use). Pro $10/mo (annual $8, ~500 MP3 tracks), Premier $30/mo (annual $24, ~2,000 tracks). Official API at platform.mureka.ai starts at $10 (1 concurrent request), with high-concurrency tiers from $1,000; third-party AIMLAPI V9.5 ~$0.15/run.
 
 Mureka sits in the "Audio & Music" layer: Batch song generation and product teams needing API access. If your need is "Individuals wanting a one-off full buyout", it is not the right fit.
 
@@ -29,15 +29,15 @@ Mureka sits in the "Audio & Music" layer: Batch song generation and product team
 - **Vendor**: **Kunlun Tech**
 - **Layer**: Audio & Music
 - **Strength**: vocal songs and API access across languages
-- **Models / capability**: Mureka music models
+- **Models / capability**: Mureka V9.6 music models
 - **Length / cap**: Full songs / instrumentals
 - **Consistency / control**: Vocal songs · multilingual styles · official API
-- **Pricing**: Pro $10/mo (annual $8; ~500 MP3 tracks) · Premier $30/mo (annual $24; ~2,000 tracks) / Official API (platform.mureka.ai): $10 trial, then $1,000 minimum top-up / Third-party AIMLAPI V9.5 ~$0.15/run
-- **Free tier**: No permanent free tier
+- **Pricing**: Pro $10/mo (annual $8; ~500 MP3 tracks) · Premier $30/mo (annual $24; ~2,000 tracks); latest model V9.6 / Free: 4 songs/day on the free V7.5 model (listen-only, no downloads, no commercial use) / Official API (platform.mureka.ai): from $10 (1 concurrent request); high-concurrency tiers from $1,000 / Third-party AIMLAPI V9.5 ~$0.15/run
+- **Free tier**: 4 songs/day on the free V7.5 model (listen-only, no downloads, no commercial use)
 - **Best for**: Batch song generation and product teams needing API access
 - **Not for**: Individuals wanting a one-off full buyout
 - **Official site**: mureka.ai
-- **Last checked**: 2026-12-21
+- **Last checked**: 2026-12-31
 
 [mureka.ai ↗](https://www.mureka.ai/?utm_source=rewardful&via=6230b0) [Compare per-second cost →](https://aividcost.com/en/pricing)
 
@@ -53,23 +53,23 @@ Mureka sits in the "Audio & Music" layer: Batch song generation and product team
 
 #### How much does Mureka cost?
 
-Pro $10/mo (annual $8; ~500 MP3 tracks) · Premier $30/mo (annual $24; ~2,000 tracks) Official API (platform.mureka.ai): $10 trial, then $1,000 minimum top-up Third-party AIMLAPI V9.5 ~$0.15/run. Free tier: No permanent free tier. (checked 2026-12-21)
+Pro $10/mo (annual $8; ~500 MP3 tracks) · Premier $30/mo (annual $24; ~2,000 tracks); latest model V9.6 Free: 4 songs/day on the free V7.5 model (listen-only, no downloads, no commercial use) Official API (platform.mureka.ai): from $10 (1 concurrent request); high-concurrency tiers from $1,000 Third-party AIMLAPI V9.5 ~$0.15/run. Free tier: 4 songs/day on the free V7.5 model (listen-only, no downloads, no commercial use). (checked 2026-12-31)
 
 #### Can I use Mureka commercially on the free tier?
 
-There is no free tier (No permanent free tier); commercial use requires a paid plan under the vendor's licence terms. (checked 2026-12-21)
+Free tier: 4 songs/day on the free V7.5 model (listen-only, no downloads, no commercial use). Commercial rights and export limits follow the vendor's current terms. (checked 2026-12-31)
 
 #### How much can I use Mureka for free?
 
-There is no permanent free tier: No permanent free tier. Choose a paid plan for regular use.
+Free allowance: 4 songs/day on the free V7.5 model (listen-only, no downloads, no commercial use). Checked 2026-12-31.
 
 #### Does Mureka have a public API, and how is it billed?
 
-Public details: Official API (platform; Kunlun's AI music platform for vocal songs and instrumentals: from $10/mo (annual $8) with an official API. Confirm volume tiers and billing on the vendor's developer page (checked 2026-12-21).
+Public details: Official API (platform; Kunlun's AI music platform for vocal songs and instrumentals: V9.6 model, free tier 4 songs/day, from $10/mo (annual $8) with an official API. Confirm volume tiers and billing on the vendor's developer page (checked 2026-12-31).
 
 #### What should I watch out for with Mureka?
 
-Pro gives ~500 MP3 tracks and Premier $30/mo ~2,000; official API (platform.mureka.ai) offers a $10 trial then requires a $1,000 minimum top-up; third-party AIMLAPI V9.5 ~$0.15/run (checked 2026-12-21)
+Pro gives ~500 MP3 tracks and Premier $30/mo ~2,000; Free tier: 4 songs/day on the free V7.5 model (listen-only, no downloads, no commercial use); official API (platform.mureka.ai) starts at $10 (1 concurrent request), with high-concurrency tiers from $1,000; third-party AIMLAPI V9.5 ~$0.15/run (checked 2026-12-31)
 
 #### What is Mureka best for, and what is it not for?
 
@@ -81,6 +81,6 @@ Best for: Batch song generation and product teams needing API access. Not for: I
 
 **Affiliate disclosure (FTC):** Some outbound links on this site are affiliate links. If you sign up or purchase through them we may earn a commission, at no extra cost to you. The Recommended sort may place partner tools first; the Lowest price / Recently updated sorts, verification status, rates and Watch out notes stay independent.
 
-Compiled from official announcements, public reporting and third-party reviews; last checked 2026-12-21. Prices change — verify on the official site. Listing is not endorsement. [Privacy](https://aividcost.com/en/privacy) · [Disclaimer](https://aividcost.com/en/disclaimer)
+Compiled from official announcements, public reporting and third-party reviews; last checked 2026-12-31. Prices change — verify on the official site. Listing is not endorsement. [Privacy](https://aividcost.com/en/privacy) · [Disclaimer](https://aividcost.com/en/disclaimer)
 
 Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com) · [Pricing](https://aividcost.com/en/pricing)

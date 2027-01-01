@@ -14,12 +14,12 @@ checked: 2026-12-19
 - 能力标签: 按秒 API / Wan 3.0 / 免费额度
 - 擅长: 按秒 API 计费的模型聚合层，Wan 3.0 $0.045/秒起
 - 避坑: 偏 API 与开发者调用，无完整时间线剪辑
-- 定价: Wan 3.0 $0.045/秒 · MAGI-2 $0.08/秒 / Seedance 2.6 Flash $0.144/秒 · Seedance 2.6 $0.342/秒
+- 定价: Wan 3.0 $0.045/秒 · MAGI-2.5 $0.10/秒 · MAGIXX $0.027/秒 / HappyWan $0.0475/秒 · Seedance 2.6 Flash $0.072/秒 · Seedance 2.6 $0.342/秒
 - 免费额度: 免注册可用免费工具
 - 链接: [完整评测与算账](https://aividcost.com/tools/wavespeed-ai/) · [wavespeed.ai](https://wavespeed.ai/?ref=zhe)
 
 ### Pollo AI — Pollo · $15/月起
-- 官网新人: 提供免费额度
+- 官网新人: Free：每日赠送积分（540p 带水印）
 - 能力标签: 聚合站 / 短视频 / 免费额度
 - 擅长: 多模型一站式聚合，套餐档位灵活
 - 避坑: 聚合平台单价高于直购，促销价波动大；订阅积分不结转
@@ -114,13 +114,13 @@ checked: 2026-12-19
 - 免费额度: 基础功能免费
 - 链接: [完整评测与算账](https://aividcost.com/tools/zhipu-qingying/) · [chatglm.cn](https://chatglm.cn)
 
-### PixVerse — 爱诗科技 · 按积分
-- 官网新人: 提供免费额度
+### PixVerse — 爱诗科技 · $10/月起
+- 官网新人: Free：每日赠送积分（540p 带水印）
 - 能力标签: V6 / CLI / 免费额度
 - 擅长: 社媒特效模板、多画幅与批量脚本
 - 避坑: 偏模板特效，长叙事与角色一致性一般
-- 定价: 订阅 + 积分，含特效模板
-- 免费额度: 免费额度
+- 定价: Standard $10/月（年付 $8，1,200 积分） · Pro $30/月（年付 $24，6,000 积分） / Premium $60/月（年付 $48，15,000 积分） · Ultra $199（划线 $249；年付 $149，25,000 积分）
+- 免费额度: Free：每日赠送积分（540p 带水印）
 - 链接: [完整评测与算账](https://aividcost.com/tools/pixverse/) · [pixverse.ai](https://pixverse.ai)
 
 ### SkyReels — 昆仑万维 · 按积分

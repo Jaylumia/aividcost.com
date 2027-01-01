@@ -16,7 +16,7 @@ Last checked: Dec 21, 2026 · USD · Music & downloads
 | Platform | Cheapest paid plan | Monthly output / credits | Download cap | Cost per usable song | Commercial rights | Free tier type |
 | --- | --- | --- | --- | --- | --- | --- |
 | **[Suno](https://aividcost.com/en/tools/suno/)** | Pro $10/mo (annual $8) | Credits for generations; Pro caps downloads, not just generations | 20 downloads/mo (Premier $30 = 60/mo; Platinum $120 = 120/mo) | $0.50 (annual $0.40); Premier $0.50; Platinum $1.00 | Paid plans (Pro+); Free non-commercial | Free web generation: 50 credits/day, no monthly downloads since Sep 3, 2026 — 7 trial downloads total |
-| **[Mureka](https://aividcost.com/en/tools/mureka/)** | Pro $10/mo (annual $8) | ~500 MP3 tracks (Premier $30/mo, annual $24: ~2,000) | Included in track count | ~$0.02 (annual ~$0.016); Premier ~$0.015 | Paid plans | No free tier (official API: $10 trial then $1,000 minimum top-up) |
+| **[Mureka](https://aividcost.com/en/tools/mureka/)** | Pro $10/mo (annual $8) | ~500 MP3 tracks (Premier $30/mo, annual $24: ~2,000) | Included in track count | ~$0.02 (annual ~$0.016); Premier ~$0.015 | Paid plans | Free web generation: 4 songs/day on free V7.5 (listen-only, no downloads) |
 | **[Google Flow Music](https://aividcost.com/en/tools/google-flow-music/) (Lyria)** | Starter $8/mo (annual $6) | Daily free credit refill; Starter/Plus $24/Member $64 tiers | Not published on pricing page | Depends on credits per song — verify in app | Paid plans (confirm scope); API commercial terms per Gemini API | Free web generation (daily credits); Gemini API has no free tier |
 | **[Soundraw](https://aividcost.com/en/tools/soundraw/)** | Creator $16.99/mo or $11.04/mo annual | Unlimited instrumentals (no vocals) | Unlimited MP3 downloads | $0.00 marginal — fixed subscription | Included for individuals and teams under 10 | Trial only (Free preview only, no downloads; checked Nov 2026) |
 | **[Stable Audio](https://aividcost.com/en/tools/stable-audio/)** | Solo $12/mo; Session $30, Producer $90, Studio $199 | 660 credits ≈ 250 tracks up to 3 min (Solo) | Included per credit plan | ~$0.048/song (Solo) | Paid plans; instrumental & SFX focus | No free tier published |
@@ -38,7 +38,7 @@ Last checked: Dec 21, 2026 · USD · Music & downloads
 | **Google Gemini API — Lyria edits** | +$0.10 | per edit | Every edit to a Lyria track is billed as an additional charge on top of generation | No API access | Dec 21, 2026 |
 | **MiniMax Music 2.5 / 2.6 — Venice API** | ~$0.18 | per track | 2.6 up to ~6 min, 2.5 ~4 min; MP3 output | No free API tier on Venice | Dec 21, 2026 |
 | **MiniMax Music — official platform** | ~300 credits/run (est. ~$0.075) | per track (estimate) | Prepaid credits; MP3 output; estimate awaiting console check | No free tier | Estimate — verify in console |
-| **Mureka official API (platform.mureka.ai)** | $10 trial, then $1,000 minimum top-up | prepaid balance | Official API for Mureka models; high minimum commitment | Trial only ($10) then minimum $1,000 | Dec 21, 2026 |
+| **Mureka official API (platform.mureka.ai)** | $10 minimum recharge (1 concurrent request); $1,000 at 5 concurrent; tiers up to $30,000 | prepaid balance | Official API for Mureka models; higher concurrency needs larger prepaid tiers | No API access (paid from $10) | Dec 31, 2026 |
 | **Mureka via AIMLAPI (V9.5)** | ~$0.15 | per run | Third-party API routing Mureka V9.5 | Third-party free credits vary | Dec 21, 2026 |
 | **ElevenLabs Music API** | $0.15 | per minute | Text-to-music up to 5 minutes; commercial use on Starter+ plans | Free monthly credits (non-commercial) on ElevenLabs plan | Dec 21, 2026 |
 | **Suno** | No self-serve API price published | — | Suno pricing is subscription + download-cap based | Free web generation | Dec 21, 2026 |
@@ -61,7 +61,7 @@ All API rates above are per song or per minute as stated; none is converted into
 ## Download limits, licensing and the real cost per song
 
 - **Suno:** Free gives 50 credits/day but since Sep 3, 2026 has **no monthly downloads** — only 7 trial downloads in total. Pro $10/mo allows **20 downloads/month** (≈$0.50/song; $0.40 annual), Premier $30/mo 60/month, Platinum $120/mo 120/month.
-- **Mureka:** Pro $10/mo ($8 annual) lists ~500 MP3 tracks; Premier $30/mo ($24 annual) ~2,000. The official API requires a $10 trial and then a **$1,000 minimum top-up**, which prices out small builders — third-party AIMLAPI lists V9.5 at ~$0.15/run.
+- **Mureka:** Pro $10/mo ($8 annual) lists ~500 MP3 tracks; Premier $30/mo ($24 annual) ~2,000. The official API starts at a **$10 minimum recharge** (1 concurrent request); $1,000 is only the 5-concurrent tier, so small builders can test at $10 — third-party AIMLAPI lists V9.5 at ~$0.15/run.
 - **Udio:** since the Oct 29, 2025 UMG partnership, audio/video and stem downloads are closed (only a 48-hour reopening window in Nov 2025), and the transition agreement blocks exporting for release. A second suit was filed by Sony Music in Jul 2026. Do not budget on Udio exports.
 - **Soundraw and Stable Audio:** instrumental/SFX only, no vocals. Soundraw is unlimited MP3 from $11.04/mo annual ($16.99 monthly) under a licence for individuals and teams under 10; Stable Audio Solo is $12/mo for 660 credits (~250 tracks ≤3 min).
 - **Mubert:** Creator $14/mo is non-commercial; monetisation requires **Pro $39/mo** (500 generations, unlimited downloads). After cancellation, tracks cannot be used for new projects; streaming and Content ID are prohibited, and payments are non-refundable.
@@ -88,7 +88,7 @@ All API rates above are per song or per minute as stated; none is converted into
 | Platform | Free tier type | What you actually get | Download? | Commercial? |
 | --- | --- | --- | --- | --- |
 | **Suno** | Free web generation | 50 credits/day; since Sep 3, 2026 no monthly downloads; 7 trial downloads total | 7 trial only | No |
-| **Mureka** | Trial only (API $10) / no free web tier | No permanent free tier | No | Paid only |
+| **Mureka** | Free web generation | 4 songs/day on free V7.5 model; listen-only, no downloads | No | Paid only |
 | **Google Flow Music** | Free web generation | Daily credit refill in app; API has no free tier | Varies | Paid plans |
 | **Soundraw** | Trial only | Preview only, no downloads | No | Paid only |
 | **Stable Audio** | No API access / no free tier | Paid plans from $12/mo | No | Paid only |
@@ -127,7 +127,7 @@ No. Since the Oct 29, 2025 UMG partnership, Udio has closed audio, video and ste
 ## Official pricing pages & sources
 
 - [Suno — Pricing](https://suno.com/pricing) — Pro $10/mo (20 downloads), Premier $30, Platinum $120; Free 50 credits/day
-- [mureka.ai](https://www.mureka.ai/?utm_source=rewardful&via=6230b0) — Official site and pricing — Pro $10/mo ~500 MP3, Premier $30/mo ~2,000; API minimum $1,000
+- [mureka.ai](https://www.mureka.ai/?utm_source=rewardful&via=6230b0) — Official site and pricing — Pro $10/mo ~500 MP3, Premier $30/mo ~2,000; Free 4 songs/day; API from $10
 - [Google Flow Music (ProducerAI)](https://producer.ai/) — Starter $8/mo ($6 annual), Plus $24, Member $64; Lyria 4
 - [Google Gemini API pricing](https://ai.google.dev/gemini-api/docs/pricing) — Lyria 3.5 $0.08/song, Lyria 4 $0.10/song, edits +$0.10
 - [Soundraw — Pricing](https://soundraw.io/pricing) — Creator $16.99/mo, $11.04/mo annual
@@ -135,7 +135,7 @@ No. Since the Oct 29, 2025 UMG partnership, Udio has closed audio, video and ste
 - [Mubert — Pricing](https://mubert.com/pricing) — Creator $14/mo (non-commercial), Pro $39/mo commercial
 - [AIVA — Pricing](https://www.aiva.ai/pricing) — Standard €11/mo, Pro €33/mo annual
 - [Udio](https://www.udio.com/) — Downloads closed since Oct 29, 2025 UMG deal
-- [Vocuno — Pricing](https://vocuno.com/pricing) — Starter $15/mo annual, Pro $49/mo ($34 annual), Studio $99/mo ($69 annual)
+- [Vocuno — Pricing](https://vocuno.com/pricing) — Starter $15/mo annual (4,000 credits), Pro $49/mo ($34 annual, 20,000 credits, WAV), Studio $99/mo ($69 annual, unlimited + 50,000 credits/mo); free signup first song free
 - [MiniMax Audio](https://www.minimax.io/audio) — Free 10k credits; Creator $17/mo (annual $13, 330k)
 
 **Last checked: Dec 21, 2026.** Figures may change; verify on the official pricing pages linked above before purchasing.

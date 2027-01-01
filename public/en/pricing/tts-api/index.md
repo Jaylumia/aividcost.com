@@ -14,7 +14,7 @@ Last checked: Dec 31, 2026 · USD · TTS & voice
 ## Cheapest TTS API comparison: per 1,000 characters and per minute
 
 - Provider (model) | Subscription entry | API per 1,000 chars | Per 1,000 Chinese chars | Per minute — English (~750 chars) | Per minute — Chinese (~240 chars) | Free tier type | Streaming | Commercial use | Card required | Free permanent?
-- **[Fish Audio](https://aividcost.com/en/tools/fish-audio/) (s2-pro)** | Plus $15/mo (annual $11; ~200 min) | $0.015 (=$15/M UTF-8 bytes) | $0.045 (3 bytes/char) | ~$0.011 | ~$0.011 (240 chars × 3 bytes) | Trial only (8,000 credits ~7 min) | Yes | Paid plans; check free licence | Paid only | No (trial credits)
+- **[Fish Audio](https://aividcost.com/en/tools/fish-audio/) (s2-pro)** | Plus $15/mo (annual $11; ~200 min) | $0.015 (=$15/M UTF-8 bytes) | $0.045 (3 bytes/char) | ~$0.011 | ~$0.011 (240 chars × 3 bytes) | Free monthly credits (8,000 credits/mo, ~7 min) | Yes | Free tier lists commercial use (confirm) | Paid only | Yes (8,000/month)
 - **[ElevenLabs](https://aividcost.com/en/tools/elevenlabs/) (Flash/Turbo · v4 Turbo · v2/v3/v4)** | Starter $6/mo (30k credits) | $0.04 (Flash/Turbo, v4 Turbo) · $0.08 (v2/v3/v4) | $0.04–$0.08 (billed per character, not bytes) | ~$0.03–$0.06 | ~$0.010–$0.019 | Free monthly credits (10k/mo, non-commercial) | Yes | From Starter ($6/mo) | No (paid billing needs card) | Yes (10k/month, non-commercial)
 - **[Cartesia](https://aividcost.com/en/tools/cartesia/) (Sonic 3.6)** | Pro $5/mo (100k credits ≈ 133 min) | ~$0.05 per 1,000 credits | ~$0.05 per 1,000 chars (no byte surcharge) | ~$0.038 | ~$0.012 | Free monthly credits (20k ≈ 27 min; non-commercial, no cloning) | Yes — Paid plans; Free non-commercialNo for FreeYes (20k/month, non-commercial)
 - **[MiniMax Audio](https://aividcost.com/en/tools/minimax-audio/) (API Turbo · HD)** | Starter $5/mo (100k credits); Creator $17/mo (annual $13, 330k) | $0.06 Turbo ($60/M) · $0.10 HD ($100/M) | $0.06–$0.10 per 1,000 chars | ~$0.045 Turbo · ~$0.075 HD | ~$0.014 · ~$0.024 | Trial only (10,000 credits ≈ 12 min HD / ~33 songs) | Yes | Paid plans/API; free-period songs marked commercial-use | No for free credits | No (one-off credits)
@@ -43,12 +43,12 @@ Free tiers are not interchangeable. We label every provider with one of five cat
 | Label | Meaning | Examples in this comparison |
 | --- | --- | --- |
 | **Free web generation** | Free generations in the web app, usually daily-limited; no free API promise | Google Flow Music, Suno (web credits); not a TTS API free tier |
-| **Free monthly credits** | A recurring monthly credit grant usable across app and/or API | ElevenLabs Free 10,000 credits/mo (non-commercial); Cartesia Free 20,000 credits (~27 min, non-commercial) |
+| **Free monthly credits** | A recurring monthly credit grant usable across app and/or API | ElevenLabs Free 10,000 credits/mo (non-commercial); Cartesia Free 20,000 credits (~27 min, non-commercial); Fish Audio Free 8,000 credits/mo (~7 min) |
 | **Free API tier** | A publicly documented free API quota that renews | None of the six TTS providers publishes a permanent free API tier as of Dec 31, 2026 — verify upcoming changes on each pricing page |
-| **Trial only** | One-off trial/signup credits or a capped demo; does not renew | Fish Audio 8,000 credits (~7 min); MiniMax Audio 10,000 credits; Murf AI 10 minutes total (no download); Speechify Studio 600 credits; Murf API $10 trial |
+| **Trial only** | One-off trial/signup credits or a capped demo; does not renew | MiniMax Audio 10,000 credits; Murf AI 10 minutes total (no download); Speechify Studio 600 credits; Murf API $10 trial |
 | **No API access** | No free API access; API is paid only | ElevenLabs beyond Free credits; Speechify Studio API not published on the pricing page |
 
-**Card requirement and permanence:** ElevenLabs and Cartesia free tiers are recurring monthly credits but are non-commercial and limited; Fish Audio, MiniMax Audio, Murf and Speechify free credits are trial pools that do not renew. Paid plans require a card. Free credits on Cartesia exclude cloning and commercial use; Murf Free cannot download; Speechify Studio is annual-billing only.
+**Card requirement and permanence:** ElevenLabs and Cartesia free tiers are recurring monthly credits but are non-commercial and limited; MiniMax Audio, Murf and Speechify free credits are trial pools that do not renew, while Fish Audio grants 8,000 credits every month. Paid plans require a card. Free credits on Cartesia exclude cloning and commercial use; Murf Free cannot download; Speechify Studio is annual-billing only.
 
 ## Which TTS API is cheapest for your use case?
 
@@ -76,7 +76,7 @@ For English, Fish Audio s2-pro at $15 per 1M UTF-8 bytes = $0.015 per 1,000 Engl
 
 #### Is there a free TTS API?
 
-None of the six providers compared here publishes a permanent free API tier as of Dec 31, 2026. Closest options: ElevenLabs Free monthly credits (10,000/mo, non-commercial), Cartesia Free monthly credits (20,000/mo ≈ 27 min, non-commercial), Fish Audio 8,000 trial credits (~7 min), MiniMax Audio 10,000 trial credits, Murf's $10 API trial and Speechify Studio's 600 trial credits.
+None of the six providers compared here publishes a permanent free API tier as of Dec 31, 2026. Closest options: ElevenLabs Free monthly credits (10,000/mo, non-commercial), Cartesia Free monthly credits (20,000/mo ≈ 27 min, non-commercial), Fish Audio Free monthly credits (8,000/mo, ~7 min), MiniMax Audio 10,000 trial credits, Murf's $10 API trial and Speechify Studio's 600 trial credits.
 
 #### Which TTS API is cheapest for Chinese?
 

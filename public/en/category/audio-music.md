@@ -10,28 +10,30 @@ checked: 2026-12-19
 AI music, vocals, voiceover, TTS and voice cloning. **20** tools in this layer.
 
 ### Vocuno — Vocuno · From $15/mo (annual)
-- Tags: Music Aggregator / Multi-model
+- Site Perk: Free signup; one free song after onboarding (one-off)
+- Tags: Music Aggregator / Multi-model / Free tier
 - Strength: Multi-model music aggregation with one subscription
-- Watch out: Starter 4,000 credits ≈160 Suno tracks; Pro $49/mo (annual $34, WAV included), Studio $99/mo (annual $69); no free tier — confirm the model list and licence terms before subscribing
-- Pricing: Starter 4,000 credits (~160 Suno tracks), annual $15/mo / Pro $49/mo (annual $34, WAV included) · Studio $99/mo (annual $69) / Monthly from $19/mo
-- Free tier: No free tier
+- Watch out: Starter 4,000 credits ≈160 Suno tracks; Pro $49/mo (annual $34, WAV included), Studio $99/mo (annual $69); free signup includes one free song after onboarding; Pro annual $34 includes 20,000 credits (~800 Suno tracks), Studio annual $69 includes unlimited creation + 50,000 credits/mo; confirm the model list and licence terms before subscribing
+- Pricing: Starter 4,000 credits (~160 Suno tracks), annual $15/mo (monthly $19) / Pro $49/mo (annual $34, 20,000 credits ~800 Suno tracks, WAV included) · Studio $99/mo (annual $69, unlimited creation + 50,000 credits/mo) / Free signup includes one free song (one-off)
+- Free tier: Free signup: 1 free song (one-off)
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/vocuno/) · [vocuno.com](https://vocuno.com/?via=partners)
 
 ### Fish Audio — Fish Audio · From $11/mo (annual)
-- Site Perk: Free: 8,000 credits (~7 min)
+- Site Perk: Free: 8,000 credits/month (~7 min; <=500 chars per run, 3 public voice slots)
 - Tags: TTS & Clone / API / Free tier
 - Strength: Voice cloning and multilingual TTS with byte-metered API
 - Watch out: Free 8k credits ≈7 minutes; Plus $15/mo (annual $11, ~200 min), Pro $100/mo (annual $75, ~1,620 min); API s2-pro bills $15 per M UTF-8 bytes (s3-pro same $15 / 1M UTF-8 bytes list price) — Chinese is 3 bytes/char, roughly 3× English cost per character; s1 retirement date: Dec 31, 2026 (s1 requests then go to s3-pro)
-- Pricing: Free: 8,000 credits (~7 min) / Plus $15/mo (annual $11, ~200 min) · Pro $100/mo (annual $75, ~1,620 min) / API s2-pro: $15 per M UTF-8 bytes (s3-pro same $15 / 1M UTF-8 bytes list price) / s1 retirement date: Dec 31, 2026 (s1 requests then go to s3-pro)
-- Free tier: Free: 8,000 credits, ~7 min
+- Pricing: Free: 8,000 credits/month (~7 min; <=500 chars per run, 3 public voice slots) / Plus $15/mo (annual $11, ~200 min) · Pro $100/mo (annual $75, ~1,620 min) · Max $999/mo (first-year annual promo ~$374.50, 25M credits) / API s2-pro: $15 per M UTF-8 bytes (s3-pro same $15 / 1M UTF-8 bytes list price) / s1 retirement date: Dec 31, 2026 (s1 requests then go to s3-pro)
+- Free tier: Free: 8,000 credits/month, ~7 min
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/fish-audio/) · [fish.audio](https://fish.audio/?fpr=2zt6ye)
 
 ### Mureka — Kunlun Tech · From $10/mo
-- Tags: Full Songs / API
+- Site Perk: Free: 4 songs/day on the free V7.5 model (listen-only, no downloads, no commercial use)
+- Tags: Full Songs / API / Free tier
 - Strength: Vocal songs and API access across languages
-- Watch out: Pro gives ~500 MP3 tracks and Premier $30/mo ~2,000; official API (platform.mureka.ai) offers a $10 trial then requires a $1,000 minimum top-up; third-party AIMLAPI V9.5 ~$0.15/run
-- Pricing: Pro $10/mo (annual $8; ~500 MP3 tracks) · Premier $30/mo (annual $24; ~2,000 tracks) / Official API (platform.mureka.ai): $10 trial, then $1,000 minimum top-up / Third-party AIMLAPI V9.5 ~$0.15/run
-- Free tier: No permanent free tier
+- Watch out: Pro gives ~500 MP3 tracks and Premier $30/mo ~2,000; Free tier: 4 songs/day on the free V7.5 model (listen-only, no downloads, no commercial use); official API (platform.mureka.ai) starts at $10 (1 concurrent request), with high-concurrency tiers from $1,000; third-party AIMLAPI V9.5 ~$0.15/run
+- Pricing: Pro $10/mo (annual $8; ~500 MP3 tracks) · Premier $30/mo (annual $24; ~2,000 tracks); latest model V9.6 / Free: 4 songs/day on the free V7.5 model (listen-only, no downloads, no commercial use) / Official API (platform.mureka.ai): from $10 (1 concurrent request); high-concurrency tiers from $1,000 / Third-party AIMLAPI V9.5 ~$0.15/run
+- Free tier: Free: 4 songs/day (V7.5, listen-only, no downloads)
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/mureka/) · [mureka.ai](https://www.mureka.ai/?utm_source=rewardful&via=6230b0)
 
 ### ElevenLabs — ElevenLabs · From $6/mo
@@ -96,11 +98,12 @@ AI music, vocals, voiceover, TTS and voice cloning. **20** tools in this layer.
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/aiva/) · [aiva.ai](https://aiva.ai)
 
 ### Udio — Udio · From $10/mo
-- Tags: Full Songs / Download limits
+- Site Perk: Free: 10 credits/day and 100/month (no rollovers), 3 full-length songs per day
+- Tags: Full Songs / Download limits / Free tier
 - Strength: High-fidelity vocal songs (downloads currently restricted)
 - Watch out: Warning: since the Oct 29, 2025 UMG tie-up, audio/video and stem downloads are closed (only one 48-hour window in Nov 2025) and the transition deal blocks exporting for release; Sony Music filed a second suit in Jul 2026
-- Pricing: Standard $10/mo · higher tiers on the official site / Audio/video and stem downloads are restricted under the UMG deal (only a short historical window)
-- Free tier: Check the site for free credits
+- Pricing: Free: 10 credits/day and 100/month (no rollovers), 3 full-length songs/day / Standard $10/mo (annual $8, 2,400 credits) · Pro $30/mo (annual $24, 6,000 credits) / Audio/video and stem downloads are restricted under the UMG deal (only a short historical window)
+- Free tier: Free: 10 credits/day, 100/month
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/udio/) · [udio.com](https://udio.com)
 
 ### MiniMax Music 2.5 / 2.6 — MiniMax · API ~$0.18/track

@@ -54,7 +54,7 @@ The Gemini API is the cheapest direct Veo 3.1 route, but it requires a developer
 | Route | Entry price | Veo 3.1 access | Best for | Free-tier label |
 | --- | --- | --- | --- | --- |
 | **[getimg.ai](https://refer.getimg.ai/zhe-li)** | Entry $15/mo (selected models); Core $35/mo (all models) | Veo 3.1, Kling, Seedance, Wan, MiniMax H3 in one credit pool | Image-first teams mixing models in a web UI | Trial only (free trial credits) |
-| **[WaveSpeedAI](https://wavespeed.ai/?ref=zhe)** | Pay-as-you-go, no subscription | Per-second API calls across Veo-class, Wan, MAGI-2 and Seedance models | Developers who want one API key and no monthly floor | No API access (paid metered API) |
+| **[WaveSpeedAI](https://wavespeed.ai/?ref=zhe)** | Pay-as-you-go, no subscription | Per-second API calls across Veo-class, Wan, MAGI-2.5 and Seedance models | Developers who want one API key and no monthly floor | No API access (paid metered API) |
 | **Google AI plans / Flow** | AI Plus $4.99/mo (200 credits); AI Pro $19.99/mo (1,000 credits) | Flow credit metering (Lite 10, Fast 20, Quality 100 credits per generation) | Existing Google subscribers; no-code shot direction | Free web generation (limited by region/plan) |
 
 Flow credit costs are not interchangeable with Gemini API $/sec. Check the live allowance in your region on Google's subscription page, and check model availability in AI Studio before production builds — Google rotates preview model access.

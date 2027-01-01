@@ -28,12 +28,12 @@ _六大分类 · 默认推荐排序（已获批联盟工具置顶）_
 - 能力标签: 按秒 API / Wan 3.0 / 免费额度
 - 擅长: 按秒 API 计费的模型聚合层，Wan 3.0 $0.045/秒起
 - 避坑: 偏 API 与开发者调用，无完整时间线剪辑
-- 定价: Wan 3.0 $0.045/秒 · MAGI-2 $0.08/秒 / Seedance 2.6 Flash $0.144/秒 · Seedance 2.6 $0.342/秒
+- 定价: Wan 3.0 $0.045/秒 · MAGI-2.5 $0.10/秒 · MAGIXX $0.027/秒 / HappyWan $0.0475/秒 · Seedance 2.6 Flash $0.072/秒 · Seedance 2.6 $0.342/秒
 - 免费额度: 免注册可用免费工具
 - 链接: [完整评测与算账](https://aividcost.com/tools/wavespeed-ai/) · [wavespeed.ai](https://wavespeed.ai/?ref=zhe)
 
 ### Pollo AI — Pollo · $15/月起
-- 官网新人: 提供免费额度
+- 官网新人: Free：每日赠送积分（540p 带水印）
 - 能力标签: 聚合站 / 短视频 / 免费额度
 - 擅长: 多模型一站式聚合，套餐档位灵活
 - 避坑: 聚合平台单价高于直购，促销价波动大；订阅积分不结转
@@ -50,12 +50,12 @@ _六大分类 · 默认推荐排序（已获批联盟工具置顶）_
 - 免费额度: 免费试用额度
 - 链接: [完整评测与算账](https://aividcost.com/tools/getimg-ai/) · [getimg.ai](https://refer.getimg.ai/zhe-li)
 
-### Creatify — Creatify · Starter $15/月起
+### Creatify — Creatify · Standard $15/月起
 - 官网新人: Free：每月 10 积分
 - 能力标签: 电商口播 / URL 转视频 / 免费额度
 - 擅长: 电商 URL 转 UGC 口播广告，15 秒广告约耗 5 积分
 - 避坑: 聚焦电商 URL 转 UGC 口播广告，不适合剧情漫剧
-- 定价: Free 10 积分/月 · Starter $15/月 · Pro $55/月 / Ultra $95/月 · Business $195/月起；15 秒广告约耗 5 积分 / 年付促销可低至 Starter $10 / Pro $27 每月
+- 定价: Free 10 积分/月 · Standard $15/月（55 积分） · Pro $55/月（280 积分） / Ultra $95/月（730 积分） · Business $195/月起（1,500–6,100 积分） / 年付促销：Standard $10 / Pro $27 / Ultra $47 / Business $136 每月；15 秒广告约耗 5 积分
 - 免费额度: Free：每月 10 积分
 - 链接: [完整评测与算账](https://aividcost.com/tools/creatify/) · [creatify.ai](https://creatify.ai/?via=zhe)
 
@@ -76,20 +76,21 @@ _六大分类 · 默认推荐排序（已获批联盟工具置顶）_
 - 链接: [完整评测与算账](https://aividcost.com/pricing) · [opus.pro](https://opus.pro/?via=zhe)
 
 ### Vocuno — Vocuno · $15/月起（年付）
-- 能力标签: 音乐聚合 / 多模型
+- 官网新人: 免费注册，完成引导后送 1 首（一次性）
+- 能力标签: 音乐聚合 / 多模型 / 免费额度
 - 擅长: 多模型音乐聚合，一次订阅调用 Suno 等
-- 避坑: Starter 4,000 积分约 160 首 Suno；Pro $49/月（年付 $34，含 WAV）、Studio $99/月（年付 $69）；无免费档，订阅前先确认模型与商用条款
-- 定价: Starter 4,000 积分（约 160 首 Suno），年付 $15/月 / Pro $49/月（年付 $34，含 WAV） · Studio $99/月（年付 $69） / 月付价 $19/月起
-- 免费额度: 无免费档
+- 避坑: Starter 4,000 积分约 160 首 Suno；Pro $49/月（年付 $34，含 WAV）、Studio $99/月（年付 $69）；免费注册完成引导送 1 首；Pro 年付 $34 含 20,000 积分（约 800 首 Suno），Studio 年付 $69 含无限创作 + 50,000 积分/月；订阅前先确认模型与商用条款
+- 定价: Starter 4,000 积分（约 160 首 Suno），年付 $15/月（月付 $19） / Pro $49/月（年付 $34，20,000 积分约 800 首，含 WAV） · Studio $99/月（年付 $69，无限创作 + 50,000 积分/月）
+- 免费额度: 免费注册，完成引导后送 1 首（一次性）
 - 链接: [完整评测与算账](https://aividcost.com/tools/vocuno/) · [vocuno.com](https://vocuno.com/?via=partners)
 
 ### Fish Audio — Fish Audio · $11/月起（年付）
-- 官网新人: Free 8,000 积分（约 7 分钟）
+- 官网新人: Free 每月 8,000 积分（约 7 分钟，单次≤500 字符，3 个公开音色位）
 - 能力标签: 配音克隆 / API / 免费额度
 - 擅长: 声音克隆与多语言 TTS，API 按字节约计费
 - 避坑: Free 8k 积分约 7 分钟；Plus $15/月（年付 $11，约 200 分钟）、Pro $100/月（年付 $75，约 1,620 分钟）；API s2-pro $15/M UTF-8 bytes（s3-pro 同价 $15 / 1M UTF-8 bytes），中文每字 3 字节，同字数约比英文贵 3 倍；s1 停用日期：2026-12-31（之后的 s1 请求自动转由 s3-pro 处理）
-- 定价: Free：8,000 积分（约 7 分钟） / Plus $15/月（年付 $11，约 200 分钟） · Pro $100/月（年付 $75，约 1,620 分钟） / API s2-pro：$15 / M UTF-8 bytes（s3-pro 同价 $15 / 1M UTF-8 bytes） / s1 停用日期：2026-12-31（之后的 s1 请求自动转由 s3-pro 处理）
-- 免费额度: Free：8,000 积分，约 7 分钟
+- 定价: Free：每月 8,000 积分（约 7 分钟，单次≤500 字符） / Plus $15/月（年付 $11，约 200 分钟） · Pro $100/月（年付 $75，约 1,620 分钟） · Max $999/月（年付首年 50% off 约 $374.50，25M 积分） / API s2-pro：$15 / M UTF-8 bytes（s3-pro 同价 $15 / 1M UTF-8 bytes） / s1 停用日期：2026-12-31（之后的 s1 请求自动转由 s3-pro 处理）
+- 免费额度: Free：每月 8,000 积分，约 7 分钟
 - 链接: [完整评测与算账](https://aividcost.com/tools/fish-audio/) · [fish.audio](https://fish.audio/?fpr=2zt6ye)
 
 ### AKOOL — AKOOL · $12/月起
@@ -111,11 +112,12 @@ _六大分类 · 默认推荐排序（已获批联盟工具置顶）_
 - 链接: [完整评测与算账](https://aividcost.com/tools/openart/) · [openart.ai](https://openart.ai/home?utm_source=tolt&utm_medium=affiliate&utm_campaign=affiliate-tolt--acq-web&via=zhe)
 
 ### Mureka — 昆仑万维 · $10/月起
-- 能力标签: 人声歌曲 / API
+- 官网新人: Free：每日 4 首（V7.5 免费模型，仅在线听，不可下载、无商用）
+- 能力标签: 人声歌曲 / V9.6 / 免费额度
 - 擅长: 人声歌曲与 API，多语言风格覆盖
-- 避坑: Pro 约 500 首 MP3、Premier $30/月约 2,000 首；官方 API（platform.mureka.ai）充 $10 试用后最低 $1,000 起充，第三方 AIMLAPI V9.5 约 $0.15/次
-- 定价: Pro $10/月（年付 $8；约 500 首 MP3） · Premier $30/月（年付 $24；约 2,000 首） / 官方 API：platform.mureka.ai，$10 试用后最低 $1,000 起充 / 第三方 AIMLAPI V9.5 约 $0.15/次
-- 免费额度: 无永久免费档
+- 避坑: Pro 约 500 首 MP3、Premier $30/月约 2,000 首；Free 每日 4 首（V7.5 免费模型，仅在线听、不可下载、无商用）；官方 API（platform.mureka.ai）$10 起充（1 并发），高并发档需 $1,000 起；第三方 AIMLAPI V9.5 约 $0.15/次
+- 定价: Pro $10/月（年付 $8；约 500 首 MP3） · Premier $30/月（年付 $24；约 2,000 首）；最新模型 V9.6 / 官方 API：platform.mureka.ai，$10 起充（1 并发；高并发档需 $1,000 起） / 第三方 AIMLAPI V9.5 约 $0.15/次
+- 免费额度: Free：每日 4 首（V7.5，仅在线听，不可下载、无商用）
 - 链接: [完整评测与算账](https://aividcost.com/tools/mureka/) · [mureka.ai](https://www.mureka.ai/?utm_source=rewardful&via=6230b0)
 
 ### 即梦 — 字节跳动 · ¥69/月起
@@ -180,13 +182,13 @@ _六大分类 · 默认推荐排序（已获批联盟工具置顶）_
 - 免费额度: 基础功能免费
 - 链接: [完整评测与算账](https://aividcost.com/tools/zhipu-qingying/) · [chatglm.cn](https://chatglm.cn)
 
-### PixVerse — 爱诗科技 · 按积分
-- 官网新人: 提供免费额度
+### PixVerse — 爱诗科技 · $10/月起
+- 官网新人: Free：每日赠送积分（540p 带水印）
 - 能力标签: V6 / CLI / 免费额度
 - 擅长: 社媒特效模板、多画幅与批量脚本
 - 避坑: 偏模板特效，长叙事与角色一致性一般
-- 定价: 订阅 + 积分，含特效模板
-- 免费额度: 免费额度
+- 定价: Standard $10/月（年付 $8，1,200 积分） · Pro $30/月（年付 $24，6,000 积分） / Premium $60/月（年付 $48，15,000 积分） · Ultra $199（划线 $249；年付 $149，25,000 积分）
+- 免费额度: Free：每日赠送积分（540p 带水印）
 - 链接: [完整评测与算账](https://aividcost.com/tools/pixverse/) · [pixverse.ai](https://pixverse.ai)
 
 ### SkyReels — 昆仑万维 · 按积分
@@ -549,11 +551,11 @@ _六大分类 · 默认推荐排序（已获批联盟工具置顶）_
 
 ### LTX Studio — Lightricks · $35/月
 - 官网新人: 一次性 800 积分（个人使用）
-- 能力标签: 分镜流水线 / LTX-2.3 / 免费额度
+- 能力标签: 分镜流水线 / LTX-2.5 / 免费额度
 - 擅长: 分镜到时间线剪辑的完整叙事流水线
 - 避坑: 学习曲线较陡，Lite 档不含商用授权
-- 定价: Lite $15（8k 积分） · Standard $35（28k） / Pro $125（110k）；Standard 起含 Kling 3.0、Seedance 2.0、Nano Banana 2
-- 免费额度: Free：800 积分，仅个人使用
+- 定价: Lite $15（年付 $12，8k 积分） · Standard $35（年付 $28，28k） / Pro $125（年付 $100，110k）；Standard 起含 Kling 3.0 Pro、Seedance 2.0、Nano Banana 2、FLUX.2 Pro；Pro 加 Veo 3.1 系列
+- 免费额度: Free：800 积分一次性（仅个人使用）
 - 链接: [完整评测与算账](https://aividcost.com/pricing) · [ltx.io](https://ltx.io)
 
 ### Morphic — Morphic · 订阅制
@@ -615,7 +617,7 @@ _六大分类 · 默认推荐排序（已获批联盟工具置顶）_
 - 能力标签: 数字人 / 翻译配音 / 免费额度
 - 擅长: 175+ 语言口型翻译与数字人口播，Pro 档支持 4K
 - 避坑: 口型翻译每分钟扣 6–10 积分，量大需 Pro 档
-- 定价: Creator $29（600 积分） · Pro $49（1,000 积分；Seedance 2.5 / Veo 3.1 / 4K 导出） / Business $149（1,500 积分，另加席位 $20）；年付送 2 个月
+- 定价: Creator $29（600 积分） · Pro $49（1,000 积分） / Business $149（1,500 积分，另加席位 $20）；年付送 2 个月 / Creator 起可用 Seedance 2.6、Veo 3.1、Kling 4.5 Preview、Muse Video 2；Pro 起支持 4K 导出
 - 免费额度: Free：每月 3 条带水印视频（单条 1 分钟）
 - 链接: [完整评测与算账](https://aividcost.com/tools/heygen/) · [heygen.com](https://heygen.com)
 
@@ -704,11 +706,12 @@ _六大分类 · 默认推荐排序（已获批联盟工具置顶）_
 - 链接: [完整评测与算账](https://aividcost.com/tools/aiva/) · [aiva.ai](https://aiva.ai)
 
 ### Udio — Udio · $10/月起
-- 能力标签: 人声歌曲 / 下载受限
+- 官网新人: Free：每日 10 积分、每月 100 积分（不结转），每天 3 首完整长度
+- 能力标签: 人声歌曲 / 下载受限 / 免费额度
 - 擅长: 高保真人声歌曲（当前下载受限）
 - 避坑: 高亮警示：2025-10-29 与 UMG 合作后关闭音视频/分轨下载（2025-11 仅开放过 48 小时窗口），过渡期协议生效且无法导出发行；2026-07 另遭 Sony Music 二次起诉
-- 定价: Standard $10/月 · Pro 等更高档位以官网为准 / 当前音频/视频与分轨下载受 UMG 协议限制（仅历史短时窗口开放）
-- 免费额度: 免费额度以官网为准
+- 定价: Standard $10/月（年付 $8，2,400 积分） · Pro $30/月（年付 $24，6,000 积分） / 当前音频/视频与分轨下载受 UMG 协议限制（仅历史短时窗口开放）
+- 免费额度: Free：每日 10 积分、每月 100 积分（不结转），每天 3 首完整长度
 - 链接: [完整评测与算账](https://aividcost.com/tools/udio/) · [udio.com](https://udio.com)
 
 ### MiniMax Music 2.5 / 2.6 — MiniMax · API ~$0.18/首

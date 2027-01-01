@@ -16,7 +16,7 @@ $15–30 / month · ≈$0.45–3 per episode · 2–4 hours per clip
 | Step | What to use | Cost |
 | --- | --- | --- |
 | Script / board | Xiaoyunque ~$5.8/mo (1,200 credits) or Daydream from ~$4.3/mo | $4.3–5.8 / mo |
-| Video | Kling AI Gold ~$8.7/mo (660 credits) | ~$8.7 / mo |
+| Video | Kling AI Standard $8.80/mo ($6.99 first month, 660 credits) | ~$8.8 / mo |
 | Voice | Built-in, or Hailuo credits | metered |
 | Edit | CapCut | free |
 
@@ -42,12 +42,12 @@ $15–30 / month · ≈$0.45–3 per episode · 2–4 hours per clip
 - Free tier: 免费：一次性 500 梦币
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [aibrm.com](https://aibrm.com)
 
-### 可灵 AI — Kuaishou · From ~$8.7/mo
+### 可灵 AI — Kuaishou · From $8.80/mo
 - Site Perk: Daily credits for non-members
 - Tags: Kling 4.5 Preview / Free tier
 - Strength: Large motion, stable long takes and native 4K realism
 - Watch out: Peak-hour queues; high-quality modes burn credits fast
-- Pricing: Gold ~$8.7 · Platinum ~$34.9 · Diamond ~$87.5 · Black Diamond ~$604 per month
+- Pricing: Standard $6.99 first month then $8.80/mo (list $10; 660 credits) · Pro $25.99 first month then $32.56/mo (list $37; 3,000 credits) · Premier $144.99 first month then $181.99/mo (list $207; 18,000 credits) · Ultra+ $432.99 first month then $544.99/mo (list $619; 57,000 credits); yearly 34% off
 - Free tier: Daily credits for non-members
 - Recent update: 12-14 Kling 4.5 Preview released
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/kling-ai/) · [klingai.com](https://klingai.com)

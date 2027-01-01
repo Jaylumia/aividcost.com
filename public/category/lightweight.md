@@ -9,12 +9,12 @@ checked: 2026-12-19
 
 低门槛的快速成片工具。共 **9** 个平台，按收录顺序排列。
 
-### Creatify — Creatify · Starter $15/月起
+### Creatify — Creatify · Standard $15/月起
 - 官网新人: Free：每月 10 积分
 - 能力标签: 电商口播 / URL 转视频 / 免费额度
 - 擅长: 电商 URL 转 UGC 口播广告，15 秒广告约耗 5 积分
 - 避坑: 聚焦电商 URL 转 UGC 口播广告，不适合剧情漫剧
-- 定价: Free 10 积分/月 · Starter $15/月 · Pro $55/月 / Ultra $95/月 · Business $195/月起；15 秒广告约耗 5 积分 / 年付促销可低至 Starter $10 / Pro $27 每月
+- 定价: Free 10 积分/月 · Standard $15/月（55 积分） · Pro $55/月（280 积分） / Ultra $95/月（730 积分） · Business $195/月起（1,500–6,100 积分） / 年付促销：Standard $10 / Pro $27 / Ultra $47 / Business $136 每月；15 秒广告约耗 5 积分
 - 免费额度: Free：每月 10 积分
 - 链接: [完整评测与算账](https://aividcost.com/tools/creatify/) · [creatify.ai](https://creatify.ai/?via=zhe)
 

@@ -48,7 +48,7 @@ Deciding between Seedance 2.6 and its subscription-first rival? [See the full Se
 | Source / channel | Rate (720p / 1080p / 4K or per second) | Checked |
 | --- | --- | --- |
 | **BytePlus ModelArk (official)** | Flagship ~$0.253 / $0.622 / $1.011 per sec (720p / 1080p / 4K); Flash ~$0.102 / $0.204 per sec | 2026-12-19 |
-| **WaveSpeedAI (API aggregator)** | Seedance 2.6 Flash $0.144/s; Seedance 2.6 $0.342/s | 2026-12-19 |
+| **WaveSpeedAI (API aggregator)** | Seedance 2.6 Flash $0.072/s; Seedance 2.6 $0.342/s | 2026-12-31 |
 | **OpenRouter** | Route listed; per-second rate not captured in the 2026-12-19 snapshot — verify at checkout | 2026-12-19 |
 | **Yotta** | Route listed; per-second rate not captured in the 2026-12-19 snapshot — verify at checkout | 2026-12-19 |
 | **Revana** | Route listed; per-second rate not captured in the 2026-12-19 snapshot — verify at checkout | 2026-12-19 |
@@ -63,7 +63,7 @@ Announced Dec 16, 2026 at the Volcengine FORCE conference; the API opened Dec 18
 
 #### How much does Seedance 2.6 cost?
 
-BytePlus official rates: flagship ~$0.253/s (720p), ~$0.622/s (1080p), ~$1.011/s (4K); 2.6 Flash ~$0.102/s (720p), ~$0.204/s (1080p); 480p removed. Flash 1080p (~$0.204/s) is cheaper than flagship 720p (~$0.253/s). WaveSpeedAI lists Flash at $0.144/s and flagship at $0.342/s. Checked 2026-12-19.
+BytePlus official rates: flagship ~$0.253/s (720p), ~$0.622/s (1080p), ~$1.011/s (4K); 2.6 Flash ~$0.102/s (720p), ~$0.204/s (1080p); 480p removed. Flash 1080p (~$0.204/s) is cheaper than flagship 720p (~$0.253/s). WaveSpeedAI lists Flash at $0.072/s and flagship at $0.342/s. Checked 2026-12-31.
 
 #### Seedance 2.6 or 2.6 Flash?
 

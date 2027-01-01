@@ -44,7 +44,7 @@ A 3-minute (180s) production at 2.5× retries is **450 billable seconds**. On Se
 
 Choosing between fal and Replicate is not the whole market. Two additional routes frequently undercut both once you remove multi-model platform overhead:
 
-- **[WaveSpeedAI](https://wavespeed.ai/?ref=zhe) (approved partner):** pay-per-second API billing across Wan 3.0, MAGI-2, Seedance 2.6 and other engines with no monthly subscription. Published examples include MAGI-2 1080p ~$0.075/s and Seedance 2.6 Flash $0.144/s / flagship $0.342/s — compare those directly with fal's Seedance 2.5 ~$0.473/s and you see why per-second routers matter.
+- **[WaveSpeedAI](https://wavespeed.ai/?ref=zhe) (approved partner):** pay-per-second API billing across Wan 3.0, MAGI-2, Seedance 2.6 and other engines with no monthly subscription. Published examples include Wan 3.0 $0.045/s, MAGI-2.5 $0.10/s and Seedance 2.6 Flash $0.072/s / flagship $0.342/s — compare those directly with fal's Seedance 2.5 ~$0.473/s and you see why per-second routers matter.
 - **Direct vendor APIs:** [BytePlus ModelArk](https://www.byteplus.com/en/product/modelark) lists Seedance 2.6 Flash ~$0.102/s (720p) and ~$0.204/s (1080p), flagship ~$0.253 / $0.622 / $1.011/s; [Alibaba Model Studio](https://www.alibabacloud.com/en/product/modelstudio) and [Kling API](https://app.klingai.com/global/dev/document-api/) publish their own unit rates. Direct access usually wins on high volume, at the cost of separate keys, quotas and regional restrictions.
 - **When fal or Replicate still wins:** one API key for 1,000+ models, managed queues, webhooks, and fast A/B testing without provisioning GPUs. For bursty custom workloads, fal's $4.50/hr H100 list (billed per second while alive) vs Replicate's $5.49/hr equivalent deserves a real timing test — a slower cheaper GPU can cost more per finished clip.
 
@@ -77,7 +77,7 @@ fal bills Seedance by generated tokens with model- and resolution-dependent rate
 
 #### What is a cheaper alternative to both fal.ai and Replicate?
 
-WaveSpeedAI offers pay-per-second API billing with no subscription (MAGI-2 1080p ~$0.075/s; Seedance 2.6 Flash $0.144/s), and direct vendor APIs such as BytePlus ModelArk list Seedance 2.6 Flash ~$0.102/s (720p). Compare those before locking a router.
+WaveSpeedAI offers pay-per-second API billing with no subscription (Wan 3.0 $0.045/s; Seedance 2.6 Flash $0.072/s), and direct vendor APIs such as BytePlus ModelArk list Seedance 2.6 Flash ~$0.102/s (720p). Compare those before locking a router.
 
 #### Do fal.ai or Replicate have a free API tier?
 
