@@ -14,6 +14,12 @@ function affCta(name) {
   if (!s || !s.affUrl) return "";
   return `<a href="${s.affUrl}" target="_blank" rel="noopener nofollow sponsored">${s.u} ↗</a>`;
 }
+/* sources 条目可用 "aff:<工具名>" 引用 data.js 的正式联盟链接，避免在指南里硬编码 */
+function affSource(name, label) {
+  const s = SITES.find(x => x.n === name);
+  if (!s || !s.affUrl) return null;
+  return `<a href="${s.affUrl}" target="_blank" rel="noopener nofollow sponsored">${label}</a>`;
+}
 const guide = (path, label) => a(`/${String(path).replace(/^\/+|\/+$/g, "")}/`, label);
 const tbl = (head, rows) => `<div class="tbl-wrap" style="overflow-x:auto;margin:8px 0 12px"><table><thead><tr>${head.map(h => `<th>${h}</th>`).join("")}</tr></thead><tbody>${rows.map(r => `<tr>${r.map((c, i) => i === 0 ? `<td><b>${c}</b></td>` : `<td>${c}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
 const ul = arr => `<ul style="margin:8px 0;padding-left:18px;line-height:1.8">${arr.map(x => `<li>${x}</li>`).join("")}</ul>`;
@@ -323,7 +329,7 @@ const GUIDES = [
     ],
     sources: [
       ["Suno — Pricing", "https://suno.com/pricing", "Pro $10/mo (20 downloads), Premier $30, Platinum $120; Free 50 credits/day"],
-      ["Mureka — Pricing", "https://www.mureka.ai/pricing", "Pro $10/mo ~500 MP3, Premier $30/mo ~2,000; API minimum $1,000"],
+      ["mureka.ai", "aff:Mureka", "Official site and pricing — Pro $10/mo ~500 MP3, Premier $30/mo ~2,000; API minimum $1,000"],
       ["Google Flow Music (ProducerAI)", "https://producer.ai/", "Starter $8/mo ($6 annual), Plus $24, Member $64; Lyria 4"],
       ["Google Gemini API pricing", "https://ai.google.dev/gemini-api/docs/pricing", "Lyria 3.5 $0.08/song, Lyria 4 $0.10/song, edits +$0.10"],
       ["Soundraw — Pricing", "https://soundraw.io/pricing", "Creator $16.99/mo, $11.04/mo annual"],
@@ -538,7 +544,7 @@ const GUIDES = [
     ],
     sources: [
       ["Suno — Pricing", "https://suno.com/pricing", "Pro $10/mo (20 downloads), Premier $30, Platinum $120; Free 50 credits/day"],
-      ["Mureka — Pricing", "https://www.mureka.ai/pricing", "Pro $10/mo (~500 MP3), Premier $30/mo (~2,000); API $1,000 minimum"],
+      ["mureka.ai", "aff:Mureka", "Official site and pricing — Pro $10/mo (~500 MP3), Premier $30/mo (~2,000); API $1,000 minimum"],
       ["Google Flow Music (ProducerAI)", "https://producer.ai/", "Starter $8/mo ($6 annual), Plus $24, Member $64; Lyria 4"],
       ["Google Gemini API pricing", "https://ai.google.dev/gemini-api/docs/pricing", "Lyria 3.5 $0.08/song, Lyria 4 $0.10/song, edits +$0.10"],
       ["Soundraw — Pricing", "https://soundraw.io/pricing", "Creator $16.99/mo or $11.04/mo annual, unlimited MP3"],
@@ -629,7 +635,7 @@ const GUIDES = [
     ],
     sources: [
       ["Udio — Official site", "https://www.udio.com/", "Plans from $10/mo; download and UMG transition status"],
-      ["Mureka — Pricing", "https://www.mureka.ai/pricing", "Pro $10/mo (~500 MP3); Premier $30/mo (~2,000)"],
+      ["mureka.ai", "aff:Mureka", "Official site and pricing — Pro $10/mo (~500 MP3); Premier $30/mo (~2,000)"],
       ["Suno — Pricing", "https://suno.com/pricing", "Pro $10/mo (20 downloads); Free 50 credits/day"],
       ["Google Flow Music (ProducerAI)", "https://producer.ai/", "Starter $8/mo ($6 annual); Lyria 4"],
       ["Google Gemini API pricing", "https://ai.google.dev/gemini-api/docs/pricing", "Lyria 3.5 $0.08/song, Lyria 4 $0.10/song; edits +$0.10"],
@@ -662,7 +668,10 @@ function tickTimeline() {
 function renderGuide(g) {
   const sections = g.sections.map(s => `<section id="${s.id}"><h2>${s.title}</h2>${s.html}</section>`).join("\n");
   const faq = `<section id="faq"><h2>FAQ</h2><div class="faq">${g.faq.map(([q, ans]) => `<details><summary>${q}</summary><p>${ans}</p></details>`).join("")}</div></section>`;
-  const sources = `<section id="sources"><h2>Official pricing pages &amp; sources</h2><ul style="margin:8px 0;padding-left:18px;line-height:1.8">${g.sources.map(([name, url, noteText]) => `<li>${a(url, name, true)} — ${noteText}</li>`).join("")}</ul>${SOURCES_FOOT}</section>`;
+  const sources = `<section id="sources"><h2>Official pricing pages &amp; sources</h2><ul style="margin:8px 0;padding-left:18px;line-height:1.8">${g.sources.map(([name, url, noteText]) => {
+    const link = url.indexOf("aff:") === 0 ? (affSource(url.slice(4), name) || a(url, name, true)) : a(url, name, true);
+    return `<li>${link} — ${noteText}</li>`;
+  }).join("")}</ul>${SOURCES_FOOT}</section>`;
   const partnerSec = g.partner && affCta(g.partner)
     ? `<section id="partner-route"><h2>Official route</h2><p><b>${g.partner}:</b> ${affCta(g.partner)} <span class="tag">Sponsored</span> — official pricing and signup, at no extra cost to you.</p></section>`
     : "";

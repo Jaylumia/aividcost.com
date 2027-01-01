@@ -110,6 +110,14 @@ _Six categories · Recommended sort (approved affiliate partners first)_
 - Free tier: Free trial available
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/openart/) · [openart.ai](https://openart.ai/home?utm_source=tolt&utm_medium=affiliate&utm_campaign=affiliate-tolt--acq-web&via=zhe)
 
+### Mureka — Kunlun Tech · From $10/mo
+- Tags: Full Songs / API
+- Strength: Vocal songs and API access across languages
+- Watch out: Pro gives ~500 MP3 tracks and Premier $30/mo ~2,000; official API (platform.mureka.ai) offers a $10 trial then requires a $1,000 minimum top-up; third-party AIMLAPI V9.5 ~$0.15/run
+- Pricing: Pro $10/mo (annual $8; ~500 MP3 tracks) · Premier $30/mo (annual $24; ~2,000 tracks) / Official API (platform.mureka.ai): $10 trial, then $1,000 minimum top-up / Third-party AIMLAPI V9.5 ~$0.15/run
+- Free tier: No permanent free tier
+- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/mureka/) · [mureka.ai](https://www.mureka.ai/?utm_source=rewardful&via=6230b0)
+
 ### Runway — Runway AI · $15/mo
 - Site Perk: Free tier: 125 credits once
 - Tags: Gen-4.5 / Aleph 2.0 / Free tier
@@ -325,14 +333,6 @@ _Six categories · Recommended sort (approved affiliate partners first)_
 - Pricing: Free: 50 credits/day (no monthly downloads since Sep 3, 2026; 7 trial downloads only) / Pro $10/mo (annual $8; 20 downloads/mo, real cost ~$0.50/track, $0.40 annual) / Premier $30/mo (60 downloads/mo) · Platinum $120/mo (120 downloads)
 - Free tier: Free: 50 credits/day, 7 trial downloads
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/suno/) · [suno.com](https://suno.com)
-
-### Mureka — Kunlun Tech · From $10/mo
-- Tags: Full Songs / API
-- Strength: Vocal songs and API access across languages
-- Watch out: Pro gives ~500 MP3 tracks and Premier $30/mo ~2,000; official API (platform.mureka.ai) offers a $10 trial then requires a $1,000 minimum top-up; third-party AIMLAPI V9.5 ~$0.15/run
-- Pricing: Pro $10/mo (annual $8; ~500 MP3 tracks) · Premier $30/mo (annual $24; ~2,000 tracks) / Official API (platform.mureka.ai): $10 trial, then $1,000 minimum top-up / Third-party AIMLAPI V9.5 ~$0.15/run
-- Free tier: No permanent free tier
-- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/mureka/) · [mureka.ai](https://mureka.ai)
 
 ### Google Flow Music — Google Labs · From $8/mo
 - Site Perk: Free: daily credit refill

@@ -39,7 +39,7 @@ Mureka sits in the "Audio & Music" layer: Batch song generation and product team
 - **Official site**: mureka.ai
 - **Last checked**: 2026-12-21
 
-[Visit official site ↗](https://mureka.ai) [Compare per-second cost →](https://aividcost.com/en/pricing)
+[mureka.ai ↗](https://www.mureka.ai/?utm_source=rewardful&via=6230b0) [Compare per-second cost →](https://aividcost.com/en/pricing)
 
 ## Same category
 

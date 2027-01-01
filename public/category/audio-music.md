@@ -26,6 +26,14 @@ AI 音乐、人声歌曲、配音与声音克隆。共 **20** 个平台，按收
 - 免费额度: Free：8,000 积分，约 7 分钟
 - 链接: [完整评测与算账](https://aividcost.com/tools/fish-audio/) · [fish.audio](https://fish.audio/?fpr=2zt6ye)
 
+### Mureka — 昆仑万维 · $10/月起
+- 能力标签: 人声歌曲 / API
+- 擅长: 人声歌曲与 API，多语言风格覆盖
+- 避坑: Pro 约 500 首 MP3、Premier $30/月约 2,000 首；官方 API（platform.mureka.ai）充 $10 试用后最低 $1,000 起充，第三方 AIMLAPI V9.5 约 $0.15/次
+- 定价: Pro $10/月（年付 $8；约 500 首 MP3） · Premier $30/月（年付 $24；约 2,000 首） / 官方 API：platform.mureka.ai，$10 试用后最低 $1,000 起充 / 第三方 AIMLAPI V9.5 约 $0.15/次
+- 免费额度: 无永久免费档
+- 链接: [完整评测与算账](https://aividcost.com/tools/mureka/) · [mureka.ai](https://www.mureka.ai/?utm_source=rewardful&via=6230b0)
+
 ### 海绵音乐 — 字节跳动 / 抖音 · 免费（商用需授权）
 - 官网新人: 网页版免费使用（商用需授权）
 - 能力标签: 人声歌曲 / 免费试用 / 免费额度
@@ -68,14 +76,6 @@ AI 音乐、人声歌曲、配音与声音克隆。共 **20** 个平台，按收
 - 定价: Free：每日 50 积分（2026-09-03 起无月度下载，仅 7 次试用下载） / Pro $10/月（年付 $8；20 次下载/月，真实下载成本约 $0.50/首、年付 $0.40/首） / Premier $30/月（60 次下载/月） · Platinum $120/月（120 次下载）
 - 免费额度: Free：每日 50 积分，7 次试用下载
 - 链接: [完整评测与算账](https://aividcost.com/tools/suno/) · [suno.com](https://suno.com)
-
-### Mureka — 昆仑万维 · $10/月起
-- 能力标签: 人声歌曲 / API
-- 擅长: 人声歌曲与 API，多语言风格覆盖
-- 避坑: Pro 约 500 首 MP3、Premier $30/月约 2,000 首；官方 API（platform.mureka.ai）充 $10 试用后最低 $1,000 起充，第三方 AIMLAPI V9.5 约 $0.15/次
-- 定价: Pro $10/月（年付 $8；约 500 首 MP3） · Premier $30/月（年付 $24；约 2,000 首） / 官方 API：platform.mureka.ai，$10 试用后最低 $1,000 起充 / 第三方 AIMLAPI V9.5 约 $0.15/次
-- 免费额度: 无永久免费档
-- 链接: [完整评测与算账](https://aividcost.com/tools/mureka/) · [mureka.ai](https://mureka.ai)
 
 ### Google Flow Music — Google Labs · $8/月起
 - 官网新人: Free 每日补积分

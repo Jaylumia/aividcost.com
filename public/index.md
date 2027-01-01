@@ -110,6 +110,14 @@ _六大分类 · 默认推荐排序（已获批联盟工具置顶）_
 - 免费额度: Free 档可试用；商用授权从 Plus 起
 - 链接: [完整评测与算账](https://aividcost.com/tools/openart/) · [openart.ai](https://openart.ai/home?utm_source=tolt&utm_medium=affiliate&utm_campaign=affiliate-tolt--acq-web&via=zhe)
 
+### Mureka — 昆仑万维 · $10/月起
+- 能力标签: 人声歌曲 / API
+- 擅长: 人声歌曲与 API，多语言风格覆盖
+- 避坑: Pro 约 500 首 MP3、Premier $30/月约 2,000 首；官方 API（platform.mureka.ai）充 $10 试用后最低 $1,000 起充，第三方 AIMLAPI V9.5 约 $0.15/次
+- 定价: Pro $10/月（年付 $8；约 500 首 MP3） · Premier $30/月（年付 $24；约 2,000 首） / 官方 API：platform.mureka.ai，$10 试用后最低 $1,000 起充 / 第三方 AIMLAPI V9.5 约 $0.15/次
+- 免费额度: 无永久免费档
+- 链接: [完整评测与算账](https://aividcost.com/tools/mureka/) · [mureka.ai](https://www.mureka.ai/?utm_source=rewardful&via=6230b0)
+
 ### 即梦 — 字节跳动 · ¥69/月起
 - 官网新人: 注册赠送积分（720P 带水印）
 - 能力标签: Seedance / 剪映打通 / 免费额度
@@ -651,14 +659,6 @@ _六大分类 · 默认推荐排序（已获批联盟工具置顶）_
 - 定价: Free：每日 50 积分（2026-09-03 起无月度下载，仅 7 次试用下载） / Pro $10/月（年付 $8；20 次下载/月，真实下载成本约 $0.50/首、年付 $0.40/首） / Premier $30/月（60 次下载/月） · Platinum $120/月（120 次下载）
 - 免费额度: Free：每日 50 积分，7 次试用下载
 - 链接: [完整评测与算账](https://aividcost.com/tools/suno/) · [suno.com](https://suno.com)
-
-### Mureka — 昆仑万维 · $10/月起
-- 能力标签: 人声歌曲 / API
-- 擅长: 人声歌曲与 API，多语言风格覆盖
-- 避坑: Pro 约 500 首 MP3、Premier $30/月约 2,000 首；官方 API（platform.mureka.ai）充 $10 试用后最低 $1,000 起充，第三方 AIMLAPI V9.5 约 $0.15/次
-- 定价: Pro $10/月（年付 $8；约 500 首 MP3） · Premier $30/月（年付 $24；约 2,000 首） / 官方 API：platform.mureka.ai，$10 试用后最低 $1,000 起充 / 第三方 AIMLAPI V9.5 约 $0.15/次
-- 免费额度: 无永久免费档
-- 链接: [完整评测与算账](https://aividcost.com/tools/mureka/) · [mureka.ai](https://mureka.ai)
 
 ### Google Flow Music — Google Labs · $8/月起
 - 官网新人: Free 每日补积分

@@ -105,7 +105,7 @@ No. Suno Free is non-commercial and limited to 7 trial downloads; commercial use
 ## Official pricing pages & sources
 
 - [Suno — Pricing](https://suno.com/pricing) — Pro $10/mo (20 downloads), Premier $30, Platinum $120; Free 50 credits/day
-- [Mureka — Pricing](https://www.mureka.ai/pricing) — Pro $10/mo (~500 MP3), Premier $30/mo (~2,000); API $1,000 minimum
+- [mureka.ai](https://www.mureka.ai/?utm_source=rewardful&via=6230b0) — Official site and pricing — Pro $10/mo (~500 MP3), Premier $30/mo (~2,000); API $1,000 minimum
 - [Google Flow Music (ProducerAI)](https://producer.ai/) — Starter $8/mo ($6 annual), Plus $24, Member $64; Lyria 4
 - [Google Gemini API pricing](https://ai.google.dev/gemini-api/docs/pricing) — Lyria 3.5 $0.08/song, Lyria 4 $0.10/song, edits +$0.10
 - [Soundraw — Pricing](https://soundraw.io/pricing) — Creator $16.99/mo or $11.04/mo annual, unlimited MP3

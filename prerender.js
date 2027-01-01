@@ -75,7 +75,7 @@ const radarHtml =
 const PINNED_ZH = (SPONSORS.zh || {}).pinned || [];
 const affActive = s => !!(s.affApproved || (s.affUrl && String(s.affUrl).trim()) || (s.a && String(s.a).trim()));
 /* 已获批联盟工具置顶顺序（1–9 位），优先级高于国内地区加权；单价最低 / 最近更新排序不受影响 */
-const AFF_ORDER = ["WaveSpeedAI", "Pollo AI", "getimg.ai", "Creatify", "Higgsfield", "OpusClip", "Vocuno", "Fish Audio", "AKOOL", "OpenArt"];
+const AFF_ORDER = ["WaveSpeedAI", "Pollo AI", "getimg.ai", "Creatify", "Higgsfield", "OpusClip", "Vocuno", "Fish Audio", "AKOOL", "OpenArt", "Mureka"];
 const affRank = s => affActive(s) ? (AFF_ORDER.indexOf(s.n) >= 0 ? AFF_ORDER.indexOf(s.n) + 1 : 99) : 100;
 function pinFirst(list, pins) {
   return list.map((s, i) => ({ s, i })).sort((a, b) => {

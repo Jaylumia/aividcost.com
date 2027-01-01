@@ -127,7 +127,7 @@ No. Since the Oct 29, 2025 UMG partnership, Udio has closed audio, video and ste
 ## Official pricing pages & sources
 
 - [Suno — Pricing](https://suno.com/pricing) — Pro $10/mo (20 downloads), Premier $30, Platinum $120; Free 50 credits/day
-- [Mureka — Pricing](https://www.mureka.ai/pricing) — Pro $10/mo ~500 MP3, Premier $30/mo ~2,000; API minimum $1,000
+- [mureka.ai](https://www.mureka.ai/?utm_source=rewardful&via=6230b0) — Official site and pricing — Pro $10/mo ~500 MP3, Premier $30/mo ~2,000; API minimum $1,000
 - [Google Flow Music (ProducerAI)](https://producer.ai/) — Starter $8/mo ($6 annual), Plus $24, Member $64; Lyria 4
 - [Google Gemini API pricing](https://ai.google.dev/gemini-api/docs/pricing) — Lyria 3.5 $0.08/song, Lyria 4 $0.10/song, edits +$0.10
 - [Soundraw — Pricing](https://soundraw.io/pricing) — Creator $16.99/mo, $11.04/mo annual

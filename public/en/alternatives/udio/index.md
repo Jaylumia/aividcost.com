@@ -95,7 +95,7 @@ That depends on the terms in force when you generated it and on Udio's transitio
 ## Official pricing pages & sources
 
 - [Udio — Official site](https://www.udio.com/) — Plans from $10/mo; download and UMG transition status
-- [Mureka — Pricing](https://www.mureka.ai/pricing) — Pro $10/mo (~500 MP3); Premier $30/mo (~2,000)
+- [mureka.ai](https://www.mureka.ai/?utm_source=rewardful&via=6230b0) — Official site and pricing — Pro $10/mo (~500 MP3); Premier $30/mo (~2,000)
 - [Suno — Pricing](https://suno.com/pricing) — Pro $10/mo (20 downloads); Free 50 credits/day
 - [Google Flow Music (ProducerAI)](https://producer.ai/) — Starter $8/mo ($6 annual); Lyria 4
 - [Google Gemini API pricing](https://ai.google.dev/gemini-api/docs/pricing) — Lyria 3.5 $0.08/song, Lyria 4 $0.10/song; edits +$0.10

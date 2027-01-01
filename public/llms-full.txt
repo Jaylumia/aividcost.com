@@ -237,6 +237,14 @@ AI 音乐、人声歌曲、配音与声音克隆。共 **20** 个平台，按收
 - 免费额度: Free：8,000 积分，约 7 分钟
 - 链接: [完整评测与算账](https://aividcost.com/tools/fish-audio/) · [fish.audio](https://fish.audio/?fpr=2zt6ye)
 
+### Mureka — 昆仑万维 · $10/月起
+- 能力标签: 人声歌曲 / API
+- 擅长: 人声歌曲与 API，多语言风格覆盖
+- 避坑: Pro 约 500 首 MP3、Premier $30/月约 2,000 首；官方 API（platform.mureka.ai）充 $10 试用后最低 $1,000 起充，第三方 AIMLAPI V9.5 约 $0.15/次
+- 定价: Pro $10/月（年付 $8；约 500 首 MP3） · Premier $30/月（年付 $24；约 2,000 首） / 官方 API：platform.mureka.ai，$10 试用后最低 $1,000 起充 / 第三方 AIMLAPI V9.5 约 $0.15/次
+- 免费额度: 无永久免费档
+- 链接: [完整评测与算账](https://aividcost.com/tools/mureka/) · [mureka.ai](https://www.mureka.ai/?utm_source=rewardful&via=6230b0)
+
 ### 海绵音乐 — 字节跳动 / 抖音 · 免费（商用需授权）
 - 官网新人: 网页版免费使用（商用需授权）
 - 能力标签: 人声歌曲 / 免费试用 / 免费额度
@@ -279,14 +287,6 @@ AI 音乐、人声歌曲、配音与声音克隆。共 **20** 个平台，按收
 - 定价: Free：每日 50 积分（2026-09-03 起无月度下载，仅 7 次试用下载） / Pro $10/月（年付 $8；20 次下载/月，真实下载成本约 $0.50/首、年付 $0.40/首） / Premier $30/月（60 次下载/月） · Platinum $120/月（120 次下载）
 - 免费额度: Free：每日 50 积分，7 次试用下载
 - 链接: [完整评测与算账](https://aividcost.com/tools/suno/) · [suno.com](https://suno.com)
-
-### Mureka — 昆仑万维 · $10/月起
-- 能力标签: 人声歌曲 / API
-- 擅长: 人声歌曲与 API，多语言风格覆盖
-- 避坑: Pro 约 500 首 MP3、Premier $30/月约 2,000 首；官方 API（platform.mureka.ai）充 $10 试用后最低 $1,000 起充，第三方 AIMLAPI V9.5 约 $0.15/次
-- 定价: Pro $10/月（年付 $8；约 500 首 MP3） · Premier $30/月（年付 $24；约 2,000 首） / 官方 API：platform.mureka.ai，$10 试用后最低 $1,000 起充 / 第三方 AIMLAPI V9.5 约 $0.15/次
-- 免费额度: 无永久免费档
-- 链接: [完整评测与算账](https://aividcost.com/tools/mureka/) · [mureka.ai](https://mureka.ai)
 
 ### Google Flow Music — Google Labs · $8/月起
 - 官网新人: Free 每日补积分
@@ -1662,7 +1662,7 @@ No. Suno Free is non-commercial and limited to 7 trial downloads; commercial use
 ## Official pricing pages & sources
 
 - [Suno — Pricing](https://suno.com/pricing) — Pro $10/mo (20 downloads), Premier $30, Platinum $120; Free 50 credits/day
-- [Mureka — Pricing](https://www.mureka.ai/pricing) — Pro $10/mo (~500 MP3), Premier $30/mo (~2,000); API $1,000 minimum
+- [mureka.ai](https://www.mureka.ai/?utm_source=rewardful&via=6230b0) — Official site and pricing — Pro $10/mo (~500 MP3), Premier $30/mo (~2,000); API $1,000 minimum
 - [Google Flow Music (ProducerAI)](https://producer.ai/) — Starter $8/mo ($6 annual), Plus $24, Member $64; Lyria 4
 - [Google Gemini API pricing](https://ai.google.dev/gemini-api/docs/pricing) — Lyria 3.5 $0.08/song, Lyria 4 $0.10/song, edits +$0.10
 - [Soundraw — Pricing](https://soundraw.io/pricing) — Creator $16.99/mo or $11.04/mo annual, unlimited MP3
@@ -1797,7 +1797,7 @@ That depends on the terms in force when you generated it and on Udio's transitio
 ## Official pricing pages & sources
 
 - [Udio — Official site](https://www.udio.com/) — Plans from $10/mo; download and UMG transition status
-- [Mureka — Pricing](https://www.mureka.ai/pricing) — Pro $10/mo (~500 MP3); Premier $30/mo (~2,000)
+- [mureka.ai](https://www.mureka.ai/?utm_source=rewardful&via=6230b0) — Official site and pricing — Pro $10/mo (~500 MP3); Premier $30/mo (~2,000)
 - [Suno — Pricing](https://suno.com/pricing) — Pro $10/mo (20 downloads); Free 50 credits/day
 - [Google Flow Music (ProducerAI)](https://producer.ai/) — Starter $8/mo ($6 annual); Lyria 4
 - [Google Gemini API pricing](https://ai.google.dev/gemini-api/docs/pricing) — Lyria 3.5 $0.08/song, Lyria 4 $0.10/song; edits +$0.10
@@ -2017,6 +2017,14 @@ AI music, vocals, voiceover, TTS and voice cloning. **20** tools in this layer.
 - Free tier: Free: 8,000 credits, ~7 min
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/fish-audio/) · [fish.audio](https://fish.audio/?fpr=2zt6ye)
 
+### Mureka — Kunlun Tech · From $10/mo
+- Tags: Full Songs / API
+- Strength: Vocal songs and API access across languages
+- Watch out: Pro gives ~500 MP3 tracks and Premier $30/mo ~2,000; official API (platform.mureka.ai) offers a $10 trial then requires a $1,000 minimum top-up; third-party AIMLAPI V9.5 ~$0.15/run
+- Pricing: Pro $10/mo (annual $8; ~500 MP3 tracks) · Premier $30/mo (annual $24; ~2,000 tracks) / Official API (platform.mureka.ai): $10 trial, then $1,000 minimum top-up / Third-party AIMLAPI V9.5 ~$0.15/run
+- Free tier: No permanent free tier
+- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/mureka/) · [mureka.ai](https://www.mureka.ai/?utm_source=rewardful&via=6230b0)
+
 ### ElevenLabs — ElevenLabs · From $6/mo
 - Site Perk: 10,000 credits per month (non-commercial)
 - Tags: Free tier
@@ -2034,14 +2042,6 @@ AI music, vocals, voiceover, TTS and voice cloning. **20** tools in this layer.
 - Pricing: Free: 50 credits/day (no monthly downloads since Sep 3, 2026; 7 trial downloads only) / Pro $10/mo (annual $8; 20 downloads/mo, real cost ~$0.50/track, $0.40 annual) / Premier $30/mo (60 downloads/mo) · Platinum $120/mo (120 downloads)
 - Free tier: Free: 50 credits/day, 7 trial downloads
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/suno/) · [suno.com](https://suno.com)
-
-### Mureka — Kunlun Tech · From $10/mo
-- Tags: Full Songs / API
-- Strength: Vocal songs and API access across languages
-- Watch out: Pro gives ~500 MP3 tracks and Premier $30/mo ~2,000; official API (platform.mureka.ai) offers a $10 trial then requires a $1,000 minimum top-up; third-party AIMLAPI V9.5 ~$0.15/run
-- Pricing: Pro $10/mo (annual $8; ~500 MP3 tracks) · Premier $30/mo (annual $24; ~2,000 tracks) / Official API (platform.mureka.ai): $10 trial, then $1,000 minimum top-up / Third-party AIMLAPI V9.5 ~$0.15/run
-- Free tier: No permanent free tier
-- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/mureka/) · [mureka.ai](https://mureka.ai)
 
 ### Google Flow Music — Google Labs · From $8/mo
 - Site Perk: Free: daily credit refill
@@ -3404,6 +3404,14 @@ _Six categories · Recommended sort (approved affiliate partners first)_
 - Free tier: Free trial available
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/openart/) · [openart.ai](https://openart.ai/home?utm_source=tolt&utm_medium=affiliate&utm_campaign=affiliate-tolt--acq-web&via=zhe)
 
+### Mureka — Kunlun Tech · From $10/mo
+- Tags: Full Songs / API
+- Strength: Vocal songs and API access across languages
+- Watch out: Pro gives ~500 MP3 tracks and Premier $30/mo ~2,000; official API (platform.mureka.ai) offers a $10 trial then requires a $1,000 minimum top-up; third-party AIMLAPI V9.5 ~$0.15/run
+- Pricing: Pro $10/mo (annual $8; ~500 MP3 tracks) · Premier $30/mo (annual $24; ~2,000 tracks) / Official API (platform.mureka.ai): $10 trial, then $1,000 minimum top-up / Third-party AIMLAPI V9.5 ~$0.15/run
+- Free tier: No permanent free tier
+- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/mureka/) · [mureka.ai](https://www.mureka.ai/?utm_source=rewardful&via=6230b0)
+
 ### Runway — Runway AI · $15/mo
 - Site Perk: Free tier: 125 credits once
 - Tags: Gen-4.5 / Aleph 2.0 / Free tier
@@ -3619,14 +3627,6 @@ _Six categories · Recommended sort (approved affiliate partners first)_
 - Pricing: Free: 50 credits/day (no monthly downloads since Sep 3, 2026; 7 trial downloads only) / Pro $10/mo (annual $8; 20 downloads/mo, real cost ~$0.50/track, $0.40 annual) / Premier $30/mo (60 downloads/mo) · Platinum $120/mo (120 downloads)
 - Free tier: Free: 50 credits/day, 7 trial downloads
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/suno/) · [suno.com](https://suno.com)
-
-### Mureka — Kunlun Tech · From $10/mo
-- Tags: Full Songs / API
-- Strength: Vocal songs and API access across languages
-- Watch out: Pro gives ~500 MP3 tracks and Premier $30/mo ~2,000; official API (platform.mureka.ai) offers a $10 trial then requires a $1,000 minimum top-up; third-party AIMLAPI V9.5 ~$0.15/run
-- Pricing: Pro $10/mo (annual $8; ~500 MP3 tracks) · Premier $30/mo (annual $24; ~2,000 tracks) / Official API (platform.mureka.ai): $10 trial, then $1,000 minimum top-up / Third-party AIMLAPI V9.5 ~$0.15/run
-- Free tier: No permanent free tier
-- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/mureka/) · [mureka.ai](https://mureka.ai)
 
 ### Google Flow Music — Google Labs · From $8/mo
 - Site Perk: Free: daily credit refill
@@ -4384,7 +4384,7 @@ No. Since the Oct 29, 2025 UMG partnership, Udio has closed audio, video and ste
 ## Official pricing pages & sources
 
 - [Suno — Pricing](https://suno.com/pricing) — Pro $10/mo (20 downloads), Premier $30, Platinum $120; Free 50 credits/day
-- [Mureka — Pricing](https://www.mureka.ai/pricing) — Pro $10/mo ~500 MP3, Premier $30/mo ~2,000; API minimum $1,000
+- [mureka.ai](https://www.mureka.ai/?utm_source=rewardful&via=6230b0) — Official site and pricing — Pro $10/mo ~500 MP3, Premier $30/mo ~2,000; API minimum $1,000
 - [Google Flow Music (ProducerAI)](https://producer.ai/) — Starter $8/mo ($6 annual), Plus $24, Member $64; Lyria 4
 - [Google Gemini API pricing](https://ai.google.dev/gemini-api/docs/pricing) — Lyria 3.5 $0.08/song, Lyria 4 $0.10/song, edits +$0.10
 - [Soundraw — Pricing](https://soundraw.io/pricing) — Creator $16.99/mo, $11.04/mo annual
@@ -6885,7 +6885,7 @@ Mureka sits in the "Audio & Music" layer: Batch song generation and product team
 - **Official site**: mureka.ai
 - **Last checked**: 2026-12-21
 
-[Visit official site ↗](https://mureka.ai) [Compare per-second cost →](https://aividcost.com/en/pricing)
+[mureka.ai ↗](https://www.mureka.ai/?utm_source=rewardful&via=6230b0) [Compare per-second cost →](https://aividcost.com/en/pricing)
 
 ## Same category
 
@@ -8909,6 +8909,14 @@ _六大分类 · 默认推荐排序（已获批联盟工具置顶）_
 - 免费额度: Free 档可试用；商用授权从 Plus 起
 - 链接: [完整评测与算账](https://aividcost.com/tools/openart/) · [openart.ai](https://openart.ai/home?utm_source=tolt&utm_medium=affiliate&utm_campaign=affiliate-tolt--acq-web&via=zhe)
 
+### Mureka — 昆仑万维 · $10/月起
+- 能力标签: 人声歌曲 / API
+- 擅长: 人声歌曲与 API，多语言风格覆盖
+- 避坑: Pro 约 500 首 MP3、Premier $30/月约 2,000 首；官方 API（platform.mureka.ai）充 $10 试用后最低 $1,000 起充，第三方 AIMLAPI V9.5 约 $0.15/次
+- 定价: Pro $10/月（年付 $8；约 500 首 MP3） · Premier $30/月（年付 $24；约 2,000 首） / 官方 API：platform.mureka.ai，$10 试用后最低 $1,000 起充 / 第三方 AIMLAPI V9.5 约 $0.15/次
+- 免费额度: 无永久免费档
+- 链接: [完整评测与算账](https://aividcost.com/tools/mureka/) · [mureka.ai](https://www.mureka.ai/?utm_source=rewardful&via=6230b0)
+
 ### 即梦 — 字节跳动 · ¥69/月起
 - 官网新人: 注册赠送积分（720P 带水印）
 - 能力标签: Seedance / 剪映打通 / 免费额度
@@ -9450,14 +9458,6 @@ _六大分类 · 默认推荐排序（已获批联盟工具置顶）_
 - 定价: Free：每日 50 积分（2026-09-03 起无月度下载，仅 7 次试用下载） / Pro $10/月（年付 $8；20 次下载/月，真实下载成本约 $0.50/首、年付 $0.40/首） / Premier $30/月（60 次下载/月） · Platinum $120/月（120 次下载）
 - 免费额度: Free：每日 50 积分，7 次试用下载
 - 链接: [完整评测与算账](https://aividcost.com/tools/suno/) · [suno.com](https://suno.com)
-
-### Mureka — 昆仑万维 · $10/月起
-- 能力标签: 人声歌曲 / API
-- 擅长: 人声歌曲与 API，多语言风格覆盖
-- 避坑: Pro 约 500 首 MP3、Premier $30/月约 2,000 首；官方 API（platform.mureka.ai）充 $10 试用后最低 $1,000 起充，第三方 AIMLAPI V9.5 约 $0.15/次
-- 定价: Pro $10/月（年付 $8；约 500 首 MP3） · Premier $30/月（年付 $24；约 2,000 首） / 官方 API：platform.mureka.ai，$10 试用后最低 $1,000 起充 / 第三方 AIMLAPI V9.5 约 $0.15/次
-- 免费额度: 无永久免费档
-- 链接: [完整评测与算账](https://aividcost.com/tools/mureka/) · [mureka.ai](https://mureka.ai)
 
 ### Google Flow Music — Google Labs · $8/月起
 - 官网新人: Free 每日补积分
@@ -12024,7 +12024,7 @@ Mureka 属于「AI 音频与音乐」一类，适合：批量歌曲生成、需�
 - **官网**: mureka.ai
 - **最后核对**: 2026-12-21
 
-[访问官网 ↗](https://mureka.ai) [看单价对照 →](https://aividcost.com/pricing)
+[mureka.ai ↗](https://www.mureka.ai/?utm_source=rewardful&via=6230b0) [看单价对照 →](https://aividcost.com/pricing)
 
 ## 同类对比
 

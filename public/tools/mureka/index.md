@@ -39,7 +39,7 @@ Mureka 属于「AI 音频与音乐」一类，适合：批量歌曲生成、需�
 - **官网**: mureka.ai
 - **最后核对**: 2026-12-21
 
-[访问官网 ↗](https://mureka.ai) [看单价对照 →](https://aividcost.com/pricing)
+[mureka.ai ↗](https://www.mureka.ai/?utm_source=rewardful&via=6230b0) [看单价对照 →](https://aividcost.com/pricing)
 
 ## 同类对比
 
