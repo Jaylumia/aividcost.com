@@ -50,7 +50,7 @@ function costRows(rates) {
 }
 const BILL_HEAD = ["Tier / route", "$/sec", "10s (1× / 2.5×)", "30s (1× / 2.5×)", "3-min (1× / 2.5×)", "Billing basis"];
 
-const SOURCES_FOOT = `<p style="margin-top:10px"><b>Last checked: ${CHECKED}.</b> API rates and subscription limits change without notice; confirm the live numbers on the official pricing pages listed above before committing budget.</p>`;
+const sourcesFoot = (checked) => `<p style="margin-top:10px"><b>Last checked: ${checked || CHECKED}.</b> API rates and subscription limits change without notice; confirm the live numbers on the official pricing pages listed above before committing budget.</p>`;
 
 const GUIDES = [
   /* ------------------------------------------------------------------ 1. Veo 3.1 pricing */
@@ -608,22 +608,248 @@ const GUIDES = [
       ["en/alternatives/higgsfield/", "Higgsfield alternatives"],
       ["en/pricing", "Full AI video pricing table"]
     ]
+  },
+  /* ------------------------------------------------------------------ 7. HappyWan pricing */
+  {
+    key: "happywan-pricing",
+    path: "en/guides/happywan-pricing/index.html",
+    crumb: "HappyWan pricing",
+    crumbUrl: DOM + "/en/#guides",
+    checked: "Jan 1, 2027",
+    iso: "2027-01-01",
+    title: "HappyWan API Pricing: Standard vs Prime $/s | aividcost",
+    desc: "HappyWan pricing (Jan 1, 2027): Singapore Standard $0.05/$0.10/$0.20 per second, Prime $0.068/$0.14/$0.28; 5s-45s bills, input video and router rates.",
+    h1: "HappyWan API Pricing (2027): Standard vs Prime Cost per Second",
+    lead: `<b>Direct answer (Last checked: Jan 1, 2027):</b> HappyWan is Alibaba Cloud's hosted video API on Model Studio (Singapore). The <b>Standard</b> edition bills <b>$0.05/s at 480p, $0.10/s at 720p and $0.20/s at 1080p</b>; the <b>Prime</b> edition bills <b>$0.068/s, $0.14/s and $0.28/s</b>. Prime buys priority capacity and up to <b>45-second, 24fps</b> single takes. Input video is billed on both editions, and the Prime 1080p input rate is <b>$0.168/s</b> — below Standard's $0.20/s — so a long reference clip can make Prime the cheaper route. Official source: ${a("https://www.alibabacloud.com/help/en/model-studio/models", "Alibaba Cloud Model Studio model pricing", true)}.`,
+    sections: [
+      {
+        id: "rates",
+        title: "Singapore API rates: Standard vs Prime (USD per second)",
+        html: tbl(
+          ["Edition", "480p", "720p", "1080p", "Max take", "Billing basis"],
+          [
+            ["HappyWan Standard", "$0.05/s", "$0.10/s", "$0.20/s", "45s at 24fps", "Output seconds; input video billed separately"],
+            ["HappyWan Prime", "$0.068/s", "$0.14/s", "$0.28/s", "45s at 24fps", "Priority capacity; lower 1080p input rate"]
+          ], 920) +
+          note(`Prime is <b>36% more</b> than Standard on 480p output, <b>40% more</b> on 720p and <b>40% more</b> on 1080p. There is no 720p surcharge hidden inside a 1080p request — pick the resolution explicitly. Rates above are the Singapore region list prices checked Jan 1, 2027; US East and Beijing regions publish separate regional rates, so confirm the live number in the Model Studio console before budgeting.`)
+      },
+      {
+        id: "real-bills",
+        title: "What 5s, 10s, 30s and 45s HappyWan clips actually cost",
+        html: `<p>HappyWan bills by output second, so a clip's cost is simply rate × duration. The table below gives the 1× ideal bill and the realistic <b>2.5× retry</b> bill for the four durations teams actually request. Only output seconds are counted here — see the input-video section for edit/extend jobs.</p>` +
+          tbl(
+            ["Duration", "Std 480p (1× / 2.5×)", "Std 720p (1× / 2.5×)", "Std 1080p (1× / 2.5×)", "Prime 1080p (1× / 2.5×)"],
+            [
+              ["5s", "$0.25 / $0.63", "$0.50 / $1.25", "$1.00 / $2.50", "$1.40 / $3.50"],
+              ["10s", "$0.50 / $1.25", "$1.00 / $2.50", "$2.00 / $5.00", "$2.80 / $7.00"],
+              ["30s", "$1.50 / $3.75", "$3.00 / $7.50", "$6.00 / $15.00", "$8.40 / $21.00"],
+              ["45s (max take)", "$2.25 / $5.63", "$4.50 / $11.25", "$9.00 / $22.50", "$12.60 / $31.50"]
+            ], 1080) +
+          note(`A 45-second 1080p Standard take is <b>$9.00</b> ideal and <b>$22.50</b> at 2.5× retries. Compare that with ${guide("en/tools/tongyi-wanxiang", "Wan 3.0")} (30s ceiling) before stitching clips: one 45s HappyWan take avoids the seam and the extra billed seconds of a 30s + 15s two-take edit.`)
+      },
+      {
+        id: "input-billing",
+        title: "Input-video billing: when Prime is actually cheaper",
+        html: `<p>This is the non-obvious part of HappyWan pricing. On edit and extend jobs the <b>input video is billed per second</b> at the same resolution rate as output on Standard. Prime uses a lower 1080p input rate of <b>$0.168/s</b>, while its 1080p output rate is $0.28/s. Standard charges $0.20/s for both input and output at 1080p.</p>` +
+          tbl(
+            ["1080p job", "Standard", "Prime", "Cheaper"],
+            [
+              ["5s output, no input", "5 × $0.20 = $1.00", "5 × $0.28 = $1.40", "Standard by $0.40"],
+              ["15s input + 5s output", "20 × $0.20 = $4.00", "15 × $0.168 + 5 × $0.28 = $3.92", "Prime by $0.08"],
+              ["20s input + 5s output", "25 × $0.20 = $5.00", "20 × $0.168 + 5 × $0.28 = $4.76", "Prime by $0.24"],
+              ["30s input + 5s output", "35 × $0.20 = $7.00", "30 × $0.168 + 5 × $0.28 = $6.44", "Prime by $0.56"]
+            ], 940) +
+          note(`<b>The crossover is 12.5 seconds of 1080p reference video when extending by 5 seconds.</b> Solve 0.168I + 5 × 0.28 &lt; 0.20(I + 5): the inequality holds for I &gt; 12.5s. If your reference clip is at least 15s and you only extend by 5s, Prime wins despite its higher output rate. Shortening the reference or extending longer flips the result back to Standard — run the arithmetic on your own durations.`)
+      },
+      {
+        id: "routes",
+        title: "Direct API vs aggregator routing (WaveSpeedAI, getimg.ai)",
+        html: `<p>The direct Model Studio API is the reference price, but it needs a cloud account, a key and code. If you want one balance across HappyWan, Wan 3.0, Seedance and Kling, these approved partners (affiliate links) expose multi-model routes:</p>` +
+          tbl(
+            ["Route", "Published rate", "What you get", "Free-tier label"],
+            [
+              [`${aff("WaveSpeedAI", "WaveSpeedAI")}`, "HappyWan $0.0475/s; Wan 3.0 $0.045/s; Seedance 2.6 Flash $0.072/s", "Pay-per-second API across Wan-family, MAGI and Seedance models; no subscription", "No API access (paid metered API); free tools without sign-up"],
+              [`${aff("getimg.ai", "getimg.ai")}`, "Entry $15/mo (selected models); Core $35/mo (all models)", "Web workbench with Veo 3.1, Kling, Seedance, Wan and MiniMax H3 in one credit pool", "Trial only (free trial credits)"],
+              ["Alibaba Cloud Model Studio (direct)", "Standard $0.05 / $0.10 / $0.20 per second", "Official HappyWan endpoint, 45s / 24fps, regional rate cards, 30s of free generation for 90 days on new accounts", "Trial only (one-off free seconds)"]
+            ], 1050) +
+          note(`WaveSpeedAI's published HappyWan route is $0.0475/s, marginally below the direct Standard 480p rate of $0.05/s, but its rate card does not restate the resolution tier — confirm the live tier in its console before treating it as a like-for-like discount. Aggregator web studios add a subscription or credit markup over raw per-second API pricing; the trade-off is a UI and one bill rather than a lower unit rate.`)
+      },
+      {
+        id: "free",
+        title: "Free tiers and API availability",
+        html: FREE_LEGEND + tbl(["Provider", "Free-tier label", "What you actually get", "Commercial use"], [
+          ["Alibaba Cloud Model Studio (HappyWan)", "Trial only", "30 seconds of free generation valid 90 days for new accounts; after that every output second is billed", "Paid API calls; confirm output terms"],
+          ["WaveSpeedAI", "No API access", "Paid per-second API with no recurring free credit pool; some free browser tools without sign-up", "Paid usage"],
+          ["getimg.ai", "Trial only", "Free trial credits to test the web workbench", "Paid plans"],
+          ["Alibaba Cloud (China region)", "Trial only", "Separate CNY regional rate card; free quota follows the regional console", "Paid usage / regional terms"]
+        ])
+      },
+      {
+        id: "pick",
+        title: "When HappyWan is (and is not) the right pick",
+        html: ul([
+          `<b>Pick Standard 480p ($0.05/s) for drafts and high-volume batch tests.</b> A 45s take is $2.25; ten losing concepts at 2.5× retries still cost under $6.`,
+          `<b>Pick Standard 1080p ($0.20/s) for shipping 45s masters.</b> It is the lowest 1080p rate with the full 45s / 24fps ceiling, and $9.00 for one ideal 45s take.`,
+          `<b>Pick Prime when you extend long 1080p references.</b> The $0.168/s input rate beats Standard's $0.20/s once the reference exceeds 12.5s for a 5s extension.`,
+          `<b>Do not pick HappyWan for a no-code editor or a timeline.</b> It is an API; for a web UI compare ${guide("en/alternatives/canva-video", "Canva video alternatives")} or a multi-model studio such as ${aff("getimg.ai", "getimg.ai")}.`,
+          `<b>Do not pick HappyWan for open-weights or on-prem inference.</b> It is a hosted API. If you need deployable weights or private deployment, see the ${guide("en/tools/tongyi-wanxiang", "Wan 3.0 &amp; HappyWan tool profile")} and confirm the licensing directly.`,
+          `<b>Do not compare a Flow-style credit allowance with a $/s rate.</b> Subscription credits and per-second API calls are different units; convert one to the other before drawing a conclusion.`
+        ])
+      }
+    ],
+    faq: [
+      ["How much does the HappyWan API cost per second?", "On Alibaba Cloud Model Studio in Singapore (checked Jan 1, 2027): Standard is $0.05/s at 480p, $0.10/s at 720p and $0.20/s at 1080p; Prime is $0.068/s, $0.14/s and $0.28/s. US East and Beijing publish separate regional rates."],
+      ["How much does a 45-second HappyWan video cost?", "At the 45s maximum take: Standard 480p $2.25, 720p $4.50, 1080p $9.00; Prime 1080p $12.60. Multiply by 2.5 for a realistic retry budget — $22.50 on Standard 1080p."],
+      ["Is HappyWan Prime cheaper than Standard?", "Not for plain generation: Prime is 36–40% more per output second. It becomes cheaper on 1080p edit/extend jobs because its input-video rate is $0.168/s versus Standard's $0.20/s. For a 5s extension the crossover is 12.5s of reference video; at 15s input Prime costs $3.92 versus $4.00 on Standard."],
+      ["Is input video billed on HappyWan?", "Yes. On edit and extension jobs the input video is billed per second at the output resolution rate. Standard 1080p charges $0.20/s for both; Prime 1080p charges $0.168/s for input and $0.28/s for output. Audio and image references are handled separately from video input."],
+      ["How long can a single HappyWan generation be?", "Up to 45 seconds at 24fps on the Prime edition, which is the main reason to choose HappyWan over Wan 3.0's 30s ceiling. Longer deliverables need multiple takes stitched together."],
+      ["Is there a free tier or free API for HappyWan?", "No permanent free API tier. New Model Studio accounts get 30 seconds of free generation valid for 90 days (Trial only), after which every output second is billed. WaveSpeedAI and getimg.ai offer metered or trial access through their own routes."],
+      ["Is HappyWan cheaper through WaveSpeedAI?", "For raw per-second calls WaveSpeedAI publishes HappyWan at $0.0475/s, slightly below the direct Standard 480p rate of $0.05/s, but the tier is not restated on its rate card. Ask for the live resolution tier in the console before assuming a like-for-like saving; subscription-based studios generally add a markup."],
+      ["Does HappyWan have open weights or a public video API for no-code teams?", "It is a hosted API on Alibaba Cloud Model Studio, not an open-weights download. There is a public developer API, but no no-code timeline editor; for that, use a web studio or a template-based tool and compare the Canva video alternatives guide."]
+    ],
+    sources: [
+      ["Alibaba Cloud Model Studio model pricing", "https://www.alibabacloud.com/help/en/model-studio/models", "HappyWan Standard / Prime per-second rates, 45s / 24fps ceiling, input-video billing and regional rate cards"],
+      ["Wan 3.0 & HappyWan tool profile", "https://aividcost.com/en/tools/tongyi-wanxiang/", "Model comparison, 30s vs 45s ceiling and Singapore standard rates"],
+      ["wavespeed.ai", "aff:WaveSpeedAI", "Published per-second route rates for HappyWan, Wan 3.0 and Seedance 2.6 Flash"],
+      ["getimg.ai pricing", "https://getimg.ai/pricing", "Entry $15/mo and Core $35/mo all-model access"]
+    ],
+    related: [
+      ["en/tools/tongyi-wanxiang/", "Wan 3.0 & HappyWan tool profile"],
+      ["en/guides/veo-3-1-pricing/", "Veo 3.1 pricing: Lite vs Fast"],
+      ["en/compare/fal-ai-vs-replicate/", "fal.ai vs Replicate API price test"],
+      ["en/seedance/2-6/", "Seedance 2.6 pricing"],
+      ["en/alternatives/canva-video/", "Canva alternatives for AI video"],
+      ["en/pricing", "Full AI video pricing table"]
+    ]
+  },
+
+  /* ------------------------------------------------------------------ 8. Canva video alternatives */
+  {
+    key: "canva-video",
+    path: "en/alternatives/canva-video/index.html",
+    crumb: "Canva video alternatives",
+    crumbUrl: DOM + "/en/#guides",
+    checked: "Jan 1, 2027",
+    iso: "2027-01-01",
+    title: "Canva Alternatives for AI Video: 7 Tools | aividcost",
+    desc: "Canva alternatives for AI video (Jan 1, 2027): Canva vs CapCut pricing and Creatify, OpusClip, Pollo AI, Higgsfield, AKOOL by templates, UGC ads and cost.",
+    h1: "Canva Alternatives for AI Video (2027): 7-Tool Comparison",
+    lead: `<b>Direct answer (Last checked: Jan 1, 2027):</b> Canva is a template-first design suite with limited AI video generation inside Magic Studio; it is <b>not</b> a per-second video API or a talking-head UGC ad generator. On canva.com the Free tier is <b>$0</b>, Pro is <b>$18/mo for one person</b> and Business is <b>$25/mo per person</b>. If you need AI-native generation, UGC presenter ads or long-to-short clipping, the seven tools below split those jobs cleanly. Full Canva tier and licence notes live on the ${guide("en/tools/canva", "Canva pricing profile")}.`,
+    sections: [
+      {
+        id: "matrix",
+        title: "Seven tools by template design, AI generation, UGC ads, clipping and per-second cost",
+        html: tbl(
+          ["Tool", "Template design", "AI video generation", "Talking-head UGC ads", "Long-to-short clipping", "Per-second cost"],
+          [
+            ["Canva", "Best-in-class: 120,000+ free templates and 200+ design types on the China site; 100M+ premium assets on Pro", "Magic Studio / Magic Media: AI clips and Image to Video, quota limited by tier", "Not the core product; presenter video is not its strength", "Basic trimming in a design timeline, not AI clipping", "No public $/s rate; subscription tiers"],
+            [`${aff("Creatify", "Creatify")}`, "Ad templates only", "URL-to-video generation built for e-commerce", "Purpose-built: product URL to UGC talking-head ad; ~5 credits per 15s", "Not offered", "No public $/s rate; Free 10 credits/mo, Standard $15/mo"],
+            [`${aff("OpusClip", "OpusClip")}`, "No design templates", "No generative model; works on existing footage", "Not offered", "Purpose-built: podcast / interview / livestream to vertical shorts with auto captions and virality score", "No public $/s rate; Free 60 credits/mo, Starter $15/mo"],
+            [`${aff("Pollo AI", "Pollo AI")}`, "Template effects for short-form", "Multi-model aggregator including Seedance 2.6 and Kling 4.5 Preview", "Not offered", "Not offered", "No public $/s rate; Lite $15/mo (annual $12), Pro $29/mo, Ultra $129/mo"],
+            [`${aff("Higgsfield", "Higgsfield")}`, "Cinema Studio 4.0 shot control", "30+ models on one credit ledger, Soul ID character lock", "Possible through avatars, not ad-URL automation", "Not offered", "No public $/s rate; from $15/mo (credit plan)"],
+            [`${aff("AKOOL", "AKOOL")}`, "Avatar and face-swap templates", "Multi-model workspace: Seedance 2.6, Kling 4.5 Preview, PixVerse, Wan 3.0, MAGI-2", "Realtime / Studio avatars with 155+ language lip-sync dubbing", "Not offered", "No public $/s rate; Starter $12/seat/mo; API from Pro Max"],
+            ["CapCut", "Strong short-form template library", "Built-in Seedance 2.0 Mini generation; Seedance 2.6 entry added Dec 18, 2026", "Not offered", "Manual editor with AI assist, not automated clipping", "No public $/s rate; Free + 200 sign-up credits, Pro $19.99/mo"]
+          ], 1180) +
+          note(`Only the hosted model APIs on this site publish a true dollar-per-second rate — for example ${aff("WaveSpeedAI", "WaveSpeedAI")} at $0.045/s for Wan 3.0 and $0.0475/s for HappyWan. Every subscription tool above bills by seat, credit or month, so a "per-second cost" figure for them would be invented. Checked Jan 1, 2027.`)
+      },
+      {
+        id: "pricing",
+        title: "Canva vs CapCut pricing (and the rest of the field)",
+        html: tbl(
+          ["Tool", "Free tier", "Entry paid tier", "Billing unit"],
+          [
+            ["Canva (canva.com)", "Free $0 for one person", "Pro $18/mo for one person; Business $25/mo per person", "Per person / month; AI allowance Limited / High / Higher"],
+            ["CapCut", "Free tier + 200 sign-up credits", "Pro $19.99/mo (1,200 credits); Ultra $79/mo", "Credits + monthly plan"],
+            [`${aff("Creatify", "Creatify")}`, "10 credits/mo", "Standard $15/mo (55 credits); Pro $55/mo (280)", "Credits"],
+            [`${aff("OpusClip", "OpusClip")}`, "60 credits/mo (watermarked; not exportable after 3 days)", "Starter $15/mo (150 credits); Pro $29/mo (annual $14.50)", "Credits"],
+            [`${aff("Pollo AI", "Pollo AI")}`, "Daily credits (540p, watermarked)", "Lite $15/mo (annual $12, 400 credits); Pro $29/mo", "Credits, no rollover"],
+            [`${aff("Higgsfield", "Higgsfield")}`, "No permanent free tier on the credit plan", "From $15/mo", "Credits"],
+            [`${aff("AKOOL", "AKOOL")}`, "$0 tier with full-screen watermark, slow queue, no commercial use", "Starter $12/seat/mo (200 credits, 1080p)", "Per seat + credits"]
+          ], 980) +
+          note(`Canva's Pro price is per person but for one seat; Business is explicitly per person. canva.cn runs a separate CNY-denominated China plan with different allowances — do not compare those figures directly with the USD tiers above. Canva offers annual billing ("Save from 16%") but does not publish a fixed dollar annual price on the pricing page.`)
+      },
+      {
+        id: "canva-vs-creatify",
+        title: "Canva vs Creatify: design templates vs UGC ad output",
+        html: ul([
+          `<b>Canva wins on design surface:</b> templates, brand kits, stock assets and a full layout editor. Its AI video features (Magic Media, Image to Video) sit inside that editor and are capped by a tier-level AI allowance described as Limited / High / Higher.`,
+          `<b>${aff("Creatify", "Creatify")} wins on ad throughput:</b> paste a product URL and get a talking-head UGC ad; a 15s ad uses about 5 credits. Free gives 10 credits/mo, Standard $15/mo gives 55.`,
+          `<b>Commercial rights are not the same thing.</b> Canva Shield / AI output indemnity is tied to enterprise-style plans and seat minimums; Creatify's commercial scope follows its subscription terms. Neither is a blanket "free commercial buyout" — confirm the current licence before paid distribution.`,
+          `<b>No public AI video API on either.</b> Canva lists a REST API for custom apps and Canva.cn lists API linkage for custom integrations, but neither publishes a public AI video generation API with a $/s rate. For a real video API use a model host or ${aff("WaveSpeedAI", "WaveSpeedAI")}.`,
+          `<b>For long-to-short repurposing neither is right.</b> That is ${aff("OpusClip", "OpusClip")}'s job: auto captions, 9:16 reframe and a virality score on existing footage.`
+        ])
+      },
+      {
+        id: "pick",
+        title: "Which tool for which job",
+        html: tbl(
+          ["If you need…", "Pick", "Why"],
+          [
+            ["Social posts, decks, brand kits and light AI clips", "Canva", "Template depth and one editor; Free $0 is enough to test"],
+            ["E-commerce UGC presenter ads in bulk", `${aff("Creatify", "Creatify")}`, "URL-to-ad workflow, ~5 credits per 15s, tiered batch credits"],
+            ["Turning podcasts or webinars into vertical shorts", `${aff("OpusClip", "OpusClip")}`, "Automated clipping, captions and reframing from existing footage"],
+            ["Many video models on one credit balance", `${aff("Pollo AI", "Pollo AI")} or ${aff("Higgsfield", "Higgsfield")}`, "Aggregators covering Seedance, Kling, Veo-class models with character control"],
+            ["Avatars, face swap and 155+ language lip-sync", `${aff("AKOOL", "AKOOL")}`, "Realtime/Studio avatars plus a multi-model workspace; API from Pro Max"],
+            ["A metered API billed in dollars per second", `${aff("WaveSpeedAI", "WaveSpeedAI")}`, "No subscription floor; published per-second routes for Wan, HappyWan and Seedance"],
+            ["A free hand-edited short-form timeline", "CapCut", "Free tier plus 200 sign-up credits and a large template library"]
+          ], 980)
+      },
+      {
+        id: "free",
+        title: "Free tiers and API availability",
+        html: FREE_LEGEND + tbl(["Tool", "Free-tier label", "What you actually get", "Public AI video API"], [
+          ["Canva", "Free web generation", "$0 tier with limited Magic Studio AI usage and 120,000+ free templates (China site); no permanent free API allowance", "No"],
+          ["CapCut", "Free web generation", "Free tier plus 200 sign-up credits; watermarked/limited output", "No"],
+          ["Creatify", "Free monthly credits", "10 credits each month", "No"],
+          ["OpusClip", "Free monthly credits", "60 credits/mo, watermarked, clips not exportable after 3 days", "No"],
+          ["Pollo AI", "Free monthly credits", "Daily credits at 540p, watermarked", "No"],
+          ["Higgsfield", "Trial only", "No permanent free tier on the published credit plan", "No"],
+          ["AKOOL", "Free web generation", "$0 tier, full-screen watermark, slow queue, no commercial use, no API", "API from Pro Max only"],
+          ["WaveSpeedAI", "No API access", "Paid per-second API; free browser tools without sign-up", "Yes, metered"]
+        ])
+      }
+    ],
+    faq: [
+      ["What are the best Canva alternatives for AI video?", "It depends on the job: Creatify for e-commerce UGC talking-head ads, OpusClip for long-to-short clipping, Pollo AI or Higgsfield for many video models on one credit balance, AKOOL for avatars and 155+ language lip-sync, and WaveSpeedAI for a metered per-second API. Checked Jan 1, 2027."],
+      ["Canva vs CapCut pricing: which is cheaper?", "Canva Free is $0 and Pro is $18/mo for one person ($25/mo per person for Business); CapCut has a free tier plus 200 sign-up credits, Pro at $19.99/mo (1,200 credits) and Ultra at $79/mo. CapCut's free tier is more usable for video, Canva's paid tier is cheaper at the entry point but is a design suite first."],
+      ["Canva vs Creatify for AI video ads: which should I use?", "Canva is a template-first editor with quota-limited Magic Studio generation; Creatify turns a product URL into a UGC talking-head ad at roughly 5 credits per 15s (Free 10 credits/mo, Standard $15/mo). Use Canva for design assets, Creatify for ad throughput."],
+      ["Does Canva have a public AI video API?", "No. Canva lists a REST API for custom apps (and the China site lists API linkage for custom integrations), but no public AI video generation API with a per-second rate. AKOOL unlocks API access at Pro Max; WaveSpeedAI and Alibaba Model Studio publish metered video APIs."],
+      ["Is Canva free for commercial use?", "Canva's $0 Free tier is usable for design, but AI usage is limited per tier and commercial/indemnity terms are not a blanket buyout. Canva Shield / AI output indemnity is associated with enterprise-style plans and seat minimums. Confirm the current licence on the official terms before paid distribution."],
+      ["Which of these tools has a real per-second cost?", "None of the subscription tools: Canva, CapCut, Creatify, OpusClip, Pollo AI, Higgsfield and AKOOL bill by month, seat or credit, so any $/s figure for them would be a guess. WaveSpeedAI publishes metered routes such as Wan 3.0 at $0.045/s and HappyWan at $0.0475/s; see the HappyWan pricing guide for the direct Alibaba rate card."],
+      ["What is Canva not for?", "Not for per-second API budgeting, native multi-shot generative video, automated long-to-short clipping, or bulk UGC presenter ads. Those jobs map to WaveSpeedAI, Pollo AI / Higgsfield, OpusClip and Creatify respectively."]
+    ],
+    sources: [
+      ["Canva pricing (international)", "https://www.canva.com/pricing/", "Free $0, Pro $18/mo for one person, Business $25/mo per person, annual Save from 16%, tiered AI allowance"],
+      ["Canva pricing (China site)", "https://www.canva.cn/pricing/", "Separate CNY-denominated Free / Pro / Business / Enterprise plans with different allowances"],
+      ["Canva pricing profile", "https://aividcost.com/en/tools/canva/", "Tier, Magic Studio allowance, commercial use and free-tier labels"],
+      ["wavespeed.ai", "aff:WaveSpeedAI", "Published per-second route rates used as the metered-API reference"],
+      ["creatify.ai", "aff:Creatify", "URL-to-UGC ad workflow, 10 free credits/mo and Standard $15/mo"]
+    ],
+    related: [
+      ["en/tools/canva/", "Canva pricing & AI video limits"],
+      ["en/guides/happywan-pricing/", "HappyWan API pricing: Standard vs Prime"],
+      ["en/compare/best-ai-ugc-ad-tools/", "Best AI UGC ad tools compared"],
+      ["en/compare/fal-ai-vs-replicate/", "fal.ai vs Replicate API price test"],
+      ["en/tools/tongyi-wanxiang/", "Wan 3.0 & HappyWan tool profile"],
+      ["en/pricing", "Full AI video pricing table"]
+    ]
   }
 ];
 
 function renderVideoGuide(g) {
+  const checked = g.checked || CHECKED;
   const sections = g.sections.map(s => `<section id="${s.id}"><h2>${s.title}</h2>${s.html}</section>`).join("\n");
   const faq = `<section id="faq"><h2>FAQ</h2><div class="faq">${g.faq.map(([q, ans]) => `<details><summary>${q}</summary><p>${ans}</p></details>`).join("")}</div></section>`;
   const sources = `<section id="sources"><h2>Official pricing pages &amp; sources</h2><ul style="margin:8px 0;padding-left:18px;line-height:1.8">${g.sources.map(([name, url, noteText]) => {
     const link = url.indexOf("aff:") === 0 ? (affSource(url.slice(4), name) || a(url, name, true)) : a(url, name, true);
     return `<li>${link} — ${noteText}</li>`;
-  }).join("")}</ul>${SOURCES_FOOT}</section>`;
+  }).join("")}</ul>${sourcesFoot(checked)}</section>`;
   const related = `<section><h2>Related guides</h2><div class="rel">${g.related.map(([href, label]) => `<a href="/${href}">${label}</a>`).join("")}</div></section>`;
   return `<nav class="crumb"><a href="/en/">Home</a> / <a href="${g.crumbUrl}">Guides</a> / <span>${g.crumb}</span></nav>
 <header class="hero">
   <h1>${g.h1}</h1>
   <p class="lead">${g.lead}</p>
-  <div class="meta"><span class="tag ac">Last checked: ${CHECKED}</span><span class="tag">USD</span><span class="tag">$/sec · 1× &amp; 2.5× retries</span></div>
+  <div class="meta"><span class="tag ac">Last checked: ${checked}</span><span class="tag">USD</span><span class="tag">$/sec · 1× &amp; 2.5× retries</span></div>
 </header>
 ${sections}
 ${faq}
@@ -633,8 +859,9 @@ ${related}`;
 
 function videoGuideJsonLd(g) {
   const pageUrl = "https://aividcost.com/" + g.path.replace(/index\.html$/, "");
+  const iso = g.iso || ISO;
   return [
-    { "@context": "https://schema.org", "@type": "Article", "headline": g.h1, "name": g.h1, "url": pageUrl, "inLanguage": "en", "datePublished": ISO, "dateModified": ISO, "isPartOf": { "@id": "https://aividcost.com/en/#website" }, "publisher": { "@id": "https://aividcost.com/#organization" } },
+    { "@context": "https://schema.org", "@type": "Article", "headline": g.h1, "name": g.h1, "url": pageUrl, "inLanguage": "en", "datePublished": iso, "dateModified": iso, "isPartOf": { "@id": "https://aividcost.com/en/#website" }, "publisher": { "@id": "https://aividcost.com/#organization" } },
     { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": g.faq.map(([q, ans]) => ({ "@type": "Question", "name": q, "acceptedAnswer": { "@type": "Answer", "text": ans } })) },
     { "@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://aividcost.com/en/" },

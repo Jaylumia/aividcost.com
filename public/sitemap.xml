@@ -533,6 +533,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aividcost.com/en/tools/moyin/"/>
   </url>
   <url>
+    <loc>https://aividcost.com/tools/canva/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://aividcost.com/tools/canva/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aividcost.com/en/tools/canva/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aividcost.com/en/tools/canva/"/>
+  </url>
+  <url>
+    <loc>https://aividcost.com/en/tools/canva/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://aividcost.com/tools/canva/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aividcost.com/en/tools/canva/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aividcost.com/en/tools/canva/"/>
+  </url>
+  <url>
     <loc>https://aividcost.com/category/models</loc>
     <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://aividcost.com/category/models"/>
@@ -814,7 +828,7 @@
   </url>
   <url>
     <loc>https://aividcost.com/en/vs/seedance-vs-kling</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://aividcost.com/en/vs/seedance-vs-kling"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aividcost.com/en/vs/seedance-vs-kling"/>
   </url>
@@ -895,5 +909,17 @@
     <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://aividcost.com/en/compare/fal-ai-vs-replicate/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aividcost.com/en/compare/fal-ai-vs-replicate/"/>
+  </url>
+  <url>
+    <loc>https://aividcost.com/en/guides/happywan-pricing/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aividcost.com/en/guides/happywan-pricing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aividcost.com/en/guides/happywan-pricing/"/>
+  </url>
+  <url>
+    <loc>https://aividcost.com/en/alternatives/canva-video/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aividcost.com/en/alternatives/canva-video/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aividcost.com/en/alternatives/canva-video/"/>
   </url>
 </urlset>

@@ -1,5 +1,5 @@
 ---
-title: "Lightweight One-click: 9 tools compared"
+title: "Lightweight One-click: 10 tools compared"
 canonical: https://aividcost.com/en/category/lightweight
 lang: en
 checked: 2026-12-19
@@ -7,7 +7,7 @@ checked: 2026-12-19
 
 # Lightweight One-click
 
-Low-barrier tools for a first finished clip. **9** tools in this layer.
+Low-barrier tools for a first finished clip. **10** tools in this layer.
 
 ### Creatify — Creatify · From $15/mo
 - Site Perk: Free: 10 credits per month
@@ -33,6 +33,15 @@ Low-barrier tools for a first finished clip. **9** tools in this layer.
 - Pricing: Subscription. Full plan list on the vendor site.
 - Free tier: 有免费档
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [captions.ai](https://captions.ai)
+
+### Canva（可画） — Canva · From $18/mo
+- Site Perk: Free web generation: $0 for one person, limited Magic Studio AI allowance; no public AI video API
+- Tags: Templates / Magic Studio / Free tier
+- Strength: Template-first design with tier-limited Magic Studio AI video
+- Watch out: Canva.cn runs a separate regional plan with different tiers, currency and allowances; AI usage is tier-limited and the shared pool resets monthly; no public AI video generation API; indemnity is tied to enterprise seat minimums
+- Pricing: Free $0 for one person; Pro $18/mo for one person; Business $25/mo per person; annual billing advertised as Save from 16% / Magic Studio AI allowance: Limited / High / Higher; shared pool resets monthly / No public AI video generation API; a REST API for custom apps exists but does not expose generative video
+- Free tier: Free web generation: $0 tier with limited AI usage; no free API tier
+- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/canva/) · [canva.com](https://canva.com)
 
 ### 白日梦 — Indie team · ~$4.3/mo
 - Site Perk: 500 Dream coins once on sign-up
@@ -74,7 +83,7 @@ Low-barrier tools for a first finished clip. **9** tools in this layer.
 
 ## Keep reading
 
-[All 93 tools →](https://aividcost.com/en/) [Pricing comparison →](https://aividcost.com/en/pricing) [Seedance hub →](https://aividcost.com/en/seedance/) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack)
+[All 94 tools →](https://aividcost.com/en/) [Pricing comparison →](https://aividcost.com/en/pricing) [Seedance hub →](https://aividcost.com/en/seedance/) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack)
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.

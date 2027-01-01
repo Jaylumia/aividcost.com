@@ -1,6 +1,6 @@
 # aividcost
 
-> AI 视频与音频创作平台导航（中文 + English）：收录 93 个创作端工具（国内 47 / 海外 46），覆盖视频模型、一站式剧集、工业流水线、轻量成片、单点工具与 AI 音频音乐六类；逐项标注单秒 / 按首成本、官网新人免费额度、擅长与避坑短板。只收创作端，不含发行与分账平台；不售卖排名。
+> AI 视频与音频创作平台导航（中文 + English）：收录 94 个创作端工具（国内 47 / 海外 47），覆盖视频模型、一站式剧集、工业流水线、轻量成片、单点工具与 AI 音频音乐六类；逐项标注单秒 / 按首成本、官网新人免费额度、擅长与避坑短板。只收创作端，不含发行与分账平台；不售卖排名。
 
 ## Markdown for agents
 
@@ -19,7 +19,7 @@
 - [Seedance 3.0](https://aividcost.com/seedance/3-0/): not released; confirmed vs unannounced. Markdown: https://aividcost.com/seedance/3-0/index.md
 - [AI 短剧工作流](https://aividcost.com/workflows/free-stack): zero-budget / indie / studio stacks. Markdown: https://aividcost.com/workflows/free-stack.md
 - [关于 / About](https://aividcost.com/about): scope, three-state link verification, pricing check dates. Markdown: https://aividcost.com/about.md
-- [English home](https://aividcost.com/en/): all 93 tools in English. Markdown: https://aividcost.com/en/index.md
+- [English home](https://aividcost.com/en/): all 94 tools in English. Markdown: https://aividcost.com/en/index.md
 - [AI 音频与音乐 / Audio & Music](https://aividcost.com/category/audio-music): 20 AI music, voiceover and TTS tools (Suno, ElevenLabs, Mureka and more). Markdown: https://aividcost.com/category/audio-music.md
 - [ElevenLabs pricing guide](https://aividcost.com/en/pricing/elevenlabs/): plans, credits, per-1,000-character API rates and Music API pricing (checked 2026-12-21). Markdown: https://aividcost.com/en/pricing/elevenlabs/index.md
 - [Cheapest TTS API comparison](https://aividcost.com/en/pricing/tts-api/): per 1,000 characters and per minute for English vs Chinese, free-tier labels (checked 2026-12-31). Markdown: https://aividcost.com/en/pricing/tts-api/index.md
@@ -33,6 +33,9 @@
 - [Best AI UGC ad tools](https://aividcost.com/en/compare/best-ai-ugc-ad-tools/): Creatify vs HeyGen vs Arcads cost per 15–30s ad, seats and batch variants (checked 2026-12-30). Markdown: https://aividcost.com/en/compare/best-ai-ugc-ad-tools/index.md
 - [Higgsfield alternatives](https://aividcost.com/en/alternatives/higgsfield/): credit burn, Higgsfield vs OpenArt, Pollo AI, getimg.ai and WaveSpeedAI (checked 2026-12-30). Markdown: https://aividcost.com/en/alternatives/higgsfield/index.md
 - [fal.ai vs Replicate](https://aividcost.com/en/compare/fal-ai-vs-replicate/): identical 5s model runs, H100 GPU hours and WaveSpeedAI/direct API routes (checked 2026-12-30). Markdown: https://aividcost.com/en/compare/fal-ai-vs-replicate/index.md
+- [HappyWan pricing](https://aividcost.com/en/guides/happywan-pricing/): Alibaba Singapore Standard $0.05/$0.10/$0.20 per second, Prime $0.068/$0.14/$0.28, 5s/10s/30s/45s cost table and input-video billing (checked 2027-01-01). Markdown: https://aividcost.com/en/guides/happywan-pricing/index.md
+- [Canva alternatives for AI video](https://aividcost.com/en/alternatives/canva-video/): Canva vs CapCut, Creatify, OpusClip, Pollo AI, Higgsfield and AKOOL by templates, AI generation, UGC ads, long-to-short and per-second cost (checked 2027-01-01). Markdown: https://aividcost.com/en/alternatives/canva-video/index.md
+- [Canva pricing](https://aividcost.com/en/tools/canva/): Free, Pro and Business tiers, Magic Studio AI limits, commercial use and the absence of a public AI video API (checked 2027-01-01). Markdown: https://aividcost.com/en/tools/canva/index.md
 
 ## Notes
 

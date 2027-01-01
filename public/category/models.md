@@ -74,10 +74,10 @@ checked: 2026-12-19
 
 ### 海螺 AI — MiniMax · ¥105/月起
 - 官网新人: 每日免费额度 + 新人积分礼包
-- 能力标签: H3 / 原生音频 / 免费额度
-- 擅长: 高动态动作与原生双声道音画
-- 避坑: 音频仍是相对短板，建议另行配音
-- 定价: 基础 ¥105/月（限时 ¥55，1,000 贝壳） / 标准 ¥385/月（限时 ¥196，4,500 贝壳） · 大师 ¥799/月（限时 ¥463，10,000 贝壳）
+- 能力标签: H3 家族 / Hailuo 2.3 / 免费额度
+- 擅长: 高动态动作、原生双声道音画与 H3 家族按秒 API
+- 避坑: 音频仍是相对短板，建议另行配音；视频输入按输出分辨率每秒同价计费
+- 定价: 国内会员（人民币）：基础 ¥105/月（限时 ¥55，1,000 贝壳） / 标准 ¥385/月（限时 ¥196，4,500 贝壳） · 大师 ¥799/月（限时 ¥463，10,000 贝壳） / 海外 API（美元，与国内档分开计）：H3 768p $0.08/秒、2K $0.13/秒；H3-Max 480p $0.05/秒；H3-Lite 480p $0.025/秒、768p $0.04/秒；Hailuo 2.3 Fast 768p 6 秒 $0.19、10 秒 $0.32 按条计费
 - 免费额度: 每日免费额度；新人注册有积分礼包
 - 链接: [完整评测与算账](https://aividcost.com/tools/hailuo-ai/) · [hailuoai.com](https://hailuoai.com)
 
@@ -246,7 +246,7 @@ checked: 2026-12-19
 
 ## 相关阅读
 
-[全部 93 个平台 →](https://aividcost.com/) [价格对照 →](https://aividcost.com/pricing) [Seedance 专题 →](https://aividcost.com/seedance/) [三套工作流 →](https://aividcost.com/workflows/free-stack)
+[全部 94 个平台 →](https://aividcost.com/) [价格对照 →](https://aividcost.com/pricing) [Seedance 专题 →](https://aividcost.com/seedance/) [三套工作流 →](https://aividcost.com/workflows/free-stack)
 
 - **独立人工核验**: 价格与免费额度按官网公开页逐项核对，链接分「已核验 / 未检测 / 待核验」三态，不售卖排名。
 - **更新节奏**: Seedance 2.6 / 3.0 等版本变动 24 小时内更新；价格核对日期标注在每张卡片与价格页。

@@ -82,8 +82,8 @@ function isDirCanonical(p) {
   if (/^\/tools\/[a-z0-9-]+\/$/.test(p) || /^\/en\/tools\/[a-z0-9-]+\/$/.test(p)) return true;
   if (/^\/(?:en\/)?seedance\/(?:2-0|2-5|2-6|3-0)\/$/.test(p)) return true;
   if (/^\/en\/pricing\/(?:elevenlabs|tts-api|ai-music)\/$/.test(p)) return true;
-  if (/^\/en\/alternatives\/(?:elevenlabs|suno|udio|openai-sora|higgsfield)\/$/.test(p)) return true;
-  if (/^\/en\/guides\/(?:veo-3-1-pricing|muse-video-2-pricing)\/$/.test(p)) return true;
+  if (/^\/en\/alternatives\/(?:elevenlabs|suno|udio|openai-sora|higgsfield|canva-video)\/$/.test(p)) return true;
+  if (/^\/en\/guides\/(?:veo-3-1-pricing|muse-video-2-pricing|happywan-pricing)\/$/.test(p)) return true;
   if (/^\/en\/compare\/(?:best-ai-ugc-ad-tools|fal-ai-vs-replicate)\/$/.test(p)) return true;
   return false;
 }

@@ -263,14 +263,17 @@ for (const file of htmlFiles) {
 }
 
 // 0. Bing Site Scan / 4 项基础标签 + 标题/描述长度、img alt、H1 去重、英文页纯 USD（覆盖全部 HTML，含 404.html）
-const VIDEO_GUIDE_PATHS = [
-  "/en/guides/veo-3-1-pricing/",
-  "/en/guides/muse-video-2-pricing/",
-  "/en/alternatives/openai-sora/",
-  "/en/compare/best-ai-ugc-ad-tools/",
-  "/en/alternatives/higgsfield/",
-  "/en/compare/fal-ai-vs-replicate/"
-];
+const VIDEO_GUIDE_META = {
+  "/en/guides/veo-3-1-pricing/": { checked: "Dec 30, 2026", iso: "2026-12-30" },
+  "/en/guides/muse-video-2-pricing/": { checked: "Dec 30, 2026", iso: "2026-12-30" },
+  "/en/alternatives/openai-sora/": { checked: "Dec 30, 2026", iso: "2026-12-30" },
+  "/en/compare/best-ai-ugc-ad-tools/": { checked: "Dec 30, 2026", iso: "2026-12-30" },
+  "/en/alternatives/higgsfield/": { checked: "Dec 30, 2026", iso: "2026-12-30" },
+  "/en/compare/fal-ai-vs-replicate/": { checked: "Dec 30, 2026", iso: "2026-12-30" },
+  "/en/guides/happywan-pricing/": { checked: "Jan 1, 2027", iso: "2027-01-01" },
+  "/en/alternatives/canva-video/": { checked: "Jan 1, 2027", iso: "2027-01-01" }
+};
+const VIDEO_GUIDE_PATHS = Object.keys(VIDEO_GUIDE_META);
 for (const file of allHtmlFiles) {
   const html = fs.readFileSync(file, "utf8");
   const url = fileToUrl(file);
@@ -302,13 +305,14 @@ for (const file of allHtmlFiles) {
   if (/<meta[^>]*http-equiv=["']refresh["']/i.test(html) || /\b(?:window\.)?location\.(?:replace|href)\s*=/.test(visible)) {
     fixes.push(`[FIX] ${url} -> 疑似旧 HTML 跳转壳，应移除并由 Worker 301 重定向`);
   }
-  if (VIDEO_GUIDE_PATHS.includes(url.slice(DOMAIN.length))) {
+  const gm = VIDEO_GUIDE_META[url.slice(DOMAIN.length)];
+  if (gm) {
     if (desc.length < 120 || desc.length > 155) fixes.push(`[FIX] ${url} -> 高密度视频专题 Meta Description 应为 120–155 字符（实际 ${desc.length}）`);
-    if (!/Last checked:\s*Dec 30, 2026/.test(visible)) fixes.push(`[FIX] ${url} -> 缺少 Last checked: Dec 30, 2026`);
+    if (!visible.includes("Last checked: " + gm.checked)) fixes.push(`[FIX] ${url} -> 缺少 Last checked: ${gm.checked}`);
     for (const type of ["BreadcrumbList", "FAQPage", "Article"]) {
       if (!html.includes(`"@type": "${type}"`)) fixes.push(`[FIX] ${url} -> JSON-LD 缺少 ${type}`);
     }
-    if (!/"dateModified"\s*:\s*"2026-12-30"/.test(html)) fixes.push(`[FIX] ${url} -> JSON-LD 缺少 dateModified`);
+    if (!new RegExp('"dateModified"\\s*:\\s*"' + gm.iso + '"').test(html)) fixes.push(`[FIX] ${url} -> JSON-LD 缺少 dateModified ${gm.iso}`);
   }
 }
 // 英文 .md 镜像同样保持纯 USD
@@ -430,7 +434,7 @@ for (const lang of ["zh", "en"]) {
   for (const f of detailHtml) {
     const html = fs.readFileSync(f, "utf8");
     if (!/data-direct-answer/.test(html)) fixes.push(`[FIX] ${fileToUrl(f)} 缺少 Direct Answer 块`);
-    if (!/"dateModified"\s*:\s*"2026-\d{2}-\d{2}"/.test(html)) fixes.push(`[FIX] ${fileToUrl(f)} JSON-LD 缺少 dateModified`);
+    if (!/"dateModified"\s*:\s*"20\d{2}-\d{2}-\d{2}"/.test(html)) fixes.push(`[FIX] ${fileToUrl(f)} JSON-LD 缺少 dateModified`);
   }
   for (const f of [path.join(SITE_ROOT, "index.html"), path.join(SITE_ROOT, "en", "index.html")]) {
     if (fs.existsSync(f) && !/"@type":\s*"Organization"/.test(fs.readFileSync(f, "utf8"))) fixes.push(`[FIX] ${fileToUrl(f)} 首页 JSON-LD 缺少 Organization`);
@@ -444,7 +448,7 @@ for (const lang of ["zh", "en"]) {
   for (const rel of datedRel) {
     const f = path.join(SITE_ROOT, rel);
     if (!fs.existsSync(f)) continue;
-    if (!/"dateModified"\s*:\s*"2026-\d{2}-\d{2}"/.test(fs.readFileSync(f, "utf8"))) fixes.push(`[FIX] ${fileToUrl(f)} 专题/价格页 JSON-LD 缺少 dateModified`);
+    if (!/"dateModified"\s*:\s*"20\d{2}-\d{2}-\d{2}"/.test(fs.readFileSync(f, "utf8"))) fixes.push(`[FIX] ${fileToUrl(f)} 专题/价格页 JSON-LD 缺少 dateModified`);
   }
 }
 

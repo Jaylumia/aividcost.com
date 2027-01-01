@@ -1,6 +1,6 @@
 # aividcost — full Markdown bundle
 
-All 130 pages. Canonical HTML stays at the same paths without the .md suffix; send Accept: text/markdown to any page URL for its mirror.
+All 134 pages. Canonical HTML stays at the same paths without the .md suffix; send Accept: text/markdown to any page URL for its mirror.
 
 <!-- page: /about -->
 
@@ -15,7 +15,7 @@ checked: 2026-12-19
 
 我们收录什么、怎么核验
 
-aividcost 收录 AI 视频与音频创作平台，共六类 93 家：视频生成模型、一站式 AI 剧 / 漫剧平台、工业级流水线、轻量成片、单点工具、AI 音频与音乐。发行与分账平台不予收录。
+aividcost 收录 AI 视频与音频创作平台，共六类 94 家：视频生成模型、一站式 AI 剧 / 漫剧平台、工业级流水线、轻量成片、单点工具、AI 音频与音乐。发行与分账平台不予收录。
 
 仅收录可核验的信息：链接状态分三态（已核验 / 未检测 / 待核验），价格标注核对日期，每页写明「不适合谁」。不售卖排名，不接受付费修改评价。
 
@@ -190,7 +190,7 @@ checked: 2026-12-19
 
 ## 相关阅读
 
-[全部 93 个平台 →](https://aividcost.com/) [价格对照 →](https://aividcost.com/pricing) [Seedance 专题 →](https://aividcost.com/seedance/) [三套工作流 →](https://aividcost.com/workflows/free-stack)
+[全部 94 个平台 →](https://aividcost.com/) [价格对照 →](https://aividcost.com/pricing) [Seedance 专题 →](https://aividcost.com/seedance/) [三套工作流 →](https://aividcost.com/workflows/free-stack)
 
 - **独立人工核验**: 价格与免费额度按官网公开页逐项核对，链接分「已核验 / 未检测 / 待核验」三态，不售卖排名。
 - **更新节奏**: Seedance 2.6 / 3.0 等版本变动 24 小时内更新；价格核对日期标注在每张卡片与价格页。
@@ -213,7 +213,7 @@ checked: 2026-12-19
 title: "AI 音频与音乐：20 个平台收录与选型｜aividcost"
 canonical: https://aividcost.com/category/audio-music
 lang: zh-CN
-checked: 2026-12-19
+checked: 2026-12-31
 ---
 
 # AI 音频与音乐
@@ -396,7 +396,7 @@ AI 音乐、人声歌曲、配音与声音克隆。共 **20** 个平台，按收
 
 ## 相关阅读
 
-[全部 93 个平台 →](https://aividcost.com/) [价格对照 →](https://aividcost.com/pricing) [Seedance 专题 →](https://aividcost.com/seedance/) [三套工作流 →](https://aividcost.com/workflows/free-stack)
+[全部 94 个平台 →](https://aividcost.com/) [价格对照 →](https://aividcost.com/pricing) [Seedance 专题 →](https://aividcost.com/seedance/) [三套工作流 →](https://aividcost.com/workflows/free-stack)
 
 - **独立人工核验**: 价格与免费额度按官网公开页逐项核对，链接分「已核验 / 未检测 / 待核验」三态，不售卖排名。
 - **更新节奏**: Seedance 2.6 / 3.0 等版本变动 24 小时内更新；价格核对日期标注在每张卡片与价格页。
@@ -416,7 +416,7 @@ AI 音乐、人声歌曲、配音与声音克隆。共 **20** 个平台，按收
 <!-- page: /category/lightweight -->
 
 ---
-title: "轻量一键成片：9 个平台收录与选型｜aividcost"
+title: "轻量一键成片：10 个平台收录与选型｜aividcost"
 canonical: https://aividcost.com/category/lightweight
 lang: zh-CN
 checked: 2026-12-19
@@ -424,7 +424,7 @@ checked: 2026-12-19
 
 # 轻量一键成片
 
-低门槛的快速成片工具。共 **9** 个平台，按收录顺序排列。
+低门槛的快速成片工具。共 **10** 个平台，按收录顺序排列。
 
 ### Creatify — Creatify · Standard $15/月起
 - 官网新人: Free：每月 10 积分
@@ -495,9 +495,18 @@ checked: 2026-12-19
 - 免费额度: 有免费档
 - 链接: [完整评测与算账](https://aividcost.com/pricing) · [captions.ai](https://captions.ai)
 
+### Canva（可画） — Canva · $18/月起
+- 官网新人: 免费版 ¥0/月（每人），Free web generation；AI 额度限量
+- 能力标签: 模板设计 / Magic Studio / 免费额度
+- 擅长: 模板设计 + Magic Studio AI 生成，轻量成片与社媒素材
+- 避坑: canva.cn 与 canva.com 的档位、币种与权益不同，不能混算；AI 额度按档位限量、共享额度每月重置；无公开 AI 视频生成 API；输出赔偿与企业版席位门槛绑定
+- 定价: canva.cn 国内版（人民币，入口不同）：免费版 ¥0/月每人 · 高级版 ¥30/月每人（首月半价） · 商业版 ¥49/月每人 · 企业版定制 / canva.com 国际版（美元）：Free $0 · Pro $18/月每人 · Business $25/月每人；年付标注 Save from 16% / AI 额度：限量 / 高量级 / 超量级，共享额度每月重置；Magic Studio / Magic Media 含 Image to Video / 无公开 AI 视频生成 API；REST API for custom apps / 自定义集成关联 API 不等于生成式视频 API；Canva Shield 输出赔偿与企业版、最少席位相关
+- 免费额度: 免费版 ¥0/月（每人）；Free web generation，AI 额度限量，无免费 API 档
+- 链接: [完整评测与算账](https://aividcost.com/tools/canva/) · [canva.com](https://canva.com)
+
 ## 相关阅读
 
-[全部 93 个平台 →](https://aividcost.com/) [价格对照 →](https://aividcost.com/pricing) [Seedance 专题 →](https://aividcost.com/seedance/) [三套工作流 →](https://aividcost.com/workflows/free-stack)
+[全部 94 个平台 →](https://aividcost.com/) [价格对照 →](https://aividcost.com/pricing) [Seedance 专题 →](https://aividcost.com/seedance/) [三套工作流 →](https://aividcost.com/workflows/free-stack)
 
 - **独立人工核验**: 价格与免费额度按官网公开页逐项核对，链接分「已核验 / 未检测 / 待核验」三态，不售卖排名。
 - **更新节奏**: Seedance 2.6 / 3.0 等版本变动 24 小时内更新；价格核对日期标注在每张卡片与价格页。
@@ -592,10 +601,10 @@ checked: 2026-12-19
 
 ### 海螺 AI — MiniMax · ¥105/月起
 - 官网新人: 每日免费额度 + 新人积分礼包
-- 能力标签: H3 / 原生音频 / 免费额度
-- 擅长: 高动态动作与原生双声道音画
-- 避坑: 音频仍是相对短板，建议另行配音
-- 定价: 基础 ¥105/月（限时 ¥55，1,000 贝壳） / 标准 ¥385/月（限时 ¥196，4,500 贝壳） · 大师 ¥799/月（限时 ¥463，10,000 贝壳）
+- 能力标签: H3 家族 / Hailuo 2.3 / 免费额度
+- 擅长: 高动态动作、原生双声道音画与 H3 家族按秒 API
+- 避坑: 音频仍是相对短板，建议另行配音；视频输入按输出分辨率每秒同价计费
+- 定价: 国内会员（人民币）：基础 ¥105/月（限时 ¥55，1,000 贝壳） / 标准 ¥385/月（限时 ¥196，4,500 贝壳） · 大师 ¥799/月（限时 ¥463，10,000 贝壳） / 海外 API（美元，与国内档分开计）：H3 768p $0.08/秒、2K $0.13/秒；H3-Max 480p $0.05/秒；H3-Lite 480p $0.025/秒、768p $0.04/秒；Hailuo 2.3 Fast 768p 6 秒 $0.19、10 秒 $0.32 按条计费
 - 免费额度: 每日免费额度；新人注册有积分礼包
 - 链接: [完整评测与算账](https://aividcost.com/tools/hailuo-ai/) · [hailuoai.com](https://hailuoai.com)
 
@@ -764,7 +773,7 @@ checked: 2026-12-19
 
 ## 相关阅读
 
-[全部 93 个平台 →](https://aividcost.com/) [价格对照 →](https://aividcost.com/pricing) [Seedance 专题 →](https://aividcost.com/seedance/) [三套工作流 →](https://aividcost.com/workflows/free-stack)
+[全部 94 个平台 →](https://aividcost.com/) [价格对照 →](https://aividcost.com/pricing) [Seedance 专题 →](https://aividcost.com/seedance/) [三套工作流 →](https://aividcost.com/workflows/free-stack)
 
 - **独立人工核验**: 价格与免费额度按官网公开页逐项核对，链接分「已核验 / 未检测 / 待核验」三态，不售卖排名。
 - **更新节奏**: Seedance 2.6 / 3.0 等版本变动 24 小时内更新；价格核对日期标注在每张卡片与价格页。
@@ -829,7 +838,7 @@ checked: 2026-12-19
 
 ## 相关阅读
 
-[全部 93 个平台 →](https://aividcost.com/) [价格对照 →](https://aividcost.com/pricing) [Seedance 专题 →](https://aividcost.com/seedance/) [三套工作流 →](https://aividcost.com/workflows/free-stack)
+[全部 94 个平台 →](https://aividcost.com/) [价格对照 →](https://aividcost.com/pricing) [Seedance 专题 →](https://aividcost.com/seedance/) [三套工作流 →](https://aividcost.com/workflows/free-stack)
 
 - **独立人工核验**: 价格与免费额度按官网公开页逐项核对，链接分「已核验 / 未检测 / 待核验」三态，不售卖排名。
 - **更新节奏**: Seedance 2.6 / 3.0 等版本变动 24 小时内更新；价格核对日期标注在每张卡片与价格页。
@@ -958,7 +967,7 @@ checked: 2026-12-19
 
 ## 相关阅读
 
-[全部 93 个平台 →](https://aividcost.com/) [价格对照 →](https://aividcost.com/pricing) [Seedance 专题 →](https://aividcost.com/seedance/) [三套工作流 →](https://aividcost.com/workflows/free-stack)
+[全部 94 个平台 →](https://aividcost.com/) [价格对照 →](https://aividcost.com/pricing) [Seedance 专题 →](https://aividcost.com/seedance/) [三套工作流 →](https://aividcost.com/workflows/free-stack)
 
 - **独立人工核验**: 价格与免费额度按官网公开页逐项核对，链接分「已核验 / 未检测 / 待核验」三态，不售卖排名。
 - **更新节奏**: Seedance 2.6 / 3.0 等版本变动 24 小时内更新；价格核对日期标注在每张卡片与价格页。
@@ -1056,7 +1065,7 @@ checked: 2026-12-19
 
 What we list and how we verify
 
-aividcost lists AI video and audio creation platforms — 93 tools across six layers: video models, all-in-one drama platforms, industrial pipelines, lightweight generators, single-step tools, and AI audio and music. Distribution and revenue-share platforms are deliberately excluded.
+aividcost lists AI video and audio creation platforms — 94 tools across six layers: video models, all-in-one drama platforms, industrial pipelines, lightweight generators, single-step tools, and AI audio and music. Distribution and revenue-share platforms are deliberately excluded.
 
 We only claim what we can check: three-state links (verified / unchecked / pending), prices stamped with a check date, and an explicit not-for line on every page. We never sell ranking.
 
@@ -1065,6 +1074,143 @@ We only claim what we can check: three-state links (verified / unchecked / pendi
 aividcost is maintained by an independent editorial team and is not owned by any listed platform. The team manually re-checks each vendor's official pricing page, free tier, commercial licence terms and API billing on a regular cadence, and stamps the check date on every card, detail page and guide (most recently 2026-12-19; 2026-12-21 for the audio guides).
 
 Found a price change, dead link, updated licence term or factual error? Email [hello@aividcost.com](mailto:hello@aividcost.com) with the page URL and the official source. We acknowledge within 24 hours on business days and complete the re-check and page update within 3 business days. Corrections and removal requests are always free, and payment never changes a listing assessment or ranking rule.
+
+- **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
+- **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.
+- **No fake codes**: No invented discount codes or fake countdowns. Every signup perk points to the destination's own official page.
+
+**Affiliate disclosure (FTC):** Some outbound links on this site are affiliate links. If you sign up or purchase through them we may earn a commission, at no extra cost to you. The Recommended sort may place partner tools first; the Lowest price / Recently updated sorts, verification status, rates and Watch out notes stay independent.
+
+Prices checked 2026-12-19 · Links checked 2026-12-19 · FX baseline 1 USD = 6.7 CNY · Listing is not an endorsement.
+
+[About](https://aividcost.com/en/about) [Privacy](https://aividcost.com/en/privacy) [Disclaimer](https://aividcost.com/en/disclaimer) [Contact](https://aividcost.com/en/contact) [Submit](https://aividcost.com/en/submit)
+
+Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com)
+
+
+---
+
+<!-- page: /en/alternatives/canva-video/ -->
+
+---
+title: "Canva Alternatives for AI Video: 7 Tools | aividcost"
+canonical: https://aividcost.com/en/alternatives/canva-video/
+lang: en
+checked: 2027-01-01
+---
+
+# Canva Alternatives for AI Video (2027): 7-Tool Comparison
+
+**Direct answer (Last checked: Jan 1, 2027):** Canva is a template-first design suite with limited AI video generation inside Magic Studio; it is **not** a per-second video API or a talking-head UGC ad generator. On canva.com the Free tier is **$0**, Pro is **$18/mo for one person** and Business is **$25/mo per person**. If you need AI-native generation, UGC presenter ads or long-to-short clipping, the seven tools below split those jobs cleanly. Full Canva tier and licence notes live on the [Canva pricing profile](https://aividcost.com/en/tools/canva/) .
+
+Last checked: Jan 1, 2027 · USD · $/sec · 1× & 2.5× retries
+
+## Seven tools by template design, AI generation, UGC ads, clipping and per-second cost
+
+| Tool | Template design | AI video generation | Talking-head UGC ads | Long-to-short clipping | Per-second cost |
+| --- | --- | --- | --- | --- | --- |
+| **Canva** | Best-in-class: 120,000+ free templates and 200+ design types on the China site; 100M+ premium assets on Pro | Magic Studio / Magic Media: AI clips and Image to Video, quota limited by tier | Not the core product; presenter video is not its strength | Basic trimming in a design timeline, not AI clipping | No public $/s rate; subscription tiers |
+| **[Creatify](https://creatify.ai/?via=zhe)** | Ad templates only | URL-to-video generation built for e-commerce | Purpose-built: product URL to UGC talking-head ad; ~5 credits per 15s | Not offered | No public $/s rate; Free 10 credits/mo, Standard $15/mo |
+| **[OpusClip](https://opus.pro/?via=zhe)** | No design templates | No generative model; works on existing footage | Not offered | Purpose-built: podcast / interview / livestream to vertical shorts with auto captions and virality score | No public $/s rate; Free 60 credits/mo, Starter $15/mo |
+| **[Pollo AI](https://pollo.ai?ref=mtnlnwe)** | Template effects for short-form | Multi-model aggregator including Seedance 2.6 and Kling 4.5 Preview | Not offered | Not offered | No public $/s rate; Lite $15/mo (annual $12), Pro $29/mo, Ultra $129/mo |
+| **[Higgsfield](https://higgsfield.ai?fpr=zhe-e39986)** | Cinema Studio 4.0 shot control | 30+ models on one credit ledger, Soul ID character lock | Possible through avatars, not ad-URL automation | Not offered | No public $/s rate; from $15/mo (credit plan) |
+| **[AKOOL](https://akool.com/?via=zhe)** | Avatar and face-swap templates | Multi-model workspace: Seedance 2.6, Kling 4.5 Preview, PixVerse, Wan 3.0, MAGI-2 | Realtime / Studio avatars with 155+ language lip-sync dubbing | Not offered | No public $/s rate; Starter $12/seat/mo; API from Pro Max |
+| **CapCut** | Strong short-form template library | Built-in Seedance 2.0 Mini generation; Seedance 2.6 entry added Dec 18, 2026 | Not offered | Manual editor with AI assist, not automated clipping | No public $/s rate; Free + 200 sign-up credits, Pro $19.99/mo |
+
+Only the hosted model APIs on this site publish a true dollar-per-second rate — for example [WaveSpeedAI](https://wavespeed.ai/?ref=zhe) at $0.045/s for Wan 3.0 and $0.0475/s for HappyWan. Every subscription tool above bills by seat, credit or month, so a "per-second cost" figure for them would be invented. Checked Jan 1, 2027.
+
+## Canva vs CapCut pricing (and the rest of the field)
+
+| Tool | Free tier | Entry paid tier | Billing unit |
+| --- | --- | --- | --- |
+| **Canva (canva.com)** | Free $0 for one person | Pro $18/mo for one person; Business $25/mo per person | Per person / month; AI allowance Limited / High / Higher |
+| **CapCut** | Free tier + 200 sign-up credits | Pro $19.99/mo (1,200 credits); Ultra $79/mo | Credits + monthly plan |
+| **[Creatify](https://creatify.ai/?via=zhe)** | 10 credits/mo | Standard $15/mo (55 credits); Pro $55/mo (280) | Credits |
+| **[OpusClip](https://opus.pro/?via=zhe)** | 60 credits/mo (watermarked; not exportable after 3 days) | Starter $15/mo (150 credits); Pro $29/mo (annual $14.50) | Credits |
+| **[Pollo AI](https://pollo.ai?ref=mtnlnwe)** | Daily credits (540p, watermarked) | Lite $15/mo (annual $12, 400 credits); Pro $29/mo | Credits, no rollover |
+| **[Higgsfield](https://higgsfield.ai?fpr=zhe-e39986)** | No permanent free tier on the credit plan | From $15/mo | Credits |
+| **[AKOOL](https://akool.com/?via=zhe)** | $0 tier with full-screen watermark, slow queue, no commercial use | Starter $12/seat/mo (200 credits, 1080p) | Per seat + credits |
+
+Canva's Pro price is per person but for one seat; Business is explicitly per person. canva.cn runs a separate CNY-denominated China plan with different allowances — do not compare those figures directly with the USD tiers above. Canva offers annual billing ("Save from 16%") but does not publish a fixed dollar annual price on the pricing page.
+
+## Canva vs Creatify: design templates vs UGC ad output
+
+- **Canva wins on design surface:** templates, brand kits, stock assets and a full layout editor. Its AI video features (Magic Media, Image to Video) sit inside that editor and are capped by a tier-level AI allowance described as Limited / High / Higher.
+- **[Creatify](https://creatify.ai/?via=zhe) wins on ad throughput:** paste a product URL and get a talking-head UGC ad; a 15s ad uses about 5 credits. Free gives 10 credits/mo, Standard $15/mo gives 55.
+- **Commercial rights are not the same thing.** Canva Shield / AI output indemnity is tied to enterprise-style plans and seat minimums; Creatify's commercial scope follows its subscription terms. Neither is a blanket "free commercial buyout" — confirm the current licence before paid distribution.
+- **No public AI video API on either.** Canva lists a REST API for custom apps and Canva.cn lists API linkage for custom integrations, but neither publishes a public AI video generation API with a $/s rate. For a real video API use a model host or [WaveSpeedAI](https://wavespeed.ai/?ref=zhe) .
+- **For long-to-short repurposing neither is right.** That is [OpusClip](https://opus.pro/?via=zhe) 's job: auto captions, 9:16 reframe and a virality score on existing footage.
+
+## Which tool for which job
+
+| If you need… | Pick | Why |
+| --- | --- | --- |
+| **Social posts, decks, brand kits and light AI clips** | Canva | Template depth and one editor; Free $0 is enough to test |
+| **E-commerce UGC presenter ads in bulk** | [Creatify](https://creatify.ai/?via=zhe) | URL-to-ad workflow, ~5 credits per 15s, tiered batch credits |
+| **Turning podcasts or webinars into vertical shorts** | [OpusClip](https://opus.pro/?via=zhe) | Automated clipping, captions and reframing from existing footage |
+| **Many video models on one credit balance** | [Pollo AI](https://pollo.ai?ref=mtnlnwe) or [Higgsfield](https://higgsfield.ai?fpr=zhe-e39986) | Aggregators covering Seedance, Kling, Veo-class models with character control |
+| **Avatars, face swap and 155+ language lip-sync** | [AKOOL](https://akool.com/?via=zhe) | Realtime/Studio avatars plus a multi-model workspace; API from Pro Max |
+| **A metered API billed in dollars per second** | [WaveSpeedAI](https://wavespeed.ai/?ref=zhe) | No subscription floor; published per-second routes for Wan, HappyWan and Seedance |
+| **A free hand-edited short-form timeline** | CapCut | Free tier plus 200 sign-up credits and a large template library |
+
+## Free tiers and API availability
+
+**Free-tier labels used on this site:** **Free web generation** = free generations inside the web app (usually with daily limits); **Free monthly credits** = recurring free credit grant each month; **Free API tier** = metered developer calls at $0; **Trial only** = one-off trial credits or a time-limited trial, no ongoing free allowance; **No API access** = no public developer API on any listed tier. Paid commercial rights are checked separately from free generation.
+
+| Tool | Free-tier label | What you actually get | Public AI video API |
+| --- | --- | --- | --- |
+| **Canva** | Free web generation | $0 tier with limited Magic Studio AI usage and 120,000+ free templates (China site); no permanent free API allowance | No |
+| **CapCut** | Free web generation | Free tier plus 200 sign-up credits; watermarked/limited output | No |
+| **Creatify** | Free monthly credits | 10 credits each month | No |
+| **OpusClip** | Free monthly credits | 60 credits/mo, watermarked, clips not exportable after 3 days | No |
+| **Pollo AI** | Free monthly credits | Daily credits at 540p, watermarked | No |
+| **Higgsfield** | Trial only | No permanent free tier on the published credit plan | No |
+| **AKOOL** | Free web generation | $0 tier, full-screen watermark, slow queue, no commercial use, no API | API from Pro Max only |
+| **WaveSpeedAI** | No API access | Paid per-second API; free browser tools without sign-up | Yes, metered |
+
+## FAQ
+
+#### What are the best Canva alternatives for AI video?
+
+It depends on the job: Creatify for e-commerce UGC talking-head ads, OpusClip for long-to-short clipping, Pollo AI or Higgsfield for many video models on one credit balance, AKOOL for avatars and 155+ language lip-sync, and WaveSpeedAI for a metered per-second API. Checked Jan 1, 2027.
+
+#### Canva vs CapCut pricing: which is cheaper?
+
+Canva Free is $0 and Pro is $18/mo for one person ($25/mo per person for Business); CapCut has a free tier plus 200 sign-up credits, Pro at $19.99/mo (1,200 credits) and Ultra at $79/mo. CapCut's free tier is more usable for video, Canva's paid tier is cheaper at the entry point but is a design suite first.
+
+#### Canva vs Creatify for AI video ads: which should I use?
+
+Canva is a template-first editor with quota-limited Magic Studio generation; Creatify turns a product URL into a UGC talking-head ad at roughly 5 credits per 15s (Free 10 credits/mo, Standard $15/mo). Use Canva for design assets, Creatify for ad throughput.
+
+#### Does Canva have a public AI video API?
+
+No. Canva lists a REST API for custom apps (and the China site lists API linkage for custom integrations), but no public AI video generation API with a per-second rate. AKOOL unlocks API access at Pro Max; WaveSpeedAI and Alibaba Model Studio publish metered video APIs.
+
+#### Is Canva free for commercial use?
+
+Canva's $0 Free tier is usable for design, but AI usage is limited per tier and commercial/indemnity terms are not a blanket buyout. Canva Shield / AI output indemnity is associated with enterprise-style plans and seat minimums. Confirm the current licence on the official terms before paid distribution.
+
+#### Which of these tools has a real per-second cost?
+
+None of the subscription tools: Canva, CapCut, Creatify, OpusClip, Pollo AI, Higgsfield and AKOOL bill by month, seat or credit, so any $/s figure for them would be a guess. WaveSpeedAI publishes metered routes such as Wan 3.0 at $0.045/s and HappyWan at $0.0475/s; see the HappyWan pricing guide for the direct Alibaba rate card.
+
+#### What is Canva not for?
+
+Not for per-second API budgeting, native multi-shot generative video, automated long-to-short clipping, or bulk UGC presenter ads. Those jobs map to WaveSpeedAI, Pollo AI / Higgsfield, OpusClip and Creatify respectively.
+
+## Official pricing pages & sources
+
+- [Canva pricing (international)](https://www.canva.com/pricing/) — Free $0, Pro $18/mo for one person, Business $25/mo per person, annual Save from 16%, tiered AI allowance
+- [Canva pricing (China site)](https://www.canva.cn/pricing/) — Separate CNY-denominated Free / Pro / Business / Enterprise plans with different allowances
+- [Canva pricing profile](https://aividcost.com/en/tools/canva/) — Tier, Magic Studio allowance, commercial use and free-tier labels
+- [wavespeed.ai](https://wavespeed.ai/?ref=zhe) — Published per-second route rates used as the metered-API reference
+- [creatify.ai](https://creatify.ai/?via=zhe) — URL-to-UGC ad workflow, 10 free credits/mo and Standard $15/mo
+
+**Last checked: Jan 1, 2027.** API rates and subscription limits change without notice; confirm the live numbers on the official pricing pages listed above before committing budget.
+
+## Related guides
+
+[Canva pricing & AI video limits](https://aividcost.com/en/tools/canva/) [HappyWan API pricing: Standard vs Prime](https://aividcost.com/en/guides/happywan-pricing/) [Best AI UGC ad tools compared](https://aividcost.com/en/compare/best-ai-ugc-ad-tools/) [fal.ai vs Replicate API price test](https://aividcost.com/en/compare/fal-ai-vs-replicate/) [Wan 3.0 & HappyWan tool profile](https://aividcost.com/en/tools/tongyi-wanxiang/) [Full AI video pricing table](https://aividcost.com/en/pricing)
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.
@@ -1974,7 +2120,7 @@ End-to-end workspaces from script to finished episode. **19** tools in this laye
 
 ## Keep reading
 
-[All 93 tools →](https://aividcost.com/en/) [Pricing comparison →](https://aividcost.com/en/pricing) [Seedance hub →](https://aividcost.com/en/seedance/) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack)
+[All 94 tools →](https://aividcost.com/en/) [Pricing comparison →](https://aividcost.com/en/pricing) [Seedance hub →](https://aividcost.com/en/seedance/) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack)
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.
@@ -2180,7 +2326,7 @@ AI music, vocals, voiceover, TTS and voice cloning. **20** tools in this layer.
 
 ## Keep reading
 
-[All 93 tools →](https://aividcost.com/en/) [Pricing comparison →](https://aividcost.com/en/pricing) [Seedance hub →](https://aividcost.com/en/seedance/) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack)
+[All 94 tools →](https://aividcost.com/en/) [Pricing comparison →](https://aividcost.com/en/pricing) [Seedance hub →](https://aividcost.com/en/seedance/) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack)
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.
@@ -2200,7 +2346,7 @@ Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividco
 <!-- page: /en/category/lightweight -->
 
 ---
-title: "Lightweight One-click: 9 tools compared"
+title: "Lightweight One-click: 10 tools compared"
 canonical: https://aividcost.com/en/category/lightweight
 lang: en
 checked: 2026-12-19
@@ -2208,7 +2354,7 @@ checked: 2026-12-19
 
 # Lightweight One-click
 
-Low-barrier tools for a first finished clip. **9** tools in this layer.
+Low-barrier tools for a first finished clip. **10** tools in this layer.
 
 ### Creatify — Creatify · From $15/mo
 - Site Perk: Free: 10 credits per month
@@ -2234,6 +2380,15 @@ Low-barrier tools for a first finished clip. **9** tools in this layer.
 - Pricing: Subscription. Full plan list on the vendor site.
 - Free tier: 有免费档
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [captions.ai](https://captions.ai)
+
+### Canva（可画） — Canva · From $18/mo
+- Site Perk: Free web generation: $0 for one person, limited Magic Studio AI allowance; no public AI video API
+- Tags: Templates / Magic Studio / Free tier
+- Strength: Template-first design with tier-limited Magic Studio AI video
+- Watch out: Canva.cn runs a separate regional plan with different tiers, currency and allowances; AI usage is tier-limited and the shared pool resets monthly; no public AI video generation API; indemnity is tied to enterprise seat minimums
+- Pricing: Free $0 for one person; Pro $18/mo for one person; Business $25/mo per person; annual billing advertised as Save from 16% / Magic Studio AI allowance: Limited / High / Higher; shared pool resets monthly / No public AI video generation API; a REST API for custom apps exists but does not expose generative video
+- Free tier: Free web generation: $0 tier with limited AI usage; no free API tier
+- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/canva/) · [canva.com](https://canva.com)
 
 ### 白日梦 — Indie team · ~$4.3/mo
 - Site Perk: 500 Dream coins once on sign-up
@@ -2275,7 +2430,7 @@ Low-barrier tools for a first finished clip. **9** tools in this layer.
 
 ## Keep reading
 
-[All 93 tools →](https://aividcost.com/en/) [Pricing comparison →](https://aividcost.com/en/pricing) [Seedance hub →](https://aividcost.com/en/seedance/) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack)
+[All 94 tools →](https://aividcost.com/en/) [Pricing comparison →](https://aividcost.com/en/pricing) [Seedance hub →](https://aividcost.com/en/seedance/) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack)
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.
@@ -2369,10 +2524,10 @@ Foundation engines that generate footage; they do not assemble a drama. **28** t
 
 ### 海螺 AI — MiniMax · From $9.99/mo
 - Site Perk: Daily free quota + starter credit pack
-- Tags: H3 / Free tier
+- Tags: Hailuo 2.3 / Free tier
 - Strength: High-motion action and native stereo audio
-- Watch out: Audio is a relative weak spot; dub separately
-- Pricing: Global: Standard $9.99 · Pro $34.99 · Master $79.99 · Ultra $124.99 · Max $199.99 per month (China app bills in shells from ~$15.7/mo list)
+- Watch out: Audio is a relative weak spot; video input is billed at the output resolution per-second rate
+- Pricing: Global: Standard $9.99 · Pro $34.99 · Master $79.99 · Ultra $124.99 · Max $199.99 per month (China app bills in shells from ~$15.7/mo list) / H3 API: 768p $0.08/s · 2K $0.13/s; H3-Max 480p $0.05/s; H3-Lite 480p $0.025/s · 768p $0.04/s / Hailuo 2.3 Fast (768p): $0.19 per 6s clip · $0.32 per 10s clip; first 5 reference images and audio input free, video input billed at the output $/s
 - Free tier: Daily free quota; starter credit pack
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/hailuo-ai/) · [hailuoai.com](https://hailuoai.com)
 
@@ -2536,7 +2691,7 @@ Foundation engines that generate footage; they do not assemble a drama. **28** t
 
 ## Keep reading
 
-[All 93 tools →](https://aividcost.com/en/) [Pricing comparison →](https://aividcost.com/en/pricing) [Seedance hub →](https://aividcost.com/en/seedance/) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack)
+[All 94 tools →](https://aividcost.com/en/) [Pricing comparison →](https://aividcost.com/en/pricing) [Seedance hub →](https://aividcost.com/en/seedance/) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack)
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.
@@ -2596,7 +2751,7 @@ Batch production pipelines priced by throughput. **5** tools in this layer.
 
 ## Keep reading
 
-[All 93 tools →](https://aividcost.com/en/) [Pricing comparison →](https://aividcost.com/en/pricing) [Seedance hub →](https://aividcost.com/en/seedance/) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack)
+[All 94 tools →](https://aividcost.com/en/) [Pricing comparison →](https://aividcost.com/en/pricing) [Seedance hub →](https://aividcost.com/en/seedance/) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack)
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.
@@ -2720,7 +2875,7 @@ Tools that cover a single step of the chain. **12** tools in this layer.
 
 ## Keep reading
 
-[All 93 tools →](https://aividcost.com/en/) [Pricing comparison →](https://aividcost.com/en/pricing) [Seedance hub →](https://aividcost.com/en/seedance/) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack)
+[All 94 tools →](https://aividcost.com/en/) [Pricing comparison →](https://aividcost.com/en/pricing) [Seedance hub →](https://aividcost.com/en/seedance/) [Workflow stacks →](https://aividcost.com/en/workflows/free-stack)
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.
@@ -3056,6 +3211,150 @@ Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividco
 
 ---
 
+<!-- page: /en/guides/happywan-pricing/ -->
+
+---
+title: "HappyWan API Pricing: Standard vs Prime $/s | aividcost"
+canonical: https://aividcost.com/en/guides/happywan-pricing/
+lang: en
+checked: 2027-01-01
+---
+
+# HappyWan API Pricing (2027): Standard vs Prime Cost per Second
+
+**Direct answer (Last checked: Jan 1, 2027):** HappyWan is Alibaba Cloud's hosted video API on Model Studio (Singapore). The **Standard** edition bills **$0.05/s at 480p, $0.10/s at 720p and $0.20/s at 1080p**; the **Prime** edition bills **$0.068/s, $0.14/s and $0.28/s**. Prime buys priority capacity and up to **45-second, 24fps** single takes. Input video is billed on both editions, and the Prime 1080p input rate is **$0.168/s** — below Standard's $0.20/s — so a long reference clip can make Prime the cheaper route. Official source: [Alibaba Cloud Model Studio model pricing](https://www.alibabacloud.com/help/en/model-studio/models) .
+
+Last checked: Jan 1, 2027 · USD · $/sec · 1× & 2.5× retries
+
+## Singapore API rates: Standard vs Prime (USD per second)
+
+| Edition | 480p | 720p | 1080p | Max take | Billing basis |
+| --- | --- | --- | --- | --- | --- |
+| **HappyWan Standard** | $0.05/s | $0.10/s | $0.20/s | 45s at 24fps | Output seconds; input video billed separately |
+| **HappyWan Prime** | $0.068/s | $0.14/s | $0.28/s | 45s at 24fps | Priority capacity; lower 1080p input rate |
+
+Prime is **36% more** than Standard on 480p output, **40% more** on 720p and **40% more** on 1080p. There is no 720p surcharge hidden inside a 1080p request — pick the resolution explicitly. Rates above are the Singapore region list prices checked Jan 1, 2027; US East and Beijing regions publish separate regional rates, so confirm the live number in the Model Studio console before budgeting.
+
+## What 5s, 10s, 30s and 45s HappyWan clips actually cost
+
+HappyWan bills by output second, so a clip's cost is simply rate × duration. The table below gives the 1× ideal bill and the realistic **2.5× retry** bill for the four durations teams actually request. Only output seconds are counted here — see the input-video section for edit/extend jobs.
+
+| Duration | Std 480p (1× / 2.5×) | Std 720p (1× / 2.5×) | Std 1080p (1× / 2.5×) | Prime 1080p (1× / 2.5×) |
+| --- | --- | --- | --- | --- |
+| **5s** | $0.25 / $0.63 | $0.50 / $1.25 | $1.00 / $2.50 | $1.40 / $3.50 |
+| **10s** | $0.50 / $1.25 | $1.00 / $2.50 | $2.00 / $5.00 | $2.80 / $7.00 |
+| **30s** | $1.50 / $3.75 | $3.00 / $7.50 | $6.00 / $15.00 | $8.40 / $21.00 |
+| **45s (max take)** | $2.25 / $5.63 | $4.50 / $11.25 | $9.00 / $22.50 | $12.60 / $31.50 |
+
+A 45-second 1080p Standard take is **$9.00** ideal and **$22.50** at 2.5× retries. Compare that with [Wan 3.0](https://aividcost.com/en/tools/tongyi-wanxiang/) (30s ceiling) before stitching clips: one 45s HappyWan take avoids the seam and the extra billed seconds of a 30s + 15s two-take edit.
+
+## Input-video billing: when Prime is actually cheaper
+
+This is the non-obvious part of HappyWan pricing. On edit and extend jobs the **input video is billed per second** at the same resolution rate as output on Standard. Prime uses a lower 1080p input rate of **$0.168/s**, while its 1080p output rate is $0.28/s. Standard charges $0.20/s for both input and output at 1080p.
+
+| 1080p job | Standard | Prime | Cheaper |
+| --- | --- | --- | --- |
+| **5s output, no input** | 5 × $0.20 = $1.00 | 5 × $0.28 = $1.40 | Standard by $0.40 |
+| **15s input + 5s output** | 20 × $0.20 = $4.00 | 15 × $0.168 + 5 × $0.28 = $3.92 | Prime by $0.08 |
+| **20s input + 5s output** | 25 × $0.20 = $5.00 | 20 × $0.168 + 5 × $0.28 = $4.76 | Prime by $0.24 |
+| **30s input + 5s output** | 35 × $0.20 = $7.00 | 30 × $0.168 + 5 × $0.28 = $6.44 | Prime by $0.56 |
+
+**The crossover is 12.5 seconds of 1080p reference video when extending by 5 seconds.** Solve 0.168I + 5 × 0.28 < 0.20(I + 5): the inequality holds for I > 12.5s. If your reference clip is at least 15s and you only extend by 5s, Prime wins despite its higher output rate. Shortening the reference or extending longer flips the result back to Standard — run the arithmetic on your own durations.
+
+## Direct API vs aggregator routing (WaveSpeedAI, getimg.ai)
+
+The direct Model Studio API is the reference price, but it needs a cloud account, a key and code. If you want one balance across HappyWan, Wan 3.0, Seedance and Kling, these approved partners (affiliate links) expose multi-model routes:
+
+| Route | Published rate | What you get | Free-tier label |
+| --- | --- | --- | --- |
+| **[WaveSpeedAI](https://wavespeed.ai/?ref=zhe)** | HappyWan $0.0475/s; Wan 3.0 $0.045/s; Seedance 2.6 Flash $0.072/s | Pay-per-second API across Wan-family, MAGI and Seedance models; no subscription | No API access (paid metered API); free tools without sign-up |
+| **[getimg.ai](https://refer.getimg.ai/zhe-li)** | Entry $15/mo (selected models); Core $35/mo (all models) | Web workbench with Veo 3.1, Kling, Seedance, Wan and MiniMax H3 in one credit pool | Trial only (free trial credits) |
+| **Alibaba Cloud Model Studio (direct)** | Standard $0.05 / $0.10 / $0.20 per second | Official HappyWan endpoint, 45s / 24fps, regional rate cards, 30s of free generation for 90 days on new accounts | Trial only (one-off free seconds) |
+
+WaveSpeedAI's published HappyWan route is $0.0475/s, marginally below the direct Standard 480p rate of $0.05/s, but its rate card does not restate the resolution tier — confirm the live tier in its console before treating it as a like-for-like discount. Aggregator web studios add a subscription or credit markup over raw per-second API pricing; the trade-off is a UI and one bill rather than a lower unit rate.
+
+## Free tiers and API availability
+
+**Free-tier labels used on this site:** **Free web generation** = free generations inside the web app (usually with daily limits); **Free monthly credits** = recurring free credit grant each month; **Free API tier** = metered developer calls at $0; **Trial only** = one-off trial credits or a time-limited trial, no ongoing free allowance; **No API access** = no public developer API on any listed tier. Paid commercial rights are checked separately from free generation.
+
+| Provider | Free-tier label | What you actually get | Commercial use |
+| --- | --- | --- | --- |
+| **Alibaba Cloud Model Studio (HappyWan)** | Trial only | 30 seconds of free generation valid 90 days for new accounts; after that every output second is billed | Paid API calls; confirm output terms |
+| **WaveSpeedAI** | No API access | Paid per-second API with no recurring free credit pool; some free browser tools without sign-up | Paid usage |
+| **getimg.ai** | Trial only | Free trial credits to test the web workbench | Paid plans |
+| **Alibaba Cloud (China region)** | Trial only | Separate CNY regional rate card; free quota follows the regional console | Paid usage / regional terms |
+
+## When HappyWan is (and is not) the right pick
+
+- **Pick Standard 480p ($0.05/s) for drafts and high-volume batch tests.** A 45s take is $2.25; ten losing concepts at 2.5× retries still cost under $6.
+- **Pick Standard 1080p ($0.20/s) for shipping 45s masters.** It is the lowest 1080p rate with the full 45s / 24fps ceiling, and $9.00 for one ideal 45s take.
+- **Pick Prime when you extend long 1080p references.** The $0.168/s input rate beats Standard's $0.20/s once the reference exceeds 12.5s for a 5s extension.
+- **Do not pick HappyWan for a no-code editor or a timeline.** It is an API; for a web UI compare [Canva video alternatives](https://aividcost.com/en/alternatives/canva-video/) or a multi-model studio such as [getimg.ai](https://refer.getimg.ai/zhe-li) .
+- **Do not pick HappyWan for open-weights or on-prem inference.** It is a hosted API. If you need deployable weights or private deployment, see the [Wan 3.0 & HappyWan tool profile](https://aividcost.com/en/tools/tongyi-wanxiang/) and confirm the licensing directly.
+- **Do not compare a Flow-style credit allowance with a $/s rate.** Subscription credits and per-second API calls are different units; convert one to the other before drawing a conclusion.
+
+## FAQ
+
+#### How much does the HappyWan API cost per second?
+
+On Alibaba Cloud Model Studio in Singapore (checked Jan 1, 2027): Standard is $0.05/s at 480p, $0.10/s at 720p and $0.20/s at 1080p; Prime is $0.068/s, $0.14/s and $0.28/s. US East and Beijing publish separate regional rates.
+
+#### How much does a 45-second HappyWan video cost?
+
+At the 45s maximum take: Standard 480p $2.25, 720p $4.50, 1080p $9.00; Prime 1080p $12.60. Multiply by 2.5 for a realistic retry budget — $22.50 on Standard 1080p.
+
+#### Is HappyWan Prime cheaper than Standard?
+
+Not for plain generation: Prime is 36–40% more per output second. It becomes cheaper on 1080p edit/extend jobs because its input-video rate is $0.168/s versus Standard's $0.20/s. For a 5s extension the crossover is 12.5s of reference video; at 15s input Prime costs $3.92 versus $4.00 on Standard.
+
+#### Is input video billed on HappyWan?
+
+Yes. On edit and extension jobs the input video is billed per second at the output resolution rate. Standard 1080p charges $0.20/s for both; Prime 1080p charges $0.168/s for input and $0.28/s for output. Audio and image references are handled separately from video input.
+
+#### How long can a single HappyWan generation be?
+
+Up to 45 seconds at 24fps on the Prime edition, which is the main reason to choose HappyWan over Wan 3.0's 30s ceiling. Longer deliverables need multiple takes stitched together.
+
+#### Is there a free tier or free API for HappyWan?
+
+No permanent free API tier. New Model Studio accounts get 30 seconds of free generation valid for 90 days (Trial only), after which every output second is billed. WaveSpeedAI and getimg.ai offer metered or trial access through their own routes.
+
+#### Is HappyWan cheaper through WaveSpeedAI?
+
+For raw per-second calls WaveSpeedAI publishes HappyWan at $0.0475/s, slightly below the direct Standard 480p rate of $0.05/s, but the tier is not restated on its rate card. Ask for the live resolution tier in the console before assuming a like-for-like saving; subscription-based studios generally add a markup.
+
+#### Does HappyWan have open weights or a public video API for no-code teams?
+
+It is a hosted API on Alibaba Cloud Model Studio, not an open-weights download. There is a public developer API, but no no-code timeline editor; for that, use a web studio or a template-based tool and compare the Canva video alternatives guide.
+
+## Official pricing pages & sources
+
+- [Alibaba Cloud Model Studio model pricing](https://www.alibabacloud.com/help/en/model-studio/models) — HappyWan Standard / Prime per-second rates, 45s / 24fps ceiling, input-video billing and regional rate cards
+- [Wan 3.0 & HappyWan tool profile](https://aividcost.com/en/tools/tongyi-wanxiang/) — Model comparison, 30s vs 45s ceiling and Singapore standard rates
+- [wavespeed.ai](https://wavespeed.ai/?ref=zhe) — Published per-second route rates for HappyWan, Wan 3.0 and Seedance 2.6 Flash
+- [getimg.ai pricing](https://getimg.ai/pricing) — Entry $15/mo and Core $35/mo all-model access
+
+**Last checked: Jan 1, 2027.** API rates and subscription limits change without notice; confirm the live numbers on the official pricing pages listed above before committing budget.
+
+## Related guides
+
+[Wan 3.0 & HappyWan tool profile](https://aividcost.com/en/tools/tongyi-wanxiang/) [Veo 3.1 pricing: Lite vs Fast](https://aividcost.com/en/guides/veo-3-1-pricing/) [fal.ai vs Replicate API price test](https://aividcost.com/en/compare/fal-ai-vs-replicate/) [Seedance 2.6 pricing](https://aividcost.com/en/seedance/2-6/) [Canva alternatives for AI video](https://aividcost.com/en/alternatives/canva-video/) [Full AI video pricing table](https://aividcost.com/en/pricing)
+
+- **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
+- **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.
+- **No fake codes**: No invented discount codes or fake countdowns. Every signup perk points to the destination's own official page.
+
+**Affiliate disclosure (FTC):** Some outbound links on this site are affiliate links. If you sign up or purchase through them we may earn a commission, at no extra cost to you. The Recommended sort may place partner tools first; the Lowest price / Recently updated sorts, verification status, rates and Watch out notes stay independent.
+
+Prices checked 2026-12-19 · Links checked 2026-12-19 · FX baseline 1 USD = 6.7 CNY · Listing is not an endorsement.
+
+[About](https://aividcost.com/en/about) [Privacy](https://aividcost.com/en/privacy) [Disclaimer](https://aividcost.com/en/disclaimer) [Contact](https://aividcost.com/en/contact) [Submit](https://aividcost.com/en/submit)
+
+Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com)
+
+
+---
+
 <!-- page: /en/guides/muse-video-2-pricing/ -->
 
 ---
@@ -3300,7 +3599,7 @@ Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividco
 <!-- page: /en/ -->
 
 ---
-title: "AI Video & Audio Tool Pricing: 93 Tools Compared | aividcost"
+title: "AI Video & Audio Tool Pricing: 94 Tools Compared | aividcost"
 canonical: https://aividcost.com/en/
 lang: en
 checked: 2026-12-19
@@ -3320,7 +3619,7 @@ Lowest per-second rate: HappyWan 480p from $0.04/s (1080p floor: MAGI-2 $0.07/s)
 - 12-16 · **Muse** Muse Video 2 and Muse Image 2 launched
 - 12-14 · **Kling AI** Kling 4.5 Preview released
 
-## All tools（93 tools）
+## All tools（94 tools）
 
 _Six categories · Recommended sort (approved affiliate partners first)_
 
@@ -3442,10 +3741,10 @@ _Six categories · Recommended sort (approved affiliate partners first)_
 
 ### 海螺 AI — MiniMax · From $9.99/mo
 - Site Perk: Daily free quota + starter credit pack
-- Tags: H3 / Free tier
+- Tags: Hailuo 2.3 / Free tier
 - Strength: High-motion action and native stereo audio
-- Watch out: Audio is a relative weak spot; dub separately
-- Pricing: Global: Standard $9.99 · Pro $34.99 · Master $79.99 · Ultra $124.99 · Max $199.99 per month (China app bills in shells from ~$15.7/mo list)
+- Watch out: Audio is a relative weak spot; video input is billed at the output resolution per-second rate
+- Pricing: Global: Standard $9.99 · Pro $34.99 · Master $79.99 · Ultra $124.99 · Max $199.99 per month (China app bills in shells from ~$15.7/mo list) / H3 API: 768p $0.08/s · 2K $0.13/s; H3-Max 480p $0.05/s; H3-Lite 480p $0.025/s · 768p $0.04/s / Hailuo 2.3 Fast (768p): $0.19 per 6s clip · $0.32 per 10s clip; first 5 reference images and audio input free, video input billed at the output $/s
 - Free tier: Daily free quota; starter credit pack
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/hailuo-ai/) · [hailuoai.com](https://hailuoai.com)
 
@@ -3579,6 +3878,15 @@ _Six categories · Recommended sort (approved affiliate partners first)_
 - Pricing: Subscription. Full plan list on the vendor site.
 - Free tier: 有免费档
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [captions.ai](https://captions.ai)
+
+### Canva（可画） — Canva · From $18/mo
+- Site Perk: Free web generation: $0 for one person, limited Magic Studio AI allowance; no public AI video API
+- Tags: Templates / Magic Studio / Free tier
+- Strength: Template-first design with tier-limited Magic Studio AI video
+- Watch out: Canva.cn runs a separate regional plan with different tiers, currency and allowances; AI usage is tier-limited and the shared pool resets monthly; no public AI video generation API; indemnity is tied to enterprise seat minimums
+- Pricing: Free $0 for one person; Pro $18/mo for one person; Business $25/mo per person; annual billing advertised as Save from 16% / Magic Studio AI allowance: Limited / High / Higher; shared pool resets monthly / No public AI video generation API; a REST API for custom apps exists but does not expose generative video
+- Free tier: Free web generation: $0 tier with limited AI usage; no free API tier
+- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/canva/) · [canva.com](https://canva.com)
 
 ### Synthesia — Synthesia · From $29/mo
 - Site Perk: Basic: ~10 free minutes/mo (watermarked)
@@ -4037,13 +4345,13 @@ No tools match these filters. Clear a filter and try again.
 
 ## Featured deep dives
 
-_36 in-depth reviews: capability, pricing and who each is not for_
+_37 in-depth reviews: capability, pricing and who each is not for_
 
 ## Pricing Guides & Comparisons
 
-_Video, voice, music and API cost breakdowns — checked Dec 21–30, 2026_
+_Video, voice, music and API cost breakdowns — checked Dec 21, 2026 – Jan 1, 2027_
 
-[**Veo 3.1 pricing: Lite vs Fast cost guide**Gemini API Lite $0.05–$0.08/s, Fast $0.10–$0.30/s, Standard $0.40–$0.60/s with audio; 10s, 30s and 3-min bills at 1× and 2.5× retries.Checked Dec 30, 2026](https://aividcost.com/en/guides/veo-3-1-pricing/) [**Muse Video 2 pricing & API routes**Meta's 720p audio-native 4–30s model at $0.08/s, fal launch $0.04/s, Treza and Nereo credit routes, with input-video billing explained.Checked Dec 30, 2026](https://aividcost.com/en/guides/muse-video-2-pricing/) [**OpenAI Sora alternatives after shutdown**Seedance 2.6, Kling 4.5, Veo 3.1, Runway Gen-4.5, Hailuo and multi-model studios compared by $/sec, 2.5× retries and free tiers.Checked Dec 30, 2026](https://aividcost.com/en/alternatives/openai-sora/) [**Best AI UGC ad tools: Creatify vs HeyGen & Arcads**Cost per 15–30s ad, seats and batch variants for e-commerce/DTC: Creatify $15/mo, HeyGen $29/mo, Arcads $88–$110/mo.Checked Dec 30, 2026](https://aividcost.com/en/compare/best-ai-ugc-ad-tools/) [**Higgsfield alternatives: credits vs OpenArt**Higgsfield credit plans and 3-hour promo anchor, OpenArt Starter $14 (no commercial rights) through Wonder $240, plus Pollo AI and WaveSpeedAI.Checked Dec 30, 2026](https://aividcost.com/en/alternatives/higgsfield/) [**fal.ai vs Replicate: 5s API price tests**Identical 5s runs on Seedance 2.5, Wan 3.0, Kling 3 Pro and H100 compute — plus WaveSpeedAI and direct vendor APIs as a third route.Checked Dec 30, 2026](https://aividcost.com/en/compare/fal-ai-vs-replicate/) [**ElevenLabs pricing guide**Free 10k credits, Starter $6/mo, Creator $22/mo, Pro $99/mo; API $0.04–$0.08 per 1,000 characters and Music at $0.15/min.Checked Dec 21, 2026](https://aividcost.com/en/pricing/elevenlabs/) [**Cheapest TTS API comparison**Fish Audio, ElevenLabs, Cartesia, MiniMax Audio, Murf AI and Speechify Studio converted to per 1,000 characters and per minute for English and Chinese.Checked Dec 21, 2026](https://aividcost.com/en/pricing/tts-api/) [**AI music generator pricing**Suno, Mureka, Google Flow Music (Lyria), Soundraw, Stable Audio, Mubert, AIVA, Udio and Vocuno: plans, download caps and real cost per usable song.Checked Dec 21, 2026](https://aividcost.com/en/pricing/ai-music/) [**ElevenLabs alternatives**ElevenLabs vs Fish Audio and vs Cartesia, plus MiniMax Audio, Speechify Studio and Murf AI by use case.Checked Dec 21, 2026](https://aividcost.com/en/alternatives/elevenlabs/) [**Suno alternatives**Suno download limits per month, Suno vs Mureka, and cheaper vocal, instrumental and API music options.Checked Dec 21, 2026](https://aividcost.com/en/alternatives/suno/) [**Udio alternatives**What changed after the UMG deal and which export-safe generators still deliver MP3/WAV, stems and commercial licences.Checked Dec 21, 2026](https://aividcost.com/en/alternatives/udio/)
+[**Veo 3.1 pricing: Lite vs Fast cost guide**Gemini API Lite $0.05–$0.08/s, Fast $0.10–$0.30/s, Standard $0.40–$0.60/s with audio; 10s, 30s and 3-min bills at 1× and 2.5× retries.Checked Dec 30, 2026](https://aividcost.com/en/guides/veo-3-1-pricing/) [**Muse Video 2 pricing & API routes**Meta's 720p audio-native 4–30s model at $0.08/s, fal launch $0.04/s, Treza and Nereo credit routes, with input-video billing explained.Checked Dec 30, 2026](https://aividcost.com/en/guides/muse-video-2-pricing/) [**OpenAI Sora alternatives after shutdown**Seedance 2.6, Kling 4.5, Veo 3.1, Runway Gen-4.5, Hailuo and multi-model studios compared by $/sec, 2.5× retries and free tiers.Checked Dec 30, 2026](https://aividcost.com/en/alternatives/openai-sora/) [**Best AI UGC ad tools: Creatify vs HeyGen & Arcads**Cost per 15–30s ad, seats and batch variants for e-commerce/DTC: Creatify $15/mo, HeyGen $29/mo, Arcads $88–$110/mo.Checked Dec 30, 2026](https://aividcost.com/en/compare/best-ai-ugc-ad-tools/) [**Higgsfield alternatives: credits vs OpenArt**Higgsfield credit plans and 3-hour promo anchor, OpenArt Starter $14 (no commercial rights) through Wonder $240, plus Pollo AI and WaveSpeedAI.Checked Dec 30, 2026](https://aividcost.com/en/alternatives/higgsfield/) [**fal.ai vs Replicate: 5s API price tests**Identical 5s runs on Seedance 2.5, Wan 3.0, Kling 3 Pro and H100 compute — plus WaveSpeedAI and direct vendor APIs as a third route.Checked Dec 30, 2026](https://aividcost.com/en/compare/fal-ai-vs-replicate/) [**HappyWan API pricing: Standard vs Prime**Alibaba Singapore Standard $0.05/$0.10/$0.20 per second, Prime $0.068/$0.14/$0.28, 5s–45s cost tables and the input-video crossover.Checked Jan 1, 2027](https://aividcost.com/en/guides/happywan-pricing/) [**Canva alternatives for AI video: 7 tools**Canva vs CapCut pricing, Canva vs Creatify, plus OpusClip, Pollo AI, Higgsfield and AKOOL by templates, UGC ads, clipping and $/s cost.Checked Jan 1, 2027](https://aividcost.com/en/alternatives/canva-video/) [**ElevenLabs pricing guide**Free 10k credits, Starter $6/mo, Creator $22/mo, Pro $99/mo; API $0.04–$0.08 per 1,000 characters and Music at $0.15/min.Checked Dec 21, 2026](https://aividcost.com/en/pricing/elevenlabs/) [**Cheapest TTS API comparison**Fish Audio, ElevenLabs, Cartesia, MiniMax Audio, Murf AI and Speechify Studio converted to per 1,000 characters and per minute for English and Chinese.Checked Dec 21, 2026](https://aividcost.com/en/pricing/tts-api/) [**AI music generator pricing**Suno, Mureka, Google Flow Music (Lyria), Soundraw, Stable Audio, Mubert, AIVA, Udio and Vocuno: plans, download caps and real cost per usable song.Checked Dec 21, 2026](https://aividcost.com/en/pricing/ai-music/) [**ElevenLabs alternatives**ElevenLabs vs Fish Audio and vs Cartesia, plus MiniMax Audio, Speechify Studio and Murf AI by use case.Checked Dec 21, 2026](https://aividcost.com/en/alternatives/elevenlabs/) [**Suno alternatives**Suno download limits per month, Suno vs Mureka, and cheaper vocal, instrumental and API music options.Checked Dec 21, 2026](https://aividcost.com/en/alternatives/suno/) [**Udio alternatives**What changed after the UMG deal and which export-safe generators still deliver MP3/WAV, stems and commercial licences.Checked Dec 21, 2026](https://aividcost.com/en/alternatives/udio/)
 
 ## FAQ
 
@@ -4063,7 +4371,7 @@ Seedance 2.6 produces multi-shot scenes with dialogue in one pass; Kling 4.5 Pre
 
 #### What does the link status mean?
 
-Verified: the official URL was reachable from our test network; the check date is stamped in each row's hover panel. Unchecked: overseas sites our network could not reach; the URL comes from official sources. Pending is reserved for products whose official domain is not yet confirmed — as of 2026-12-19 all 93 listed tools have a confirmed official domain.
+Verified: the official URL was reachable from our test network; the check date is stamped in each row's hover panel. Unchecked: overseas sites our network could not reach; the URL comes from official sources. Pending is reserved for products whose official domain is not yet confirmed — as of 2026-12-19 all 94 listed tools have a confirmed official domain.
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on rows and pricing tables.
@@ -4093,7 +4401,7 @@ checked: 2026-12-19
 
 aividcost lists **creation-side** AI video and short-drama tools only — no distribution portals, no link listings. Visitors come here to compare per-second costs, check free quotas and find alternatives, typically immediately before subscribing.
 
-**Site scale：**93 creation tools (China 47 / global 46), bilingual EN + ZH, 84 links verified reachable. Links checked 2026-12-19, pricing checked 2026-12-19. The site is newly launched with traffic starting from zero, so these are launch rates. CPS / revenue-share pilots are welcome.
+**Site scale：**94 creation tools (China 47 / global 47), bilingual EN + ZH, 85 links verified reachable. Links checked 2026-12-19, pricing checked 2026-12-19. The site is newly launched with traffic starting from zero, so these are launch rates. CPS / revenue-share pilots are welcome.
 
 ## Packages
 
@@ -4236,9 +4544,9 @@ For the lowest per-second API rate, HappyWan / Wan 3.0 at $0.05/s (480p) and MAG
 
 ## Video pricing, alternatives & API comparisons
 
-Six high-density English guides covering Veo 3.1, Muse Video 2, post-Sora migration, UGC ads, Higgsfield credits and fal.ai vs Replicate. All checked Dec 30, 2026.
+Eight high-density English guides covering Veo 3.1, Muse Video 2, post-Sora migration, UGC ads, Higgsfield credits, fal.ai vs Replicate, HappyWan API pricing and Canva video alternatives. Six checked Dec 30, 2026; the two new guides checked Jan 1, 2027.
 
-[**Veo 3.1 pricing: Lite vs Fast cost guide**Gemini API Lite $0.05–$0.08/s, Fast $0.10–$0.30/s, Standard $0.40–$0.60/s, with 10s/30s/3-min bills at 1× and 2.5× retries.Checked Dec 30, 2026](https://aividcost.com/en/guides/veo-3-1-pricing/) [**Muse Video 2 pricing & API routes**Meta's $0.08/s 720p audio model, fal $0.04/s promo, Treza and Nereo, plus video-to-video input billing.Checked Dec 30, 2026](https://aividcost.com/en/guides/muse-video-2-pricing/) [**OpenAI Sora alternatives after shutdown**Seedance 2.6, Kling 4.5, Veo 3.1, Runway Gen-4.5 and Hailuo compared at 2.5× retries with free-tier labels.Checked Dec 30, 2026](https://aividcost.com/en/alternatives/openai-sora/) [**Best AI UGC ad tools: Creatify vs HeyGen & Arcads**Cost per 15–30s ad, seat limits and batch variants for DTC teams, from 10 free credits to $220/mo.Checked Dec 30, 2026](https://aividcost.com/en/compare/best-ai-ugc-ad-tools/) [**Higgsfield alternatives: credits vs OpenArt**Credit burn on 1080p retries, OpenArt's non-commercial Starter, plus Pollo AI, getimg.ai and per-second APIs.Checked Dec 30, 2026](https://aividcost.com/en/alternatives/higgsfield/) [**fal.ai vs Replicate: 5s API price tests**Same-model 5s bills for Seedance 2.5, Wan 3.0 and Kling 3 Pro, H100 GPU hours and cheaper third routes.Checked Dec 30, 2026](https://aividcost.com/en/compare/fal-ai-vs-replicate/)
+[**Veo 3.1 pricing: Lite vs Fast cost guide**Gemini API Lite $0.05–$0.08/s, Fast $0.10–$0.30/s, Standard $0.40–$0.60/s, with 10s/30s/3-min bills at 1× and 2.5× retries.Checked Dec 30, 2026](https://aividcost.com/en/guides/veo-3-1-pricing/) [**Muse Video 2 pricing & API routes**Meta's $0.08/s 720p audio model, fal $0.04/s promo, Treza and Nereo, plus video-to-video input billing.Checked Dec 30, 2026](https://aividcost.com/en/guides/muse-video-2-pricing/) [**OpenAI Sora alternatives after shutdown**Seedance 2.6, Kling 4.5, Veo 3.1, Runway Gen-4.5 and Hailuo compared at 2.5× retries with free-tier labels.Checked Dec 30, 2026](https://aividcost.com/en/alternatives/openai-sora/) [**Best AI UGC ad tools: Creatify vs HeyGen & Arcads**Cost per 15–30s ad, seat limits and batch variants for DTC teams, from 10 free credits to $220/mo.Checked Dec 30, 2026](https://aividcost.com/en/compare/best-ai-ugc-ad-tools/) [**Higgsfield alternatives: credits vs OpenArt**Credit burn on 1080p retries, OpenArt's non-commercial Starter, plus Pollo AI, getimg.ai and per-second APIs.Checked Dec 30, 2026](https://aividcost.com/en/alternatives/higgsfield/) [**fal.ai vs Replicate: 5s API price tests**Same-model 5s bills for Seedance 2.5, Wan 3.0 and Kling 3 Pro, H100 GPU hours and cheaper third routes.Checked Dec 30, 2026](https://aividcost.com/en/compare/fal-ai-vs-replicate/) [**HappyWan API pricing: Standard vs Prime**Singapore Standard $0.05/$0.10/$0.20 per second, Prime $0.068/$0.14/$0.28, 5s/10s/30s/45s cost tables and input-video billing.Checked Jan 1, 2027](https://aividcost.com/en/guides/happywan-pricing/) [**Canva alternatives for AI video: 7 tools**Canva vs CapCut pricing and Canva vs Creatify, plus OpusClip, Pollo AI, Higgsfield and AKOOL by templates, UGC ads, clipping and per-second cost.Checked Jan 1, 2027](https://aividcost.com/en/alternatives/canva-video/)
 
 ## Voice, TTS and AI music pricing guides
 
@@ -4246,7 +4554,7 @@ Same-condition comparisons for audio tools, with per-1,000-character and per-son
 
 [**ElevenLabs pricing guide**Plans, credits, overage and API rates ($0.04–$0.08 per 1,000 characters).Checked Dec 21, 2026](https://aividcost.com/en/pricing/elevenlabs/) [**Cheapest TTS API comparison**Per 1,000 characters and per minute for English vs Chinese across six TTS providers.Checked Dec 21, 2026](https://aividcost.com/en/pricing/tts-api/) [**AI music generator pricing**Plans, download caps, Lyria API pricing and cost per usable song.Checked Dec 21, 2026](https://aividcost.com/en/pricing/ai-music/) [**ElevenLabs alternatives**ElevenLabs vs Fish Audio, vs Cartesia and cheaper voice-cloning routes.Checked Dec 21, 2026](https://aividcost.com/en/alternatives/elevenlabs/) [**Suno alternatives**Suno download limits, Suno vs Mureka and cheaper music generators.Checked Dec 21, 2026](https://aividcost.com/en/alternatives/suno/) [**Udio alternatives**Export-safe music generators after Udio closed downloads.Checked Dec 21, 2026](https://aividcost.com/en/alternatives/udio/)
 
-[Kling 4.5 Preview pricing →](https://aividcost.com/en/tools/kling-ai/) [Wan 3.0 & HappyWan pricing →](https://aividcost.com/en/tools/tongyi-wanxiang/) [Seedance 2.6 pricing →](https://aividcost.com/en/seedance/2-6/) [Runway alternatives →](https://aividcost.com/en/alternatives/runway-alternatives)
+[Kling 4.5 Preview pricing →](https://aividcost.com/en/tools/kling-ai/) [Wan 3.0 & HappyWan pricing →](https://aividcost.com/en/tools/tongyi-wanxiang/) [HappyWan pricing guide →](https://aividcost.com/en/guides/happywan-pricing/) [Canva pricing →](https://aividcost.com/en/tools/canva/) [Canva video alternatives →](https://aividcost.com/en/alternatives/canva-video/) [Seedance 2.6 pricing →](https://aividcost.com/en/seedance/2-6/) [Runway alternatives →](https://aividcost.com/en/alternatives/runway-alternatives)
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.
@@ -5366,6 +5674,176 @@ Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividco
 
 ---
 
+<!-- page: /en/tools/canva/ -->
+
+---
+title: "Canva Pricing for AI Video: Free vs Pro, $18/mo | aividcost"
+canonical: https://aividcost.com/en/tools/canva/
+lang: en
+checked: 2027-01-01
+---
+
+# Canva Pricing & AI Video (2027): Canva Free vs Pro, Commercial Use and No Public API
+
+Canva is a template-first design suite. Magic Studio / Magic Media adds tier-limited AI image and video generation including Image to Video, but it is not a per-second generative video API. On canva.com the USD tiers are Free $0 for one person, Pro $18/mo for one person and Business $25/mo per person, with annual billing advertised as Save from 16%. AI allowance is described as Limited / High / Higher and the shared pool resets monthly. canva.cn is a separate CNY-denominated regional plan with different tiers, template counts and allowances, so it is not a USD equivalent. Commercial indemnity under Canva Shield is tied to enterprise-style plans and seat minimums rather than the free tier, and Canva lists a REST API for custom apps but publishes no public AI video generation API. Checked 2027-01-01.
+
+**Direct answer:**Canva runs two separate regional plans: canva.com bills Free $0, Pro $18/mo for one person and Business $25/mo per person, with annual billing advertised as Save from 16%; canva.cn is a separate CNY-denominated plan with different tiers and allowances and is not a USD equivalent. Magic Studio / Magic Media offers tier-limited AI image and video generation including Image to Video, but Canva publishes no public AI video generation API with a per-second rate. Commercial indemnity is tied to enterprise-style plans and seat minimums rather than the free tier (checked 2027-01-01).
+
+Looking beyond templates? [See the Canva alternatives for AI video comparison →](https://aividcost.com/en/alternatives/canva-video/)
+
+Lightweight One-click · Canva · Price From $18/mo · Verified · Checked 2027-01-01
+
+- **Pricing**: From $18/mo
+- **Free tier**: Free web generation: $0 for one person, limited Magic Studio AI allowance; no public AI video API
+- **Best for**: Social graphics
+- **Not for**: Per-second API batch generation
+
+## Canva pricing: Free, Pro and Business
+
+| Plan | Price | What changes |
+| --- | --- | --- |
+| **Free** | $0/mo for one person | 120,000+ free templates, 200+ design types, 4M+ free images and illustrations, 5GB, Limited AI allowance |
+| **Pro** | $18/mo for one person | 200,000+ templates, 100M+ premium assets, 20+ AI tools, 5 brand kits, 100GB, High AI allowance |
+| **Business** | $25/mo per person | Higher AI allowance, AI admin controls, brand management at team scale |
+| **Annual billing** | Save from 16% | Advertised on the official pricing page; the monthly figures above are the list rates |
+
+These are the canva.com USD tiers. The official page localises currency by region, so the number you see may not be USD depending on where you load it. canva.cn runs a separate CNY-denominated plan with different tiers, template counts and allowances; its prices are deliberately not converted into USD here. Checked 2027-01-01.
+
+## Canva free vs Pro for video
+
+| Dimension | Free | Pro |
+| --- | --- | --- |
+| **Magic Studio AI allowance** | Limited | High (Business: Higher) |
+| **AI video generation** | Available but tightly capped | Image to Video, high-quality video clips with Canva AI, music and sound effect generator with a larger allowance |
+| **Templates and assets** | 120,000+ free templates, 4M+ free images | 200,000+ templates, 100M+ premium assets |
+| **Brand and storage** | 5GB | 5 brand kits, 100GB |
+
+**Allowance cadence** Shared AI allowance resets every month; it does not accumulate
+
+The cost implication: Canva AI video is an allowance inside a subscription, with no published per-second rate. It cannot be compared line by line with a per-second model API on $/s.
+
+## Is there a public Canva AI video generator API?
+
+No. The Apps section of the canva.com pricing page lists a **REST API for custom apps**, and the China page lists API linkage for custom integrations. Both describe integrating Canva into your own application, not exposing Magic Media generative video at a per-second rate. In this site's five-label free-tier system Canva is **Free web generation** (a free web allowance) plus **No API access** (no public AI video generation API). There is no Free API tier and it is not Trial only.
+
+## Canva commercial use: where the line sits
+
+- ****Free and paid plans****: Templates and stock assets follow the Canva content licence; paid tiers unlock premium assets and more AI tools, but paying is not itself an indemnity for every AI output
+- ****Canva Shield / AI output indemnity****: Tied to enterprise-style plans and seat minimums (the China enterprise plan starts at 100 seats), not a default benefit of Free or a single-seat Pro plan
+- ****Third-party assets****: Premium assets, music and sound effects carry their own licence terms; check the official content licence before resale, redistribution or large-scale ad usage
+
+Bottom line: Free is a reasonable start for everyday social assets. If you need indemnity for AI output at ad scale, do not treat the free tier as a rights buyout; check the enterprise seat threshold and the content licence first.
+
+## Who Canva is not for
+
+| Need | Canva gap | Better fit |
+| --- | --- | --- |
+| Bulk UGC presenter ads | No avatar presenter or script-to-video production line | [creatify.ai](https://creatify.ai/?via=zhe) · [akool.com](https://akool.com/?via=zhe) |
+| Automated long-to-short clipping | Manual timeline with no highlight detection | [opus.pro](https://opus.pro/?via=zhe) |
+| Per-second multi-model API generation | Allowance-based with no public generative video API or $/s rate | [pollo.ai](https://pollo.ai?ref=mtnlnwe) · [higgsfield.ai](https://higgsfield.ai?fpr=zhe-e39986) |
+| Native multi-shot generative video | Template assembly rather than a base video model | [higgsfield.ai](https://higgsfield.ai?fpr=zhe-e39986) · [getimg.ai](https://refer.getimg.ai/zhe-li) |
+| Bulk AI image generation | Magic Media image allowance is tier-limited and resets monthly | [getimg.ai](https://refer.getimg.ai/zhe-li) |
+
+A seven-tool comparison by template design, AI video generation, UGC ads, clipping and per-second cost is on [Canva alternatives for AI video](https://aividcost.com/en/alternatives/canva-video/) .
+
+## Canva in detail
+
+canva.com (USD): Free $0 for one person, Pro $18/mo for one person, Business $25/mo per person; annual billing advertised as Save from 16%. canva.cn is a separate CNY-denominated regional plan with different tiers, template counts and allowances, so its prices are not listed here as USD equivalents. Magic Studio / Magic Media AI allowance is described as Limited / High / Higher and the shared pool resets each month. Canva lists a REST API for custom apps (and the China site lists API linkage for custom integrations) but publishes no public AI video generation API with a per-second rate. Canva Shield / AI output indemnity is tied to enterprise-style plans and seat minimums; the free tier is not a commercial-rights buyout. Checked 2027-01-01.
+
+Canva sits in the "Lightweight One-click" layer: Social graphics, presentations, brand assets and lightweight AI clips; one-click design for beginners. If your need is "Per-second API batch generation", it is not the right fit.
+
+## Key specs
+
+- **Vendor**: **Canva**
+- **Layer**: Lightweight One-click
+- **Strength**: template-first design with tier-limited Magic Studio AI video
+- **Models / capability**: Magic Studio / Magic Media (AI image and video, including Image to Video)
+- **Length / cap**: Template-first editor; AI usage is a tier-limited allowance, not per-second billing
+- **Consistency / control**: 120,000+ free templates (China site) · brand kits · 200+ design types · shared AI allowance resets monthly
+- **Pricing**: Free $0 for one person; Pro $18/mo for one person; Business $25/mo per person; annual billing advertised as Save from 16% / Magic Studio AI allowance: Limited / High / Higher; shared pool resets monthly / No public AI video generation API; a REST API for custom apps exists but does not expose generative video
+- **Free tier**: Free web generation: $0 for one person, limited Magic Studio AI allowance; no public AI video API
+- **Best for**: Social graphics, presentations, brand assets and lightweight AI clips; one-click design for beginners
+- **Not for**: Per-second API batch generation; native multi-shot generative video; bulk UGC presenter ads; automated long-to-short clipping
+- **Official site**: canva.com
+- **Last checked**: 2027-01-01
+
+[Visit official site ↗](https://canva.com) [Compare per-second cost →](https://aividcost.com/en/pricing)
+
+## Same category
+
+[Creatify](https://aividcost.com/en/tools/creatify/) [All Lightweight One-click →](https://aividcost.com/en/category/lightweight)
+
+## FAQ
+
+#### How much does Canva Pro cost?
+
+On canva.com, Pro is $18/mo for one person and Business is $25/mo per person; Free is $0/mo for one person, and annual billing is advertised as Save from 16%. The official page localises currency by region, so a non-USD figure may appear depending on where you load it. canva.cn is a separate CNY-denominated plan and is not a USD equivalent. Checked 2027-01-01.
+
+#### What is the difference between Canva Free and Pro for video?
+
+Free has 120,000+ templates, 4M+ free images, 5GB and a Limited Magic Studio AI allowance. Pro adds 200,000+ templates, 100M+ premium assets, 20+ AI tools, 5 brand kits, 100GB and a High allowance (Business: Higher). The shared AI allowance resets monthly and does not accumulate.
+
+#### How much does the Canva AI video generator cost?
+
+There is no separate per-second or per-clip charge: AI video generation sits inside the Magic Studio / Magic Media allowance (Limited / High / Higher by tier). Canva publishes no $/s rate, so it cannot be compared directly with a per-second model API.
+
+#### Can I use Canva commercially?
+
+Templates and stock assets follow the Canva content licence, and paid tiers unlock premium assets and more AI tools. Canva Shield / AI output indemnity is tied to enterprise-style plans and seat minimums rather than Free or a single-seat Pro plan, so the free tier is not a rights buyout. Check the licence and indemnity terms before large-scale ad usage.
+
+#### Does Canva have a public AI video generation API?
+
+No. canva.com lists a REST API for custom apps and the China site lists API linkage for custom integrations; neither exposes Magic Media generative video at a per-second rate. In this site's labels that is Free web generation plus No API access, with no Free API tier.
+
+#### Can Canva Free generate AI video?
+
+Yes, but with a Limited allowance and a shared pool that resets monthly. Image to Video, high-quality video clips with Canva AI and the music and sound effect generator are all in the AI tools table, with larger allowances on higher tiers. Stable batch output needs an upgrade or a per-second / per-clip specialist tool.
+
+#### Is canva.cn the same subscription as canva.com?
+
+No. The China site bills in CNY with different template counts, asset volumes, AI tool counts and AI point descriptions, and its enterprise plan starts at 100 seats. The international site localises currency by region. Treat them as two separate products when budgeting.
+
+#### Is Canva good for UGC presenter ads or long-to-short clipping?
+
+Not really. It lacks an avatar presenter pipeline and automated highlight clipping. For UGC presenter ads look at Creatify and AKOOL, for clipping at OpusClip, for per-second multi-model APIs at Pollo AI and Higgsfield, and for bulk AI images at getimg.ai.
+
+#### How much does Canva cost?
+
+Free $0 for one person; Pro $18/mo for one person; Business $25/mo per person; annual billing advertised as Save from 16% Magic Studio AI allowance: Limited / High / Higher; shared pool resets monthly No public AI video generation API; a REST API for custom apps exists but does not expose generative video. Free tier: Free web generation: $0 for one person, limited Magic Studio AI allowance; no public AI video API. (checked 2027-01-01)
+
+#### Can I use Canva commercially on the free tier?
+
+Free tier: Free web generation: $0 for one person, limited Magic Studio AI allowance; no public AI video API. Commercial rights and export limits follow the vendor's current terms. (checked 2027-01-01)
+
+#### How much can I use Canva for free?
+
+Free allowance: Free web generation: $0 for one person, limited Magic Studio AI allowance; no public AI video API. Checked 2027-01-01.
+
+#### Does Canva have a public API, and how is it billed?
+
+Public details: No public AI video generation API; a REST API for custom apps exists but does not expose generative video. Confirm volume tiers and billing on the vendor's developer page (checked 2027-01-01).
+
+#### What should I watch out for with Canva?
+
+canva.cn runs a separate regional plan with different tiers, currency and allowances; AI usage is tier-limited and the shared pool resets monthly; no public AI video generation API; indemnity is tied to enterprise seat minimums (checked 2027-01-01)
+
+#### What is Canva best for, and what is it not for?
+
+Best for: Social graphics, presentations, brand assets and lightweight AI clips; one-click design for beginners. Not for: Per-second API batch generation; native multi-shot generative video; bulk UGC presenter ads; automated long-to-short clipping.
+
+- **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
+- **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.
+- **No fake codes**: No invented discount codes or fake countdowns. Every signup perk points to the destination's own official page.
+
+**Affiliate disclosure (FTC):** Some outbound links on this site are affiliate links. If you sign up or purchase through them we may earn a commission, at no extra cost to you. The Recommended sort may place partner tools first; the Lowest price / Recently updated sorts, verification status, rates and Watch out notes stay independent.
+
+Compiled from official announcements, public reporting and third-party reviews; last checked 2027-01-01. Prices change — verify on the official site. Listing is not endorsement. [Privacy](https://aividcost.com/en/privacy) · [Disclaimer](https://aividcost.com/en/disclaimer)
+
+Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com) · [Pricing](https://aividcost.com/en/pricing)
+
+
+---
+
 <!-- page: /en/tools/cartesia/ -->
 
 ---
@@ -5505,7 +5983,7 @@ Creatify sits in the "Lightweight One-click" layer: E-commerce performance ads a
 
 ## Same category
 
-[All Lightweight One-click →](https://aividcost.com/en/category/lightweight)
+[Canva](https://aividcost.com/en/tools/canva/) [All Lightweight One-click →](https://aividcost.com/en/category/lightweight)
 
 ## FAQ
 
@@ -5915,45 +6393,82 @@ Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividco
 <!-- page: /en/tools/hailuo-ai/ -->
 
 ---
-title: "Hailuo AI 2026: $9.99/mo, H3 native stereo audio | aividcost"
+title: "MiniMax H3 & Hailuo 2.3 Pricing: $/sec & Per Clip | aividcost"
 canonical: https://aividcost.com/en/tools/hailuo-ai/
 lang: en
-checked: 2026-12-19
+checked: 2027-01-01
 ---
 
-# What is Hailuo AI?
+# MiniMax H3 & Hailuo 2.3 Pricing (2026): Cost per Second, per Clip and Input Billing
 
-MiniMax H3 with native stereo audio; change character, line or voice by chat; from $9.99/mo (global).
+MiniMax splits its video line in two: the H3 family bills per output second on the API (H3 768p $0.08/s and 2K $0.13/s; H3-Max 480p $0.05/s; H3-Lite 480p $0.025/s and 768p $0.04/s), while Hailuo 2.3 / 2.3 Fast bills per clip (2.3 Fast 768p: $0.19 for 6s, $0.32 for 10s). On the input side the first five reference images are free, audio input is free, and video input is billed at the same per-second rate as the output resolution. China app membership uses a separate CNY-denominated shell plan; do not mix it with these USD API rates. Checked 2027-01-01.
 
-**Direct answer:**Hailuo AI starts at $9.99/mo; free tier: Daily free quota + starter credit pack; best for dialogue (checked 2026-12-19).
+**Direct answer:**Hailuo AI starts at $9.99/mo; free tier: Daily free quota + starter credit pack; best for dialogue (checked 2027-01-01).
 
-Video Generation Models · MiniMax · Price From $9.99/mo · Verified · Checked 2026-12-19
+Video Generation Models · MiniMax · Price From $9.99/mo · Verified · Checked 2027-01-01
 
 - **Pricing**: From $9.99/mo
 - **Free tier**: Daily free quota + starter credit pack
 - **Best for**: Dialogue
-- **Not for**: Projects needing a longer single take
+- **Not for**: Projects needing a longer single take or a free permanent API tier
+
+## MiniMax H3 family API rates (USD per second)
+
+| Model | 480p | 768p | 2K | Notes |
+| --- | --- | --- | --- | --- |
+| **H3** | — | $0.08/s | $0.13/s | Native dual-channel stereo audio; H3 is open-sourced |
+| **H3-Max** | $0.05/s | — | — | Higher-quality tier; only a 480p rate is published |
+| **H3-Lite** | $0.025/s | $0.04/s | — | Lowest unit rate; drafts and batch tests |
+
+Per-second rates count output seconds only; add the video-input charge described in the input-billing section. Checked 2027-01-01; confirm live rates and regional currency on the official MiniMax platform page.
+
+## Hailuo 2.3 / 2.3 Fast per-clip pricing
+
+| Model / spec | 6s clip | 10s clip | Billing basis |
+| --- | --- | --- | --- |
+| **Hailuo 2.3 Fast (768p)** | $0.19 | $0.32 | Priced per clip, not a linear $/sec conversion |
+
+**Hailuo 2.3 (standard)** Check the official rate card Same per-clip product line; no published unit price confirmed here for a like-for-like row
+
+The 6s $0.19 and 10s $0.32 quotes are not one flat rate: about $0.0317/s and $0.032/s respectively, rounded per clip. Do not divide the 10s price by ten and extrapolate unpublished durations.
+
+## Input billing rules (H3 family)
+
+- ****Reference images****: The first five reference images are free; extras follow the official input rate card
+- ****Audio input****: Audio input is free
+- ****Video input****: Billed at the same per-second rate as the output resolution: edit / extend jobs pay for both input video seconds and output seconds
+
+Example: extending a 10s input video by 5s at H3 768p ($0.08/s) bills (10 + 5) × $0.08 = **$1.20**, with the first five reference images and audio input free. This is the line most often missed when comparing H3 against the [HappyWan Prime input rate](https://aividcost.com/en/guides/happywan-pricing/) .
+
+## H3 family vs Hailuo 2.3: which to pick
+
+| Need | Pick | Why |
+| --- | --- | --- |
+| Batch drafts with a controllable unit rate | H3-Lite 480p $0.025/s | Lowest rate in the family; a 10s output is $0.25 |
+| 768p delivery with native audio | H3 768p $0.08/s | Native stereo audio and picture in one pass; 10s is $0.80 |
+| 2K delivery | H3 2K $0.13/s | The only published 2K rate in the H3 family |
+| Fixed 6s / 10s social clips | Hailuo 2.3 Fast | $0.19 / $0.32 per clip; the budget is fixed up front |
 
 ## Hailuo AI in detail
 
-hailuoai.com. H3 launched Jul 31, 2026, open-sourced in August. Text, image, video and audio share one context; change character, background, line or voice in plain language. Global plans (USD): Standard $9.99/mo, Pro $34.99, Master $79.99, Ultra $124.99, Max $199.99; the China app uses a separate shell-based plan (Basic ~$15.7/mo list, promo ~$8.2 for 1,000 shells; Standard ~$57.5; Master ~$119.3 at FX 1 USD = 6.7 CNY).
+hailuoai.com. H3 launched Jul 31, 2026 and was open-sourced in August; text, image, video and audio share one context, so character, background, line or voice can be changed in plain language. H3 family API rates (USD per output second): H3 768p $0.08/s and 2K $0.13/s; H3-Max 480p $0.05/s; H3-Lite 480p $0.025/s and 768p $0.04/s. Hailuo 2.3 Fast bills per clip (768p 6s $0.19, 10s $0.32), not a linear $/s rate. Input rules: first five reference images free, audio input free, video input billed at the output resolution's per-second rate. Global plans (USD): Standard $9.99/mo, Pro $34.99, Master $79.99, Ultra $124.99, Max $199.99; the China app uses a separate shell-based plan (Basic ~$15.7/mo list, promo ~$8.2 for 1,000 shells; Standard ~$57.5; Master ~$119.3 at FX 1 USD = 6.7 CNY). Checked 2027-01-01.
 
-Hailuo AI sits in the "Video Generation Models" layer: Dialogue, voice and lip-sync together; stylized mood pieces. If your need is "Projects needing a longer single take", it is not the right fit.
+Hailuo AI sits in the "Video Generation Models" layer: Dialogue, voice and lip-sync together; stylized mood pieces; per-second API budgeting. If your need is "Projects needing a longer single take or a free permanent API tier", it is not the right fit.
 
 ## Key specs
 
 - **Vendor**: **MiniMax**
 - **Layer**: Video Generation Models
 - **Strength**: high-motion action and native stereo audio
-- **Models / capability**: MiniMax H3 (open-sourced)
-- **Length / cap**: 4–15s / 24fps
-- **Consistency / control**: 12 references · native dual-channel stereo · lip-sync
-- **Pricing**: Global: Standard $9.99 · Pro $34.99 · Master $79.99 · Ultra $124.99 · Max $199.99 per month (China app bills in shells from ~$15.7/mo list)
+- **Models / capability**: MiniMax H3 / H3-Max / H3-Lite (H3 open-sourced); Hailuo 2.3 / 2.3 Fast
+- **Length / cap**: 4–15s / 24fps (H3); 6s and 10s clips (2.3 Fast)
+- **Consistency / control**: 12 references · native dual-channel stereo · lip-sync · first 5 reference images free · audio input free
+- **Pricing**: Global: Standard $9.99 · Pro $34.99 · Master $79.99 · Ultra $124.99 · Max $199.99 per month (China app bills in shells from ~$15.7/mo list) / H3 API: 768p $0.08/s · 2K $0.13/s; H3-Max 480p $0.05/s; H3-Lite 480p $0.025/s · 768p $0.04/s / Hailuo 2.3 Fast (768p): $0.19 per 6s clip · $0.32 per 10s clip; first 5 reference images and audio input free, video input billed at the output $/s
 - **Free tier**: Daily free quota + starter credit pack
-- **Best for**: Dialogue, voice and lip-sync together; stylized mood pieces
-- **Not for**: Projects needing a longer single take
+- **Best for**: Dialogue, voice and lip-sync together; stylized mood pieces; per-second API budgeting
+- **Not for**: Projects needing a longer single take or a free permanent API tier
 - **Official site**: hailuoai.com
-- **Last checked**: 2026-12-19
+- **Last checked**: 2027-01-01
 
 [Visit official site ↗](https://hailuoai.com) [Compare per-second cost →](https://aividcost.com/en/pricing)
 
@@ -5963,13 +6478,37 @@ Hailuo AI sits in the "Video Generation Models" layer: Dialogue, voice and lip-s
 
 ## FAQ
 
+#### How much does the MiniMax H3 API cost per second?
+
+H3 is $0.08/s at 768p and $0.13/s at 2K; H3-Max is $0.05/s at 480p; H3-Lite is $0.025/s at 480p and $0.04/s at 768p. Rates count output seconds, with video input charged on top at the same per-second rate. Checked 2027-01-01.
+
+#### How much does a 6-second Hailuo 2.3 Fast clip cost?
+
+At 768p a 6s clip is $0.19 and a 10s clip is $0.32, billed per clip rather than as a linear $/sec rate. No published unit price for the standard Hailuo 2.3 tier was confirmed here, so check the official rate card.
+
+#### Are the first five reference images free on MiniMax H3?
+
+Yes. The first five reference images are free and audio input is free. Video input is billed at the output resolution's per-second rate, so edit and extend jobs pay for both sides of the timeline.
+
+#### How is video input billed on MiniMax H3?
+
+At the same per-second rate as the output resolution. For example, extending a 10s input by 5s at H3 768p ($0.08/s) costs (10 + 5) × $0.08 = $1.20.
+
+#### Is MiniMax H3 billed the same way as Hailuo 2.3?
+
+No. The H3 family uses per-second API billing; Hailuo 2.3 / 2.3 Fast uses per-clip billing. The China app also runs a separate CNY-denominated shell membership, which is not interchangeable with the USD API rates.
+
+#### Does MiniMax H3 have a free API tier?
+
+No permanent free API tier is published; usage is billed per second or per clip. The China web app offers a daily free quota and a starter credit pack, which are separate from the developer API.
+
 #### How much does Hailuo AI cost?
 
-Global: Standard $9.99 · Pro $34.99 · Master $79.99 · Ultra $124.99 · Max $199.99 per month (China app bills in shells from ~$15.7/mo list). Free tier: Daily free quota + starter credit pack. (checked 2026-12-19)
+Global: Standard $9.99 · Pro $34.99 · Master $79.99 · Ultra $124.99 · Max $199.99 per month (China app bills in shells from ~$15.7/mo list) H3 API: 768p $0.08/s · 2K $0.13/s; H3-Max 480p $0.05/s; H3-Lite 480p $0.025/s · 768p $0.04/s Hailuo 2.3 Fast (768p): $0.19 per 6s clip · $0.32 per 10s clip; first 5 reference images and audio input free, video input billed at the output $/s. Free tier: Daily free quota + starter credit pack. (checked 2027-01-01)
 
 #### Can I use Hailuo AI commercially on the free tier?
 
-The free tier (Daily free quota + starter credit pack) is capped, watermarked or preview-only in practice; confirm commercial terms on the official site or upgrade to a paid plan. (checked 2026-12-19)
+The free tier (Daily free quota + starter credit pack) is capped, watermarked or preview-only in practice; confirm commercial terms on the official site or upgrade to a paid plan. (checked 2027-01-01)
 
 #### How much can I use Hailuo AI for free?
 
@@ -5977,15 +6516,15 @@ Free allowance: Daily free quota + starter credit pack. Checked 2026-12-19.
 
 #### Does Hailuo AI have a public API, and how is it billed?
 
-No standalone public API price is listed; billing runs through subscriptions or credits. Confirm developer or enterprise API terms with the vendor (checked 2026-12-19).
+Public details: H3 API: 768p $0.08/s · 2K $0.13/s; MiniMax H3 / H3-Max / H3-Lite API from $0.025/s, Hailuo 2.3 Fast per-clip video. Confirm volume tiers and billing on the vendor's developer page (checked 2027-01-01).
 
 #### What should I watch out for with Hailuo AI?
 
-Audio is a relative weak spot; dub separately (checked 2026-12-19)
+Audio is a relative weak spot; video input is billed at the output resolution per-second rate (checked 2027-01-01)
 
 #### What is Hailuo AI best for, and what is it not for?
 
-Best for: Dialogue, voice and lip-sync together; stylized mood pieces. Not for: Projects needing a longer single take.
+Best for: Dialogue, voice and lip-sync together; stylized mood pieces; per-second API budgeting. Not for: Projects needing a longer single take or a free permanent API tier.
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on every card and pricing table.
@@ -5993,7 +6532,7 @@ Best for: Dialogue, voice and lip-sync together; stylized mood pieces. Not for: 
 
 **Affiliate disclosure (FTC):** Some outbound links on this site are affiliate links. If you sign up or purchase through them we may earn a commission, at no extra cost to you. The Recommended sort may place partner tools first; the Lowest price / Recently updated sorts, verification status, rates and Watch out notes stay independent.
 
-Compiled from official announcements, public reporting and third-party reviews; last checked 2026-12-19. Prices change — verify on the official site. Listing is not endorsement. [Privacy](https://aividcost.com/en/privacy) · [Disclaimer](https://aividcost.com/en/disclaimer)
+Compiled from official announcements, public reporting and third-party reviews; last checked 2027-01-01. Prices change — verify on the official site. Listing is not endorsement. [Privacy](https://aividcost.com/en/privacy) · [Disclaimer](https://aividcost.com/en/disclaimer)
 
 Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com) · [Pricing](https://aividcost.com/en/pricing)
 
@@ -6362,18 +6901,18 @@ Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividco
 title: "Kling 4.5 Preview Pricing: API Units & Credits | aividcost"
 canonical: https://aividcost.com/en/tools/kling-ai/
 lang: en
-checked: 2026-12-31
+checked: 2027-01-01
 ---
 
 # Kling 4.5 Preview Pricing (2026): API Units, Credits & Cost per Clip
 
 The official Kling API bills 4.5 Preview (no input video) in Units: 0.42 Units/s at 480p and 1.57 Units/s at 1080p. At Package 1 pricing of $500 for 3,250 Units (about $0.15386 per Unit) that works out to roughly $0.065/s and $0.242/s. On the global subscription (kling.ai), Pro at $37/mo includes 3,000 credits — 4 credits/s at 480p (about $0.049/s) and 15 credits/s at 1080p (about $0.185/s); Standard starts at $10/mo. The China site (klingai.com) bills in CNY membership tiers with different plans. Note: Preview has no Reference-to-Video and no 720p or 4K tier.
 
-**Direct answer:**Kling AI starts at $8.80/mo; free tier: Daily credits for non-members; best for long takes (checked 2026-12-31).
+**Direct answer:**Kling AI starts at $8.80/mo; free tier: Daily credits for non-members; best for long takes (checked 2027-01-01).
 
 Choosing between the two model families? [See the full Seedance vs Kling price comparison →](https://aividcost.com/en/vs/seedance-vs-kling)
 
-Video Generation Models · Kuaishou · Price From $8.80/mo · Verified · Checked 2026-12-31
+Video Generation Models · Kuaishou · Price From $8.80/mo · Verified · Checked 2027-01-01
 
 - **Pricing**: From $8.80/mo
 - **Free tier**: Daily credits for non-members
@@ -6388,8 +6927,22 @@ Video Generation Models · Kuaishou · Price From $8.80/mo · Verified · Checke
 | **Global subscription (kling.ai) — Pro $37/mo** | 4 credits/s / ≈ $0.049/s | 15 credits/s / ≈ $0.185/s | 3,000 credits/mo; Standard starts at $10/mo |
 | **10-second clip** | API $0.65 · sub $0.49 | API $2.42 · sub $1.85 | Output only, 1× ideal |
 | **30-second clip** | API $1.95 · sub $1.47 | API $7.26 · sub $5.55 | Multiply by 2.5 for retries |
+| **Third-party route spot check (1080p)** | — | $0.246/s | Pika API / Runway-hosted 1080p quote; Runway's own credit ledger bills $0.590/s on Standard |
 
-Checked 2026-12-31. Subscription cost per second at list price = monthly price ÷ credits × credits per second: $37 ÷ 3,000 = $0.01233 per credit; 4 credits/s → $0.049/s, 15 credits/s → $0.185/s. API cost = Units/s × $0.15386. Global plans currently run a limited-time 30%-off first month (Standard $6.99 then $8.80; Pro $25.99 then $32.56; Premier $144.99 then $181.99; Ultra+ $432.99 then $544.99) and 34% off yearly billing; the per-second table stays on the $37 list price.
+Checked 2027-01-01. The official API publishes **no 720p tier** for 4.5 Preview — only 480p at 0.42 Units/s and 1080p at 1.57 Units/s. **Draft to Video** (sample mode) generates a 480p draft first and then renders the approved shot at 1080p, so you pay the 480p rate on discarded drafts instead of 1.57 Units/s. Subscription cost per second at list price = monthly price ÷ credits × credits per second: $37 ÷ 3,000 = $0.01233 per credit; 4 credits/s → $0.049/s, 15 credits/s → $0.185/s. API cost = Units/s × $0.15386. Third-party routes add a markup: 1080p spot checks quote $0.246/s on Pika API / Runway-hosted endpoints versus $0.242/s direct, while Runway's credit ledger works out at $0.590/s. Global plans currently run a limited-time 30%-off first month (Standard $6.99 then $8.80; Pro $25.99 then $32.56; Premier $144.99 then $181.99; Ultra+ $432.99 then $544.99) and 34% off yearly billing; the per-second table stays on the $37 list price.
+
+## Kling 4.5 Preview vs Kling 4.0: price and resolution
+
+|   | Kling 4.5 Preview | Kling 4.0 |
+| --- | --- | --- |
+| **Official API rate** | 480p 0.42 Units/s (≈ $0.065/s); 1080p 1.57 Units/s (≈ $0.242/s) at $500 / 3,250 Units | Billed on the same Units-based API at resolution-dependent rates; no published 4.5-equivalent flat Units/s figure on this page — confirm the live 4.0 rate card before a like-for-like quote |
+| **Resolution tiers** | **480p and 1080p only** — no 720p, no 4K | 720p and 4K tiers available, which is why 4.0 remains the fallback for those deliverables |
+| **Single take** | 45s in one pass | 30s native, plus clip extension |
+| **Reference-to-Video** | Not included in Preview | Available |
+| **Subscription cost** | Pro $37/mo, 3,000 credits: 4 credits/s at 480p (≈ $0.049/s), 15 credits/s at 1080p (≈ $0.185/s) | Credit consumption differs by tier and resolution; do not reuse the 4.5 Preview 4 / 15 credits-per-second figures |
+| **Draft workflow** | Draft to Video: 480p sample → 1080p final | Standard generation flow |
+
+Practical rule: use 4.5 Preview for long 45s takes and cheap 480p drafts; use 4.0 when you need 720p, 4K or Reference-to-Video. A 10s 1080p clip is $2.42 on the 4.5 Preview API and $0.65 at 480p — the 3.7× resolution gap is the single biggest lever on the bill.
 
 ## Global (kling.ai) vs China (klingai.com)
 
@@ -6422,7 +6975,7 @@ Kling AI sits in the "Video Generation Models" layer: Long takes, follow/orbit s
 - **Best for**: Long takes, follow/orbit shots, action scenes, ads, multilingual dialogue for short-drama export
 - **Not for**: Cross-episode project management; purely local deployment
 - **Official site**: klingai.com
-- **Last checked**: 2026-12-31
+- **Last checked**: 2027-01-01
 
 [Visit official site ↗](https://klingai.com) [Compare per-second cost →](https://aividcost.com/en/pricing)
 
@@ -6432,9 +6985,29 @@ Kling AI sits in the "Video Generation Models" layer: Long takes, follow/orbit s
 
 ## FAQ
 
+#### How much does Kling 4.5 Preview cost per second?
+
+On the official API with no input video: 480p is 0.42 Units/s (≈ $0.065/s) and 1080p is 1.57 Units/s (≈ $0.242/s) at Package 1's $500 / 3,250 Units ≈ $0.15386 per Unit. On the global Pro subscription ($37/mo, 3,000 credits) it is 4 credits/s at 480p (≈ $0.049/s) and 15 credits/s at 1080p (≈ $0.185/s). Checked 2027-01-01.
+
 #### How much does Kling 4.5 Preview cost?
 
-Official API with no input video: 480p 0.42 Units/s (about $0.065/s at $500/3,250 Units) and 1080p 1.57 Units/s (about $0.242/s). Global Pro at $37/mo includes 3,000 credits: 480p 4 credits/s (about $0.049/s), 1080p 15 credits/s (about $0.185/s). Checked 2026-12-19.
+Official API with no input video: 480p 0.42 Units/s (about $0.065/s at $500/3,250 Units) and 1080p 1.57 Units/s (about $0.242/s). Global Pro at $37/mo includes 3,000 credits: 480p 4 credits/s (about $0.049/s), 1080p 15 credits/s (about $0.185/s). Checked 2027-01-01.
+
+#### Does Kling 4.5 Preview have a 720p tier?
+
+No. The official API publishes only 480p (0.42 Units/s) and 1080p (1.57 Units/s) for 4.5 Preview; there is no 720p or 4K tier. Use Kling 4.0 when 720p or 4K is required.
+
+#### What is Draft to Video on Kling 4.5 Preview?
+
+Draft to Video (sample mode) generates a cheap 480p draft to validate the concept before rendering the approved shot at 1080p. It is the main cost-control feature on a model whose 1080p rate is 3.7× its 480p rate.
+
+#### How much does Kling 4.5 Preview cost through third-party routers?
+
+A 1080p spot check on Pika API / Runway-hosted endpoints quotes $0.246/s, close to the $0.242/s direct API rate. Runway's own credit ledger is higher at $0.590/s on Standard (123 credits per 5s at $0.024/credit). Confirm the live route rate before budgeting.
+
+#### Kling 4.5 Preview vs Kling 4.0: which is cheaper?
+
+For a 10s clip, 4.5 Preview costs $0.65 at 480p or $2.42 at 1080p on the direct API. 4.5 Preview is cheaper for drafts and 45s single takes; 4.0 adds 720p, 4K and Reference-to-Video at resolution-dependent Units/credit rates. Do not apply the 4.5 Preview 4 / 15 credits-per-second figures to 4.0.
 
 #### Does Kling 4.5 Preview have a free tier?
 
@@ -6450,11 +7023,11 @@ Global kling.ai bills in USD (list Standard $10/mo, Pro $37/mo for 3,000 credits
 
 #### How much does Kling AI cost?
 
-Standard $6.99 first month then $8.80/mo (list $10; 660 credits) · Pro $25.99 first month then $32.56/mo (list $37; 3,000 credits) · Premier $144.99 first month then $181.99/mo (list $207; 18,000 credits) · Ultra+ $432.99 first month then $544.99/mo (list $619; 57,000 credits); yearly 34% off. Free tier: Daily credits for non-members. (checked 2026-12-31)
+Standard $6.99 first month then $8.80/mo (list $10; 660 credits) · Pro $25.99 first month then $32.56/mo (list $37; 3,000 credits) · Premier $144.99 first month then $181.99/mo (list $207; 18,000 credits) · Ultra+ $432.99 first month then $544.99/mo (list $619; 57,000 credits); yearly 34% off. Free tier: Daily credits for non-members. (checked 2027-01-01)
 
 #### Can I use Kling AI commercially on the free tier?
 
-The free tier (Daily credits for non-members) is capped, watermarked or preview-only in practice; confirm commercial terms on the official site or upgrade to a paid plan. (checked 2026-12-31)
+The free tier (Daily credits for non-members) is capped, watermarked or preview-only in practice; confirm commercial terms on the official site or upgrade to a paid plan. (checked 2027-01-01)
 
 #### How much can I use Kling AI for free?
 
@@ -6462,11 +7035,11 @@ Free allowance: Daily credits for non-members. Checked 2026-12-19.
 
 #### Does Kling AI have a public API, and how is it billed?
 
-No standalone public API price is listed; billing runs through subscriptions or credits. Confirm developer or enterprise API terms with the vendor (checked 2026-12-31).
+No standalone public API price is listed; billing runs through subscriptions or credits. Confirm developer or enterprise API terms with the vendor (checked 2027-01-01).
 
 #### What should I watch out for with Kling AI?
 
-Peak-hour queues; high-quality modes burn credits fast (checked 2026-12-31)
+Peak-hour queues; high-quality modes burn credits fast (checked 2027-01-01)
 
 #### What is Kling AI best for, and what is it not for?
 
@@ -6478,7 +7051,7 @@ Best for: Long takes, follow/orbit shots, action scenes, ads, multilingual dialo
 
 **Affiliate disclosure (FTC):** Some outbound links on this site are affiliate links. If you sign up or purchase through them we may earn a commission, at no extra cost to you. The Recommended sort may place partner tools first; the Lowest price / Recently updated sorts, verification status, rates and Watch out notes stay independent.
 
-Compiled from official announcements, public reporting and third-party reviews; last checked 2026-12-31. Prices change — verify on the official site. Listing is not endorsement. [Privacy](https://aividcost.com/en/privacy) · [Disclaimer](https://aividcost.com/en/disclaimer)
+Compiled from official announcements, public reporting and third-party reviews; last checked 2027-01-01. Prices change — verify on the official site. Listing is not endorsement. [Privacy](https://aividcost.com/en/privacy) · [Disclaimer](https://aividcost.com/en/disclaimer)
 
 Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com) · [Pricing](https://aividcost.com/en/pricing)
 
@@ -7947,16 +8520,18 @@ Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividco
 title: "Wan 3.0 & HappyWan API Pricing: $/sec Rates | aividcost"
 canonical: https://aividcost.com/en/tools/tongyi-wanxiang/
 lang: en
-checked: 2026-12-19
+checked: 2027-01-01
 ---
 
 # Wan 3.0 & HappyWan API Pricing (2026): Cost per Second & Region Rates
 
 Wan 3.0 is Alibaba's hosted video API on Model Studio — not open weights. In Singapore the standard price is $0.05 / $0.10 / $0.20 per second (480p / 720p / 1080p), and the Prime tier is $0.068 / $0.14 / $0.28. US East and Beijing regions cost less, input video is billed at the same per-second rate, and new accounts get 30 seconds free for 90 days. HappyWan (launched Dec 7, 2026) uses the same Singapore standard rates — $0.05 / $0.10 / $0.20 per second — and differs in maximum clip length (45s) and API surface.
 
-**Direct answer:**Tongyi Wanxiang starts at API $0.05/s; free tier: Trial credits; best for e-commerce (checked 2026-12-19).
+**Direct answer:**Tongyi Wanxiang starts at API $0.05/s; free tier: Trial credits; best for e-commerce (checked 2027-01-01).
 
-Video Generation Models · Alibaba · Price API from $0.05/s · Verified · Checked 2026-12-19
+**Full HappyWan pricing guide:** [Standard vs Prime $/s, 5s/10s/30s/45s cost tables and input-video billing →](https://aividcost.com/en/guides/happywan-pricing/)
+
+Video Generation Models · Alibaba · Price API from $0.05/s · Verified · Checked 2027-01-01
 
 - **Pricing**: API from $0.05/s
 - **Free tier**: Trial credits
@@ -7983,6 +8558,12 @@ Checked 2026-12-19. Prices are USD on Alibaba Cloud Model Studio. New accounts g
 - ****References****: HappyWan accepts up to 70 multimodal references; Wan 3.0 centres on text, image and video editing workflows.
 - ****Billing****: Identical Singapore standard rate ($0.05 / $0.10 / $0.20 per second); input video is billed on both. The Prime tier is listed for Wan 3.0; HappyWan bills at the standard rate.
 
+## HappyWan Prime vs Standard: the input-video crossover
+
+Prime costs 40% more than Standard on 1080p output ($0.28/s vs $0.20/s), but its **1080p input-video rate is $0.168/s**, below Standard's $0.20/s. For an extension job the breakeven is 12.5 seconds of reference video when extending by 5 seconds: at 15s input + 5s output, Prime is $3.92 and Standard is $4.00.
+
+Full 5s / 10s / 30s / 45s cost tables and the arithmetic are on the [HappyWan pricing guide](https://aividcost.com/en/guides/happywan-pricing/) .
+
 ## Tongyi Wanxiang in detail
 
 tongyi.aliyun.com. Open API and private deployment. HappyWan (launched Dec 8) supports 45s output and 70 multimodal references; Singapore standard API is $0.05 / $0.10 / $0.20 per second (480p / 720p / 1080p), with China CNY list prices converted at FX 1 USD = 6.7 CNY (~$0.045 / $0.090 / $0.18/s).
@@ -8002,7 +8583,7 @@ Tongyi Wanxiang sits in the "Video Generation Models" layer: E-commerce, enterpr
 - **Best for**: E-commerce, enterprise marketing, teams needing API or on-prem deployment
 - **Not for**: Non-technical users who want one-click finished clips
 - **Official site**: tongyi.aliyun.com
-- **Last checked**: 2026-12-19
+- **Last checked**: 2027-01-01
 
 [Visit official site ↗](https://tongyi.aliyun.com) [Compare per-second cost →](https://aividcost.com/en/pricing)
 
@@ -8030,11 +8611,11 @@ Yes: new accounts get 30 seconds of free generation valid for 90 days.
 
 #### How much does Tongyi Wanxiang cost?
 
-Wan 3.0 / HappyWan API: $0.05 (480p) / $0.10 (720p) / $0.20 (1080p) per second (Singapore standard). Free tier: Trial credits. (checked 2026-12-19)
+Wan 3.0 / HappyWan API: $0.05 (480p) / $0.10 (720p) / $0.20 (1080p) per second (Singapore standard). Free tier: Trial credits. (checked 2027-01-01)
 
 #### Can I use Tongyi Wanxiang commercially on the free tier?
 
-The free tier (Trial credits) is capped, watermarked or preview-only in practice; confirm commercial terms on the official site or upgrade to a paid plan. (checked 2026-12-19)
+The free tier (Trial credits) is capped, watermarked or preview-only in practice; confirm commercial terms on the official site or upgrade to a paid plan. (checked 2027-01-01)
 
 #### How much can I use Tongyi Wanxiang for free?
 
@@ -8042,11 +8623,11 @@ Free allowance: Trial credits.
 
 #### Does Tongyi Wanxiang have a public API, and how is it billed?
 
-Public details: Wan 3.0 / HappyWan API: $0.05 (480p) / $0.10 (720p) / $0.20 (1080p) per second (Singapore standard); open API, private deployment, 45s output. Confirm volume tiers and billing on the vendor's developer page (checked 2026-12-19).
+Public details: Wan 3.0 / HappyWan API: $0.05 (480p) / $0.10 (720p) / $0.20 (1080p) per second (Singapore standard); open API, private deployment, 45s output. Confirm volume tiers and billing on the vendor's developer page (checked 2027-01-01).
 
 #### What should I watch out for with Tongyi Wanxiang?
 
-Balanced but not best-in-class on any one axis (checked 2026-12-19)
+Balanced but not best-in-class on any one axis (checked 2027-01-01)
 
 #### What is Tongyi Wanxiang best for, and what is it not for?
 
@@ -8058,7 +8639,7 @@ Best for: E-commerce, enterprise marketing, teams needing API or on-prem deploym
 
 **Affiliate disclosure (FTC):** Some outbound links on this site are affiliate links. If you sign up or purchase through them we may earn a commission, at no extra cost to you. The Recommended sort may place partner tools first; the Lowest price / Recently updated sorts, verification status, rates and Watch out notes stay independent.
 
-Compiled from official announcements, public reporting and third-party reviews; last checked 2026-12-19. Prices change — verify on the official site. Listing is not endorsement. [Privacy](https://aividcost.com/en/privacy) · [Disclaimer](https://aividcost.com/en/disclaimer)
+Compiled from official announcements, public reporting and third-party reviews; last checked 2027-01-01. Prices change — verify on the official site. Listing is not endorsement. [Privacy](https://aividcost.com/en/privacy) · [Disclaimer](https://aividcost.com/en/disclaimer)
 
 Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com) · [Pricing](https://aividcost.com/en/pricing)
 
@@ -8519,17 +9100,17 @@ Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividco
 title: "Seedance 2.5 vs Kling 4.5: USD Cost & Length | aividcost"
 canonical: https://aividcost.com/en/vs/seedance-vs-kling
 lang: en
-checked: 2026-12-19
+checked: 2027-01-01
 ---
 
 # Seedance 2.5 vs Kling 4.5: pricing, output length and when to pick each
 
 Seedance 2.5 and Kling 4.5 Preview are the two strongest Chinese video models right now, but they sell differently: Seedance is token-billed and expensive per second, Kling is subscription-first and cheaper per second via API.
 
-Head-to-head · USD · FX 1 USD = 6.7 CNY · Checked 2026-12-19
+Head-to-head · USD · FX 1 USD = 6.7 CNY · Checked 2027-01-01
 
 - Seedance 2.5 | Kling 4.5 Preview | Seedance 2.6 Flash / Flagship
-- **Pricing** | ≈$0.56/sec (token-billed; ~$17 for 30s; CNY 3.74/s at FX 6.7) | Global from $10/mo; China plan ~$8.7/mo eq.; API ~$0.09–$0.18/sec | Flash ~$0.102/s (720p), ~$0.204/s (1080p); Flagship ~$0.253 / $0.622 / $1.011/s (720p / 1080p / 4K)
+- **Pricing** | ≈$0.56/sec (token-billed; ~$17 for 30s; CNY 3.74/s at FX 6.7) | Official API: **480p 0.42 Units/s (≈$0.065/s), 1080p 1.57 Units/s (≈$0.242/s)** at $500/3,250 Units; no 720p tier; Draft to Video drafts at 480p. Global from $10/mo; third-party 1080p route spot check $0.246/s | Flash ~$0.102/s (720p), ~$0.204/s (1080p); Flagship ~$0.253 / $0.622 / $1.011/s (720p / 1080p / 4K)
 - **Single-shot length** | Up to 30s | 45s (4.5 Preview); 30s native + extension on 4.0 | 4–30s; 480p removed
 - **Multi-shot storytelling** | Native multi-shot with synchronous audio in one pass | Best single-take camera moves; multi-shot via storyboard | Native multi-shot with reference-to-video and editing
 - **Audio / dialogue** | Native audio, wide language set | Dozens of languages and dialects, lip-sync; 16k-token prompts | Native synchronized audio and dialogue
@@ -8538,7 +9119,30 @@ Head-to-head · USD · FX 1 USD = 6.7 CNY · Checked 2026-12-19
 
 **USD conversion baseline:** China-only CNY list prices are converted at 1 USD = 6.7 CNY for side-by-side orientation; buy global USD plans where USD billing is required. At 2.5× retries, a 30s Seedance 2.5 take is ~$42; 2.6 Flash 1080p is ~$0.204/s and 2.6 flagship 1080p ~$0.622/s.
 
-**Verdict:** Choose Seedance when a single generation must contain shots and dialogue. Choose Kling when you need long continuous action or the lowest cost per shot; at API rates Kling is roughly one-third to one-fifth the price.
+**Verdict:** Choose Seedance when a single generation must contain shots and dialogue. Choose Kling when you need long continuous action or the lowest cost per shot; at API rates Kling is roughly one-third to one-fifth the price. Inside Kling itself, 4.5 Preview wins on the 45s take and 480p Draft to Video drafts (0.42 Units/s), while 4.0 is the fallback for 720p, 4K and Reference-to-Video. Checked 2027-01-01.
+
+## Kling 4.5 Preview API rates: Units, resolutions and third-party routes
+
+| Route / tier | 480p | 720p | 1080p | Billing basis |
+| --- | --- | --- | --- | --- |
+| **Official Kling API (Units/s)** | 0.42 Units/s ≈ $0.065/s | Not offered | 1.57 Units/s ≈ $0.242/s | Package 1: $500 / 3,250 Units ≈ $0.15386 per Unit |
+| **Global Pro subscription ($37/mo)** | 4 credits/s ≈ $0.049/s | — | 15 credits/s ≈ $0.185/s | 3,000 credits per month |
+| **Pika API / Runway-hosted 1080p spot check** | — | — | $0.246/s | Metered third-party route |
+| **Runway credit ledger (Standard)** | — | — | $0.590/s | 123 credits per 5s at $0.024 per credit |
+
+Kling 4.5 Preview publishes **no 720p tier** and no 4K tier: only 480p and 1080p. **Draft to Video** (sample mode) renders a 480p draft before the 1080p final, so rejected concepts cost 0.42 Units/s instead of 1.57 Units/s. Checked 2027-01-01.
+
+## Kling 4.5 Preview vs Kling 4.0: price and resolution
+
+|   | 4.5 Preview | 4.0 |
+| --- | --- | --- |
+| **API rate** | 0.42 Units/s (480p), 1.57 Units/s (1080p) | Resolution-dependent Units rates on the same API; confirm the live 4.0 rate card |
+| **Resolutions** | 480p / 1080p only | 720p and 4K available |
+| **Single take** | 45s | 30s native + extension |
+| **Reference-to-Video** | Not included | Available |
+| **10s 1080p bill** | $2.42 direct API; $0.65 at 480p | Varies by 4.0 tier |
+
+The 1080p rate is 3.7× the 480p rate, so resolution is the largest single cost lever. Use 4.5 Preview for long 45s takes and cheap drafts; fall back to 4.0 for 720p, 4K or Reference-to-Video.
 
 ## Related
 
@@ -8609,10 +9213,10 @@ First clip at $0 · $0 per episode (within free tiers) · First clip: 1–2 hour
 
 ### 海螺 AI — MiniMax · From $9.99/mo
 - Site Perk: Daily free quota + starter credit pack
-- Tags: H3 / Free tier
+- Tags: Hailuo 2.3 / Free tier
 - Strength: High-motion action and native stereo audio
-- Watch out: Audio is a relative weak spot; dub separately
-- Pricing: Global: Standard $9.99 · Pro $34.99 · Master $79.99 · Ultra $124.99 · Max $199.99 per month (China app bills in shells from ~$15.7/mo list)
+- Watch out: Audio is a relative weak spot; video input is billed at the output resolution per-second rate
+- Pricing: Global: Standard $9.99 · Pro $34.99 · Master $79.99 · Ultra $124.99 · Max $199.99 per month (China app bills in shells from ~$15.7/mo list) / H3 API: 768p $0.08/s · 2K $0.13/s; H3-Max 480p $0.05/s; H3-Lite 480p $0.025/s · 768p $0.04/s / Hailuo 2.3 Fast (768p): $0.19 per 6s clip · $0.32 per 10s clip; first 5 reference images and audio input free, video input billed at the output $/s
 - Free tier: Daily free quota; starter credit pack
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/hailuo-ai/) · [hailuoai.com](https://hailuoai.com)
 
@@ -8710,10 +9314,10 @@ $15–30 / month · ≈$0.45–3 per episode · 2–4 hours per clip
 
 ### 海螺 AI — MiniMax · From $9.99/mo
 - Site Perk: Daily free quota + starter credit pack
-- Tags: H3 / Free tier
+- Tags: Hailuo 2.3 / Free tier
 - Strength: High-motion action and native stereo audio
-- Watch out: Audio is a relative weak spot; dub separately
-- Pricing: Global: Standard $9.99 · Pro $34.99 · Master $79.99 · Ultra $124.99 · Max $199.99 per month (China app bills in shells from ~$15.7/mo list)
+- Watch out: Audio is a relative weak spot; video input is billed at the output resolution per-second rate
+- Pricing: Global: Standard $9.99 · Pro $34.99 · Master $79.99 · Ultra $124.99 · Max $199.99 per month (China app bills in shells from ~$15.7/mo list) / H3 API: 768p $0.08/s · 2K $0.13/s; H3-Max 480p $0.05/s; H3-Lite 480p $0.025/s · 768p $0.04/s / Hailuo 2.3 Fast (768p): $0.19 per 6s clip · $0.32 per 10s clip; first 5 reference images and audio input free, video input billed at the output $/s
 - Free tier: Daily free quota; starter credit pack
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/hailuo-ai/) · [hailuoai.com](https://hailuoai.com)
 
@@ -8809,10 +9413,10 @@ Contact：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividco
 <!-- page: / -->
 
 ---
-title: "AI 视频与音频创作平台导航｜93 个 AI 短剧 / 漫剧 / 音频工具（国内 + 海外）- aividcost"
+title: "AI 视频与音频创作平台导航｜94 个 AI 短剧 / 漫剧 / 音频工具（国内 + 海外）- aividcost"
 canonical: https://aividcost.com/
 lang: zh-CN
-checked: 2026-12-19
+checked: 2026-12-31
 ---
 
 # AI视频音频工具 更多更好的选择
@@ -8829,7 +9433,7 @@ checked: 2026-12-19
 - 12-16 · **Muse** Muse Video 2 / Muse Image 2 发布
 - 12-14 · **可灵 AI** Kling 4.5 Preview 发布
 
-## 全部工具（93 个站点）
+## 全部工具（94 个站点）
 
 _六大分类 · 默认推荐排序（已获批联盟工具置顶）_
 
@@ -8952,10 +9556,10 @@ _六大分类 · 默认推荐排序（已获批联盟工具置顶）_
 
 ### 海螺 AI — MiniMax · ¥105/月起
 - 官网新人: 每日免费额度 + 新人积分礼包
-- 能力标签: H3 / 原生音频 / 免费额度
-- 擅长: 高动态动作与原生双声道音画
-- 避坑: 音频仍是相对短板，建议另行配音
-- 定价: 基础 ¥105/月（限时 ¥55，1,000 贝壳） / 标准 ¥385/月（限时 ¥196，4,500 贝壳） · 大师 ¥799/月（限时 ¥463，10,000 贝壳）
+- 能力标签: H3 家族 / Hailuo 2.3 / 免费额度
+- 擅长: 高动态动作、原生双声道音画与 H3 家族按秒 API
+- 避坑: 音频仍是相对短板，建议另行配音；视频输入按输出分辨率每秒同价计费
+- 定价: 国内会员（人民币）：基础 ¥105/月（限时 ¥55，1,000 贝壳） / 标准 ¥385/月（限时 ¥196，4,500 贝壳） · 大师 ¥799/月（限时 ¥463，10,000 贝壳） / 海外 API（美元，与国内档分开计）：H3 768p $0.08/秒、2K $0.13/秒；H3-Max 480p $0.05/秒；H3-Lite 480p $0.025/秒、768p $0.04/秒；Hailuo 2.3 Fast 768p 6 秒 $0.19、10 秒 $0.32 按条计费
 - 免费额度: 每日免费额度；新人注册有积分礼包
 - 链接: [完整评测与算账](https://aividcost.com/tools/hailuo-ai/) · [hailuoai.com](https://hailuoai.com)
 
@@ -9413,6 +10017,15 @@ _六大分类 · 默认推荐排序（已获批联盟工具置顶）_
 - 免费额度: 有免费档
 - 链接: [完整评测与算账](https://aividcost.com/pricing) · [captions.ai](https://captions.ai)
 
+### Canva（可画） — Canva · $18/月起
+- 官网新人: 免费版 ¥0/月（每人），Free web generation；AI 额度限量
+- 能力标签: 模板设计 / Magic Studio / 免费额度
+- 擅长: 模板设计 + Magic Studio AI 生成，轻量成片与社媒素材
+- 避坑: canva.cn 与 canva.com 的档位、币种与权益不同，不能混算；AI 额度按档位限量、共享额度每月重置；无公开 AI 视频生成 API；输出赔偿与企业版席位门槛绑定
+- 定价: canva.cn 国内版（人民币，入口不同）：免费版 ¥0/月每人 · 高级版 ¥30/月每人（首月半价） · 商业版 ¥49/月每人 · 企业版定制 / canva.com 国际版（美元）：Free $0 · Pro $18/月每人 · Business $25/月每人；年付标注 Save from 16% / AI 额度：限量 / 高量级 / 超量级，共享额度每月重置；Magic Studio / Magic Media 含 Image to Video / 无公开 AI 视频生成 API；REST API for custom apps / 自定义集成关联 API 不等于生成式视频 API；Canva Shield 输出赔偿与企业版、最少席位相关
+- 免费额度: 免费版 ¥0/月（每人）；Free web generation，AI 额度限量，无免费 API 档
+- 链接: [完整评测与算账](https://aividcost.com/tools/canva/) · [canva.com](https://canva.com)
+
 ### Synthesia — Synthesia · $29/月起
 - 官网新人: Basic 免费约 10 分钟/月（带水印）
 - 能力标签: 数字人 / 30+ 语言 / 免费额度
@@ -9634,7 +10247,7 @@ checked: 2026-12-19
 
 aividcost仅收录 AI 视频与漫剧的**创作端**工具，不含发行平台，也不提供链接列表式导航。访问者主要在此比较单秒成本、查询免费额度并寻找替代方案，通常处于订阅决策前阶段。
 
-**站点规模：**93 个创作端工具（国内 47 / 海外 46），中英双语，84 个链接已实测可访问。链接巡检 2026-12-19，报价核对 2026-12-19。站点上线时间较短，流量自零起步，因此刊例按冷启动价执行，同时接受按注册转化的 CPS 分成测试。
+**站点规模：**94 个创作端工具（国内 47 / 海外 47），中英双语，85 个链接已实测可访问。链接巡检 2026-12-19，报价核对 2026-12-19。站点上线时间较短，流量自零起步，因此刊例按冷启动价执行，同时接受按注册转化的 CPS 分成测试。
 
 ## 合作方案
 
@@ -10484,6 +11097,176 @@ Free：$0（全屏水印、慢速队列、720p 10 分钟、实时数字人/换�
 
 ---
 
+<!-- page: /tools/canva/ -->
+
+---
+title: "Canva 可画价格：免费版、Pro ¥30/月与商用授权｜aividcost"
+canonical: https://aividcost.com/tools/canva/
+lang: zh-CN
+checked: 2027-01-01
+---
+
+# Canva 可画价格与 AI 视频能力（2027）：免费版与 Pro 区别、商用授权和无公开 API
+
+Canva（可画）是模板优先的设计平台，Magic Studio / Magic Media 提供按档位限量的 AI 图像与视频生成（含 Image to Video），但不是按秒计费的生成式视频 API。两个站点必须分开看：canva.cn 国内版用人民币，免费版 ¥0/月每人、高级版 ¥30/月每人（首月半价）、商业版 ¥49/月每人、企业版定制；canva.com 国际版用美元，Free $0、Pro $18/月每人、Business $25/月每人，年付标注 Save from 16%。AI 额度为限量 / 高量级 / 超量级，共享额度每月重置。商用版权与 Canva Shield 的 AI 输出赔偿跟企业版、最少席位绑定，不是免费档买断；官方列出 REST API for custom apps / 自定义集成关联 API，但没有公开 AI 视频生成 API。核对日期 2027-01-01。
+
+**直接答案：**Canva 可画分两个独立站点：canva.cn 国内版免费版 ¥0/月每人、高级版 ¥30/月每人（首月半价）、商业版 ¥49/月每人；canva.com 国际版 Free $0、Pro $18/月每人、Business $25/月每人，年付标注 Save from 16%。Magic Studio / Magic Media 提供按档位限量的 AI 图像与视频生成（含 Image to Video），但没有公开 AI 视频生成 API，商用版权与 AI 输出赔偿跟企业版、最少席位绑定，不是免费档买断（核对日期：2027-01-01）。
+
+**英文深度对比：**[Canva AI 视频英文平替对比](https://aividcost.com/en/alternatives/canva-video/) （英文深度对比）
+
+轻量一键成片 · Canva · 定价 $18/月起 · 已核验 · 最后核对 2027-01-01
+
+- **定价**: $18/月起
+- **免费额度**: 免费版 ¥0/月（每人），Free web generation；AI 额度限量
+- **最适合**: 社媒图
+- **不适合**: 按秒 API 批量生成、原生多镜头叙事视频、UGC 口播广告批量生产、长转短自动切片
+
+## canva.cn 与 canva.com：两套档位不要混算
+
+| 站点 / 档位 | 价格 | 关键权益 |
+| --- | --- | --- |
+| **canva.cn 免费版** | ¥0/月（每人） | 12 万+ 免费模板、200+ 设计类型、400 万+ 免费图片和插画、5GB 存储、AI 额度「限量」 |
+| **canva.cn 高级版** | ¥30/月（每人） | 对比表标注首月半价；超 1 亿高级素材、超 20 万模板、20 多种 AI 工具、5 个品牌工具箱、100GB |
+| **canva.cn 商业版** | ¥49/月（每人） | 最多 100 人、AI 管理控制、更多 AI 点数与品牌管控 |
+| **canva.cn 企业版** | 定制 | 100 席位起，IP 赔偿 / AI 输出保障相关能力 |
+
+上表仅适用于 canva.cn 国内入口，币种为人民币。国际入口 canva.com 另有一套美元档位：Free $0/月（每人）、Pro $18/月（每人）、Business $25/月（每人），年付标注 Save from 16%；官方地区页可能按访问地显示其他币种，不能直接当成美元价。核对日期 2027-01-01。
+
+## 免费版和 Pro 区别（做视频时最该看哪几项）
+
+| 维度 | 免费版 | 高级版 / Pro |
+| --- | --- | --- |
+| **Magic Studio AI 额度** | 限量（Limited） | 高量级（High）以上，商业版为超量级（Higher） |
+| **AI 视频生成** | 可用但额度受限 | Image to Video、Create high-quality video clips with Canva AI、音乐与音效生成器额度更高 |
+| **素材与模板** | 12 万+ 免费模板、400 万+ 免费图片插画 | 超 20 万模板、超 1 亿高级素材 |
+| **品牌与存储** | 5GB | 5 个品牌工具箱、100GB，商业版另有 AI 管理控制 |
+
+**额度结算** 共享 AI 额度每月重置，不是永久积攒；超出后需升档或等下月
+
+做视频成本时要接受一个前提：Canva 的 AI 生成是订阅额度制，没有「每秒多少钱」的公开单价，因此无法与按秒计费的模型 API 直接做 $/秒 横比。
+
+## Canva AI 视频生成器有公开 API 吗
+
+没有。canva.com 定价页的 Apps 区列出 **REST API for custom apps**，canva.cn 定价页写的是「为自定义集成关联 API」，两者指的是把 Canva 集成进自有应用的开发接口，不是把 Magic Media 的生成式视频能力按秒开放出来。本站按 5 档免费标签体系把它标为 **Free web generation**（网页端有免费生成额度）+ **No API access**（无公开 AI 视频生成 API），没有 Free API tier，也不是 Trial only。
+
+## Canva 能商用吗：版权边界怎么用才不出错
+
+- ****免费版与付费版****: 模板与素材按 Canva 内容许可使用；付费档解锁高级素材与更多 AI 工具，但「付费」本身不等于对所有 AI 输出取得赔偿或免责
+- ****Canva Shield / AI 输出赔偿****: 与企业版、最少席位门槛相关（国内企业版 100 席位起），不是免费档或单人 Pro 的默认权益
+- ****第三方素材与字体****: 高级素材、音乐与音效受各自许可约束，二次分发与转售边界需按官方内容许可逐项确认
+
+结论：日常社媒物料可以用免费版起步；把 AI 生成内容用于规模化商业投放、且需要输出赔偿时，别把免费版当成版权买断，先核对企业版席位门槛与内容许可。
+
+## Canva 不适合谁：按需求换工具
+
+| 需求 | Canva 的短板 | 更合适的工具 |
+| --- | --- | --- |
+| UGC 口播广告批量生产 | 没有数字人口播与脚本到成片的批量流水线 | [creatify.ai](https://creatify.ai/?via=zhe) · [akool.com](https://akool.com/?via=zhe) |
+| 长视频自动切短片 | 剪辑是手工时间线，不做亮点检测与自动切片 | [opus.pro](https://opus.pro/?via=zhe) |
+| 按秒计费的多模型 API 生成 | 额度制，无公开生成式视频 API 与 $/秒 单价 | [pollo.ai](https://pollo.ai?ref=mtnlnwe) · [higgsfield.ai](https://higgsfield.ai?fpr=zhe-e39986) |
+| 原生多镜头叙事与风格化视频 | 以模板拼装为主，不是底层视频生成模型 | [higgsfield.ai](https://higgsfield.ai?fpr=zhe-e39986) · [getimg.ai](https://refer.getimg.ai/zhe-li) |
+| AI 图像批量生成与素材库 | Magic Media 图像额度受档位限量、每月重置 | [getimg.ai](https://refer.getimg.ai/zhe-li) |
+
+七个工具的模板设计、AI 视频生成、口播 UGC、长转短剪辑与按秒成本横比见 [Canva alternatives for AI video](https://aividcost.com/en/alternatives/canva-video/) 。
+
+## Canva（可画） 详细介绍
+
+国内入口 canva.cn，国际入口 canva.com，两套档位币种与权益不同，不能混算。canva.cn（人民币）：免费版 ¥0/月每人、高级版 ¥30/月每人（首月半价）、商业版 ¥49/月每人、企业版定制；免费版 12 万+ 模板、200+ 设计类型、400 万+ 免费图片插画、5GB；高级版超 1 亿高级素材、20 万+ 模板、20 多种 AI 工具、5 个品牌工具箱、100GB；商业版最多 100 人并含 AI 管理控制。canva.com（美元）：Free $0、Pro $18/月每人、Business $25/月每人，年付标注 Save from 16%。AI 额度为限量 / 高量级 / 超量级，共享额度每月重置。商用版权与 Canva Shield 的 AI 输出赔偿与企业版、最少席位相关，不是免费档买断；提供 REST API for custom apps / 自定义集成关联 API，但没有公开 AI 视频生成 API。核对日期 2027-01-01。
+
+Canva（可画） 属于「轻量一键成片」一类，适合：社媒图、演示、品牌素材与轻量 AI 短片；零基础一键出图出片。若需求为「按秒 API 批量生成、原生多镜头叙事视频、UGC 口播广告批量生产、长转短自动切片」，则不适合。
+
+## 关键参数
+
+- **厂商**: **Canva**
+- **定位**: 轻量一键成片
+- **擅长**: 模板设计 + Magic Studio AI 生成，轻量成片与社媒素材
+- **支持模型 / 能力**: Magic Studio / Magic Media（AI 图像与视频，含 Image to Video）
+- **时长 / 上限**: 模板设计为主；AI 生成为按档位限量的额度制，非按秒计费
+- **一致性 / 控制**: 12 万+ 免费模板（国内版） · 品牌工具箱 · 多设计类型 · AI 额度每月重置
+- **定价**: canva.cn 国内版（人民币，入口不同）：免费版 ¥0/月每人 · 高级版 ¥30/月每人（首月半价） · 商业版 ¥49/月每人 · 企业版定制 / canva.com 国际版（美元）：Free $0 · Pro $18/月每人 · Business $25/月每人；年付标注 Save from 16% / AI 额度：限量 / 高量级 / 超量级，共享额度每月重置；Magic Studio / Magic Media 含 Image to Video / 无公开 AI 视频生成 API；REST API for custom apps / 自定义集成关联 API 不等于生成式视频 API；Canva Shield 输出赔偿与企业版、最少席位相关
+- **免费额度**: 免费版 ¥0/月（每人），Free web generation；AI 额度限量
+- **适合谁**: 社媒图、演示、品牌素材与轻量 AI 短片；零基础一键出图出片
+- **不适合谁**: 按秒 API 批量生成、原生多镜头叙事视频、UGC 口播广告批量生产、长转短自动切片
+- **官网**: canva.com
+- **最后核对**: 2027-01-01
+
+[访问官网 ↗](https://canva.com) [看单价对照 →](https://aividcost.com/pricing)
+
+## 同类对比
+
+[Creatify](https://aividcost.com/tools/creatify/) [全部轻量一键成片 →](https://aividcost.com/category/lightweight)
+
+## 常见问题
+
+#### Canva 可画价格是多少？
+
+两个入口分开：canva.cn 国内版免费版 ¥0/月每人、高级版 ¥30/月每人（对比表标注首月半价）、商业版 ¥49/月每人、企业版定制；canva.com 国际版 Free $0、Pro $18/月每人、Business $25/月每人，年付标注 Save from 16%。国际站会按地区显示当地币种，不能与国内人民币档位混算。核对日期 2027-01-01。
+
+#### 可画免费版和 Pro 区别是什么？
+
+免费版有 12 万+ 免费模板、200+ 设计类型、400 万+ 免费图片插画、5GB 和「限量」AI 额度；高级版 / Pro 给到超 20 万模板、超 1 亿高级素材、20 多种 AI 工具、5 个品牌工具箱、100GB 与「高量级」AI 额度。AI 共享额度每月重置，不是永久积攒。
+
+#### Canva AI 视频生成器怎么收费？
+
+不按秒、也不按条单独收费，而是包含在订阅的 Magic Studio / Magic Media AI 额度里：免费版限量、Pro 高量级、商业版超量级，共享额度每月重置。官方没有公布每秒单价，因此无法与按秒计费的模型 API 直接横比。
+
+#### 可画能商用吗？
+
+模板与素材按 Canva 内容许可使用，付费档解锁高级素材与更多 AI 工具。但 Canva Shield / AI 输出赔偿跟企业版、最少席位门槛相关（国内企业版 100 席位起），不是免费档或单人 Pro 的默认权益，也不等于对 AI 输出的版权买断。规模化商业投放应先核对内容许可与赔偿条款。
+
+#### Canva 有公开的 AI 视频生成 API 吗？
+
+没有。canva.com 定价页列出 REST API for custom apps、canva.cn 列出为自定义集成关联 API，指的都是把 Canva 集成进自有应用的开发接口，不是把 Magic Media 生成式视频能力按秒开放。本站标为 Free web generation + No API access，无 Free API tier。
+
+#### Canva 免费版能做 AI 视频吗？
+
+能，但额度是「限量」且共享额度每月重置；Image to Video、高质量视频片段生成与音乐音效生成器都在 AI 工具表里，档位越高额度越高。要稳定批量出片需升档，或改用按秒 / 按条计费的专门工具。
+
+#### canva.cn 和 canva.com 的会员通用吗？
+
+不通用。国内版以人民币计价，模板数、素材量、AI 工具数与 AI 点数描述都与国际版不同，企业版还有 100 席位起的门槛；国际版按地区显示不同币种。做预算时把两个入口当成两套产品分别核算。
+
+#### Canva 适合做 UGC 口播广告或长转短切片吗？
+
+不擅长。它缺数字人口播批量流水线与自动亮点检测切片。UGC 口播看 Creatify 与 AKOOL，长转短看 OpusClip；按秒 API 与多模型生成看 Pollo AI、Higgsfield，图像批量看 getimg.ai。
+
+#### Canva（可画）多少钱？
+
+canva.cn 国内版（人民币，入口不同）：免费版 ¥0/月每人 · 高级版 ¥30/月每人（首月半价） · 商业版 ¥49/月每人 · 企业版定制 canva.com 国际版（美元）：Free $0 · Pro $18/月每人 · Business $25/月每人；年付标注 Save from 16% AI 额度：限量 / 高量级 / 超量级，共享额度每月重置；Magic Studio / Magic Media 含 Image to Video 无公开 AI 视频生成 API；REST API for custom apps / 自定义集成关联 API 不等于生成式视频 API；Canva Shield 输出赔偿与企业版、最少席位相关。免费额度：免费版 ¥0/月（每人），Free web generation；AI 额度限量。（核对日期：2027-01-01）
+
+#### Canva（可画）免费版能商用吗？
+
+目前没有免费档（免费版 ¥0/月（每人），Free web generation；AI 额度限量）；商业使用需订阅对应付费档，并遵循官网授权条款。（核对日期：2027-01-01）
+
+#### Canva（可画）免费额度有多少？
+
+目前没有永久免费档：免费版 ¥0/月（每人），Free web generation；AI 额度限量；可按需选择付费档。
+
+#### Canva（可画）有公开 API 吗、怎么计费？
+
+公开信息：无公开 AI 视频生成 API；REST API for custom apps / 自定义集成关联 API 不等于生成式视频 API。批量接入与结算以官网开发者页为准（核对日期：2027-01-01）。
+
+#### 使用Canva（可画）需要注意什么？
+
+canva.cn 与 canva.com 的档位、币种与权益不同，不能混算；AI 额度按档位限量、共享额度每月重置；无公开 AI 视频生成 API；输出赔偿与企业版席位门槛绑定（核对日期：2027-01-01）
+
+#### Canva（可画）适合做什么，不适合什么？
+
+适合：社媒图、演示、品牌素材与轻量 AI 短片；零基础一键出图出片。不适合：按秒 API 批量生成、原生多镜头叙事视频、UGC 口播广告批量生产、长转短自动切片。
+
+- **独立人工核验**: 价格与免费额度按官网公开页逐项核对，链接分「已核验 / 未检测 / 待核验」三态，不售卖排名。
+- **更新节奏**: Seedance 2.6 / 3.0 等版本变动 24 小时内更新；价格核对日期标注在每张卡片与价格页。
+- **零折扣码**: 本站不放任何伪造折扣码或倒计时，所有新人福利均指向目标官网官方活动页。
+
+**联盟披露（FTC）：**本站部分外链为联盟推广链接。您通过链接注册或购买，我们可能获得佣金，不影响您的支付价格；「推荐」排序会优先展示已合作工具，「最低价 / 最近更新」排序、核验状态、单价与「避坑」说明保持独立。
+
+数据整理自官方发布、公开报道与第三方评测，最后核对 2027-01-01。报价与权益随时会变，以官网为准。收录不等于推荐。 [隐私政策](https://aividcost.com/privacy) · [免责声明](https://aividcost.com/disclaimer)
+
+联络：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com) · [模型与价格](https://aividcost.com/pricing)
+
+
+---
+
 <!-- page: /tools/cartesia/ -->
 
 ---
@@ -10627,7 +11410,7 @@ Creatify 属于「轻量一键成片」一类，适合：电商投放、效果�
 
 ## 同类对比
 
-[全部轻量一键成片 →](https://aividcost.com/category/lightweight)
+[Canva（可画）](https://aividcost.com/tools/canva/) [全部轻量一键成片 →](https://aividcost.com/category/lightweight)
 
 ## 常见问题
 
@@ -11043,45 +11826,82 @@ Free：每日补积分 Starter $8/月（年付 $6） · Plus $24/月 · Member $
 <!-- page: /tools/hailuo-ai/ -->
 
 ---
-title: "海螺 AI 价格 2026：105 元/月起、免费额度与 H3｜aividcost"
+title: "海螺 AI MiniMax H3 / Hailuo 2.3 价格：按秒与按条计费｜aividcost"
 canonical: https://aividcost.com/tools/hailuo-ai/
 lang: zh-CN
-checked: 2026-12-19
+checked: 2027-01-01
 ---
 
-# 海螺 AI 是什么？
+# MiniMax H3 与 Hailuo 2.3 价格（2026）：每秒 / 每条成本与输入计费规则
 
-音画同出，支持原生双声道。可通过自然语言修改角色、背景、台词与音色。H3 已开源；会员按贝壳计费，基础档 105 元/月（限时 55 元）。
+MiniMax 视频模型分两条线：H3 家族走按秒 API 计费（H3 768p $0.08/秒、2K $0.13/秒；H3-Max 480p $0.05/秒；H3-Lite 480p $0.025/秒、768p $0.04/秒），Hailuo 2.3 / 2.3 Fast 走按条计费（2.3 Fast 768p 6 秒 $0.19、10 秒 $0.32）。输入侧：前 5 张参考图免费、音频输入免费，视频输入按输出分辨率的每秒同价叠加计费。国内会员仍以人民币贝壳档计费，与美元 API 价是两套口径，不要混算。核对日期 2027-01-01。
 
-**直接答案：**海螺 AI 起步价 105 元/月起，免费额度：每日免费额度 + 新人积分礼包，适合口型（核对日期：2026-12-19）。
+**直接答案：**海螺 AI 起步价 105 元/月起，免费额度：每日免费额度 + 新人积分礼包，适合口型（核对日期：2027-01-01）。
 
-视频生成模型 · MiniMax · 定价 ¥105/月起 · 已核验 · 最后核对 2026-12-19
+视频生成模型 · MiniMax · 定价 ¥105/月起 · 已核验 · 最后核对 2027-01-01
 
 - **定价**: ¥105/月起
 - **免费额度**: 每日免费额度 + 新人积分礼包
 - **最适合**: 口型
-- **不适合**: 需要单条长叙事时长的项目
+- **不适合**: 需要单条长叙事时长、或需要永久免费 API 档的项目
+
+## MiniMax H3 家族 API 价格（美元 / 秒）
+
+| 模型 | 480p | 768p | 2K | 说明 |
+| --- | --- | --- | --- | --- |
+| **H3** | — | $0.08/秒 | $0.13/秒 | 原生双声道音画同出，H3 已开源 |
+| **H3-Max** | $0.05/秒 | — | — | 高质量档，仅公布 480p 单价 |
+| **H3-Lite** | $0.025/秒 | $0.04/秒 | — | 最低单价档，适合草稿与批量试错 |
+
+按秒计费只统计输出秒数，另叠加下方「输入计费规则」中的视频输入费用。核对于 2027-01-01；官方价目与区域汇率以 MiniMax 开放平台页面为准。
+
+## Hailuo 2.3 / 2.3 Fast 按条计费
+
+| 模型 / 规格 | 6 秒单条 | 10 秒单条 | 计费口径 |
+| --- | --- | --- | --- |
+| **Hailuo 2.3 Fast（768p）** | $0.19 | $0.32 | 按条定价，非按秒线性折算 |
+
+**Hailuo 2.3（标准）** 以官网价目为准 同属按条计费产品线，本站未核到可并列写死的公开单价
+
+注意 6 秒 $0.19 与 10 秒 $0.32 不是同一个 $/秒：前者约 $0.0317/秒，后者约 $0.032/秒，接近但按条取整，别把 10 秒价除以 10 再乘任意时长去推算未公布的档位。
+
+## 输入计费规则（H3 家族）
+
+- ****参考图****: 前 5 张参考图免费；超出部分按官方输入价目计费
+- ****音频输入****: 音频输入免费
+- ****视频输入****: 按输出分辨率的每秒同价计费：编辑 / 续写任务要同时支付输入视频秒数与输出秒数
+
+举例：以 H3 768p（$0.08/秒）对一段 10 秒输入视频做 5 秒续写，输出与输入按同价计，账单为 (10 + 5) × $0.08 = $1.20；前 5 张参考图与音频输入不额外收费。这条规则是 H3 与 [HappyWan Prime 输入价](https://aividcost.com/en/guides/happywan-pricing/) 对比时最容易漏算的一项。
+
+## H3 家族与 Hailuo 2.3 怎么选
+
+| 需求 | 推荐 | 原因 |
+| --- | --- | --- |
+| 批量草稿、按秒可控 | H3-Lite 480p $0.025/秒 | 全家族最低单价，10 秒输出 $0.25 |
+| 768p 成片带原生音频 | H3 768p $0.08/秒 | 原生双声道音画同出，10 秒 $0.80 |
+| 2K 交付 | H3 2K $0.13/秒 | H3 家族唯一公布 2K 单价的档 |
+| 固定 6 / 10 秒社媒条 | Hailuo 2.3 Fast | 按条 $0.19 / $0.32，预算可预先锁定 |
 
 ## 海螺 AI 详细介绍
 
-hailuoai.com。H3 于 2026-07-31 发布、8 月开源。文本、图片、视频与音频处于同一上下文，可用自然语言修改角色、背景、台词与音色。会员按贝壳计费：基础 105 元/月（限时 55 元，1,000 贝壳）、标准 385 元/月（限时 196 元，4,500 贝壳）、大师 799 元/月（限时 463 元，10,000 贝壳）。
+hailuoai.com。H3 于 2026-07-31 发布、8 月开源。文本、图片、视频与音频处于同一上下文，可用自然语言修改角色、背景、台词与音色。H3 家族 API 按美元每秒计费：H3 768p $0.08/秒、2K $0.13/秒；H3-Max 480p $0.05/秒；H3-Lite 480p $0.025/秒、768p $0.04/秒。Hailuo 2.3 Fast 按条计费（768p 6 秒 $0.19、10 秒 $0.32），不是按秒线性折算。输入规则：前 5 张参考图免费、音频输入免费，视频输入按输出分辨率每秒同价计费。国内会员另按人民币贝壳计费：基础 105 元/月（限时 55 元，1,000 贝壳）、标准 385 元/月（限时 196 元，4,500 贝壳）、大师 799 元/月（限时 463 元，10,000 贝壳），与美元 API 价是两套口径，核对日期 2027-01-01。
 
-海螺 AI 属于「视频生成模型」一类，适合：口型、台词与音色一体输出；风格化氛围片。若需求为「需要单条长叙事时长的项目」，则不适合。
+海螺 AI 属于「视频生成模型」一类，适合：口型、台词与音色一体输出；风格化氛围片；按秒可控的 API 批量生成。若需求为「需要单条长叙事时长、或需要永久免费 API 档的项目」，则不适合。
 
 ## 关键参数
 
 - **厂商**: **MiniMax**
 - **定位**: 视频生成模型
-- **擅长**: 高动态动作与原生双声道音画
-- **支持模型 / 能力**: MiniMax H3（已开源）
-- **时长 / 上限**: 4–15 秒 / 24fps
-- **一致性 / 控制**: 12 项参考 · 原生双声道立体声 · 口型贴合
-- **定价**: 基础 ¥105/月（限时 ¥55，1,000 贝壳） / 标准 ¥385/月（限时 ¥196，4,500 贝壳） · 大师 ¥799/月（限时 ¥463，10,000 贝壳）
+- **擅长**: 高动态动作、原生双声道音画与 H3 家族按秒 API
+- **支持模型 / 能力**: MiniMax H3 / H3-Max / H3-Lite（H3 已开源）；Hailuo 2.3 / 2.3 Fast
+- **时长 / 上限**: H3 4–15 秒 / 24fps；2.3 Fast 按 6 秒 / 10 秒条计费
+- **一致性 / 控制**: 12 项参考 · 原生双声道立体声 · 口型贴合 · 前 5 张参考图免费 · 音频输入免费
+- **定价**: 国内会员（人民币）：基础 ¥105/月（限时 ¥55，1,000 贝壳） / 标准 ¥385/月（限时 ¥196，4,500 贝壳） · 大师 ¥799/月（限时 ¥463，10,000 贝壳） / 海外 API（美元，与国内档分开计）：H3 768p $0.08/秒、2K $0.13/秒；H3-Max 480p $0.05/秒；H3-Lite 480p $0.025/秒、768p $0.04/秒；Hailuo 2.3 Fast 768p 6 秒 $0.19、10 秒 $0.32 按条计费
 - **免费额度**: 每日免费额度 + 新人积分礼包
-- **适合谁**: 口型、台词与音色一体输出；风格化氛围片
-- **不适合谁**: 需要单条长叙事时长的项目
+- **适合谁**: 口型、台词与音色一体输出；风格化氛围片；按秒可控的 API 批量生成
+- **不适合谁**: 需要单条长叙事时长、或需要永久免费 API 档的项目
 - **官网**: hailuoai.com
-- **最后核对**: 2026-12-19
+- **最后核对**: 2027-01-01
 
 [访问官网 ↗](https://hailuoai.com) [看单价对照 →](https://aividcost.com/pricing)
 
@@ -11091,13 +11911,37 @@ hailuoai.com。H3 于 2026-07-31 发布、8 月开源。文本、图片、视频
 
 ## 常见问题
 
+#### MiniMax H3 API 多少钱一秒？
+
+H3 768p $0.08/秒、2K $0.13/秒；H3-Max 480p $0.05/秒；H3-Lite 480p $0.025/秒、768p $0.04/秒。按输出秒计费，视频输入另按同价叠加。核对于 2027-01-01。
+
+#### Hailuo 2.3 Fast 一条 6 秒多少钱？
+
+768p 6 秒单条 $0.19，10 秒单条 $0.32，按条计费而非按秒线性折算；Hailuo 2.3 标准档未核到可写死的公开单价，以官网价目为准。
+
+#### 海螺 AI 的参考图和音频输入收费吗？
+
+前 5 张参考图免费，音频输入免费；视频输入按输出分辨率的每秒同价计费。
+
+#### 海螺 AI 视频输入怎么计费？
+
+编辑 / 续写任务中，输入视频按输出分辨率的每秒同价叠加。例如 H3 768p $0.08/秒下，10 秒输入 + 5 秒输出 = (10 + 5) × $0.08 = $1.20。
+
+#### H3 与 Hailuo 2.3 是同一套计费吗？
+
+不是。H3 家族按秒 API 计费，Hailuo 2.3 / 2.3 Fast 按条计费；国内会员另以人民币贝壳档结算，与美元 API 价是两套口径，不能混算。
+
+#### 海螺 AI 有免费额度吗？
+
+国内站有每日免费额度与新人积分礼包；API 侧未公布永久免费档，按秒 / 按条计费。
+
 #### 海螺 AI 多少钱？
 
-基础 ¥105/月（限时 ¥55，1,000 贝壳） 标准 ¥385/月（限时 ¥196，4,500 贝壳） · 大师 ¥799/月（限时 ¥463，10,000 贝壳）。免费额度：每日免费额度 + 新人积分礼包。（核对日期：2026-12-19）
+国内会员（人民币）：基础 ¥105/月（限时 ¥55，1,000 贝壳） 标准 ¥385/月（限时 ¥196，4,500 贝壳） · 大师 ¥799/月（限时 ¥463，10,000 贝壳） 海外 API（美元，与国内档分开计）：H3 768p $0.08/秒、2K $0.13/秒；H3-Max 480p $0.05/秒；H3-Lite 480p $0.025/秒、768p $0.04/秒；Hailuo 2.3 Fast 768p 6 秒 $0.19、10 秒 $0.32 按条计费。免费额度：每日免费额度 + 新人积分礼包。（核对日期：2027-01-01）
 
 #### 海螺 AI 免费版能商用吗？
 
-免费档：每日免费额度 + 新人积分礼包，通常带水印或额度限制；商用前请确认官网授权条款，或升级付费档。（核对日期：2026-12-19）
+免费档：每日免费额度 + 新人积分礼包，通常带水印或额度限制；商用前请确认官网授权条款，或升级付费档。（核对日期：2027-01-01）
 
 #### 海螺 AI 免费额度有多少？
 
@@ -11105,15 +11949,15 @@ hailuoai.com。H3 于 2026-07-31 发布、8 月开源。文本、图片、视频
 
 #### 海螺 AI 有公开 API 吗、怎么计费？
 
-官方公开页未单列 API 价目，当前主要按订阅 / 积分计费；如需批量接入，请向官网确认开发者 API 或商务报价（核对日期：2026-12-19）。
+公开信息：海外 API（美元，与国内档分开计）：H3 768p $0.08/秒、2K $0.13/秒；H3 家族 API 按美元每秒计费：H3 768p $0.08/秒、2K $0.13/秒。批量接入与结算以官网开发者页为准（核对日期：2027-01-01）。
 
 #### 使用 海螺 AI需要注意什么？
 
-音频仍是相对短板，建议另行配音（核对日期：2026-12-19）
+音频仍是相对短板，建议另行配音；视频输入按输出分辨率每秒同价计费（核对日期：2027-01-01）
 
 #### 海螺 AI 适合做什么，不适合什么？
 
-适合：口型、台词与音色一体输出；风格化氛围片。不适合：需要单条长叙事时长的项目。
+适合：口型、台词与音色一体输出；风格化氛围片；按秒可控的 API 批量生成。不适合：需要单条长叙事时长、或需要永久免费 API 档的项目。
 
 - **独立人工核验**: 价格与免费额度按官网公开页逐项核对，链接分「已核验 / 未检测 / 待核验」三态，不售卖排名。
 - **更新节奏**: Seedance 2.6 / 3.0 等版本变动 24 小时内更新；价格核对日期标注在每张卡片与价格页。
@@ -11121,7 +11965,7 @@ hailuoai.com。H3 于 2026-07-31 发布、8 月开源。文本、图片、视频
 
 **联盟披露（FTC）：**本站部分外链为联盟推广链接。您通过链接注册或购买，我们可能获得佣金，不影响您的支付价格；「推荐」排序会优先展示已合作工具，「最低价 / 最近更新」排序、核验状态、单价与「避坑」说明保持独立。
 
-数据整理自官方发布、公开报道与第三方评测，最后核对 2026-12-19。报价与权益随时会变，以官网为准。收录不等于推荐。 [隐私政策](https://aividcost.com/privacy) · [免责声明](https://aividcost.com/disclaimer)
+数据整理自官方发布、公开报道与第三方评测，最后核对 2027-01-01。报价与权益随时会变，以官网为准。收录不等于推荐。 [隐私政策](https://aividcost.com/privacy) · [免责声明](https://aividcost.com/disclaimer)
 
 联络：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com) · [模型与价格](https://aividcost.com/pricing)
 
@@ -11496,18 +12340,18 @@ jimeng.jianying.com。2026 年一季度月活 1352.5 万、下载量 558.9 万�
 title: "可灵 AI Kling 4.5 Preview 价格（2026）：API Units、积分与单条成本｜aividcost"
 canonical: https://aividcost.com/tools/kling-ai/
 lang: zh-CN
-checked: 2026-12-31
+checked: 2027-01-01
 ---
 
 # Kling 4.5 Preview 价格（2026）：API Units、订阅积分与单条成本
 
 官方 Kling API 对 4.5 Preview（无输入视频）按 Units 计费：480p 0.42 Units/s、1080p 1.57 Units/s。按 Package 1 的 $500 / 3,250 Units（约 $0.15386/Unit）折算，约 $0.065/s 与 $0.242/s。海外订阅（kling.ai）Pro 档 $37/月含 3,000 积分：480p 4 积分/s（约 $0.049/s）、1080p 15 积分/s（约 $0.185/s），Standard $10/月起。国内站（klingai.com）以人民币会员与灵感值计费，档位不同。注意：Preview 不含 Reference-to-Video，也没有 720p 与 4K 档位。
 
-**直接答案：**可灵 AI 起步价 58 元/月起，免费额度：非会员每日赠送灵感值，适合长镜头（核对日期：2026-12-31）。
+**直接答案：**可灵 AI 起步价 58 元/月起，免费额度：非会员每日赠送灵感值，适合长镜头（核对日期：2027-01-01）。
 
 **英文深度对比：**[Seedance vs Kling 英文定价对比](https://aividcost.com/en/vs/seedance-vs-kling) （英文深度对比） · [Kling 4.5 Preview 英文详情页](https://aividcost.com/en/tools/kling-ai/) （英文深度对比）
 
-视频生成模型 · 快手 · 定价 ¥58/月起 · 已核验 · 最后核对 2026-12-31
+视频生成模型 · 快手 · 定价 ¥58/月起 · 已核验 · 最后核对 2027-01-01
 
 - **定价**: ¥58/月起
 - **免费额度**: 非会员每日赠送灵感值
@@ -11556,7 +12400,7 @@ klingai.com。4.5 Preview 于 2026-12-14 发布：45 秒直出、数十种语言
 - **适合谁**: 长镜头、跟拍环绕、动作戏、广告；短剧出海的多语种对白
 - **不适合谁**: 需要跨集成片管理；要求纯本地部署
 - **官网**: klingai.com
-- **最后核对**: 2026-12-31
+- **最后核对**: 2027-01-01
 
 [访问官网 ↗](https://klingai.com) [看单价对照 →](https://aividcost.com/pricing)
 
@@ -11584,11 +12428,11 @@ klingai.com。4.5 Preview 于 2026-12-14 发布：45 秒直出、数十种语言
 
 #### 可灵 AI 多少钱？
 
-黄金 ¥58（660 灵感值） · 铂金 ¥234（3,000） 钻石 ¥586（8,000） · 黑钻 ¥4,049（57,000） 首购首月 7 折；新客 7 天试用 ¥5.99 起。免费额度：非会员每日赠送灵感值。（核对日期：2026-12-31）
+黄金 ¥58（660 灵感值） · 铂金 ¥234（3,000） 钻石 ¥586（8,000） · 黑钻 ¥4,049（57,000） 首购首月 7 折；新客 7 天试用 ¥5.99 起。免费额度：非会员每日赠送灵感值。（核对日期：2027-01-01）
 
 #### 可灵 AI 免费版能商用吗？
 
-免费档：非会员每日赠送灵感值，通常带水印或额度限制；商用前请确认官网授权条款，或升级付费档。（核对日期：2026-12-31）
+免费档：非会员每日赠送灵感值，通常带水印或额度限制；商用前请确认官网授权条款，或升级付费档。（核对日期：2027-01-01）
 
 #### 可灵 AI 免费额度有多少？
 
@@ -11596,11 +12440,11 @@ klingai.com。4.5 Preview 于 2026-12-14 发布：45 秒直出、数十种语言
 
 #### 可灵 AI 有公开 API 吗、怎么计费？
 
-官方公开页未单列 API 价目，当前主要按订阅 / 积分计费；如需批量接入，请向官网确认开发者 API 或商务报价（核对日期：2026-12-31）。
+官方公开页未单列 API 价目，当前主要按订阅 / 积分计费；如需批量接入，请向官网确认开发者 API 或商务报价（核对日期：2027-01-01）。
 
 #### 使用 可灵 AI需要注意什么？
 
-标准通道高峰期排队拉长，高清档积分消耗快（核对日期：2026-12-31）
+标准通道高峰期排队拉长，高清档积分消耗快（核对日期：2027-01-01）
 
 #### 可灵 AI 适合做什么，不适合什么？
 
@@ -11612,7 +12456,7 @@ klingai.com。4.5 Preview 于 2026-12-14 发布：45 秒直出、数十种语言
 
 **联盟披露（FTC）：**本站部分外链为联盟推广链接。您通过链接注册或购买，我们可能获得佣金，不影响您的支付价格；「推荐」排序会优先展示已合作工具，「最低价 / 最近更新」排序、核验状态、单价与「避坑」说明保持独立。
 
-数据整理自官方发布、公开报道与第三方评测，最后核对 2026-12-31。报价与权益随时会变，以官网为准。收录不等于推荐。 [隐私政策](https://aividcost.com/privacy) · [免责声明](https://aividcost.com/disclaimer)
+数据整理自官方发布、公开报道与第三方评测，最后核对 2027-01-01。报价与权益随时会变，以官网为准。收录不等于推荐。 [隐私政策](https://aividcost.com/privacy) · [免责声明](https://aividcost.com/disclaimer)
 
 联络：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com) · [模型与价格](https://aividcost.com/pricing)
 
@@ -13109,16 +13953,18 @@ music.tiangong.cn。昆仑万维国内版（Mureka 同集团），公开页未�
 title: "通义万相 Wan 3.0 & HappyWan API 价格（2026）：单秒成本与区域差价｜aividcost"
 canonical: https://aividcost.com/tools/tongyi-wanxiang/
 lang: zh-CN
-checked: 2026-12-19
+checked: 2027-01-01
 ---
 
 # Wan 3.0 & HappyWan API 价格（2026）：每秒成本与区域费率
 
 Wan 3.0 是阿里云百炼（Model Studio）上的托管视频 API，不是开源权重：新加坡标准价 $0.05 / $0.10 / $0.20 每秒（480p / 720p / 1080p），Prime 档 $0.068 / $0.14 / $0.28；美东与北京区更便宜；输入视频同样按秒计费；新账号可领 30 秒免费额度（有效期 90 天）。HappyWan 于 2026-12-07 上线，新加坡标准价同为 $0.05 / $0.10 / $0.20 每秒，区别在单条最长时长（45 秒）与接口能力。
 
-**直接答案：**通义万相定价：按量计费，免费额度：免费体验额度，适合电商（核对日期：2026-12-19）。
+**直接答案：**通义万相定价：按量计费，免费额度：免费体验额度，适合电商（核对日期：2027-01-01）。
 
-视频生成模型 · 阿里巴巴 · 定价 按量 · 已核验 · 最后核对 2026-12-19
+**英文深度对比：**[HappyWan API 英文定价专题](https://aividcost.com/en/guides/happywan-pricing/) （英文深度对比）
+
+视频生成模型 · 阿里巴巴 · 定价 按量 · 已核验 · 最后核对 2027-01-01
 
 - **定价**: 按量
 - **免费额度**: 免费体验额度
@@ -13145,6 +13991,12 @@ Wan 3.0 是阿里云百炼（Model Studio）上的托管视频 API，不是开�
 - ****参考素材****: HappyWan 支持最多 70 组全模态参考；Wan 3.0 以文本、图片与视频编辑工作流为主。
 - ****计费****: 新加坡标准价相同（$0.05 / $0.10 / $0.20 每秒），输入视频都计费；Prime 档在 Wan 3.0 价格表列出，HappyWan 按标准价计。
 
+## HappyWan Prime 与 Standard 的输入视频成本交叉点
+
+Prime 的 1080p 输出价（$0.28/秒）比 Standard（$0.20/秒）高 40%，但 Prime 的 **1080p 视频输入价只有 $0.168/秒**，低于 Standard 的 $0.20/秒。以「参考视频 15 秒 + 仅延长 5 秒」为例：Standard = 20 × $0.20 = $4.00，Prime = 15 × $0.168 + 5 × $0.28 = $3.92，Prime 反而便宜 $0.08。对 5 秒延长任务，交叉点为参考视频 12.5 秒。
+
+5 秒 / 10 秒 / 30 秒 / 45 秒完整成本表与推导见 [HappyWan API 定价专题](https://aividcost.com/en/guides/happywan-pricing/) 。
+
 ## 通义万相 详细介绍
 
 tongyi.aliyun.com。接口开放，支持私有化部署。HappyWan（2026-12-08 发布）支持 45 秒直出、70 组全模态参考，API 价格为 480p 0.3 元 / 720p 0.6 元 / 1080p 1.2 元每秒。
@@ -13164,7 +14016,7 @@ tongyi.aliyun.com。接口开放，支持私有化部署。HappyWan（2026-12-08
 - **适合谁**: 电商、企业营销、需要接入 API 或私有化部署的团队
 - **不适合谁**: 希望点击即出片的零基础用户
 - **官网**: tongyi.aliyun.com
-- **最后核对**: 2026-12-19
+- **最后核对**: 2027-01-01
 
 [访问官网 ↗](https://tongyi.aliyun.com) [看单价对照 →](https://aividcost.com/pricing)
 
@@ -13192,11 +14044,11 @@ HappyWan 于 2026-12-07 上线，新加坡标准价与 Wan 3.0 相同（$0.05 / 
 
 #### 通义万相多少钱？
 
-API 按量计费，支持私有化部署。免费额度：免费体验额度。（核对日期：2026-12-19）
+API 按量计费，支持私有化部署。免费额度：免费体验额度。（核对日期：2027-01-01）
 
 #### 通义万相免费版能商用吗？
 
-免费档：免费体验额度，通常带水印或额度限制；商用前请确认官网授权条款，或升级付费档。（核对日期：2026-12-19）
+免费档：免费体验额度，通常带水印或额度限制；商用前请确认官网授权条款，或升级付费档。（核对日期：2027-01-01）
 
 #### 通义万相免费额度有多少？
 
@@ -13204,11 +14056,11 @@ API 按量计费，支持私有化部署。免费额度：免费体验额度。�
 
 #### 通义万相有公开 API 吗、怎么计费？
 
-公开信息：API 按量计费，支持私有化部署；接口开放，支持私有化部署。批量接入与结算以官网开发者页为准（核对日期：2026-12-19）。
+公开信息：API 按量计费，支持私有化部署；接口开放，支持私有化部署。批量接入与结算以官网开发者页为准（核对日期：2027-01-01）。
 
 #### 使用通义万相需要注意什么？
 
-能力均衡，非单项最强（核对日期：2026-12-19）
+能力均衡，非单项最强（核对日期：2027-01-01）
 
 #### 通义万相适合做什么，不适合什么？
 
@@ -13220,7 +14072,7 @@ API 按量计费，支持私有化部署。免费额度：免费体验额度。�
 
 **联盟披露（FTC）：**本站部分外链为联盟推广链接。您通过链接注册或购买，我们可能获得佣金，不影响您的支付价格；「推荐」排序会优先展示已合作工具，「最低价 / 最近更新」排序、核验状态、单价与「避坑」说明保持独立。
 
-数据整理自官方发布、公开报道与第三方评测，最后核对 2026-12-19。报价与权益随时会变，以官网为准。收录不等于推荐。 [隐私政策](https://aividcost.com/privacy) · [免责声明](https://aividcost.com/disclaimer)
+数据整理自官方发布、公开报道与第三方评测，最后核对 2027-01-01。报价与权益随时会变，以官网为准。收录不等于推荐。 [隐私政策](https://aividcost.com/privacy) · [免责声明](https://aividcost.com/disclaimer)
 
 联络：[hello@aividcost.com](mailto:hello@aividcost.com) · [partners@aividcost.com](mailto:partners@aividcost.com) · [模型与价格](https://aividcost.com/pricing)
 
@@ -13731,10 +14583,10 @@ checked: 2026-12-19
 
 ### 海螺 AI — MiniMax · ¥105/月起
 - 官网新人: 每日免费额度 + 新人积分礼包
-- 能力标签: H3 / 原生音频 / 免费额度
-- 擅长: 高动态动作与原生双声道音画
-- 避坑: 音频仍是相对短板，建议另行配音
-- 定价: 基础 ¥105/月（限时 ¥55，1,000 贝壳） / 标准 ¥385/月（限时 ¥196，4,500 贝壳） · 大师 ¥799/月（限时 ¥463，10,000 贝壳）
+- 能力标签: H3 家族 / Hailuo 2.3 / 免费额度
+- 擅长: 高动态动作、原生双声道音画与 H3 家族按秒 API
+- 避坑: 音频仍是相对短板，建议另行配音；视频输入按输出分辨率每秒同价计费
+- 定价: 国内会员（人民币）：基础 ¥105/月（限时 ¥55，1,000 贝壳） / 标准 ¥385/月（限时 ¥196，4,500 贝壳） · 大师 ¥799/月（限时 ¥463，10,000 贝壳） / 海外 API（美元，与国内档分开计）：H3 768p $0.08/秒、2K $0.13/秒；H3-Max 480p $0.05/秒；H3-Lite 480p $0.025/秒、768p $0.04/秒；Hailuo 2.3 Fast 768p 6 秒 $0.19、10 秒 $0.32 按条计费
 - 免费额度: 每日免费额度；新人注册有积分礼包
 - 链接: [完整评测与算账](https://aividcost.com/tools/hailuo-ai/) · [hailuoai.com](https://hailuoai.com)
 
@@ -13832,10 +14684,10 @@ checked: 2026-12-19
 
 ### 海螺 AI — MiniMax · ¥105/月起
 - 官网新人: 每日免费额度 + 新人积分礼包
-- 能力标签: H3 / 原生音频 / 免费额度
-- 擅长: 高动态动作与原生双声道音画
-- 避坑: 音频仍是相对短板，建议另行配音
-- 定价: 基础 ¥105/月（限时 ¥55，1,000 贝壳） / 标准 ¥385/月（限时 ¥196，4,500 贝壳） · 大师 ¥799/月（限时 ¥463，10,000 贝壳）
+- 能力标签: H3 家族 / Hailuo 2.3 / 免费额度
+- 擅长: 高动态动作、原生双声道音画与 H3 家族按秒 API
+- 避坑: 音频仍是相对短板，建议另行配音；视频输入按输出分辨率每秒同价计费
+- 定价: 国内会员（人民币）：基础 ¥105/月（限时 ¥55，1,000 贝壳） / 标准 ¥385/月（限时 ¥196，4,500 贝壳） · 大师 ¥799/月（限时 ¥463，10,000 贝壳） / 海外 API（美元，与国内档分开计）：H3 768p $0.08/秒、2K $0.13/秒；H3-Max 480p $0.05/秒；H3-Lite 480p $0.025/秒、768p $0.04/秒；Hailuo 2.3 Fast 768p 6 秒 $0.19、10 秒 $0.32 按条计费
 - 免费额度: 每日免费额度；新人注册有积分礼包
 - 链接: [完整评测与算账](https://aividcost.com/tools/hailuo-ai/) · [hailuoai.com](https://hailuoai.com)
 

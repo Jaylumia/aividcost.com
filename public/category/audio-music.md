@@ -2,7 +2,7 @@
 title: "AI 音频与音乐：20 个平台收录与选型｜aividcost"
 canonical: https://aividcost.com/category/audio-music
 lang: zh-CN
-checked: 2026-12-19
+checked: 2026-12-31
 ---
 
 # AI 音频与音乐
@@ -185,7 +185,7 @@ AI 音乐、人声歌曲、配音与声音克隆。共 **20** 个平台，按收
 
 ## 相关阅读
 
-[全部 93 个平台 →](https://aividcost.com/) [价格对照 →](https://aividcost.com/pricing) [Seedance 专题 →](https://aividcost.com/seedance/) [三套工作流 →](https://aividcost.com/workflows/free-stack)
+[全部 94 个平台 →](https://aividcost.com/) [价格对照 →](https://aividcost.com/pricing) [Seedance 专题 →](https://aividcost.com/seedance/) [三套工作流 →](https://aividcost.com/workflows/free-stack)
 
 - **独立人工核验**: 价格与免费额度按官网公开页逐项核对，链接分「已核验 / 未检测 / 待核验」三态，不售卖排名。
 - **更新节奏**: Seedance 2.6 / 3.0 等版本变动 24 小时内更新；价格核对日期标注在每张卡片与价格页。

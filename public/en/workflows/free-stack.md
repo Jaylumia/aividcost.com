@@ -46,10 +46,10 @@ First clip at $0 · $0 per episode (within free tiers) · First clip: 1–2 hour
 
 ### 海螺 AI — MiniMax · From $9.99/mo
 - Site Perk: Daily free quota + starter credit pack
-- Tags: H3 / Free tier
+- Tags: Hailuo 2.3 / Free tier
 - Strength: High-motion action and native stereo audio
-- Watch out: Audio is a relative weak spot; dub separately
-- Pricing: Global: Standard $9.99 · Pro $34.99 · Master $79.99 · Ultra $124.99 · Max $199.99 per month (China app bills in shells from ~$15.7/mo list)
+- Watch out: Audio is a relative weak spot; video input is billed at the output resolution per-second rate
+- Pricing: Global: Standard $9.99 · Pro $34.99 · Master $79.99 · Ultra $124.99 · Max $199.99 per month (China app bills in shells from ~$15.7/mo list) / H3 API: 768p $0.08/s · 2K $0.13/s; H3-Max 480p $0.05/s; H3-Lite 480p $0.025/s · 768p $0.04/s / Hailuo 2.3 Fast (768p): $0.19 per 6s clip · $0.32 per 10s clip; first 5 reference images and audio input free, video input billed at the output $/s
 - Free tier: Daily free quota; starter credit pack
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/hailuo-ai/) · [hailuoai.com](https://hailuoai.com)
 

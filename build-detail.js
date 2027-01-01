@@ -78,7 +78,9 @@ const ZH_GUIDE_LINKS = {
   "Udio": [["en/alternatives/udio/", "Udio 英文平替对比"]],
   "Runway": [["en/alternatives/runway-alternatives", "Runway 英文平替成本对比"]],
   "Higgsfield": [["en/tools/higgsfield/", "Higgsfield 英文详情页"]],
-  "Creatify": [["en/tools/creatify/", "Creatify 英文详情页"]]
+  "Creatify": [["en/tools/creatify/", "Creatify 英文详情页"]],
+  "通义万相": [["en/guides/happywan-pricing/", "HappyWan API 英文定价专题"]],
+  "Canva（可画）": [["en/alternatives/canva-video/", "Canva AI 视频英文平替对比"]]
 };
 
 /* 英文标题的短卖点（与 data.js 标签同义，控制长度避免截断） */
@@ -136,6 +138,10 @@ const DIRECT_OVERRIDE = {
   "ElevenLabs": {
     zh: CHK => `ElevenLabs 起步价为 Starter $6/月（年付 $5/月），免费档每月 10,000 积分但不可商用（核对日期：${CHK}）。`,
     en: CHK => `ElevenLabs starts at Starter $6/mo ($5/mo annual); the free tier includes 10,000 credits per month but is non-commercial (checked ${CHK}).`
+  },
+  "Canva（可画）": {
+    zh: CHK => `Canva 可画分两个独立站点：canva.cn 国内版免费版 ¥0/月每人、高级版 ¥30/月每人（首月半价）、商业版 ¥49/月每人；canva.com 国际版 Free $0、Pro $18/月每人、Business $25/月每人，年付标注 Save from 16%。Magic Studio / Magic Media 提供按档位限量的 AI 图像与视频生成（含 Image to Video），但没有公开 AI 视频生成 API，商用版权与 AI 输出赔偿跟企业版、最少席位绑定，不是免费档买断（核对日期：${CHK}）。`,
+    en: CHK => `Canva runs two separate regional plans: canva.com bills Free $0, Pro $18/mo for one person and Business $25/mo per person, with annual billing advertised as Save from 16%; canva.cn is a separate CNY-denominated plan with different tiers and allowances and is not a USD equivalent. Magic Studio / Magic Media offers tier-limited AI image and video generation including Image to Video, but Canva publishes no public AI video generation API with a per-second rate. Commercial indemnity is tied to enterprise-style plans and seat minimums rather than the free tier (checked ${CHK}).`
   }
 };
 
@@ -435,6 +441,12 @@ function buildPage(s, d, lang) {
   }
   if (!isZh && s.n === "可灵 AI") {
     enTopGuide = `<p class="note" data-vs-link>Choosing between the two model families? <a href="${pre}en/vs/seedance-vs-kling">See the full Seedance vs Kling price comparison →</a></p>`;
+  }
+  if (!isZh && s.n === "通义万相") {
+    enTopGuide = `<p class="note" data-pricing-guide><b>Full HappyWan pricing guide:</b> <a href="${pre}en/guides/happywan-pricing/">Standard vs Prime $/s, 5s/10s/30s/45s cost tables and input-video billing →</a></p>`;
+  }
+  if (!isZh && s.n === "Canva（可画）") {
+    enTopGuide = `<p class="note" data-vs-link>Looking beyond templates? <a href="${pre}en/alternatives/canva-video/">See the Canva alternatives for AI video comparison →</a></p>`;
   }
 
   /* 标题：覆盖 > 动态生成（2026 + 起步价 + 卖点，控制长度） */

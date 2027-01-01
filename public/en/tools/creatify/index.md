@@ -43,7 +43,7 @@ Creatify sits in the "Lightweight One-click" layer: E-commerce performance ads a
 
 ## Same category
 
-[All Lightweight One-click →](https://aividcost.com/en/category/lightweight)
+[Canva](https://aividcost.com/en/tools/canva/) [All Lightweight One-click →](https://aividcost.com/en/category/lightweight)
 
 ## FAQ
 

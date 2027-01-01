@@ -45,7 +45,7 @@ Creatify 属于「轻量一键成片」一类，适合：电商投放、效果�
 
 ## 同类对比
 
-[全部轻量一键成片 →](https://aividcost.com/category/lightweight)
+[Canva（可画）](https://aividcost.com/tools/canva/) [全部轻量一键成片 →](https://aividcost.com/category/lightweight)
 
 ## 常见问题
 

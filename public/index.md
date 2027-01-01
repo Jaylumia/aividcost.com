@@ -1,8 +1,8 @@
 ---
-title: "AI 视频与音频创作平台导航｜93 个 AI 短剧 / 漫剧 / 音频工具（国内 + 海外）- aividcost"
+title: "AI 视频与音频创作平台导航｜94 个 AI 短剧 / 漫剧 / 音频工具（国内 + 海外）- aividcost"
 canonical: https://aividcost.com/
 lang: zh-CN
-checked: 2026-12-19
+checked: 2026-12-31
 ---
 
 # AI视频音频工具 更多更好的选择
@@ -19,7 +19,7 @@ checked: 2026-12-19
 - 12-16 · **Muse** Muse Video 2 / Muse Image 2 发布
 - 12-14 · **可灵 AI** Kling 4.5 Preview 发布
 
-## 全部工具（93 个站点）
+## 全部工具（94 个站点）
 
 _六大分类 · 默认推荐排序（已获批联盟工具置顶）_
 
@@ -142,10 +142,10 @@ _六大分类 · 默认推荐排序（已获批联盟工具置顶）_
 
 ### 海螺 AI — MiniMax · ¥105/月起
 - 官网新人: 每日免费额度 + 新人积分礼包
-- 能力标签: H3 / 原生音频 / 免费额度
-- 擅长: 高动态动作与原生双声道音画
-- 避坑: 音频仍是相对短板，建议另行配音
-- 定价: 基础 ¥105/月（限时 ¥55，1,000 贝壳） / 标准 ¥385/月（限时 ¥196，4,500 贝壳） · 大师 ¥799/月（限时 ¥463，10,000 贝壳）
+- 能力标签: H3 家族 / Hailuo 2.3 / 免费额度
+- 擅长: 高动态动作、原生双声道音画与 H3 家族按秒 API
+- 避坑: 音频仍是相对短板，建议另行配音；视频输入按输出分辨率每秒同价计费
+- 定价: 国内会员（人民币）：基础 ¥105/月（限时 ¥55，1,000 贝壳） / 标准 ¥385/月（限时 ¥196，4,500 贝壳） · 大师 ¥799/月（限时 ¥463，10,000 贝壳） / 海外 API（美元，与国内档分开计）：H3 768p $0.08/秒、2K $0.13/秒；H3-Max 480p $0.05/秒；H3-Lite 480p $0.025/秒、768p $0.04/秒；Hailuo 2.3 Fast 768p 6 秒 $0.19、10 秒 $0.32 按条计费
 - 免费额度: 每日免费额度；新人注册有积分礼包
 - 链接: [完整评测与算账](https://aividcost.com/tools/hailuo-ai/) · [hailuoai.com](https://hailuoai.com)
 
@@ -602,6 +602,15 @@ _六大分类 · 默认推荐排序（已获批联盟工具置顶）_
 - 定价: 订阅制，按功能档位
 - 免费额度: 有免费档
 - 链接: [完整评测与算账](https://aividcost.com/pricing) · [captions.ai](https://captions.ai)
+
+### Canva（可画） — Canva · $18/月起
+- 官网新人: 免费版 ¥0/月（每人），Free web generation；AI 额度限量
+- 能力标签: 模板设计 / Magic Studio / 免费额度
+- 擅长: 模板设计 + Magic Studio AI 生成，轻量成片与社媒素材
+- 避坑: canva.cn 与 canva.com 的档位、币种与权益不同，不能混算；AI 额度按档位限量、共享额度每月重置；无公开 AI 视频生成 API；输出赔偿与企业版席位门槛绑定
+- 定价: canva.cn 国内版（人民币，入口不同）：免费版 ¥0/月每人 · 高级版 ¥30/月每人（首月半价） · 商业版 ¥49/月每人 · 企业版定制 / canva.com 国际版（美元）：Free $0 · Pro $18/月每人 · Business $25/月每人；年付标注 Save from 16% / AI 额度：限量 / 高量级 / 超量级，共享额度每月重置；Magic Studio / Magic Media 含 Image to Video / 无公开 AI 视频生成 API；REST API for custom apps / 自定义集成关联 API 不等于生成式视频 API；Canva Shield 输出赔偿与企业版、最少席位相关
+- 免费额度: 免费版 ¥0/月（每人）；Free web generation，AI 额度限量，无免费 API 档
+- 链接: [完整评测与算账](https://aividcost.com/tools/canva/) · [canva.com](https://canva.com)
 
 ### Synthesia — Synthesia · $29/月起
 - 官网新人: Basic 免费约 10 分钟/月（带水印）

@@ -1,5 +1,5 @@
 ---
-title: "轻量一键成片：9 个平台收录与选型｜aividcost"
+title: "轻量一键成片：10 个平台收录与选型｜aividcost"
 canonical: https://aividcost.com/category/lightweight
 lang: zh-CN
 checked: 2026-12-19
@@ -7,7 +7,7 @@ checked: 2026-12-19
 
 # 轻量一键成片
 
-低门槛的快速成片工具。共 **9** 个平台，按收录顺序排列。
+低门槛的快速成片工具。共 **10** 个平台，按收录顺序排列。
 
 ### Creatify — Creatify · Standard $15/月起
 - 官网新人: Free：每月 10 积分
@@ -78,9 +78,18 @@ checked: 2026-12-19
 - 免费额度: 有免费档
 - 链接: [完整评测与算账](https://aividcost.com/pricing) · [captions.ai](https://captions.ai)
 
+### Canva（可画） — Canva · $18/月起
+- 官网新人: 免费版 ¥0/月（每人），Free web generation；AI 额度限量
+- 能力标签: 模板设计 / Magic Studio / 免费额度
+- 擅长: 模板设计 + Magic Studio AI 生成，轻量成片与社媒素材
+- 避坑: canva.cn 与 canva.com 的档位、币种与权益不同，不能混算；AI 额度按档位限量、共享额度每月重置；无公开 AI 视频生成 API；输出赔偿与企业版席位门槛绑定
+- 定价: canva.cn 国内版（人民币，入口不同）：免费版 ¥0/月每人 · 高级版 ¥30/月每人（首月半价） · 商业版 ¥49/月每人 · 企业版定制 / canva.com 国际版（美元）：Free $0 · Pro $18/月每人 · Business $25/月每人；年付标注 Save from 16% / AI 额度：限量 / 高量级 / 超量级，共享额度每月重置；Magic Studio / Magic Media 含 Image to Video / 无公开 AI 视频生成 API；REST API for custom apps / 自定义集成关联 API 不等于生成式视频 API；Canva Shield 输出赔偿与企业版、最少席位相关
+- 免费额度: 免费版 ¥0/月（每人）；Free web generation，AI 额度限量，无免费 API 档
+- 链接: [完整评测与算账](https://aividcost.com/tools/canva/) · [canva.com](https://canva.com)
+
 ## 相关阅读
 
-[全部 93 个平台 →](https://aividcost.com/) [价格对照 →](https://aividcost.com/pricing) [Seedance 专题 →](https://aividcost.com/seedance/) [三套工作流 →](https://aividcost.com/workflows/free-stack)
+[全部 94 个平台 →](https://aividcost.com/) [价格对照 →](https://aividcost.com/pricing) [Seedance 专题 →](https://aividcost.com/seedance/) [三套工作流 →](https://aividcost.com/workflows/free-stack)
 
 - **独立人工核验**: 价格与免费额度按官网公开页逐项核对，链接分「已核验 / 未检测 / 待核验」三态，不售卖排名。
 - **更新节奏**: Seedance 2.6 / 3.0 等版本变动 24 小时内更新；价格核对日期标注在每张卡片与价格页。

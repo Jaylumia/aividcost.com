@@ -1,5 +1,5 @@
 ---
-title: "AI Video & Audio Tool Pricing: 93 Tools Compared | aividcost"
+title: "AI Video & Audio Tool Pricing: 94 Tools Compared | aividcost"
 canonical: https://aividcost.com/en/
 lang: en
 checked: 2026-12-19
@@ -19,7 +19,7 @@ Lowest per-second rate: HappyWan 480p from $0.04/s (1080p floor: MAGI-2 $0.07/s)
 - 12-16 · **Muse** Muse Video 2 and Muse Image 2 launched
 - 12-14 · **Kling AI** Kling 4.5 Preview released
 
-## All tools（93 tools）
+## All tools（94 tools）
 
 _Six categories · Recommended sort (approved affiliate partners first)_
 
@@ -141,10 +141,10 @@ _Six categories · Recommended sort (approved affiliate partners first)_
 
 ### 海螺 AI — MiniMax · From $9.99/mo
 - Site Perk: Daily free quota + starter credit pack
-- Tags: H3 / Free tier
+- Tags: Hailuo 2.3 / Free tier
 - Strength: High-motion action and native stereo audio
-- Watch out: Audio is a relative weak spot; dub separately
-- Pricing: Global: Standard $9.99 · Pro $34.99 · Master $79.99 · Ultra $124.99 · Max $199.99 per month (China app bills in shells from ~$15.7/mo list)
+- Watch out: Audio is a relative weak spot; video input is billed at the output resolution per-second rate
+- Pricing: Global: Standard $9.99 · Pro $34.99 · Master $79.99 · Ultra $124.99 · Max $199.99 per month (China app bills in shells from ~$15.7/mo list) / H3 API: 768p $0.08/s · 2K $0.13/s; H3-Max 480p $0.05/s; H3-Lite 480p $0.025/s · 768p $0.04/s / Hailuo 2.3 Fast (768p): $0.19 per 6s clip · $0.32 per 10s clip; first 5 reference images and audio input free, video input billed at the output $/s
 - Free tier: Daily free quota; starter credit pack
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/hailuo-ai/) · [hailuoai.com](https://hailuoai.com)
 
@@ -278,6 +278,15 @@ _Six categories · Recommended sort (approved affiliate partners first)_
 - Pricing: Subscription. Full plan list on the vendor site.
 - Free tier: 有免费档
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [captions.ai](https://captions.ai)
+
+### Canva（可画） — Canva · From $18/mo
+- Site Perk: Free web generation: $0 for one person, limited Magic Studio AI allowance; no public AI video API
+- Tags: Templates / Magic Studio / Free tier
+- Strength: Template-first design with tier-limited Magic Studio AI video
+- Watch out: Canva.cn runs a separate regional plan with different tiers, currency and allowances; AI usage is tier-limited and the shared pool resets monthly; no public AI video generation API; indemnity is tied to enterprise seat minimums
+- Pricing: Free $0 for one person; Pro $18/mo for one person; Business $25/mo per person; annual billing advertised as Save from 16% / Magic Studio AI allowance: Limited / High / Higher; shared pool resets monthly / No public AI video generation API; a REST API for custom apps exists but does not expose generative video
+- Free tier: Free web generation: $0 tier with limited AI usage; no free API tier
+- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/canva/) · [canva.com](https://canva.com)
 
 ### Synthesia — Synthesia · From $29/mo
 - Site Perk: Basic: ~10 free minutes/mo (watermarked)
@@ -736,13 +745,13 @@ No tools match these filters. Clear a filter and try again.
 
 ## Featured deep dives
 
-_36 in-depth reviews: capability, pricing and who each is not for_
+_37 in-depth reviews: capability, pricing and who each is not for_
 
 ## Pricing Guides & Comparisons
 
-_Video, voice, music and API cost breakdowns — checked Dec 21–30, 2026_
+_Video, voice, music and API cost breakdowns — checked Dec 21, 2026 – Jan 1, 2027_
 
-[**Veo 3.1 pricing: Lite vs Fast cost guide**Gemini API Lite $0.05–$0.08/s, Fast $0.10–$0.30/s, Standard $0.40–$0.60/s with audio; 10s, 30s and 3-min bills at 1× and 2.5× retries.Checked Dec 30, 2026](https://aividcost.com/en/guides/veo-3-1-pricing/) [**Muse Video 2 pricing & API routes**Meta's 720p audio-native 4–30s model at $0.08/s, fal launch $0.04/s, Treza and Nereo credit routes, with input-video billing explained.Checked Dec 30, 2026](https://aividcost.com/en/guides/muse-video-2-pricing/) [**OpenAI Sora alternatives after shutdown**Seedance 2.6, Kling 4.5, Veo 3.1, Runway Gen-4.5, Hailuo and multi-model studios compared by $/sec, 2.5× retries and free tiers.Checked Dec 30, 2026](https://aividcost.com/en/alternatives/openai-sora/) [**Best AI UGC ad tools: Creatify vs HeyGen & Arcads**Cost per 15–30s ad, seats and batch variants for e-commerce/DTC: Creatify $15/mo, HeyGen $29/mo, Arcads $88–$110/mo.Checked Dec 30, 2026](https://aividcost.com/en/compare/best-ai-ugc-ad-tools/) [**Higgsfield alternatives: credits vs OpenArt**Higgsfield credit plans and 3-hour promo anchor, OpenArt Starter $14 (no commercial rights) through Wonder $240, plus Pollo AI and WaveSpeedAI.Checked Dec 30, 2026](https://aividcost.com/en/alternatives/higgsfield/) [**fal.ai vs Replicate: 5s API price tests**Identical 5s runs on Seedance 2.5, Wan 3.0, Kling 3 Pro and H100 compute — plus WaveSpeedAI and direct vendor APIs as a third route.Checked Dec 30, 2026](https://aividcost.com/en/compare/fal-ai-vs-replicate/) [**ElevenLabs pricing guide**Free 10k credits, Starter $6/mo, Creator $22/mo, Pro $99/mo; API $0.04–$0.08 per 1,000 characters and Music at $0.15/min.Checked Dec 21, 2026](https://aividcost.com/en/pricing/elevenlabs/) [**Cheapest TTS API comparison**Fish Audio, ElevenLabs, Cartesia, MiniMax Audio, Murf AI and Speechify Studio converted to per 1,000 characters and per minute for English and Chinese.Checked Dec 21, 2026](https://aividcost.com/en/pricing/tts-api/) [**AI music generator pricing**Suno, Mureka, Google Flow Music (Lyria), Soundraw, Stable Audio, Mubert, AIVA, Udio and Vocuno: plans, download caps and real cost per usable song.Checked Dec 21, 2026](https://aividcost.com/en/pricing/ai-music/) [**ElevenLabs alternatives**ElevenLabs vs Fish Audio and vs Cartesia, plus MiniMax Audio, Speechify Studio and Murf AI by use case.Checked Dec 21, 2026](https://aividcost.com/en/alternatives/elevenlabs/) [**Suno alternatives**Suno download limits per month, Suno vs Mureka, and cheaper vocal, instrumental and API music options.Checked Dec 21, 2026](https://aividcost.com/en/alternatives/suno/) [**Udio alternatives**What changed after the UMG deal and which export-safe generators still deliver MP3/WAV, stems and commercial licences.Checked Dec 21, 2026](https://aividcost.com/en/alternatives/udio/)
+[**Veo 3.1 pricing: Lite vs Fast cost guide**Gemini API Lite $0.05–$0.08/s, Fast $0.10–$0.30/s, Standard $0.40–$0.60/s with audio; 10s, 30s and 3-min bills at 1× and 2.5× retries.Checked Dec 30, 2026](https://aividcost.com/en/guides/veo-3-1-pricing/) [**Muse Video 2 pricing & API routes**Meta's 720p audio-native 4–30s model at $0.08/s, fal launch $0.04/s, Treza and Nereo credit routes, with input-video billing explained.Checked Dec 30, 2026](https://aividcost.com/en/guides/muse-video-2-pricing/) [**OpenAI Sora alternatives after shutdown**Seedance 2.6, Kling 4.5, Veo 3.1, Runway Gen-4.5, Hailuo and multi-model studios compared by $/sec, 2.5× retries and free tiers.Checked Dec 30, 2026](https://aividcost.com/en/alternatives/openai-sora/) [**Best AI UGC ad tools: Creatify vs HeyGen & Arcads**Cost per 15–30s ad, seats and batch variants for e-commerce/DTC: Creatify $15/mo, HeyGen $29/mo, Arcads $88–$110/mo.Checked Dec 30, 2026](https://aividcost.com/en/compare/best-ai-ugc-ad-tools/) [**Higgsfield alternatives: credits vs OpenArt**Higgsfield credit plans and 3-hour promo anchor, OpenArt Starter $14 (no commercial rights) through Wonder $240, plus Pollo AI and WaveSpeedAI.Checked Dec 30, 2026](https://aividcost.com/en/alternatives/higgsfield/) [**fal.ai vs Replicate: 5s API price tests**Identical 5s runs on Seedance 2.5, Wan 3.0, Kling 3 Pro and H100 compute — plus WaveSpeedAI and direct vendor APIs as a third route.Checked Dec 30, 2026](https://aividcost.com/en/compare/fal-ai-vs-replicate/) [**HappyWan API pricing: Standard vs Prime**Alibaba Singapore Standard $0.05/$0.10/$0.20 per second, Prime $0.068/$0.14/$0.28, 5s–45s cost tables and the input-video crossover.Checked Jan 1, 2027](https://aividcost.com/en/guides/happywan-pricing/) [**Canva alternatives for AI video: 7 tools**Canva vs CapCut pricing, Canva vs Creatify, plus OpusClip, Pollo AI, Higgsfield and AKOOL by templates, UGC ads, clipping and $/s cost.Checked Jan 1, 2027](https://aividcost.com/en/alternatives/canva-video/) [**ElevenLabs pricing guide**Free 10k credits, Starter $6/mo, Creator $22/mo, Pro $99/mo; API $0.04–$0.08 per 1,000 characters and Music at $0.15/min.Checked Dec 21, 2026](https://aividcost.com/en/pricing/elevenlabs/) [**Cheapest TTS API comparison**Fish Audio, ElevenLabs, Cartesia, MiniMax Audio, Murf AI and Speechify Studio converted to per 1,000 characters and per minute for English and Chinese.Checked Dec 21, 2026](https://aividcost.com/en/pricing/tts-api/) [**AI music generator pricing**Suno, Mureka, Google Flow Music (Lyria), Soundraw, Stable Audio, Mubert, AIVA, Udio and Vocuno: plans, download caps and real cost per usable song.Checked Dec 21, 2026](https://aividcost.com/en/pricing/ai-music/) [**ElevenLabs alternatives**ElevenLabs vs Fish Audio and vs Cartesia, plus MiniMax Audio, Speechify Studio and Murf AI by use case.Checked Dec 21, 2026](https://aividcost.com/en/alternatives/elevenlabs/) [**Suno alternatives**Suno download limits per month, Suno vs Mureka, and cheaper vocal, instrumental and API music options.Checked Dec 21, 2026](https://aividcost.com/en/alternatives/suno/) [**Udio alternatives**What changed after the UMG deal and which export-safe generators still deliver MP3/WAV, stems and commercial licences.Checked Dec 21, 2026](https://aividcost.com/en/alternatives/udio/)
 
 ## FAQ
 
@@ -762,7 +771,7 @@ Seedance 2.6 produces multi-shot scenes with dialogue in one pass; Kling 4.5 Pre
 
 #### What does the link status mean?
 
-Verified: the official URL was reachable from our test network; the check date is stamped in each row's hover panel. Unchecked: overseas sites our network could not reach; the URL comes from official sources. Pending is reserved for products whose official domain is not yet confirmed — as of 2026-12-19 all 93 listed tools have a confirmed official domain.
+Verified: the official URL was reachable from our test network; the check date is stamped in each row's hover panel. Unchecked: overseas sites our network could not reach; the URL comes from official sources. Pending is reserved for products whose official domain is not yet confirmed — as of 2026-12-19 all 94 listed tools have a confirmed official domain.
 
 - **Independent checks**: Pricing and free tiers are checked against official pages. Links carry three states: Verified / Unchecked / Pending. Ranking is not for sale.
 - **Update cadence**: Version and price changes such as Seedance 2.6 / 3.0 are updated within 24 hours; check dates are stamped on rows and pricing tables.

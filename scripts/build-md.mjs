@@ -393,8 +393,8 @@ function convert(html, relPath) {
   const tree = parseHTML(body);
   let md = blocks(tree.children);
   md = md.replace(/[ \t]+\n/g, "\n").replace(/\n{3,}/g, "\n\n").trim() + "\n";
-  const checked = (html.match(/"dateModified"\s*:\s*"(2026-\d{2}-\d{2})"/) || [])[1]
-    || (md.match(/2026-12-(?:18|19|21|30)/) || [])[0]
+  const checked = (html.match(/"dateModified"\s*:\s*"(20\d{2}-\d{2}-\d{2})"/) || [])[1]
+    || (md.match(/20\d{2}-\d{2}-\d{2}/) || [])[0]
     || CHECKED;
   const fm = [
     "---",
@@ -479,6 +479,9 @@ const llms = `# aividcost
 - [Best AI UGC ad tools](${DOM}/en/compare/best-ai-ugc-ad-tools/): Creatify vs HeyGen vs Arcads cost per 15–30s ad, seats and batch variants (checked 2026-12-30). Markdown: ${DOM}/en/compare/best-ai-ugc-ad-tools/index.md
 - [Higgsfield alternatives](${DOM}/en/alternatives/higgsfield/): credit burn, Higgsfield vs OpenArt, Pollo AI, getimg.ai and WaveSpeedAI (checked 2026-12-30). Markdown: ${DOM}/en/alternatives/higgsfield/index.md
 - [fal.ai vs Replicate](${DOM}/en/compare/fal-ai-vs-replicate/): identical 5s model runs, H100 GPU hours and WaveSpeedAI/direct API routes (checked 2026-12-30). Markdown: ${DOM}/en/compare/fal-ai-vs-replicate/index.md
+- [HappyWan pricing](${DOM}/en/guides/happywan-pricing/): Alibaba Singapore Standard $0.05/$0.10/$0.20 per second, Prime $0.068/$0.14/$0.28, 5s/10s/30s/45s cost table and input-video billing (checked 2027-01-01). Markdown: ${DOM}/en/guides/happywan-pricing/index.md
+- [Canva alternatives for AI video](${DOM}/en/alternatives/canva-video/): Canva vs CapCut, Creatify, OpusClip, Pollo AI, Higgsfield and AKOOL by templates, AI generation, UGC ads, long-to-short and per-second cost (checked 2027-01-01). Markdown: ${DOM}/en/alternatives/canva-video/index.md
+- [Canva pricing](${DOM}/en/tools/canva/): Free, Pro and Business tiers, Magic Studio AI limits, commercial use and the absence of a public AI video API (checked 2027-01-01). Markdown: ${DOM}/en/tools/canva/index.md
 
 ## Notes
 

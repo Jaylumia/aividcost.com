@@ -701,7 +701,7 @@ ${wb.toolbarHTML("en")}
   <div class="deepnav">${DETAILS.map(n => `<a href="${R}en/tools/${DETAIL[n].slug}/">${esc((EN.tools[n] || {}).n || n)}</a>`).join("")}</div>
 </section>
 <section class="sec" id="guides">
-  <div class="sec-hd"><span class="idx">07</span><h2>Pricing Guides &amp; Comparisons</h2><span class="nt">Video, voice, music and API cost breakdowns — checked Dec 21–30, 2026</span></div>
+  <div class="sec-hd"><span class="idx">07</span><h2>Pricing Guides &amp; Comparisons</h2><span class="nt">Video, voice, music and API cost breakdowns — checked Dec 21, 2026 – Jan 1, 2027</span></div>
   <div class="gcards">
     <a class="gcard" href="${R}en/guides/veo-3-1-pricing/"><b>Veo 3.1 pricing: Lite vs Fast cost guide</b><span>Gemini API Lite $0.05–$0.08/s, Fast $0.10–$0.30/s, Standard $0.40–$0.60/s with audio; 10s, 30s and 3-min bills at 1× and 2.5× retries.</span><em>Checked Dec 30, 2026</em></a>
     <a class="gcard" href="${R}en/guides/muse-video-2-pricing/"><b>Muse Video 2 pricing &amp; API routes</b><span>Meta's 720p audio-native 4–30s model at $0.08/s, fal launch $0.04/s, Treza and Nereo credit routes, with input-video billing explained.</span><em>Checked Dec 30, 2026</em></a>
@@ -709,6 +709,8 @@ ${wb.toolbarHTML("en")}
     <a class="gcard" href="${R}en/compare/best-ai-ugc-ad-tools/"><b>Best AI UGC ad tools: Creatify vs HeyGen &amp; Arcads</b><span>Cost per 15–30s ad, seats and batch variants for e-commerce/DTC: Creatify $15/mo, HeyGen $29/mo, Arcads $88–$110/mo.</span><em>Checked Dec 30, 2026</em></a>
     <a class="gcard" href="${R}en/alternatives/higgsfield/"><b>Higgsfield alternatives: credits vs OpenArt</b><span>Higgsfield credit plans and 3-hour promo anchor, OpenArt Starter $14 (no commercial rights) through Wonder $240, plus Pollo AI and WaveSpeedAI.</span><em>Checked Dec 30, 2026</em></a>
     <a class="gcard" href="${R}en/compare/fal-ai-vs-replicate/"><b>fal.ai vs Replicate: 5s API price tests</b><span>Identical 5s runs on Seedance 2.5, Wan 3.0, Kling 3 Pro and H100 compute — plus WaveSpeedAI and direct vendor APIs as a third route.</span><em>Checked Dec 30, 2026</em></a>
+    <a class="gcard" href="${R}en/guides/happywan-pricing/"><b>HappyWan API pricing: Standard vs Prime</b><span>Alibaba Singapore Standard $0.05/$0.10/$0.20 per second, Prime $0.068/$0.14/$0.28, 5s–45s cost tables and the input-video crossover.</span><em>Checked Jan 1, 2027</em></a>
+    <a class="gcard" href="${R}en/alternatives/canva-video/"><b>Canva alternatives for AI video: 7 tools</b><span>Canva vs CapCut pricing, Canva vs Creatify, plus OpusClip, Pollo AI, Higgsfield and AKOOL by templates, UGC ads, clipping and $/s cost.</span><em>Checked Jan 1, 2027</em></a>
     <a class="gcard" href="${R}en/pricing/elevenlabs/"><b>ElevenLabs pricing guide</b><span>Free 10k credits, Starter $6/mo, Creator $22/mo, Pro $99/mo; API $0.04–$0.08 per 1,000 characters and Music at $0.15/min.</span><em>Checked Dec 21, 2026</em></a>
     <a class="gcard" href="${R}en/pricing/tts-api/"><b>Cheapest TTS API comparison</b><span>Fish Audio, ElevenLabs, Cartesia, MiniMax Audio, Murf AI and Speechify Studio converted to per 1,000 characters and per minute for English and Chinese.</span><em>Checked Dec 21, 2026</em></a>
     <a class="gcard" href="${R}en/pricing/ai-music/"><b>AI music generator pricing</b><span>Suno, Mureka, Google Flow Music (Lyria), Soundraw, Stable Audio, Mubert, AIVA, Udio and Vocuno: plans, download caps and real cost per usable song.</span><em>Checked Dec 21, 2026</em></a>
@@ -803,7 +805,7 @@ ${tbl(T.subHead, T.subRows, true)}
 <section id="faq"><h2>FAQ</h2><div class="faq">${T.faq.map(q => `<details><summary>${esc(q[0])}</summary><p>${esc(q[1])}</p></details>`).join("")}</div></section>
 <section id="video-guides">
 <h2>Video pricing, alternatives &amp; API comparisons</h2>
-<p>Six high-density English guides covering Veo 3.1, Muse Video 2, post-Sora migration, UGC ads, Higgsfield credits and fal.ai vs Replicate. All checked Dec 30, 2026.</p>
+<p>Eight high-density English guides covering Veo 3.1, Muse Video 2, post-Sora migration, UGC ads, Higgsfield credits, fal.ai vs Replicate, HappyWan API pricing and Canva video alternatives. Six checked Dec 30, 2026; the two new guides checked Jan 1, 2027.</p>
 <div class="gcards">
 <a class="gcard" href="${R}en/guides/veo-3-1-pricing/"><b>Veo 3.1 pricing: Lite vs Fast cost guide</b><span>Gemini API Lite $0.05–$0.08/s, Fast $0.10–$0.30/s, Standard $0.40–$0.60/s, with 10s/30s/3-min bills at 1× and 2.5× retries.</span><em>Checked Dec 30, 2026</em></a>
 <a class="gcard" href="${R}en/guides/muse-video-2-pricing/"><b>Muse Video 2 pricing &amp; API routes</b><span>Meta's $0.08/s 720p audio model, fal $0.04/s promo, Treza and Nereo, plus video-to-video input billing.</span><em>Checked Dec 30, 2026</em></a>
@@ -811,6 +813,8 @@ ${tbl(T.subHead, T.subRows, true)}
 <a class="gcard" href="${R}en/compare/best-ai-ugc-ad-tools/"><b>Best AI UGC ad tools: Creatify vs HeyGen &amp; Arcads</b><span>Cost per 15–30s ad, seat limits and batch variants for DTC teams, from 10 free credits to $220/mo.</span><em>Checked Dec 30, 2026</em></a>
 <a class="gcard" href="${R}en/alternatives/higgsfield/"><b>Higgsfield alternatives: credits vs OpenArt</b><span>Credit burn on 1080p retries, OpenArt's non-commercial Starter, plus Pollo AI, getimg.ai and per-second APIs.</span><em>Checked Dec 30, 2026</em></a>
 <a class="gcard" href="${R}en/compare/fal-ai-vs-replicate/"><b>fal.ai vs Replicate: 5s API price tests</b><span>Same-model 5s bills for Seedance 2.5, Wan 3.0 and Kling 3 Pro, H100 GPU hours and cheaper third routes.</span><em>Checked Dec 30, 2026</em></a>
+<a class="gcard" href="${R}en/guides/happywan-pricing/"><b>HappyWan API pricing: Standard vs Prime</b><span>Singapore Standard $0.05/$0.10/$0.20 per second, Prime $0.068/$0.14/$0.28, 5s/10s/30s/45s cost tables and input-video billing.</span><em>Checked Jan 1, 2027</em></a>
+<a class="gcard" href="${R}en/alternatives/canva-video/"><b>Canva alternatives for AI video: 7 tools</b><span>Canva vs CapCut pricing and Canva vs Creatify, plus OpusClip, Pollo AI, Higgsfield and AKOOL by templates, UGC ads, clipping and per-second cost.</span><em>Checked Jan 1, 2027</em></a>
 </div>
 </section>
 <section id="audio-guides">
@@ -825,7 +829,7 @@ ${tbl(T.subHead, T.subRows, true)}
 <a class="gcard" href="${R}en/alternatives/udio/"><b>Udio alternatives</b><span>Export-safe music generators after Udio closed downloads.</span><em>Checked Dec 21, 2026</em></a>
 </div>
 </section>
-<section><div class="rel"><a href="${R}en/tools/kling-ai/">Kling 4.5 Preview pricing →</a><a href="${R}en/tools/tongyi-wanxiang/">Wan 3.0 &amp; HappyWan pricing →</a><a href="${R}en/seedance/2-6/">Seedance 2.6 pricing →</a><a href="${R}en/alternatives/runway-alternatives">Runway alternatives →</a></div></section>`;
+<section><div class="rel"><a href="${R}en/tools/kling-ai/">Kling 4.5 Preview pricing →</a><a href="${R}en/tools/tongyi-wanxiang/">Wan 3.0 &amp; HappyWan pricing →</a><a href="${R}en/guides/happywan-pricing/">HappyWan pricing guide →</a><a href="${R}en/tools/canva/">Canva pricing →</a><a href="${R}en/alternatives/canva-video/">Canva video alternatives →</a><a href="${R}en/seedance/2-6/">Seedance 2.6 pricing →</a><a href="${R}en/alternatives/runway-alternatives">Runway alternatives →</a></div></section>`;
 }
 
 build({ lang: "en", path: "en/pricing.html", og: "pricing", alt: { zh: "pricing.html", en: "en/pricing.html" },
@@ -842,23 +846,45 @@ function vsPage(o) {
   const pre = o.pre;
   return `<nav class="crumb"><a href="${pre}en/index.html">Home</a> / <span>${esc(o.crumb)}</span></nav>
 <header class="hero"><h1>${esc(o.h1)}</h1><p class="lead">${esc(o.intro)}</p>
-<div class="meta"><span class="tag ac">Head-to-head</span><span class="tag">USD · FX 1 USD = 6.7 CNY</span><span class="tag">Checked 2026-12-19</span></div></header>
+<div class="meta"><span class="tag ac">Head-to-head</span><span class="tag">USD · FX 1 USD = 6.7 CNY</span><span class="tag">Checked ${esc(o.checked || "2026-12-19")}</span></div></header>
 <section><div style="overflow-x:auto"><table><thead><tr><th></th>${o.head.map(h => `<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>
 ${o.rows.map(r => `<tr><td><b>${esc(r[0])}</b></td>${r.slice(1).map(c => `<td>${c}</td>`).join("")}</tr>`).join("")}
 </tbody></table></div>
 <div class="note"><b>USD conversion baseline:</b> China-only CNY list prices are converted at 1 USD = 6.7 CNY for side-by-side orientation; buy global USD plans where USD billing is required. ${esc(o.note || "")}</div>
 <div class="note"><b>Verdict:</b> ${esc(o.verdict)}</div></section>
+${o.extra || ""}
 <section><h2>Related</h2><div class="rel">${o.rel.map(([t, h]) => `<a href="${pre}en/${h}">${esc(t)}</a>`).join("")}</div></section>`;
 }
 const vs = PAGES.vs.seedanceVsKling.en;
 build({ lang: "en", path: "en/vs/seedance-vs-kling.html", og: "seedance", alt: { en: "en/vs/seedance-vs-kling.html" },
   title: "Seedance 2.5 vs Kling 4.5: USD Cost & Length | aividcost",
-  desc: "Compare Seedance 2.5 ($0.56/s), Kling 4.5 ($10/mo; API $0.09–$0.18/s) and Seedance 2.6 Flash/Flagship in USD, with 10s, 30s and 3-min costs.",
-  jsonld: [{ "@context": "https://schema.org", "@type": "Article", "headline": vs.title, "inLanguage": "en", "url": DOM + "/en/vs/seedance-vs-kling", "dateModified": "2026-12-19" }],
-  body: () => vsPage({ pre: "../../", crumb: "Seedance vs Kling", h1: vs.title, intro: vs.intro,
+  desc: "Compare Seedance 2.5 ($0.56/s), Kling 4.5 Preview (480p 0.42 Units/s, 1080p 1.57 Units/s; $10/mo) and Seedance 2.6 Flash/Flagship in USD, with 10s/30s/3-min costs.",
+  jsonld: [{ "@context": "https://schema.org", "@type": "Article", "headline": vs.title, "inLanguage": "en", "url": DOM + "/en/vs/seedance-vs-kling", "dateModified": "2027-01-01" }],
+  body: () => vsPage({ pre: "../../", crumb: "Seedance vs Kling", h1: vs.title, intro: vs.intro, checked: "2027-01-01",
     head: ["", "Seedance 2.5", "Kling 4.5 Preview", "Seedance 2.6 Flash / Flagship"],
     rows: vs.rows, verdict: vs.verdict,
     note: "At 2.5× retries, a 30s Seedance 2.5 take is ~$42; 2.6 Flash 1080p is ~$0.204/s and 2.6 flagship 1080p ~$0.622/s.",
+    extra: `<section id="kling-api-rates">
+<h2>Kling 4.5 Preview API rates: Units, resolutions and third-party routes</h2>
+<div style="overflow-x:auto"><table><thead><tr><th>Route / tier</th><th>480p</th><th>720p</th><th>1080p</th><th>Billing basis</th></tr></thead><tbody>
+<tr><td><b>Official Kling API (Units/s)</b></td><td>0.42 Units/s ≈ $0.065/s</td><td>Not offered</td><td>1.57 Units/s ≈ $0.242/s</td><td>Package 1: $500 / 3,250 Units ≈ $0.15386 per Unit</td></tr>
+<tr><td><b>Global Pro subscription ($37/mo)</b></td><td>4 credits/s ≈ $0.049/s</td><td>—</td><td>15 credits/s ≈ $0.185/s</td><td>3,000 credits per month</td></tr>
+<tr><td><b>Pika API / Runway-hosted 1080p spot check</b></td><td>—</td><td>—</td><td>$0.246/s</td><td>Metered third-party route</td></tr>
+<tr><td><b>Runway credit ledger (Standard)</b></td><td>—</td><td>—</td><td>$0.590/s</td><td>123 credits per 5s at $0.024 per credit</td></tr>
+</tbody></table></div>
+<div class="note">Kling 4.5 Preview publishes <b>no 720p tier</b> and no 4K tier: only 480p and 1080p. <b>Draft to Video</b> (sample mode) renders a 480p draft before the 1080p final, so rejected concepts cost 0.42 Units/s instead of 1.57 Units/s. Checked 2027-01-01.</div>
+</section>
+<section id="kling-preview-vs-4-0">
+<h2>Kling 4.5 Preview vs Kling 4.0: price and resolution</h2>
+<div style="overflow-x:auto"><table><thead><tr><th></th><th>4.5 Preview</th><th>4.0</th></tr></thead><tbody>
+<tr><td><b>API rate</b></td><td>0.42 Units/s (480p), 1.57 Units/s (1080p)</td><td>Resolution-dependent Units rates on the same API; confirm the live 4.0 rate card</td></tr>
+<tr><td><b>Resolutions</b></td><td>480p / 1080p only</td><td>720p and 4K available</td></tr>
+<tr><td><b>Single take</b></td><td>45s</td><td>30s native + extension</td></tr>
+<tr><td><b>Reference-to-Video</b></td><td>Not included</td><td>Available</td></tr>
+<tr><td><b>10s 1080p bill</b></td><td>$2.42 direct API; $0.65 at 480p</td><td>Varies by 4.0 tier</td></tr>
+</tbody></table></div>
+<div class="note">The 1080p rate is 3.7× the 480p rate, so resolution is the largest single cost lever. Use 4.5 Preview for long 45s takes and cheap drafts; fall back to 4.0 for 720p, 4K or Reference-to-Video.</div>
+</section>`,
     rel: [["Seedance hub", "seedance/index.html"], ["Seedance 2.5", "seedance/2-5.html"], ["Seedance 2.6", "seedance/2-6.html"], ["Kling detail", "tools/kling-ai/"], ["Pricing", "pricing.html"]] }) });
 
 function runwayAltPage() {
@@ -962,10 +988,10 @@ CATS.forEach(c => addSm(`category/${CAT_SLUG[c.id]}.html`, `en/category/${CAT_SL
 PAGES.workflows.zh.forEach(w => addSm("workflows/" + w.id + ".html", "en/workflows/" + w.id + ".html", "2026-12-19"));
 ["about.html"].forEach(f => addSm(f, "en/" + f, LASTMOD));
 ["privacy.html", "disclaimer.html", "contact.html", "submit.html", "media-kit.html"].forEach(f => addSm(f, "en/" + f, "2026-12-19"));
-addSm(null, "en/vs/seedance-vs-kling.html", LASTMOD);
+addSm(null, "en/vs/seedance-vs-kling.html", "2027-01-01");
 addSm(null, "en/alternatives/runway-alternatives.html", LASTMOD);
 AUDIO_GUIDES.forEach(g => addSm(null, g.path, g.checkedIso || "2026-12-21"));
-VIDEO_GUIDES.forEach(g => addSm(null, g.path, LASTMOD));
+VIDEO_GUIDES.forEach(g => addSm(null, g.path, g.iso || LASTMOD));
 
 fs.writeFileSync(path.join(dir, "public", "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">

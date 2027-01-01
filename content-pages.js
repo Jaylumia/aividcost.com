@@ -233,8 +233,8 @@ window.PAGES = {
   },
   legal: {
     about: {
-      zh: ["aividcost 收录 AI 视频与音频创作平台，共六类 93 家：视频生成模型、一站式 AI 剧 / 漫剧平台、工业级流水线、轻量成片、单点工具、AI 音频与音乐。发行与分账平台不予收录。", "仅收录可核验的信息：链接状态分三态（已核验 / 未检测 / 待核验），价格标注核对日期，每页写明「不适合谁」。不售卖排名，不接受付费修改评价。"],
-      en: ["aividcost lists AI video and audio creation platforms — 93 tools across six layers: video models, all-in-one drama platforms, industrial pipelines, lightweight generators, single-step tools, and AI audio and music. Distribution and revenue-share platforms are deliberately excluded.", "We only claim what we can check: three-state links (verified / unchecked / pending), prices stamped with a check date, and an explicit not-for line on every page. We never sell ranking."]
+      zh: ["aividcost 收录 AI 视频与音频创作平台，共六类 94 家：视频生成模型、一站式 AI 剧 / 漫剧平台、工业级流水线、轻量成片、单点工具、AI 音频与音乐。发行与分账平台不予收录。", "仅收录可核验的信息：链接状态分三态（已核验 / 未检测 / 待核验），价格标注核对日期，每页写明「不适合谁」。不售卖排名，不接受付费修改评价。"],
+      en: ["aividcost lists AI video and audio creation platforms — 94 tools across six layers: video models, all-in-one drama platforms, industrial pipelines, lightweight generators, single-step tools, and AI audio and music. Distribution and revenue-share platforms are deliberately excluded.", "We only claim what we can check: three-state links (verified / unchecked / pending), prices stamped with a check date, and an explicit not-for line on every page. We never sell ranking."]
     },
     privacy: {
       zh: ["本站不要求注册，不收集姓名、手机号等个人信息。", "本地存储：您选择的深浅色主题、语言偏好、已关闭的地区提示保存在浏览器的 localStorage 中，不上传服务器。", "访问日志与统计：托管服务商可能记录 IP、浏览器标识与访问时间，用于安全与匿名流量统计；如启用统计工具，仅用于匿名访问分析，不用于识别个人。", "第三方链接：点击官网或返佣链接会离开本站，对方的隐私政策适用。", "商务联系邮箱来件仅在处理合作事宜期间保留。如需查询或删除，可邮件联系。"],
@@ -261,14 +261,14 @@ window.PAGES = {
         title: "Seedance 2.5 vs Kling 4.5: pricing, output length and when to pick each",
         intro: "Seedance 2.5 and Kling 4.5 Preview are the two strongest Chinese video models right now, but they sell differently: Seedance is token-billed and expensive per second, Kling is subscription-first and cheaper per second via API.",
         rows: [
-          ["Pricing", "≈$0.56/sec (token-billed; ~$17 for 30s; CNY 3.74/s at FX 6.7)", "Global from $10/mo; China plan ~$8.7/mo eq.; API ~$0.09–$0.18/sec", "Flash ~$0.102/s (720p), ~$0.204/s (1080p); Flagship ~$0.253 / $0.622 / $1.011/s (720p / 1080p / 4K)"],
+          ["Pricing", "≈$0.56/sec (token-billed; ~$17 for 30s; CNY 3.74/s at FX 6.7)", "Official API: <b>480p 0.42 Units/s (≈$0.065/s), 1080p 1.57 Units/s (≈$0.242/s)</b> at $500/3,250 Units; no 720p tier; Draft to Video drafts at 480p. Global from $10/mo; third-party 1080p route spot check $0.246/s", "Flash ~$0.102/s (720p), ~$0.204/s (1080p); Flagship ~$0.253 / $0.622 / $1.011/s (720p / 1080p / 4K)"],
           ["Single-shot length", "Up to 30s", "45s (4.5 Preview); 30s native + extension on 4.0", "4–30s; 480p removed"],
           ["Multi-shot storytelling", "Native multi-shot with synchronous audio in one pass", "Best single-take camera moves; multi-shot via storyboard", "Native multi-shot with reference-to-video and editing"],
           ["Audio / dialogue", "Native audio, wide language set", "Dozens of languages and dialects, lip-sync; 16k-token prompts", "Native synchronized audio and dialogue"],
           ["Entry route", "Jimeng / Volcengine Ark / LibTV", "klingai.com membership, direct or API", "Jimeng / BytePlus ModelArk / Volcengine Ark"],
           ["Best for", "Multi-shot scenes with dialogue, storyboard previz", "Long takes, action, follow/orbit shots, export dialogue", "New productions needing 1080p Flash or native 4K Flagship"]
         ],
-        verdict: "Choose Seedance when a single generation must contain shots and dialogue. Choose Kling when you need long continuous action or the lowest cost per shot; at API rates Kling is roughly one-third to one-fifth the price."
+        verdict: "Choose Seedance when a single generation must contain shots and dialogue. Choose Kling when you need long continuous action or the lowest cost per shot; at API rates Kling is roughly one-third to one-fifth the price. Inside Kling itself, 4.5 Preview wins on the 45s take and 480p Draft to Video drafts (0.42 Units/s), while 4.0 is the fallback for 720p, 4K and Reference-to-Video. Checked 2027-01-01."
       }
     },
     runwayAlternatives: {
