@@ -101,6 +101,15 @@ _Six categories · Recommended sort (approved affiliate partners first)_
 - Free tier: Free web generation: $0 tier, full-screen watermark, slow queue, no commercial use, no API
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/akool/) · [akool.com](https://akool.com/?via=zhe)
 
+### OpenArt — OpenArt · From $14/mo
+- Site Perk: Free trial available
+- Tags: Free tier
+- Strength: Image and video generation on one subscription with a free trial
+- Watch out: Starter excludes commercial rights (Plus or above needed); unused credits expire each cycle
+- Pricing: Starter $14/mo (4,000 credits; annual-billed ≈ $13) · Plus $34/mo (12,000; ≈ $26) · Pro $56/mo (24,000; ≈ $36) · Wonder $240/mo (106,000; ≈ $151); commercial rights from Plus
+- Free tier: Free trial available
+- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/openart/) · [openart.ai](https://openart.ai/home?utm_source=tolt&utm_medium=affiliate&utm_campaign=affiliate-tolt--acq-web&via=zhe)
+
 ### Runway — Runway AI · $15/mo
 - Site Perk: Free tier: 125 credits once
 - Tags: Gen-4.5 / Aleph 2.0 / Free tier
@@ -217,15 +226,6 @@ _Six categories · Recommended sort (approved affiliate partners first)_
 - Free tier: Free：基础剪辑与模板，注册送 200 积分
 - Recent update: 12-18 Seedance 2.6 entry added
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [capcut.com](https://capcut.com)
-
-### OpenArt — OpenArt · From $14/mo
-- Site Perk: Free trial available
-- Tags: Free tier
-- Strength: Image and video generation on one subscription with a free trial
-- Watch out: Starter excludes commercial rights (Plus or above needed); unused credits expire each cycle
-- Pricing: Starter $14/mo (4,000 credits; annual-billed ≈ $13) · Plus $34/mo (12,000; ≈ $26) · Pro $56/mo (24,000; ≈ $36) · Wonder $240/mo (106,000; ≈ $151); commercial rights from Plus
-- Free tier: Free trial available
-- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/openart/) · [openart.ai](https://openart.ai)
 
 ### Adobe Firefly Video — Adobe · Credit-based
 - Strength: Licensed-data training for commercial safety, runs inside Premiere

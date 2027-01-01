@@ -39,7 +39,7 @@ OpenArt sits in the "Video Generation Models" layer: Solo creators mixing image 
 - **Official site**: openart.ai
 - **Last checked**: 2026-12-19
 
-[Visit official site ↗](https://openart.ai) [Compare per-second cost →](https://aividcost.com/en/pricing)
+[openart.ai ↗](https://openart.ai/home?utm_source=tolt&utm_medium=affiliate&utm_campaign=affiliate-tolt--acq-web&via=zhe) [Compare per-second cost →](https://aividcost.com/en/pricing)
 
 ## Same category
 

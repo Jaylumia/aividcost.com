@@ -43,6 +43,15 @@ Foundation engines that generate footage; they do not assemble a drama. **28** t
 - Free tier: Credits by tier
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/higgsfield/) · [higgsfield.ai](https://higgsfield.ai?fpr=zhe-e39986)
 
+### OpenArt — OpenArt · From $14/mo
+- Site Perk: Free trial available
+- Tags: Free tier
+- Strength: Image and video generation on one subscription with a free trial
+- Watch out: Starter excludes commercial rights (Plus or above needed); unused credits expire each cycle
+- Pricing: Starter $14/mo (4,000 credits; annual-billed ≈ $13) · Plus $34/mo (12,000; ≈ $26) · Pro $56/mo (24,000; ≈ $36) · Wonder $240/mo (106,000; ≈ $151); commercial rights from Plus
+- Free tier: Free trial available
+- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/openart/) · [openart.ai](https://openart.ai/home?utm_source=tolt&utm_medium=affiliate&utm_campaign=affiliate-tolt--acq-web&via=zhe)
+
 ### Runway — Runway AI · $15/mo
 - Site Perk: Free tier: 125 credits once
 - Tags: Gen-4.5 / Aleph 2.0 / Free tier
@@ -140,15 +149,6 @@ Foundation engines that generate footage; they do not assemble a drama. **28** t
 - Pricing: Starter $8.33/mo (billed $100/yr, 23,100 credits/yr) · Creator $24/mo yearly / $29.90 monthly · Pro $30/mo yearly / $49.90 monthly · One-time packs from $19.90 (2,800 credits, never expire)
 - Free tier: 20 sign-in credits + daily check-in (up to ~100/week); free engine without an account (watermarked)
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [kavel.ai](https://www.kavel.ai)
-
-### OpenArt — OpenArt · From $14/mo
-- Site Perk: Free trial available
-- Tags: Free tier
-- Strength: Image and video generation on one subscription with a free trial
-- Watch out: Starter excludes commercial rights (Plus or above needed); unused credits expire each cycle
-- Pricing: Starter $14/mo (4,000 credits; annual-billed ≈ $13) · Plus $34/mo (12,000; ≈ $26) · Pro $56/mo (24,000; ≈ $36) · Wonder $240/mo (106,000; ≈ $151); commercial rights from Plus
-- Free tier: Free trial available
-- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/openart/) · [openart.ai](https://openart.ai)
 
 ### Adobe Firefly Video — Adobe · Credit-based
 - Strength: Licensed-data training for commercial safety, runs inside Premiere

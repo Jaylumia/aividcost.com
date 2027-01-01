@@ -21,6 +21,12 @@ function aff(name, label) {
   if (!href) return label;
   return `<a href="${href}" target="_blank" rel="noopener nofollow sponsored">${label}</a>`;
 }
+/* sources 条目可用 "aff:<工具名>" 引用 data.js 的正式联盟链接，避免在指南里硬编码 */
+function affSource(name, label) {
+  const s = SITES.find(x => x.n === name);
+  if (!s || !s.affUrl) return null;
+  return `<a href="${s.affUrl}" target="_blank" rel="noopener nofollow sponsored">${label}</a>`;
+}
 
 const tbl = (head, rows, minW) =>
   `<div class="tbl-wrap" style="overflow-x:auto;margin:8px 0 12px"><table${minW ? ` style="min-width:${minW}px"` : ""}><thead><tr>${head.map(h => `<th>${h}</th>`).join("")}</tr></thead><tbody>${rows.map(r => `<tr>${r.map((c, i) => i === 0 ? `<td><b>${c}</b></td>` : `<td>${c}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
@@ -500,7 +506,7 @@ const GUIDES = [
     ],
     sources: [
       ["Higgsfield pricing", "https://higgsfield.ai/pricing", "Basic / Plus / Ultra credit tiers and annual rates"],
-      ["OpenArt pricing", "https://openart.ai/pricing", "Starter $14 (no commercial), Plus $34, Pro $56, Wonder $240"],
+      ["openart.ai", "aff:OpenArt", "Official site and pricing — Starter $14 (no commercial), Plus $34, Pro $56, Wonder $240"],
       ["Pollo AI pricing", "https://pollo.ai/pricing", "Multi-model credit plans"],
       ["getimg.ai pricing", "https://getimg.ai/pricing", "Entry $15, Core $35 all-model access"],
       ["WaveSpeedAI pricing", "https://wavespeed.ai/pricing", "Per-second API billing"]
@@ -608,7 +614,10 @@ const GUIDES = [
 function renderVideoGuide(g) {
   const sections = g.sections.map(s => `<section id="${s.id}"><h2>${s.title}</h2>${s.html}</section>`).join("\n");
   const faq = `<section id="faq"><h2>FAQ</h2><div class="faq">${g.faq.map(([q, ans]) => `<details><summary>${q}</summary><p>${ans}</p></details>`).join("")}</div></section>`;
-  const sources = `<section id="sources"><h2>Official pricing pages &amp; sources</h2><ul style="margin:8px 0;padding-left:18px;line-height:1.8">${g.sources.map(([name, url, noteText]) => `<li>${a(url, name, true)} — ${noteText}</li>`).join("")}</ul>${SOURCES_FOOT}</section>`;
+  const sources = `<section id="sources"><h2>Official pricing pages &amp; sources</h2><ul style="margin:8px 0;padding-left:18px;line-height:1.8">${g.sources.map(([name, url, noteText]) => {
+    const link = url.indexOf("aff:") === 0 ? (affSource(url.slice(4), name) || a(url, name, true)) : a(url, name, true);
+    return `<li>${link} — ${noteText}</li>`;
+  }).join("")}</ul>${SOURCES_FOOT}</section>`;
   const related = `<section><h2>Related guides</h2><div class="rel">${g.related.map(([href, label]) => `<a href="/${href}">${label}</a>`).join("")}</div></section>`;
   return `<nav class="crumb"><a href="/en/">Home</a> / <a href="${g.crumbUrl}">Guides</a> / <span>${g.crumb}</span></nav>
 <header class="hero">

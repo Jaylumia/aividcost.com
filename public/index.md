@@ -101,6 +101,15 @@ _六大分类 · 默认推荐排序（已获批联盟工具置顶）_
 - 免费额度: Free web generation：$0 免费档（全屏水印、慢速队列、无商用、无 API）
 - 链接: [完整评测与算账](https://aividcost.com/tools/akool/) · [akool.com](https://akool.com/?via=zhe)
 
+### OpenArt — OpenArt · Starter $14/月起
+- 官网新人: Free 档可试用
+- 能力标签: 图像+视频 / Free 试用 / 免费额度
+- 擅长: 图像与视频一体的创作平台，Free 试用 + 分级订阅
+- 避坑: Starter 不含商用授权，商用与加购积分需 Plus 起；未用完积分周期结束清零
+- 定价: Starter $14/月（4,000 积分，年付折合 $13） · Plus $34/月（12,000，年付 $26） / Pro $56/月（24,000，年付 $36） · Wonder $240/月（106,000，年付 $151）
+- 免费额度: Free 档可试用；商用授权从 Plus 起
+- 链接: [完整评测与算账](https://aividcost.com/tools/openart/) · [openart.ai](https://openart.ai/home?utm_source=tolt&utm_medium=affiliate&utm_campaign=affiliate-tolt--acq-web&via=zhe)
+
 ### 即梦 — 字节跳动 · ¥69/月起
 - 官网新人: 注册赠送积分（720P 带水印）
 - 能力标签: Seedance / 剪映打通 / 免费额度
@@ -529,15 +538,6 @@ _六大分类 · 默认推荐排序（已获批联盟工具置顶）_
 - 定价: Starter $8.33/月（年付 $100，23,100 积分/年） / Creator $24/月（年付 $288；月付 $29.9，75,000 积分/年） / Pro $30/月（年付 $360；月付 $49.9，94,500 积分/年） / 一次性积分包 $19.90 起（2,800 积分，永不过期）
 - 免费额度: 免费：20 注册积分 + 每日签到（约 100/周）；免登录可用免费引擎（带水印）
 - 链接: [完整评测与算账](https://aividcost.com/pricing) · [kavel.ai](https://www.kavel.ai)
-
-### OpenArt — OpenArt · Starter $14/月起
-- 官网新人: Free 档可试用
-- 能力标签: 图像+视频 / Free 试用 / 免费额度
-- 擅长: 图像与视频一体的创作平台，Free 试用 + 分级订阅
-- 避坑: Starter 不含商用授权，商用与加购积分需 Plus 起；未用完积分周期结束清零
-- 定价: Starter $14/月（4,000 积分，年付折合 $13） · Plus $34/月（12,000，年付 $26） / Pro $56/月（24,000，年付 $36） · Wonder $240/月（106,000，年付 $151）
-- 免费额度: Free 档可试用；商用授权从 Plus 起
-- 链接: [完整评测与算账](https://aividcost.com/tools/openart/) · [openart.ai](https://openart.ai)
 
 ### LTX Studio — Lightricks · $35/月
 - 官网新人: 一次性 800 积分（个人使用）

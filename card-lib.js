@@ -10,8 +10,8 @@ function esc(s) {
   return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 }
 var PRICEY = /\d\s*(元|美元)\s*[\/／]\s*(月|年|秒)|^[¥$]/;
-/* 已获批联盟工具的统一置顶顺序（中英文首页与分类页共用）：推荐排序严格按此 1–6 位 */
-var AFF_ORDER = ["WaveSpeedAI", "Pollo AI", "getimg.ai", "Creatify", "Higgsfield", "OpusClip", "Vocuno", "Fish Audio", "AKOOL"];
+/* 已获批联盟工具的统一置顶顺序（中英文首页与分类页共用）：推荐排序严格按此 1–10 位 */
+var AFF_ORDER = ["WaveSpeedAI", "Pollo AI", "getimg.ai", "Creatify", "Higgsfield", "OpusClip", "Vocuno", "Fish Audio", "AKOOL", "OpenArt"];
 var CJK = /[\u3400-\u9fff]/;
 var RATE = 6.7;
 

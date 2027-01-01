@@ -38,8 +38,8 @@ const cardHTML = makeCard({ PRICE, EN, DETAIL, pinned: { zh: ((SPONSORS.zh || {}
 const PINNED_EN = (SPONSORS.en || {}).pinned || [];
 const PINNED_ZH = (SPONSORS.zh || {}).pinned || [];
 const affActive = s => !!(s.affApproved || (s.affUrl && String(s.affUrl).trim()) || (s.a && String(s.a).trim()));
-/* 已获批联盟工具置顶顺序（中英文统一 1–9 位） */
-const AFF_ORDER = ["WaveSpeedAI", "Pollo AI", "getimg.ai", "Creatify", "Higgsfield", "OpusClip", "Vocuno", "Fish Audio", "AKOOL"];
+/* 已获批联盟工具置顶顺序（中英文统一 1–10 位） */
+const AFF_ORDER = ["WaveSpeedAI", "Pollo AI", "getimg.ai", "Creatify", "Higgsfield", "OpusClip", "Vocuno", "Fish Audio", "AKOOL", "OpenArt"];
 const affRank = s => affActive(s) ? (AFF_ORDER.indexOf(s.n) >= 0 ? AFF_ORDER.indexOf(s.n) + 1 : 99) : 100;
 function pinFirstEn(list, catLead) {
   return list.map((s, i) => ({ s, i })).sort((a, b) => {

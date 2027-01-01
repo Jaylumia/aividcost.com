@@ -558,6 +558,15 @@ checked: 2026-12-19
 - 免费额度: 按档位发放积分
 - 链接: [完整评测与算账](https://aividcost.com/tools/higgsfield/) · [higgsfield.ai](https://higgsfield.ai?fpr=zhe-e39986)
 
+### OpenArt — OpenArt · Starter $14/月起
+- 官网新人: Free 档可试用
+- 能力标签: 图像+视频 / Free 试用 / 免费额度
+- 擅长: 图像与视频一体的创作平台，Free 试用 + 分级订阅
+- 避坑: Starter 不含商用授权，商用与加购积分需 Plus 起；未用完积分周期结束清零
+- 定价: Starter $14/月（4,000 积分，年付折合 $13） · Plus $34/月（12,000，年付 $26） / Pro $56/月（24,000，年付 $36） · Wonder $240/月（106,000，年付 $151）
+- 免费额度: Free 档可试用；商用授权从 Plus 起
+- 链接: [完整评测与算账](https://aividcost.com/tools/openart/) · [openart.ai](https://openart.ai/home?utm_source=tolt&utm_medium=affiliate&utm_campaign=affiliate-tolt--acq-web&via=zhe)
+
 ### 即梦 — 字节跳动 · ¥69/月起
 - 官网新人: 注册赠送积分（720P 带水印）
 - 能力标签: Seedance / 剪映打通 / 免费额度
@@ -749,15 +758,6 @@ checked: 2026-12-19
 - 定价: Starter $8.33/月（年付 $100，23,100 积分/年） / Creator $24/月（年付 $288；月付 $29.9，75,000 积分/年） / Pro $30/月（年付 $360；月付 $49.9，94,500 积分/年） / 一次性积分包 $19.90 起（2,800 积分，永不过期）
 - 免费额度: 免费：20 注册积分 + 每日签到（约 100/周）；免登录可用免费引擎（带水印）
 - 链接: [完整评测与算账](https://aividcost.com/pricing) · [kavel.ai](https://www.kavel.ai)
-
-### OpenArt — OpenArt · Starter $14/月起
-- 官网新人: Free 档可试用
-- 能力标签: 图像+视频 / Free 试用 / 免费额度
-- 擅长: 图像与视频一体的创作平台，Free 试用 + 分级订阅
-- 避坑: Starter 不含商用授权，商用与加购积分需 Plus 起；未用完积分周期结束清零
-- 定价: Starter $14/月（4,000 积分，年付折合 $13） · Plus $34/月（12,000，年付 $26） / Pro $56/月（24,000，年付 $36） · Wonder $240/月（106,000，年付 $151）
-- 免费额度: Free 档可试用；商用授权从 Plus 起
-- 链接: [完整评测与算账](https://aividcost.com/tools/openart/) · [openart.ai](https://openart.ai)
 
 ## 相关阅读
 
@@ -1318,7 +1318,7 @@ No. It is a 3-hour login-window promotion accessed through the official approved
 ## Official pricing pages & sources
 
 - [Higgsfield pricing](https://higgsfield.ai/pricing) — Basic / Plus / Ultra credit tiers and annual rates
-- [OpenArt pricing](https://openart.ai/pricing) — Starter $14 (no commercial), Plus $34, Pro $56, Wonder $240
+- [openart.ai](https://openart.ai/home?utm_source=tolt&utm_medium=affiliate&utm_campaign=affiliate-tolt--acq-web&via=zhe) — Official site and pricing — Starter $14 (no commercial), Plus $34, Pro $56, Wonder $240
 - [Pollo AI pricing](https://pollo.ai/pricing) — Multi-model credit plans
 - [getimg.ai pricing](https://getimg.ai/pricing) — Entry $15, Core $35 all-model access
 - [WaveSpeedAI pricing](https://wavespeed.ai/pricing) — Per-second API billing
@@ -2332,6 +2332,15 @@ Foundation engines that generate footage; they do not assemble a drama. **28** t
 - Free tier: Credits by tier
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/higgsfield/) · [higgsfield.ai](https://higgsfield.ai?fpr=zhe-e39986)
 
+### OpenArt — OpenArt · From $14/mo
+- Site Perk: Free trial available
+- Tags: Free tier
+- Strength: Image and video generation on one subscription with a free trial
+- Watch out: Starter excludes commercial rights (Plus or above needed); unused credits expire each cycle
+- Pricing: Starter $14/mo (4,000 credits; annual-billed ≈ $13) · Plus $34/mo (12,000; ≈ $26) · Pro $56/mo (24,000; ≈ $36) · Wonder $240/mo (106,000; ≈ $151); commercial rights from Plus
+- Free tier: Free trial available
+- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/openart/) · [openart.ai](https://openart.ai/home?utm_source=tolt&utm_medium=affiliate&utm_campaign=affiliate-tolt--acq-web&via=zhe)
+
 ### Runway — Runway AI · $15/mo
 - Site Perk: Free tier: 125 credits once
 - Tags: Gen-4.5 / Aleph 2.0 / Free tier
@@ -2429,15 +2438,6 @@ Foundation engines that generate footage; they do not assemble a drama. **28** t
 - Pricing: Starter $8.33/mo (billed $100/yr, 23,100 credits/yr) · Creator $24/mo yearly / $29.90 monthly · Pro $30/mo yearly / $49.90 monthly · One-time packs from $19.90 (2,800 credits, never expire)
 - Free tier: 20 sign-in credits + daily check-in (up to ~100/week); free engine without an account (watermarked)
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [kavel.ai](https://www.kavel.ai)
-
-### OpenArt — OpenArt · From $14/mo
-- Site Perk: Free trial available
-- Tags: Free tier
-- Strength: Image and video generation on one subscription with a free trial
-- Watch out: Starter excludes commercial rights (Plus or above needed); unused credits expire each cycle
-- Pricing: Starter $14/mo (4,000 credits; annual-billed ≈ $13) · Plus $34/mo (12,000; ≈ $26) · Pro $56/mo (24,000; ≈ $36) · Wonder $240/mo (106,000; ≈ $151); commercial rights from Plus
-- Free tier: Free trial available
-- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/openart/) · [openart.ai](https://openart.ai)
 
 ### Adobe Firefly Video — Adobe · Credit-based
 - Strength: Licensed-data training for commercial safety, runs inside Premiere
@@ -3395,6 +3395,15 @@ _Six categories · Recommended sort (approved affiliate partners first)_
 - Free tier: Free web generation: $0 tier, full-screen watermark, slow queue, no commercial use, no API
 - Links: [Full pricing & breakdown](https://aividcost.com/en/tools/akool/) · [akool.com](https://akool.com/?via=zhe)
 
+### OpenArt — OpenArt · From $14/mo
+- Site Perk: Free trial available
+- Tags: Free tier
+- Strength: Image and video generation on one subscription with a free trial
+- Watch out: Starter excludes commercial rights (Plus or above needed); unused credits expire each cycle
+- Pricing: Starter $14/mo (4,000 credits; annual-billed ≈ $13) · Plus $34/mo (12,000; ≈ $26) · Pro $56/mo (24,000; ≈ $36) · Wonder $240/mo (106,000; ≈ $151); commercial rights from Plus
+- Free tier: Free trial available
+- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/openart/) · [openart.ai](https://openart.ai/home?utm_source=tolt&utm_medium=affiliate&utm_campaign=affiliate-tolt--acq-web&via=zhe)
+
 ### Runway — Runway AI · $15/mo
 - Site Perk: Free tier: 125 credits once
 - Tags: Gen-4.5 / Aleph 2.0 / Free tier
@@ -3511,15 +3520,6 @@ _Six categories · Recommended sort (approved affiliate partners first)_
 - Free tier: Free：基础剪辑与模板，注册送 200 积分
 - Recent update: 12-18 Seedance 2.6 entry added
 - Links: [Full pricing & breakdown](https://aividcost.com/en/pricing) · [capcut.com](https://capcut.com)
-
-### OpenArt — OpenArt · From $14/mo
-- Site Perk: Free trial available
-- Tags: Free tier
-- Strength: Image and video generation on one subscription with a free trial
-- Watch out: Starter excludes commercial rights (Plus or above needed); unused credits expire each cycle
-- Pricing: Starter $14/mo (4,000 credits; annual-billed ≈ $13) · Plus $34/mo (12,000; ≈ $26) · Pro $56/mo (24,000; ≈ $36) · Wonder $240/mo (106,000; ≈ $151); commercial rights from Plus
-- Free tier: Free trial available
-- Links: [Full pricing & breakdown](https://aividcost.com/en/tools/openart/) · [openart.ai](https://openart.ai)
 
 ### Adobe Firefly Video — Adobe · Credit-based
 - Strength: Licensed-data training for commercial safety, runs inside Premiere
@@ -7069,7 +7069,7 @@ OpenArt sits in the "Video Generation Models" layer: Solo creators mixing image 
 - **Official site**: openart.ai
 - **Last checked**: 2026-12-19
 
-[Visit official site ↗](https://openart.ai) [Compare per-second cost →](https://aividcost.com/en/pricing)
+[openart.ai ↗](https://openart.ai/home?utm_source=tolt&utm_medium=affiliate&utm_campaign=affiliate-tolt--acq-web&via=zhe) [Compare per-second cost →](https://aividcost.com/en/pricing)
 
 ## Same category
 
@@ -8900,6 +8900,15 @@ _六大分类 · 默认推荐排序（已获批联盟工具置顶）_
 - 免费额度: Free web generation：$0 免费档（全屏水印、慢速队列、无商用、无 API）
 - 链接: [完整评测与算账](https://aividcost.com/tools/akool/) · [akool.com](https://akool.com/?via=zhe)
 
+### OpenArt — OpenArt · Starter $14/月起
+- 官网新人: Free 档可试用
+- 能力标签: 图像+视频 / Free 试用 / 免费额度
+- 擅长: 图像与视频一体的创作平台，Free 试用 + 分级订阅
+- 避坑: Starter 不含商用授权，商用与加购积分需 Plus 起；未用完积分周期结束清零
+- 定价: Starter $14/月（4,000 积分，年付折合 $13） · Plus $34/月（12,000，年付 $26） / Pro $56/月（24,000，年付 $36） · Wonder $240/月（106,000，年付 $151）
+- 免费额度: Free 档可试用；商用授权从 Plus 起
+- 链接: [完整评测与算账](https://aividcost.com/tools/openart/) · [openart.ai](https://openart.ai/home?utm_source=tolt&utm_medium=affiliate&utm_campaign=affiliate-tolt--acq-web&via=zhe)
+
 ### 即梦 — 字节跳动 · ¥69/月起
 - 官网新人: 注册赠送积分（720P 带水印）
 - 能力标签: Seedance / 剪映打通 / 免费额度
@@ -9328,15 +9337,6 @@ _六大分类 · 默认推荐排序（已获批联盟工具置顶）_
 - 定价: Starter $8.33/月（年付 $100，23,100 积分/年） / Creator $24/月（年付 $288；月付 $29.9，75,000 积分/年） / Pro $30/月（年付 $360；月付 $49.9，94,500 积分/年） / 一次性积分包 $19.90 起（2,800 积分，永不过期）
 - 免费额度: 免费：20 注册积分 + 每日签到（约 100/周）；免登录可用免费引擎（带水印）
 - 链接: [完整评测与算账](https://aividcost.com/pricing) · [kavel.ai](https://www.kavel.ai)
-
-### OpenArt — OpenArt · Starter $14/月起
-- 官网新人: Free 档可试用
-- 能力标签: 图像+视频 / Free 试用 / 免费额度
-- 擅长: 图像与视频一体的创作平台，Free 试用 + 分级订阅
-- 避坑: Starter 不含商用授权，商用与加购积分需 Plus 起；未用完积分周期结束清零
-- 定价: Starter $14/月（4,000 积分，年付折合 $13） · Plus $34/月（12,000，年付 $26） / Pro $56/月（24,000，年付 $36） · Wonder $240/月（106,000，年付 $151）
-- 免费额度: Free 档可试用；商用授权从 Plus 起
-- 链接: [完整评测与算账](https://aividcost.com/tools/openart/) · [openart.ai](https://openart.ai)
 
 ### LTX Studio — Lightricks · $35/月
 - 官网新人: 一次性 800 积分（个人使用）
@@ -12212,7 +12212,7 @@ OpenArt 属于「视频生成模型」一类，适合：个人创作者、图像
 - **官网**: openart.ai
 - **最后核对**: 2026-12-19
 
-[访问官网 ↗](https://openart.ai) [看单价对照 →](https://aividcost.com/pricing)
+[openart.ai ↗](https://openart.ai/home?utm_source=tolt&utm_medium=affiliate&utm_campaign=affiliate-tolt--acq-web&via=zhe) [看单价对照 →](https://aividcost.com/pricing)
 
 ## 同类对比
 

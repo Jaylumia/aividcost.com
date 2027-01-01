@@ -90,7 +90,7 @@ No. It is a 3-hour login-window promotion accessed through the official approved
 ## Official pricing pages & sources
 
 - [Higgsfield pricing](https://higgsfield.ai/pricing) — Basic / Plus / Ultra credit tiers and annual rates
-- [OpenArt pricing](https://openart.ai/pricing) — Starter $14 (no commercial), Plus $34, Pro $56, Wonder $240
+- [openart.ai](https://openart.ai/home?utm_source=tolt&utm_medium=affiliate&utm_campaign=affiliate-tolt--acq-web&via=zhe) — Official site and pricing — Starter $14 (no commercial), Plus $34, Pro $56, Wonder $240
 - [Pollo AI pricing](https://pollo.ai/pricing) — Multi-model credit plans
 - [getimg.ai pricing](https://getimg.ai/pricing) — Entry $15, Core $35 all-model access
 - [WaveSpeedAI pricing](https://wavespeed.ai/pricing) — Per-second API billing

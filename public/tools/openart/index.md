@@ -39,7 +39,7 @@ OpenArt 属于「视频生成模型」一类，适合：个人创作者、图像
 - **官网**: openart.ai
 - **最后核对**: 2026-12-19
 
-[访问官网 ↗](https://openart.ai) [看单价对照 →](https://aividcost.com/pricing)
+[openart.ai ↗](https://openart.ai/home?utm_source=tolt&utm_medium=affiliate&utm_campaign=affiliate-tolt--acq-web&via=zhe) [看单价对照 →](https://aividcost.com/pricing)
 
 ## 同类对比
 
